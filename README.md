@@ -101,28 +101,33 @@ pnpm collect                 # 正式运行，写入文章与图片并更新 sta
 pnpm collect -- --dry-run    # 只演算，不落盘
 ```
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京 00:17），也支持手动触发与 dry-run。流水线为：
+GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17），也支持手动触发与 dry-run。每轮完整扫描来源站 TOP 250 与列表页，默认最多**发布或更新 10 篇**；限额不缩小扫描范围。流水线为：
 
 ```
-列表抓取 → 3A 评分选池 → Steam 取中文名与官方素材 → 压缩图片入库
-→ 撰写中文正文 → 生成 Markdown → 更新 state.json → pnpm build 验证 → 提交推送
+完整扫描 → appid 去重 / 重试优先 → 正式发售 PC 与候选分类 → Steam 元数据
+→ .game_desc 完整翻译 → 六图本地 WebP → 质量门 → 原子发布文章与图片
+→ 原子写入 state.json → pnpm build 验证 → PAT 推送 → Pages 部署
 ```
 
 关键约定：
 
 - **只写游戏库**：生成稿件的 `desk` 固定为 `games`，图片落在 `src/assets/games/`。
-- **幂等**：`tools/game-collector/state.json` 随仓库提交，记录每款的 slug、资料哈希与发布时间；重复运行不重复发帖，资料变化时只刷新已有文章。文件名占用同样参与去重。
-- **先验证再推送**：工作流在提交前跑一次 `pnpm build`，frontmatter 有问题当场失败，而不是等部署时才发现。
-- **内容边界**：只采集事实性元数据与正版信息（Steam 正版链接、官方配置需求、官方图），不收录任何下载、种子、破解或绕过 DRM 的安装步骤。见 [ADR-0001](docs/adr/0001-collection-content-boundary.md)。
-- **容错**：任一环节失败只跳过当前条目并记录原因，不影响整轮。
+- **候选与 3A 分开**：TOP 250 或任一下载规格 ≥8GB 进入候选；候选通过质量门即可发布，分类为“3A 候选”。只有白名单或人工确认才显示正式“3A”。
+- **收录资格**：仅正式发售 PC 游戏；未发售、抢先体验、非官方模拟器或移植内容排除，免费游戏不因价格额外排除。
+- **字段质量门**：Steam 好评率与评价数量硬必填；Metacritic 可为空并显示“暂无”。资料、`.game_desc` 完整译文、语言、最低/推荐配置和六图缺一即待审。
+- **内容边界**：仅翻译详情页 `.game_desc`；不采集、翻译或发布下载、种子、磁力、网盘、破解、激活绕过、DRM 绕过步骤及其他来源站正文。见 [ADR-0001](docs/adr/0001-collection-content-boundary.md) 与 [ADR-0004](docs/adr/0004-game-description-translation.md)。
+- **六图本地化**：封面 1、截图 4、Logo 1，共 6 张本地 WebP 与中文 alt；byrutgame 优先、Steam 官方素材兜底。见 [ADR-0005](docs/adr/0005-game-image-source-priority.md)。
+- **幂等与原子写入**：`tools/game-collector/state.json` 以 appid 为主键、sourceId 为别名，记录 slug、资料哈希、首次发布时间与内容更新时间。文章与六图作为同一版本原子发布，失败恢复旧内容；`state.json` 经临时文件原子替换，并与文章、图片同批提交。重复运行不重复发帖，资料变化只原地更新，URL 与首次发布日期不变。
+- **先验证再推送**：工作流在提交前跑 `pnpm build`；构建失败或 PAT 推送失败都必须显式失败。`COLLECTOR_PUSH_TOKEN` 为空时不得回退 `GITHUB_TOKEN` 后假报成功，因为该令牌的推送不会触发 Pages 部署。Secret 清单见 [SECRETS.md](tools/game-collector/SECRETS.md)。
+- **容错边界**：单款缺字段、翻译或图片失败只保留旧内容、记录待重试，连续三次后转入放弃清单；这类单款失败不阻断整轮，但构建与推送失败必须终止工作流。
 
-可用环境变量（均有默认值）：`COLLECTOR_LIST_PAGES`、`COLLECTOR_SEED_POOL_SIZE`、`COLLECTOR_MAX_POOL`、`COLLECTOR_LIMIT`、`COLLECTOR_MIN_YEAR`、`COLLECTOR_MAX_IMAGES`，以及 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`（留空则使用模板正文）。
+可用环境变量：`COLLECTOR_SOURCE_BASE`、`COLLECTOR_LIST_PAGES`、`COLLECTOR_LIMIT`，以及 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` 和可选 `COLLECTOR_TRANSLATOR_URL`。简介翻译所需 LLM 三项缺失时相关条目待审，不使用模板正文替代。
 
 > 其它栏目（MOD / 新闻 / 评测 / 电竞）目前没有采集器，按下方方式二手动维护；若后续要自动化，可复用同一套 frontmatter 规范新增 workflow。攻略的采集见下节。
 
 ### 方式一（续）：定时任务自动采集（攻略）
 
-采集器位于 `tools/guide-collector/`，产出的是「一个游戏 = 一个多页系列」，而非单篇资讯：正文搬运源站图文并保留原文句子，仅做 HTML→Markdown 清洗；配图统一改用 Steam 官方素材，不使用源站图；文末固定一行灰色小字标注来源站名，不含链接。与游戏库采集的差异在于：游戏库是一篇一条结构化元数据、走 3A 评分选池；攻略是多篇拼接成一个系列，走质量门阈值与 `--force` 旁路。模板、字段口径与质量门阈值以 [docs/guides-template.md](docs/guides-template.md) 为唯一来源，内容来源口径见 [ADR-0003](docs/adr/0003-guide-content-sourcing.md)。
+采集器位于 `tools/guide-collector/`，产出的是「一个游戏 = 一个多页系列」，而非单篇资讯：正文搬运源站图文并保留原文句子，仅做 HTML→Markdown 清洗；配图统一改用 Steam 官方素材，不使用源站图；文末固定一行灰色小字标注来源站名，不含链接。与游戏库采集的差异在于：游戏库每篇遵循 TOP 250 / 8GB 候选、正式 3A 单独确认、`.game_desc` 翻译和本地六图规则；攻略是多篇拼接成一个系列，走质量门阈值与 `--force` 旁路。模板、字段口径与质量门阈值以 [docs/guides-template.md](docs/guides-template.md) 为唯一来源，内容来源口径见 [ADR-0003](docs/adr/0003-guide-content-sourcing.md)。
 
 ```bash
 cd tools/guide-collector
@@ -203,19 +208,27 @@ rail:
 | `tags` | 否 | 用于文末「相关阅读」的相关度计算 |
 | `rail` | 否 | 数据块，置于正文侧栏 |
 
-### 游戏条目字段（`games` / `mods` / 评测用）
+### 游戏条目字段（`games`）
 
-以下字段属于结构化游戏信息，全部可选，由 `src/components/article/GameMeta.astro` 渲染成「游戏信息」区块。**没有任何一个时整个区块自动隐藏**，所以新闻、评测类稿件不需要写。
+schema 允许新闻、评测等稿件省略这些字段；但**采集器生成的新游戏条目必须按 [游戏库内容更新模板规范](docs/game-content-template.md) 齐全**，不能把“schema 可选”理解为“采集质量门可选”。`GameMeta.astro` 渲染「游戏信息」区块，新模板另含六图、语言、配置与简介区。
 
-| 字段 | 类型 | 说明 |
+| 字段 | 类型 | 采集器要求 |
 | --- | --- | --- |
-| `subtitle` | string | 原作英文名，印在中文标题下 |
-| `developer` / `publisher` | string | 开发商 / 发行商 |
-| `releaseDate` | date | `YYYY-MM-DD` |
-| `genres` / `platforms` | string[] | 类型与平台 |
-| `pcMinimum` / `pcRecommended` | string[] | 最低 / 推荐配置，每项一行 |
-| `storeLinks` | `{label, href}[]` | 正版购买渠道，`href` 必须是完整 URL |
-| `sourceName` / `sourceUrl` | string / URL | 资料出处 |
+| `subtitle` | string | 官方英文名，必填 |
+| `developer` / `publisher` | string | 开发商 / 发行商，Steam 优先 |
+| `releaseDate` | date | `YYYY-MM-DD`，仅正式发售 PC 游戏 |
+| `genres` / `platforms` | string[] / string[] | 中文类型；平台必须包含 PC |
+| `isConfirmed3A` | boolean | 仅白名单或人工确认为 `true`；候选为 `false`，页面显示“3A 候选” |
+| `criticRating` | number / null | Metacritic 0–100；可为 `null`，页面显示“暂无” |
+| `steamRating` / `steamReviewCount` | number / number | Steam 好评率与评价数量，硬必填 |
+| `languages` | object | 界面、配音、字幕分组，并记录来源口径 |
+| `pcMinimum` / `pcRecommended` | object / string[] | 最低 / 推荐配置，字段结构一致 |
+| `storeLinks` | `{label, href}[]` | Steam 正版链接；`href` 必须是完整 URL |
+| `version` / `sourceUpdatedAt` | string / string | 来源站原始版本与版本更新时间，页面可见 |
+| `contentUpdatedAt` | string | 本站资料实际更新日期，用于审计，不对外展示 |
+| `sourceUrl` | URL | byrutgame 当前详情页，页面可见 |
+| `descriptionParagraphs` / `descriptionSourceUrl` | string[] / URL | `.game_desc` 的完整中文译文与来源 URL |
+| `images` | object | 封面、4 张截图、Logo 的本地 WebP 路径及中文 alt |
 
 示例：
 
@@ -225,16 +238,18 @@ developer: 'Moontide Studio'
 publisher: 'Northlight Games'
 releaseDate: 2026-10-02
 genres: ['冒险', '解谜']
-platforms: ['PC', 'PS5']
-pcMinimum: ['GTX 1660', '8 GB 内存']
-pcRecommended: ['RTX 3060', '16 GB 内存']
+platforms: ['PC']
+isConfirmed3A: false
+steamRating: 92.5
+steamReviewCount: 1234
+criticRating: null
+sourceName: 'byrutgame'
+sourceUrl: 'https://byrutgame.org/example.html'
 storeLinks:
   - { label: 'Steam', href: 'https://store.steampowered.com/app/000000' }
-sourceName: '发行商新闻稿'
-sourceUrl: 'https://example.com/press'
 ```
 
-> 约束：`storeLinks[].href` 与 `sourceUrl` 必须是合法绝对 URL，否则 schema 校验直接失败。
+> 约束：`storeLinks[].href` 与 `sourceUrl` 必须是合法绝对 URL，否则 schema 校验直接失败；其余质量门以模板规范为准。
 
 ### 采集器注意事项（易踩的坑）
 
@@ -263,6 +278,8 @@ pnpm build     # 确认页面与产物正常
 2. 推送到 `main` 触发 `.github/workflows/deploy.yml`。
 
 工作流步骤：`checkout` → `pnpm/action-setup@v6`（version 与 `packageManager` 一致）→ `setup-node@v7`（读 `.nvmrc` + pnpm 缓存）→ `pnpm install --frozen-lockfile` → `SITE_URL=... pnpm build` → `configure-pages` → `upload-pages-artifact`（`workbuddy/dist`）→ `deploy-pages`。
+
+采集器由 `COLLECTOR_PUSH_TOKEN` 推送到 `main` 后，由 PAT 身份产生的推送才会触发上述 Pages 工作流；`GITHUB_TOKEN` 的推送不会触发新工作流。PAT 缺失或推送失败必须让 `Commit and push` 显式失败，不能回退后报告成功。端到端验收需核对 Collect 提交 HEAD、同 HEAD 的 Pages run 与线上 HTTP 响应，不能只凭采集 run 成功判定已部署。
 
 本地提交推送：
 
