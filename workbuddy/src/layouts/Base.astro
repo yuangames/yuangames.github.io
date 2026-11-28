@@ -6,14 +6,20 @@ import SEO from '../components/common/SEO.astro';
 import Analytics from '../components/common/Analytics.astro';
 import DemoBar from '../components/common/DemoBar.astro';
 import ThemeToggle from '../components/common/ThemeToggle.astro';
+import BrandMark from '../components/common/BrandMark.astro';
 import { features, nav, site } from '../config';
 import { t } from '../i18n';
 
-// `nameplate` prints the wordmark in the sticky bar. The home page sets it false: there the
-// wordmark is the cover, set across the photograph, and a second small one above it reads as
-// a repeat rather than a masthead.
-type Props = ComponentProps<typeof SEO> & { nameplate?: boolean };
-const { nameplate = true, ...seoProps } = Astro.props;
+// The left end of the sticky bar. `brand: 'static'` prints the bare wordmark every page but
+// the home cover carries; `brand: 'scroll'` is the home cover's handover -- the bar starts
+// empty because the wordmark is set across the photograph, and fades the brand back in once
+// the cover's sentinel has been crossed. `nameplate` remains the static switch, so pages that
+// ask for no wordmark at all keep getting none.
+type Props = ComponentProps<typeof SEO> & {
+  nameplate?: boolean;
+  brand?: 'static' | 'scroll';
+};
+const { nameplate = true, brand = 'static', ...seoProps } = Astro.props;
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const year = new Date().getFullYear();
@@ -65,14 +71,13 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
         in it, because everything else about this magazine is on the page below. */}
     <header class="bg-background border-border sticky top-0 z-40 border-b">
       <div class="max-w-wide mx-auto flex flex-wrap items-baseline gap-x-5 gap-y-1 px-4 py-2.5">
-        {nameplate && (
-          <a
-            class="font-ui text-primary shrink-0 text-lg leading-none font-black tracking-[-0.035em] no-underline"
-            href="/"
-          >
-            {site.name}
-          </a>
-        )}
+        {/* Both brand blocks take the same slot, so the desks hold their place while the cover
+            hands the wordmark over to the bar. */}
+        {brand === 'scroll' ? (
+          <BrandMark subtitle class="brand-scroll" />
+        ) : nameplate ? (
+          <BrandMark />
+        ) : null}
         <div class="flex w-full flex-wrap items-baseline gap-x-5 gap-y-1 sm:ms-auto sm:w-auto sm:justify-end">
           <nav aria-label={ui.desks} class="font-ui flex items-baseline gap-x-5 gap-y-1 text-sm">
             {nav.header.map((item) => (
@@ -131,5 +136,34 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
         theme by ondelva.
       </p>
     </footer>
+
+    {brand === 'scroll' && (
+      <script is:inline>
+        // The home cover carries the wordmark, so the sticky bar starts bare. The sentinel at
+        // the head of <main> marks where the cover ends: while it is on screen the bar stays
+        // empty, and once it crosses out the brand fades in. A scroll page with no sentinel
+        // has nothing to cross, so it degrades to a permanently shown brand rather than an
+        // empty corner; without IntersectionObserver the same fallback applies.
+        (() => {
+          const bar = document.querySelector('body > header');
+          const sentinel = document.getElementById('plate-top');
+          if (!bar) return;
+          const show = () => bar.setAttribute('data-scrolled', '');
+          if (!sentinel || typeof IntersectionObserver !== 'function') {
+            show();
+            return;
+          }
+          new IntersectionObserver(
+            (entries) => {
+              for (const entry of entries) {
+                if (entry.isIntersecting) bar.removeAttribute('data-scrolled');
+                else show();
+              }
+            },
+            { threshold: 0 },
+          ).observe(sentinel);
+        })();
+      </script>
+    )}
   </body>
 </html>
