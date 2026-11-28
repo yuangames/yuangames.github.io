@@ -1,12 +1,13 @@
 // src/config.ts — single entry point for site settings. Everything site-specific lives here; never hardcode in components.
 import defaultOgImage from './assets/sample/the-cranes-at-kieldrecht.avif';
+import wechatQr from './assets/wechat-qr.png';
 
 export const site = {
   name: '游戏源生',
   // 英文副题：站点的主品牌名，印在刊头下方与页脚署名处。
   tagline: 'YuanGames',
   description:
-    '游戏资讯站：新闻、评测与电竞报道，用封面版式把最重要的那条放在最前面。',
+    '游戏资料与实用信息站：收录游戏条目、配置需求与正版获取途径，辅以攻略与 MOD 指南。',
   url: 'https://yuangames.github.io',
   locale: 'zh-CN', // BCP 47, e.g. 'en', 'ko'
   author: '游戏源生编辑部',
@@ -26,16 +27,18 @@ export const nav = {
   footer: [
     {
       title: '更多',
-      links: [
-        { label: '关于本站', href: '/colophon' },
-        { label: 'RSS 订阅', href: '/rss.xml' },
-      ],
+      links: [{ label: '关于本站', href: '/colophon' }],
     },
   ],
-  social: [
-    { label: 'GitHub', href: 'https://github.com/yuangames', icon: 'lucide:github' },
-    { label: 'RSS', href: '/rss.xml', icon: 'lucide:rss' },
-  ],
+} as const;
+
+// The two ways in to the desk: the account readers follow, and the address that reaches it.
+// `qr` is a real import so the build hashes it; keep format="png" wherever it is rendered --
+// lossy compression blurs the modules and the code stops scanning.
+export const contact = {
+  email: 'yuan62387@qq.com',
+  wechatLabel: '微信公众号',
+  qr: wechatQr,
 } as const;
 
 export const seo = {

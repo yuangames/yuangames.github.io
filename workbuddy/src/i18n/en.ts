@@ -34,7 +34,7 @@ export default {
   // Counts and datelines. `stories` is what a folio counts.
   by: 'By',
   minutes: (n: number) => `${n} min`,
-  stories: (n: number) => `${n} ${n === 1 ? 'story' : 'stories'}`,
+  stories: (n: number) => `${n} ${n === 1 ? 'entry' : 'entries'}`,
 
   // The article and its rail
   figures: 'By the numbers',

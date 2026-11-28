@@ -29,7 +29,7 @@ const ko: Strings = {
 
   by: '글',
   minutes: (n) => `${n}분`,
-  stories: (n) => `기사 ${n}편`,
+  stories: (n) => `콘텐츠 ${n}건`,
 
   figures: '숫자로 보기',
   moreFrom: (desk) => `${desk} 더 보기`,

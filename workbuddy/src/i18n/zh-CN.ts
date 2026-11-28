@@ -26,7 +26,7 @@ export default {
   // Counts and datelines. `stories` 是版次统计用的量词。
   by: '作者',
   minutes: (n: number) => `${n} 分钟`,
-  stories: (n: number) => `${n} 篇报道`,
+  stories: (n: number) => `${n} 篇内容`,
 
   // The article and its rail
   figures: '关键数据',
