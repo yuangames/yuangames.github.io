@@ -38,7 +38,7 @@ const since = articles.length > 0 ? formatDate(articles[articles.length - 1].dat
     <PageHead
       kicker="关于"
       title="关于本站"
-      lede={`${site.name}（${site.tagline}）是一处游戏资讯站：新闻、评测与电竞报道。稿件均基于实际游玩或赛事观察写成，配图注明来源。`}
+      lede={`${site.name}（${site.tagline}）是一处游戏资料与实用信息站。游戏库条目以资料整理为主，核对开发商、发行商、发售日、配置需求与正版获取途径，数据均注明来源；攻略与 MOD 提供流程与改动指南，正在逐步填充。本站只提供正版获取途径，不收录任何下载、破解或绕过 DRM 的内容。`}
       folio={`${articles.length} 篇报道 · ${desks.length} 个栏目${since ? ` · 开站于 ${since}` : ''}`}
     />
 
@@ -68,17 +68,14 @@ const since = articles.length > 0 ? formatDate(articles[articles.length - 1].dat
         id="how"
         class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
       >
-        采写方式
+        内容边界
       </h2>
       <div class="article-body mt-7">
         <p>
-          一篇稿件立项的前提，是作者能亲自接触到它：游戏要实际通关或玩到足够深度，赛事要看到可核实的赛果与名单。我们不刊登只依据新闻稿写成的稿件，也不刊登没有配图的内容。
+          游戏库的条目是资料性整理，不是评测。元数据与配置需求以官方页面为准，正文注明来源；无法核实的数字不写入正文。
         </p>
         <p>
-          正文旁栏中的数据都注明来源。凡是数据来源本身对结果有利害关系，我们会在这行里写明；无法核实的数字不进旁栏。
-        </p>
-        <p>
-          更正直接改在原文页面上，注明日期并保留原措辞。若更正改变了文章的结论，会在其所属栏目的顶部同时标注。
+          本站只提供正版获取途径，不收录 BT、磁力、网盘下载链接，也不提供破解或绕过 DRM 的安装步骤（见 ADR-0001）。
         </p>
       </div>
     </section>
@@ -95,7 +92,7 @@ const since = articles.length > 0 ? formatDate(articles[articles.length - 1].dat
           本站每张配图都在图片旁注明来源。图片不做合成处理，后期仅限曝光、对比度与裁切。
         </p>
         <p>
-          建站初期使用的示例图片为主题自带的程序生成占位图，仅用于验证版式；正式内容上线前会逐张替换为实际截图，并在图说中标注授权方式。
+          游戏条目配图取自 Steam 官方素材；编辑头像与开站封面目前仍为主题自带的占位图，将在正式内容就绪后替换，并在图说中标注授权方式。
         </p>
       </div>
     </section>
