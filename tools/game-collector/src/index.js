@@ -4,7 +4,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { config } from './config.js';
 import { collectCandidates, collectTopCandidates, fetchDetail } from './source.js';
-import { buildCandidateReport, loadWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from './selection.js';
+import { buildCandidateReport, loadWhitelist, renderCandidateReport } from './selection.js';
 import { isReleasedPcGame, resolve as resolveSteam } from './steam.js';
 import { toChineseGenres } from './genres.js';
 import { fetchImages } from './images.js';
@@ -50,8 +50,8 @@ export async function prepareDailyCandidates(topEntries, listEntries, whitelist 
   const fetch = options.fetchDetail ?? fetchDetail;
   const bySource = new Map(listEntries.map((entry) => [entry.sourceId, entry]));
   const topIds = new Set(topEntries.map((entry) => entry.sourceId));
-  for (const entry of topEntries) bySource.set(entry.sourceId, entry);
-  const ordered = [...topEntries, ...[...bySource.values()].filter((entry) => !topIds.has(entry.sourceId))];
+  for (const entry of topEntries) bySource.set(entry.sourceId, { ...bySource.get(entry.sourceId), ...entry });
+  const ordered = [...topEntries.map((entry) => bySource.get(entry.sourceId)), ...[...bySource.values()].filter((entry) => !topIds.has(entry.sourceId))];
   const seenAppids = new Set();
   const entries = [];
   for (const entry of ordered) {
@@ -93,9 +93,13 @@ export const MAX_RETRIES = 3;
 
 /** 记录一次解析失败；返回 true 表示已放弃该条目。 */
 export function recordFailure(state, entry, reason) {
+  state.retry ??= {};
+  state.abandoned ??= {};
+  state.aliases ??= {};
   const key = gameKey(entry);
+  if (entry.sourceId) state.aliases[entry.sourceId] = key;
   const attempt = (state.retry[key]?.count ?? 0) + 1;
-  state.retry[key] = { count: attempt, title: entry.title, reason };
+  state.retry[key] = { count: attempt, title: entry.title ?? entry.nameCn ?? key, reason };
   if (attempt >= MAX_RETRIES) {
     state.abandoned[key] = { ...state.retry[key], abandonedAt: today() };
     delete state.retry[key];
@@ -267,27 +271,6 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
   return game;
 }
 
-/** 只解析已有正式确认依据的候选；顺序直接继承报告的稳定优先级。 */
-async function seedPool(candidates, confirmedMap, state) {
-  const ranked = candidates
-    .filter((entry) => (entry.year || 0) >= config.minYear)
-    .slice(0, config.seedPoolSize);
-
-  const resolved = [];
-  for (const entry of ranked) {
-    // Steam 对请求频率敏感，串行加节流比并发碰运气稳。
-    const game = await resolveGame(entry, confirmedMap);
-    if (publicationReady(game)) {
-      resolved.push(game);
-    } else {
-      recordFailure(state, game ?? entry, resolutionFailureReason(game, 'Steam 解析失败'));
-    }
-    await sleep(350);
-  }
-
-  return resolved;
-}
-
 async function uniqueSlug(base, taken) {
   const root = `game-${slugify(base, base)}`.replace(/^-+|-+$/g, '') || 'entry';
   let slug = root;
@@ -304,8 +287,10 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
     console.warn(`[publish] ${game.nameCn} 资料待审，本轮不发布：${reason}`);
     return false;
   }
-  const slug = await uniqueSlug(game.nameEn || game.title, taken);
-  console.log(`[publish] ${game.nameCn} -> /games/${slug}`);
+  const key = String(game.appid ?? game.sourceId);
+  const previous = state.games[key];
+  const slug = previous?.slug ?? await uniqueSlug(game.nameEn || game.title, taken);
+  console.log(`[publish] ${game.nameCn} -> /games/${slug}${previous ? '（更新）' : ''}`);
 
   // 译名一经使用即按来源落表：可信来源进 confirmed，机翻进 pending。
   if (!dryRun && absorbName(nameTable, game.nameEn, game.nameCn, game.nameSource)) {
@@ -326,28 +311,137 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
     return false;
   }
 
-  const body = dryRun ? '（dry-run，不写正文）' : await writeBody(game);
-  const markdown = renderArticle({ game, images, body, slug });
+  const body = dryRun ? '（dry-run，不写正文）' : await (options.writeBody ?? writeBody)(game);
+  const markdown = renderArticle({
+    game: { ...game, publishedAt: previous?.postedAt, contentUpdatedAt: (options.today ?? today)() }, images, body, slug,
+    date: options.today ?? today,
+  });
 
   if (dryRun) {
     console.log(markdown.split('\n').slice(0, 22).join('\n'));
     return true;
   }
 
-  const file = await writeArticle(slug, markdown);
+  const file = await (options.writeArticle ?? writeArticle)(slug, markdown);
   // appid 为主键：同一款游戏只占一条；资料变化时原地更新，发布日期不变。
-  const key = String(game.appid ?? game.sourceId);
   state.games[key] = {
     slug,
     hash: hashGame(game),
-    postedAt: state.games[key]?.postedAt ?? today(),
-    updatedAt: today(),
+    postedAt: previous?.postedAt ?? (options.today ?? today)(),
+    updatedAt: (options.today ?? today)(),
     file,
     sourceId: game.sourceId ?? null,
   };
   clearRetry(state, game);
-  state.aliases[game.sourceId] = key;
+  state.aliases ??= {};
+  if (game.sourceId) state.aliases[game.sourceId] = key;
   return true;
+}
+
+const publishedRecord = (state, game) => {
+  const key = gameKey(game);
+  return state.games[key]
+    ?? (game.sourceId ? state.games[state.aliases?.[game.sourceId]] : undefined);
+};
+
+const hasRetry = (state, game) => {
+  const key = gameKey(game);
+  return Boolean(state.retry?.[key] || (game.sourceId && state.retry?.[state.aliases?.[game.sourceId]]));
+};
+
+/**
+ * 每日增量入口：重新解析全部已确认候选，重试优先；发布限额同时覆盖新增与更新。
+ * 写入前完成所有质量门，任何失败只推进重试计数，不触碰旧文章和发布记录。
+ */
+export async function runDaily(report, entries, state, nameTable, options = {}) {
+  const resolve = options.resolveGame ?? resolveGame;
+  const publishEntry = options.publish ?? publish;
+  const wait = options.sleep ?? sleep;
+  const limit = Number.isInteger(options.limit) && options.limit >= 0 ? options.limit : 10;
+  const candidates = report.candidates
+    .filter((entry) => entry.isConfirmed3A)
+    .map((candidate) => {
+      const entry = entries.find((item) => item.sourceId === candidate.sourceId || item.appid === candidate.appid) ?? {};
+      return {
+        ...candidate, ...entry,
+        isConfirmed3A: candidate.isConfirmed3A,
+        confirmation: candidate.confirmation,
+      };
+    })
+    .filter((entry) => !state.abandoned?.[gameKey(entry)]
+      && !(entry.sourceId && state.abandoned?.[state.aliases?.[entry.sourceId]]));
+  candidates.sort((left, right) => Number(hasRetry(state, right)) - Number(hasRetry(state, left)));
+  const result = { added: 0, updated: 0, unchanged: 0, retried: 0, failed: 0, abandoned: 0 };
+  const todo = [];
+  const seenGames = new Set();
+  state.pool = [];
+  for (const entry of candidates) {
+    const retried = hasRetry(state, entry);
+    if (retried) result.retried += 1;
+    let game;
+    try {
+      game = await resolve(entry, nameTable.confirmed ?? {});
+      if (game) {
+        state.pool.push(game);
+        if (!publicationReady(game)) {
+          recordFailure(state, game, resolutionFailureReason(game, '资料待审'));
+          result.failed += 1;
+          if (state.abandoned[gameKey(game)]) result.abandoned += 1;
+          await wait(350);
+          continue;
+        }
+      } else {
+        recordFailure(state, entry, 'Steam 解析失败');
+        result.failed += 1;
+        if (state.abandoned[gameKey(entry)]) result.abandoned += 1;
+        await wait(350);
+        continue;
+      }
+    } catch (error) {
+      recordFailure(state, game ?? entry, error.message);
+      result.failed += 1;
+      if (state.abandoned[gameKey(game ?? entry)]) result.abandoned += 1;
+      await wait(350);
+      continue;
+    }
+    const key = gameKey(game);
+    if (seenGames.has(key)) {
+      state.aliases ??= {};
+      if (game.sourceId) state.aliases[game.sourceId] = key;
+      await wait(350);
+      continue;
+    }
+    seenGames.add(key);
+    const previous = publishedRecord(state, game);
+    if (previous?.hash === hashGame(game)) {
+      result.unchanged += 1;
+    } else {
+      todo.push({ game, previous });
+    }
+    await wait(350);
+  }
+  const taken = new Set([
+    ...(options.taken ?? []),
+    ...Object.values(state.games).map((record) => record.slug),
+  ]);
+  const selected = todo.slice(0, limit);
+  for (const { game, previous } of selected) {
+    try {
+      const written = await publishEntry(game, state, taken, options.dryRun ?? false, nameTable, options);
+      if (written) {
+        if (previous) result.updated += 1;
+        else result.added += 1;
+      } else {
+        result.failed += 1;
+        if (state.abandoned[gameKey(game)]) result.abandoned += 1;
+      }
+    } catch (error) {
+      recordFailure(state, game, error.message);
+      result.failed += 1;
+      if (state.abandoned[gameKey(game)]) result.abandoned += 1;
+    }
+  }
+  return result;
 }
 
 async function main() {
@@ -367,83 +461,15 @@ async function main() {
   const { report, entries } = await prepareDailyCandidates(topEntries, listEntries, whitelist);
   console.log(`[report]\n${renderCandidateReport(report)}`);
 
-  // 报告里的候选不会直接发布；只有带正式确认依据且详情完整的条目才进入解析池。
-  const eligible = publicationCandidates(report, Number.MAX_SAFE_INTEGER).map((candidate) => ({
-    ...entries.find((entry) => entry.sourceId === candidate.sourceId),
-    ...candidate,
-  }));
   const state = await loadState();
-
-  // 待重试的条目优先补采，避免因一次网络抖动永久漏掉一款游戏。
-  const retryEntries = Object.entries(state.retry)
-    .map(([key, record]) => {
-      const matched = eligible.find((entry) => entry.sourceId === key || String(entry.appid) === key);
-      return matched ? { ...matched, appid: matched.appid || key } : null;
-    })
-    .filter(Boolean);
-  if (retryEntries.length) {
-    console.log(`[retry] 待补采 ${retryEntries.length} 条`);
-    for (const entry of retryEntries) {
-      const game = await resolveGame(entry, nameTable.confirmed);
-      if (publicationReady(game)) {
-        // 解析成功不等于发布成功；简介或六图失败时保留重试次数，发布成功后由 publish 销账。
-        if (!state.pool.some((item) => gameKey(item) === gameKey(game))) state.pool.push(game);
-      } else {
-        recordFailure(state, game ?? entry, resolutionFailureReason(game, 'Steam 解析仍未成功'));
-      }
-      await sleep(350);
-    }
-  }
-
-  // 旧评分池可能含未经确认的条目；每轮按当前白名单收敛，并同步正式确认依据。
-  state.pool = reconcilePublicationPool(state.pool, eligible);
-  if (state.seeded) {
-    const known = new Set(state.pool.map((entry) => entry.sourceId));
-    const knownAppids = new Set(state.pool.map((entry) => String(entry.appid)).filter(Boolean));
-    const fresh = eligible
-      .filter((entry) => !known.has(entry.sourceId) && !knownAppids.has(String(entry.appid)))
-      .filter((entry) => (entry.year || 0) >= config.minYear)
-      .slice(0, config.scorePoolSize);
-    for (const entry of fresh) {
-      const game = await resolveGame(entry, nameTable.confirmed);
-      if (publicationReady(game)) {
-        state.pool.push(game);
-      } else {
-        recordFailure(state, game ?? entry, resolutionFailureReason(game, 'Steam 解析失败'));
-      }
-      await sleep(350);
-    }
-    if (state.pool.length > config.maxPool) state.pool = state.pool.slice(0, config.maxPool);
-    console.log(`[pool] 增量后 ${state.pool.length} 款`);
-  } else {
-    state.pool = await seedPool(eligible, nameTable.confirmed, state);
-    state.seeded = true;
-    console.log(`[pool] 已确认种子池 ${state.pool.length} 款`);
-  }
-
-  const order = new Map(eligible.map((entry, index) => [entry.sourceId, index]));
-  state.pool.sort((a, b) => (order.get(a.sourceId) ?? Number.MAX_SAFE_INTEGER)
-    - (order.get(b.sourceId) ?? Number.MAX_SAFE_INTEGER));
-  const published = new Set(Object.keys(state.games));
-  const queue = state.pool.filter((game) => !published.has(gameKey(game)));
-  const todo = queue.slice(0, config.perRunLimit);
-
-  console.log(`[run] 待发布 ${todo.length} 篇${dryRun ? '（dry-run）' : ''}`);
-  // 幂等：已存在的文件名和已发布的 slug 都算占用，重复运行不会再造一条。
+  // 已存在的文件名也参与占用，迁移或手工补稿后仍不会另造重复 URL。
   const files = await fs.readdir(config.paths.articles).catch(() => []);
-  const taken = new Set(
-    files
-      .filter((name) => name.endsWith('.md'))
-      .map((name) => name.slice(0, -3))
-      .concat(Object.values(state.games).map((record) => record.slug)),
-  );
-  for (const game of todo) {
-    try {
-      await publish(game, state, taken, dryRun, nameTable);
-    } catch (error) {
-      console.error(`[run] ${game.nameCn} 失败：${error.message}`);
-    }
-  }
+  const taken = files.filter((name) => name.endsWith('.md')).map((name) => name.slice(0, -3));
+  const result = await runDaily(report, entries, state, nameTable, {
+    dryRun, limit: config.perRunLimit, taken,
+  });
+  state.seeded = true;
+  console.log(`[run] ${JSON.stringify(result)}${dryRun ? '（dry-run）' : ''}`);
 
   if (!dryRun) {
     await saveNameMap(nameTable);

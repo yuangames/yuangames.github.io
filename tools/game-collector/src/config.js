@@ -12,17 +12,10 @@ const int = (value, fallback) => {
 
 export const config = {
   sourceBase: process.env.COLLECTOR_SOURCE_BASE ?? 'https://byrutgame.org',
-  // 列表页抓取深度。首页 + 前 N 页构成候选池，足以覆盖 50 款 3A 的首期目标。
+  // 列表页抓取深度；每日与 TOP 250 一起构成全量候选扫描范围。
   listPages: int(process.env.COLLECTOR_LIST_PAGES, 8),
-  // 首期只收录这么多款；之后进入增量模式，仅补录源站新出现的条目。
-  seedPoolSize: int(process.env.COLLECTOR_SEED_POOL_SIZE, 50),
-  maxPool: int(process.env.COLLECTOR_MAX_POOL, 200),
-  // 单次运行最多发布几篇，避免一次性刷屏。
+  // 单次运行最多新增或更新几篇，避免一次性刷屏。
   perRunLimit: int(process.env.COLLECTOR_LIMIT, 10),
-  // 早于该年份的条目不收录：再往前多是复刻、重制与老游戏，不在「3A」范围。
-  minYear: int(process.env.COLLECTOR_MIN_YEAR, 2015),
-  // 评分阶段最多考察多少条候选（按源站热度取前 N）。
-  scorePoolSize: int(process.env.COLLECTOR_SCORE_POOL_SIZE, 120),
 
   steam: {
     language: 'schinese',

@@ -14,13 +14,13 @@ import {
 import { isReleasedPcGame, logoCandidatesFor, parseLanguages, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
 import { buildImageCandidates, fetchImages, GalleryError } from '../src/images.js';
 import { renderArticle, slugify } from '../src/article.js';
-import { hashGame, stableStringify } from '../src/state.js';import { config } from '../src/config.js';
+import { hashGame, stableStringify, migrateState, loadState } from '../src/state.js';import { config } from '../src/config.js';
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
 import { fallbackBody } from '../src/config.js';
 import { absorbName, nameKey } from '../src/namemap.js';
 import { translatorUrl, translateDescriptionParagraphs } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
-import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, MAX_RETRIES } from '../src/index.js';
+import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, runDaily, MAX_RETRIES } from '../src/index.js';
 import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
 
 const listHtml = `
@@ -623,6 +623,45 @@ test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
   assert.deepEqual(tags(render(false)), ['动作', '3A 候选']);
 });
 
+test('旧 sourceId 状态按发布记录 appid 平滑迁移且保留 URL 进度', () => {
+  const state = migrateState({
+    version: 1, seeded: true, pool: [],
+    games: {
+      '4483': { slug: 'game-witcher', hash: 'h1', postedAt: '2020-01-02', file: 'old.md', appid: '292030' },
+      '292030': { slug: 'duplicate', hash: 'h2', file: 'duplicate.md' },
+    },
+    aliases: {}, retry: { '4483': { count: 1, reason: 'offline' } },
+    abandoned: { '4484': { count: 3, reason: 'missing' } },
+  });
+  assert.equal(state.version, 2);
+  assert.deepEqual(state.games['4483'], undefined);
+  assert.deepEqual(state.games['292030'], {
+    slug: 'game-witcher', hash: 'h1', postedAt: '2020-01-02', file: 'old.md', appid: '292030', sourceId: '4483',
+  });
+  assert.equal(state.aliases['4483'], '292030');
+  assert.equal(state.retry['292030'].count, 1);
+  assert.equal(state.retry['4483'], undefined);
+  assert.equal(state.abandoned['4484'].reason, 'missing');
+});
+
+test('迁移为 appid 键时从旧池补回 sourceId 别名', () => {
+  const state = migrateState({
+    version: 1, pool: [{ sourceId: '4483', appid: '292030' }],
+    games: { '292030': { slug: 'game-witcher', hash: 'h', postedAt: '2020-01-02', file: 'old.md' } },
+    aliases: {}, retry: {}, abandoned: {},
+  });
+  assert.equal(state.games['292030'].sourceId, '4483');
+  assert.equal(state.aliases['4483'], '292030');
+});
+
+test('状态文件损坏时显式失败，不静默清空已发布记录', async (t) => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'collector-state-'));
+  t.after(() => fs.rm(dir, { recursive: true, force: true }));
+  const file = path.join(dir, 'state.json');
+  await fs.writeFile(file, '{broken', 'utf8');
+  await assert.rejects(loadState({ file }), SyntaxError);
+});
+
 test('stableStringify 与 hashGame 对键序不敏感', () => {
   assert.equal(stableStringify({ a: 1, b: 2 }), stableStringify({ b: 2, a: 1 }));
   assert.equal(hashGame({ a: 1, b: [2, 3] }), hashGame({ b: [2, 3], a: 1 }));
@@ -962,7 +1001,7 @@ test('每日候选准备合并榜单与列表、按 appid 去重并逐项补详�
     { sourceId: '2', url: 'https://byrutgame.org/2-top.html', title: 'Top two', topRank: 2, downloads: 20 },
   ];
   const list = [
-    { sourceId: '1', url: 'https://byrutgame.org/1-top.html', title: 'Duplicate', topRank: undefined, downloads: 999 },
+    { sourceId: '1', url: 'https://byrutgame.org/1-top.html', title: 'Duplicate', topRank: undefined, downloads: 999, appid: '10' },
     { sourceId: '3', url: 'https://byrutgame.org/3-known.html', appid: '30', title: 'Known', downloads: 30 },
     { sourceId: '4', url: 'https://byrutgame.org/4-same.html', appid: '30', title: 'Same appid', downloads: 999, sizeText: '8 ГБ' },
     { sourceId: '5', url: 'https://byrutgame.org/5-large.html', title: 'Large', downloads: 5, sizeText: '8 ГБ' },
@@ -989,6 +1028,7 @@ test('每日候选准备合并榜单与列表、按 appid 去重并逐项补详�
     'https://byrutgame.org/6-no-signal.html',
   ]);
   assert.deepEqual(report.candidates.map((entry) => entry.sourceId), ['3', '2', '1', '5']);
+  assert.equal(report.candidates[2].appid, '10');
   assert.equal(report.candidates[0].confirmation.confirmedBy, '维护者');
   assert.equal(report.candidates[1].decision, 'pending-review');
   assert.deepEqual(report.candidates[1].reasonCodes, ['top-250', 'download-size', 'release-status-unknown']);
@@ -1256,6 +1296,189 @@ test('白名单文件缺失返回空表，格式损坏必须显式失败', async
   await assert.rejects(loadWhitelist({ file }), SyntaxError);
 });
 
+test('内容变化时原地更新并保持 URL 与首次发布日期', async () => {
+  const state = {
+    games: { '292030': { slug: 'game-witcher', hash: hashGame({ version: 'old' }), postedAt: '2020-01-02', file: 'old.md' } },
+    retry: {}, abandoned: {}, aliases: { '4483': '292030' },
+  };
+  const writes = [];
+  const game = {
+    appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam',
+    descriptionStatus: 'ready', coverAlt: '封面', version: 'new',
+  };
+  const published = await publish(game, state, new Set(['game-witcher']), false, { confirmed: {}, pending: {} }, {
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeBody: async () => '## 新正文\n\n更新后的内容。',
+    writeArticle: async (slug, markdown) => { writes.push({ slug, markdown }); return `articles/${slug}.md`; },
+    today: () => '2026-11-29',
+  });
+  assert.equal(published, true);
+  assert.equal(writes.length, 1);
+  assert.equal(writes[0].slug, 'game-witcher');
+  assert.match(writes[0].markdown, /^date: '2020-01-02'$/m);
+  assert.match(writes[0].markdown, /^contentUpdatedAt: '2026-11-29'$/m);
+  assert.match(writes[0].markdown, /更新后的内容/);
+  assert.deepEqual(state.games['292030'], {
+    slug: 'game-witcher', hash: hashGame(game), postedAt: '2020-01-02', updatedAt: '2026-11-29',
+    file: 'articles/game-witcher.md', sourceId: '4483',
+  });
+});
+
+test('每日运行只新增缺失文章，哈希相同条目不重复发布', async () => {
+  const unchanged = {
+    appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam',
+    descriptionStatus: 'ready', coverAlt: '封面',
+  };
+  const fresh = { ...unchanged, appid: '275850', sourceId: '997', nameCn: '无人深空', nameEn: 'No Mans Sky', coverAlt: '无人深空封面' };
+  const state = {
+    games: { '292030': { slug: 'game-witcher', hash: hashGame(unchanged), postedAt: '2020-01-02', file: 'old.md' } },
+    retry: {}, abandoned: {}, aliases: { '4483': '292030' },
+  };
+  const report = buildCandidateReport([
+    { ...unchanged, title: 'Witcher', detail: { releaseText: '18 мая 2015' }, confirmed3A: true },
+    { ...fresh, title: 'No Mans Sky', detail: { releaseText: '12 августа 2016' }, confirmed3A: true },
+  ]);
+  const writes = [];
+  const result = await runDaily(report, [unchanged, fresh], state, { confirmed: {}, pending: {} }, {
+    resolveGame: async (entry) => entry.appid === '292030' ? unchanged : fresh,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeBody: async () => '正文',
+    writeArticle: async (slug, markdown) => { writes.push({ slug, markdown }); return `${slug}.md`; },
+    sleep: async () => {},
+    today: () => '2026-11-29',
+  });
+  assert.deepEqual(result, { added: 1, updated: 0, unchanged: 1, retried: 0, failed: 0, abandoned: 0 });
+  assert.deepEqual(writes.map((write) => write.slug), ['game-no-mans-sky']);
+  assert.equal(state.games['275850'].postedAt, '2026-11-29');
+  assert.equal(state.aliases['997'], '275850');
+  assert.equal(Object.keys(state.games).length, 2);
+});
+
+test('Steam 解析后同一 appid 只发布一次并登记来源站别名', async () => {
+  const candidates = [
+    { sourceId: '1', title: 'First', confirmed3A: true, downloads: 10 },
+    { sourceId: '2', title: 'Second', confirmed3A: true, downloads: 1 },
+  ];
+  const report = buildCandidateReport(candidates);
+  const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
+  const result = await runDaily(report, candidates, state, { confirmed: {}, pending: {} }, {
+    resolveGame: async (entry) => ({
+      appid: '292030', sourceId: entry.sourceId, nameCn: '巫师3', nameEn: 'Witcher',
+      nameSource: 'steam', descriptionStatus: 'ready', coverAlt: '封面',
+    }),
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeBody: async () => '正文', writeArticle: async (slug) => `${slug}.md`, sleep: async () => {},
+  });
+  assert.equal(result.added, 1);
+  assert.deepEqual(Object.keys(state.games), ['292030']);
+  assert.deepEqual(state.aliases, { '1': '292030', '2': '292030' });
+});
+
+test('每日运行更新已发布内容并保留原文件与首次发布日期', async () => {
+  const previousGame = { appid: '10', sourceId: '1', nameCn: '游戏', nameEn: 'Game', descriptionStatus: 'ready', coverAlt: '封面', version: 'old' };
+  const changed = { ...previousGame, version: 'new' };
+  const state = {
+    games: { '10': { slug: 'game-game', hash: hashGame(previousGame), postedAt: '2021-02-03', file: 'game-game.md' } },
+    retry: {}, abandoned: {}, aliases: { '1': '10' },
+  };
+  const report = buildCandidateReport([{ ...changed, confirmed3A: true, detail: { releaseText: '1 января 2020' } }]);
+  const writes = [];
+  const result = await runDaily(report, [changed], state, { confirmed: {}, pending: {} }, {
+    resolveGame: async () => changed,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeBody: async () => '更新正文',
+    writeArticle: async (slug, markdown) => { writes.push({ slug, markdown }); return `${slug}.md`; },
+    sleep: async () => {}, today: () => '2026-11-29',
+  });
+  assert.equal(result.updated, 1);
+  assert.equal(result.added, 0);
+  assert.equal(writes[0].slug, 'game-game');
+  assert.match(writes[0].markdown, /^date: '2021-02-03'$/m);
+  assert.equal(state.games['10'].postedAt, '2021-02-03');
+  assert.equal(state.games['10'].hash, hashGame(changed));
+});
+
+test('每日发布默认上限十篇且配置可覆盖，更新也计入限额', async () => {
+  const entries = Array.from({ length: 12 }, (_, index) => ({
+    appid: String(index + 1), sourceId: String(index + 1), nameCn: `游戏${index + 1}`, nameEn: `Game ${index + 1}`,
+    nameSource: 'steam', descriptionStatus: 'ready', coverAlt: '封面', version: `v${index + 1}`,
+  }));
+  const report = buildCandidateReport(entries.map((entry) => ({ ...entry, confirmed3A: true, downloads: 100 - Number(entry.appid) })));
+  const run = async (limit) => {
+    const calls = [];
+    const result = await runDaily(report, entries, { games: {}, retry: {}, abandoned: {}, aliases: {} }, { confirmed: {}, pending: {} }, {
+      resolveGame: async (entry) => entry,
+      publish: async (game) => { calls.push(game.appid); return true; },
+      sleep: async () => {}, ...(limit === undefined ? {} : { limit }),
+    });
+    return { calls, result };
+  };
+  assert.equal((await run()).calls.length, 10);
+  assert.equal((await run(2)).calls.length, 2);
+  assert.equal((await run(0)).calls.length, 0);
+});
+
+test('每日运行优先补偿待重试条目并在发布成功后销账', async () => {
+  const normal = { appid: '1', sourceId: '1', nameCn: '普通游戏', nameEn: 'Normal', descriptionStatus: 'ready', coverAlt: '封面' };
+  const retry = { ...normal, appid: '2', sourceId: '2', nameCn: '重试游戏', nameEn: 'Retry' };
+  const report = buildCandidateReport([
+    { ...normal, downloads: 100, confirmed3A: true },
+    { ...retry, downloads: 1, confirmed3A: true },
+  ]);
+  const state = { games: {}, retry: { '2': { count: 1, reason: 'offline' } }, abandoned: {}, aliases: {} };
+  const calls = [];
+  const result = await runDaily(report, [normal, retry], state, { confirmed: {}, pending: {} }, {
+    resolveGame: async (entry) => { calls.push(`resolve:${entry.appid}`); return entry; },
+    publish: async (game, ...args) => { calls.push(`publish:${game.appid}`); return publish(game, ...args); },
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeBody: async () => '正文',
+    writeArticle: async (slug) => `${slug}.md`,
+    sleep: async () => {},
+  });
+  assert.deepEqual(calls, ['resolve:2', 'resolve:1', 'publish:2', 'publish:1']);
+  assert.equal(result.retried, 1);
+  assert.equal(result.added, 2);
+  assert.equal(state.retry['2'], undefined);
+});
+
+test('连续失败保留旧文章，第三次记录原因并停止后续尝试', async () => {
+  for (const kind of ['missing-fields', 'translation', 'images']) {
+    const old = { appid: '10', sourceId: '1', nameCn: '旧游戏', nameEn: 'Old Game', descriptionStatus: 'ready', coverAlt: '封面' };
+    const failed = kind === 'translation'
+      ? { ...old, descriptionStatus: 'pending-review', descriptionReviewReason: 'translation-request-failed' }
+      : kind === 'missing-fields' ? { ...old, needsReview: true, reviewReasons: ['steam-rating'] }
+      : { ...old, version: 'new' };
+    const state = {
+      games: { '10': { slug: 'game-old-game', hash: hashGame(old), postedAt: '2020-01-01', file: 'game-old-game.md' } },
+      retry: {}, abandoned: {}, aliases: { '1': '10' },
+    };
+    const report = buildCandidateReport([{ ...failed, confirmed3A: true }]);
+    for (let round = 1; round <= 3; round += 1) {
+      const result = await runDaily(report, [failed], state, { confirmed: {}, pending: {} }, {
+        resolveGame: async () => failed,
+        fetchImages: async () => { throw new Error('logo.webp 缺图'); },
+        sleep: async () => {},
+      });
+      assert.equal(result.failed, 1, `${kind} round ${round}: ${JSON.stringify(result)}`);
+      if (round < 3) {
+        assert.equal(state.retry['10'].count, round);
+        assert.deepEqual(Object.keys(state.abandoned), []);
+      } else {
+        assert.equal(result.abandoned, 1);
+        assert.equal(state.retry['10'], undefined);
+        assert.match(state.abandoned['10'].reason, kind === 'translation' ? /translation-request-failed/ : kind === 'missing-fields' ? /steam-rating/ : /logo\.webp/);
+      }
+      assert.equal(state.games['10'].hash, hashGame(old));
+      assert.equal(state.games['10'].file, 'game-old-game.md');
+    }
+    const afterAbandon = await runDaily(report, [failed], state, { confirmed: {}, pending: {} }, {
+      resolveGame: async () => { throw new Error('放弃条目不应再次解析'); },
+    });
+    assert.equal(afterAbandon.failed, 0);
+    assert.equal(afterAbandon.abandoned, 0);
+  }
+});
+
 test('发布遇到六图失败进入待审且不写文章或发布状态', async () => {
   const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
   const game = { appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam', descriptionStatus: 'ready' };
@@ -1291,6 +1514,7 @@ test('解析失败按次数入队，达到阈值转放弃', () => {
   const entry = { sourceId: '9999', appid: '4242', title: 'Broken Game' };
   // 前两次只入队，不放弃。
   assert.equal(recordFailure(state, entry, 'Steam 解析失败'), false);
+  assert.equal(state.aliases['9999'], '4242');
   assert.equal(recordFailure(state, entry, 'Steam 解析失败'), false);
   assert.equal(state.retry['4242'].count, 2);
   assert.deepEqual(Object.keys(state.abandoned), []);

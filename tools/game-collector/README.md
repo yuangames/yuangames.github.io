@@ -15,20 +15,16 @@ GitHub Actions 每日自动跑一次（见 `.github/workflows/collect.yml`），
 
 ## 流水线
 
-列表抓取 → 3A 评分选池 → Steam 取中文名与官方素材 → 压缩图片入库 → 撰写中文正文 → 生成 Markdown → 更新 `state.json` → 提交推送。
+每日全量扫描榜单与列表候选，按 appid 去重 → 重试优先 → Steam 取中文名与官方素材 → 压缩图片入库 → 撰写中文正文 → 生成或原地更新 Markdown → 更新 `state.json` → 提交推送。
 
-任一环节失败只跳过当前条目并记录原因，不影响整轮。
+除 Metacritic 外，必填字段、中文简介和六图齐全后才允许发布。任一环节失败只跳过当前条目并记录原因，不影响整轮；已有文章不会被残缺数据覆盖。
 
 ## 配置
 
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIST_PAGES` | 8 | 抓前几页列表构成候选池 |
-| `COLLECTOR_SEED_POOL_SIZE` | 50 | 首期收录上限 |
-| `COLLECTOR_MAX_POOL` | 200 | 增量模式下池子上限 |
-| `COLLECTOR_LIMIT` | 3 | 单次最多发布篇数 |
-| `COLLECTOR_MIN_YEAR` | 2015 | 早于该年份不收录 |
-| `COLLECTOR_MAX_IMAGES` | 5 | 每篇图片上限（含封面） |
+| `COLLECTOR_LIST_PAGES` | 8 | 每日抓取的前几页列表，与 TOP 250 合并扫描 |
+| `COLLECTOR_LIMIT` | 10 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL` | 空 | OpenAI 兼容接口；留空则用模板正文 |
 
 ## 内容边界
@@ -37,4 +33,4 @@ GitHub Actions 每日自动跑一次（见 `.github/workflows/collect.yml`），
 
 ## 幂等
 
-`state.json` 随仓库提交，记录每款的 slug、资料哈希与发布时间。重复运行不会重复发帖；资料变化时只刷新已有文章。文件名占用同样参与去重。
+`state.json` 随仓库提交，以 Steam appid 为主键、sourceId 为别名，记录每款的 slug、资料哈希、首次发布时间与内容更新时间。重复运行不会重复发帖；资料变化时只刷新已有文章，URL 与首次发布日期不变。临时失败进入待重试队列，连续三次失败后转入放弃清单并保留原因。

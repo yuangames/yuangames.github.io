@@ -30,40 +30,52 @@ export function stableStringify(value) {
 export const hashGame = (game) =>
   crypto.createHash('sha256').update(stableStringify(game)).digest('hex');
 
-/**
- * 旧版本用 sourceId 当主键，这里按池内对应关系改挂到 appid。
- * 池中查不到的条目保持原样，避免误判为已发布而重复发帖。
- */
-function migrate(state, pool) {
-  if (state.version >= 2) return state;
-  const bySource = new Map(pool.map((game) => [game.sourceId, game]));
-  const games = {};
-  for (const [key, record] of Object.entries(state.games ?? {})) {
-    const appid = bySource.get(key)?.appid;
-    if (appid && String(appid) !== key) {
-      games[String(appid)] = { ...record, sourceId: key };
-      state.aliases[key] = String(appid);
-    } else {
-      games[key] = { ...record, sourceId: bySource.get(key)?.sourceId ?? null };
+/** 旧 sourceId 主键按池、发布记录或别名索引迁移；重复记录保留 appid 键下的原进度。 */
+export function migrateState(state, pool = state.pool ?? []) {
+  const bySource = new Map(pool.map((game) => [String(game.sourceId), game]));
+  const sourceByAppid = new Map(pool.filter((game) => game.appid).map((game) => [String(game.appid), String(game.sourceId)]));
+  const appidFor = (key, record = {}) => {
+    const direct = record.appid ?? bySource.get(key)?.appid;
+    const alias = state.aliases?.[key];
+    return String(direct || alias || key);
+  };
+  const migrateRecords = (records, isGame = false) => {
+    const migrated = {};
+    for (const [key, original] of Object.entries(records ?? {})) {
+      const appid = appidFor(key, original);
+      const sourceId = original.sourceId ?? (appid !== key ? key : sourceByAppid.get(appid));
+      const record = { ...original, ...(isGame ? { appid } : {}), ...(sourceId ? { sourceId } : {}) };
+      // 同时存在新旧键时只保留一条记录，避免重复发布或覆盖已保存进度。
+      if (migrated[appid]) continue;
+      migrated[appid] = record;
+      if (appid !== key) state.aliases[key] = appid;
+      if (sourceId) state.aliases[sourceId] = appid;
     }
-  }
-  state.games = games;
+    return migrated;
+  };
+  state.games = migrateRecords(state.games, true);
   state.aliases ??= {};
-  state.retry ??= {};
-  state.abandoned ??= {};
+  for (const [sourceId, appid] of Object.entries(state.aliases)) {
+    state.aliases[sourceId] = appidFor(sourceId, state.games[appid]);
+  }
+  state.retry = migrateRecords(state.retry);
+  state.abandoned = migrateRecords(state.abandoned);
+  state.pool ??= [];
   state.version = 2;
   return state;
 }
 
-export async function loadState() {
+export async function loadState({ file = config.paths.stateFile } = {}) {
+  let text;
   try {
-    const text = await fs.readFile(config.paths.stateFile, 'utf8');
-    const parsed = JSON.parse(text);
-    const merged = { ...emptyState(), ...parsed };
-    return migrate(merged, merged.pool ?? []);
-  } catch {
-    return emptyState();
+    text = await fs.readFile(file, 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT') return emptyState();
+    throw error;
   }
+  const parsed = JSON.parse(text);
+  const merged = { ...emptyState(), ...parsed };
+  return migrateState(merged);
 }
 
 export async function saveState(state) {
