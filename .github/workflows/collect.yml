@@ -98,4 +98,7 @@ jobs:
 
           # 用 Authorization 头而非把令牌拼进 URL：彻底绕开 URL 解析，且不落盘任何凭据文件。
           AUTH="$(printf 'x-access-token:%s' "${TOKEN}" | base64 | tr -d '\n')"
-          git -c http.extraHeader="Authorization: Basic ${AUTH}" push origin HEAD:main
+          if ! git -c http.extraHeader="Authorization: Basic ${AUTH}" push origin HEAD:main; then
+            echo '::warning::PAT 推送失败，回退用 GITHUB_TOKEN 推送：内容会入库，但本轮不会自动触发 deploy.yml'
+            git push origin HEAD:main
+          fi
