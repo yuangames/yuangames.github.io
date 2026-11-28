@@ -7,20 +7,18 @@ import Analytics from '../components/common/Analytics.astro';
 import DemoBar from '../components/common/DemoBar.astro';
 import ThemeToggle from '../components/common/ThemeToggle.astro';
 import BrandMark from '../components/common/BrandMark.astro';
-import { Image } from 'astro:assets';
+import WechatQr from '../components/common/WechatQr.astro';
 import { contact, features, nav, site } from '../config';
 import { t } from '../i18n';
 
 // The left end of the sticky bar. `brand: 'static'` prints the bare wordmark every page but
 // the home cover carries; `brand: 'scroll'` is the home cover's handover -- the bar starts
 // empty because the wordmark is set across the photograph, and fades the brand back in once
-// the cover's sentinel has been crossed. `nameplate` remains the static switch, so pages that
-// ask for no wordmark at all keep getting none.
+// the cover's sentinel has been crossed.
 type Props = ComponentProps<typeof SEO> & {
-  nameplate?: boolean;
   brand?: 'static' | 'scroll';
 };
-const { nameplate = true, brand = 'static', ...seoProps } = Astro.props;
+const { brand = 'static', ...seoProps } = Astro.props;
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const year = new Date().getFullYear();
@@ -50,6 +48,9 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
     <SEO {...seoProps} />
     <Analytics />
     <script is:inline>
+      // Mark the root before first paint: `html.js` hides the scroll brand's resting state,
+      // so a page with JavaScript off still shows the wordmark.
+      document.documentElement.classList.add('js');
       // Before first paint, or the page flashes the system theme.
       try {
         const saved = localStorage.getItem('theme');
@@ -76,9 +77,9 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
             hands the wordmark over to the bar. */}
         {brand === 'scroll' ? (
           <BrandMark subtitle class="brand-scroll" />
-        ) : nameplate ? (
+        ) : (
           <BrandMark />
-        ) : null}
+        )}
         <div class="flex w-full flex-wrap items-baseline gap-x-5 gap-y-1 sm:ms-auto sm:w-auto sm:justify-end">
           <nav aria-label={ui.desks} class="font-ui flex items-baseline gap-x-5 gap-y-1 text-sm">
             {nav.header.map((item) => (
@@ -113,28 +114,15 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
           <p class="text-muted mt-3 text-sm">{site.description}</p>
         </div>
         {/* The contact block takes the slot the social list used to: the account to follow and
-            the address that reaches it. The code is fixed at 84px and set on white, because a
-            photograph-coloured ground is exactly what a reader's scanner will balk at. */}
-        <div class="flex items-start gap-5">
-          <Image
-            class="size-[84px] shrink-0 border-border bg-white p-1"
-            src={contact.qr}
-            alt={`${site.name}${contact.wechatLabel}二维码`}
-            width={84}
-            height={84}
-            format="png"
-            loading="lazy"
-          />
-          <div>
-            <p class="font-ui text-sm font-bold">{contact.wechatLabel}</p>
-            <a
-              class="hover:text-primary font-mono text-xs underline"
-              href={`mailto:${contact.email}`}
-            >
-              <span class="text-muted inline-block py-1.5">{contact.email}</span>
-            </a>
-          </div>
-        </div>
+            the address that reaches it. */}
+        <WechatQr>
+          <a
+            class="hover:text-primary font-mono text-xs underline"
+            href={`mailto:${contact.email}`}
+          >
+            <span class="text-muted inline-block py-1.5">{contact.email}</span>
+          </a>
+        </WechatQr>
         {nav.footer.map((group) => (
           <nav aria-label={group.title}>
             <h2 class="font-mono text-xs font-semibold uppercase">{group.title}</h2>

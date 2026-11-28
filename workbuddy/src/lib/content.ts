@@ -1,6 +1,6 @@
-// Collection queries the pages share. Drafts are filtered here, once, so no page and no feed
-// can forget to. Everything that turns an entry into something printable lives here too, so a
-// card, a cover line and the feed all agree on what a byline or a date looks like.
+// Collection queries the pages share. Drafts are filtered here, once, so no page can forget
+// to. Everything that turns an entry into something printable lives here too, so a card and a
+// cover line agree on what a byline or a date looks like.
 import { getImage } from 'astro:assets';
 import { getCollection, getEntries, getEntry, type CollectionEntry } from 'astro:content';
 import type { ImageMetadata } from 'astro';

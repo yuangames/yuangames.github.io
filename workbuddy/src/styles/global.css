@@ -348,8 +348,11 @@
     the state -- so the desks never jump when it appears, and the handover reads as a lift
     from the cover wordmark rather than a pop. `visibility` (not display) keeps the hidden
     block out of the accessibility tree and the tab order while holding its box.
+
+    It is visible by default and only `html.js` hides the un-scrolled state, so a page with
+    JavaScript off keeps the brand; the inline script in <head> adds that class pre-paint.
   */
-  .brand-scroll {
+  html.js .brand-scroll {
     opacity: 0;
     transform: translateY(0.35rem);
     visibility: hidden;
@@ -358,7 +361,7 @@
       transform 180ms ease-out,
       visibility 0s linear 180ms;
   }
-  header[data-scrolled] .brand-scroll {
+  html.js header[data-scrolled] .brand-scroll {
     opacity: 1;
     transform: translateY(0);
     visibility: visible;
@@ -369,8 +372,8 @@
   }
   /* Reduced motion: the state change is binary, so it swaps instantly instead of travelling. */
   @media (prefers-reduced-motion: reduce) {
-    .brand-scroll,
-    header[data-scrolled] .brand-scroll {
+    html.js .brand-scroll,
+    html.js header[data-scrolled] .brand-scroll {
       transform: none;
       transition: none;
     }
