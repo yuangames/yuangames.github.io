@@ -31,7 +31,12 @@ test('回填发布保留输入 slug 与首次日期，并让游戏页通用正�
     descriptionStatus: 'ready', descriptionParagraphs: translation.paragraphs,
     coverAlt: '既有中文名封面', deckLine: '测试导语', developer: 'Studio', publisher: 'Studio',
     releaseDate: '2020-01-01', genres: ['独立'], platforms: ['PC'], url: source.sourceUrl,
-    sourceUrl: source.sourceUrl, steamRating: 90, steamReviewCount: 100,
+    sourceUrl: source.sourceUrl, descriptionSourceUrl: source.sourceUrl,
+    sourceVersion: 'v1', sourceUpdatedAt: '2026-11-29', storeUrl: 'https://store.steampowered.com/app/123/',
+    steamRating: 90, steamReviewCount: 100,
+    languages: { interface: ['简体中文'], audio: [], subtitles: ['简体中文'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
+    pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB' },
+    pcRecommended: { os: 'Windows 10', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB' },
   };
   const images = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'].map((role) => ({
     role, source: 'byrutgame', url: `https://img.byrutgame.org/${role}.webp`,
@@ -85,7 +90,7 @@ test('回填沿用基线中文名作为证据，但 Steam 官方中文名仍优�
   const raw = {
     appid: '123', nameCn: 'Example', nameEn: 'Example', developer: 'Studio', publisher: 'Studio',
     releaseDate: '2020-01-01', releaseText: '2020-01-01', genres: ['Indie'], platforms: ['Windows'],
-    languages: { interface: ['简体中文'], audio: ['英语'], subtitles: ['简体中文'] },
+    languages: { interface: ['简体中文'], audio: ['英语'], subtitles: ['简体中文'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
     pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB' },
     pcRecommended: { os: 'Windows 11', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB' },
   };
@@ -130,7 +135,8 @@ async function backfillFixture() {
     coverAlt: '既有中文名封面', deckLine: '测试导语', developer: 'Studio', publisher: 'Studio',
     releaseDate: '2020-01-01', genres: ['独立'], platforms: ['PC'], url: source.sourceUrl, sourceUrl: source.sourceUrl,
     sourceVersion: 'v1', sourceUpdatedAt: '2026-11-29', storeUrl: 'https://store.steampowered.com/app/123/',
-    steamRating: 90, steamReviewCount: 100, languages: { interface: ['简体中文'], audio: ['英语'], subtitles: ['简体中文'] },
+    steamRating: 90, steamReviewCount: 100,
+    languages: { interface: ['简体中文'], audio: [], subtitles: ['简体中文'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
     pcMinimum: ['操作系统: Windows 10', '处理器: CPU', '内存: 4 GB', '显卡: GPU', '存储空间: 1 GB'],
     pcRecommended: ['操作系统: Windows 11', '处理器: CPU', '内存: 8 GB', '显卡: GPU', '存储空间: 2 GB'],
   };
@@ -160,7 +166,7 @@ test('官方语言表明确无配音时允许空配音数组，但缺少语言�
   const game = {
     steamRating: 90,
     steamReviewCount: 100,
-    languages: { interface: ['英语'], audio: [], subtitles: ['英语'], interfaceSource: 'steam', subtitlesSource: 'steam' },
+    languages: { interface: ['英语'], audio: [], subtitles: ['英语'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
     pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB' },
     pcRecommended: { os: 'Windows 10', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB' },
   };
@@ -451,12 +457,12 @@ test('回填翻译拒绝身份漂移、空段落、非中文、残留俄文和�
 
 test('回填硬字段拒绝缺失 Steam URL、占位评分、残缺配置和无效来源 URL', () => {
   const complete = {
-    nameCn: '中文名', nameEn: 'Example', appid: '123', deckLine: '中文导语', coverAlt: '中文封面',
+    nameCn: '中文名', nameEn: 'Example', appid: '123', sourceId: '1', deckLine: '中文导语', coverAlt: '中文封面',
     developer: 'Studio', publisher: 'Studio',
     releaseDate: '2020-01-01', sourceVersion: 'v1', sourceUpdatedAt: '2026-11-29',
     sourceUrl: source.sourceUrl, storeUrl: 'https://store.steampowered.com/app/123/',
     genres: ['独立'], platforms: ['PC'], steamRating: 90, steamReviewCount: 100,
-    languages: { interface: ['简体中文'], audio: ['英语'], subtitles: ['简体中文'] },
+    languages: { interface: ['简体中文'], audio: ['英语'], subtitles: ['简体中文'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
     pcMinimum: ['OS: Windows 10', 'Processor: CPU', 'Memory: 4 GB', 'Graphics: GPU', 'Storage: 1 GB'],
     pcRecommended: ['OS: Windows 11', 'Processor: CPU', 'Memory: 8 GB', 'Graphics: GPU', 'Storage: 2 GB'],
     descriptionStatus: 'ready', descriptionParagraphs: ['中文简介。'], descriptionSourceUrl: source.sourceUrl,

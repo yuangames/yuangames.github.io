@@ -41,7 +41,9 @@ export function migrateState(state, pool = state.pool ?? []) {
   };
   const migrateRecords = (records, isGame = false) => {
     const migrated = {};
-    for (const [key, original] of Object.entries(records ?? {})) {
+    const ordered = Object.entries(records ?? {}).sort(([left], [right]) =>
+      Number(left !== appidFor(left, records[left])) - Number(right !== appidFor(right, records[right])));
+    for (const [key, original] of ordered) {
       const appid = appidFor(key, original);
       const sourceId = original.sourceId ?? (appid !== key ? key : sourceByAppid.get(appid));
       const record = { ...original, ...(isGame ? { appid } : {}), ...(sourceId ? { sourceId } : {}) };
@@ -78,7 +80,19 @@ export async function loadState({ file = config.paths.stateFile } = {}) {
   return migrateState(merged);
 }
 
-export async function saveState(state) {
-  await fs.mkdir(path.dirname(config.paths.stateFile), { recursive: true });
-  await fs.writeFile(config.paths.stateFile, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
+export async function saveState(state, options = {}) {
+  const file = options.file ?? config.paths.stateFile;
+  const mkdir = options.mkdir ?? fs.mkdir;
+  const writeFile = options.writeFile ?? fs.writeFile;
+  const rename = options.rename ?? fs.rename;
+  const rm = options.rm ?? fs.rm;
+  await mkdir(path.dirname(file), { recursive: true });
+  const temporary = path.join(path.dirname(file), `.${path.basename(file)}.${process.pid}.${crypto.randomUUID()}.tmp`);
+  try {
+    await writeFile(temporary, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
+    await rename(temporary, file);
+  } catch (error) {
+    await rm(temporary, { force: true }).catch(() => {});
+    throw error;
+  }
 }

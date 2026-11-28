@@ -59,39 +59,3 @@ export const config = {
     repoBudget: 500 * 1024 * 1024,
   },
 };
-
-const requirementLines = (group) => {
-  if (!group) return [];
-  if (Array.isArray(group)) return group;
-  const labels = {
-    os: '操作系统', processor: '处理器', memory: '内存', graphics: '显卡',
-    storage: '存储空间', directx: 'DirectX', notes: '附注事项',
-  };
-  return Object.entries(labels).filter(([key]) => group[key]).map(([key, label]) => `${label}: ${group[key]}`);
-};
-
-const preferredRequirements = (game) => {
-  const recommended = requirementLines(game.pcRecommended);
-  return recommended.length ? recommended : requirementLines(game.pcMinimum);
-};
-
-/** 正文没有 LLM 时的兜底文案模板；有 LLM 时这段只作为校验失败的退路。 */
-export const fallbackBody = (g) =>
-  [
-    `## 一句话概览`,
-    '',
-    `${g.nameCn}（${g.nameEn}）由 ${g.developer || '原开发团队'} 开发、${g.publisher || '发行方'} 发行，` +
-      `${g.releaseDate ? `于 ${g.releaseDate} 发售` : '已发售'}，平台为 ${g.platforms?.join(' / ') || 'PC'}。` +
-      `本作属于 ${g.genres?.slice(0, 3).join(' / ') || '动作'} 类型。`,
-    '',
-    `## 这是什么游戏`,
-    '',
-    `${g.nameCn}是${g.genres?.[0] ? `一款${g.genres[0]}题材` : '一款'}的 PC 作品。` +
-      `本条为目的性资料整理：官方商店页提供了完整的截图、配置需求与版本信息，` +
-      `想了解实际手感与通关体验，建议以官方页面与实机评测为准。`,
-    '',
-    `## 配置需求`,
-    '',
-    preferredRequirements(g).map((line) => `- ${line}`).join('\n') ||
-      '- 官方尚未公布文本配置需求，请以商店页为准。',
-  ].join('\n');

@@ -147,11 +147,11 @@ export function buildCandidateReport(entries, whitelist = [], options = {}) {
   return { generatedOn: today, candidates, excluded };
 }
 
-/** 未确认候选只进入报告，不自动发布；详情失败的确认项也留待复核。 */
+/** 有效候选与正式确认项都可发布；分类仍由 isConfirmed3A 决定。 */
 export function publicationCandidates(report, limit = 10) {
   if (!Number.isInteger(limit) || limit <= 0) return [];
   return report.candidates.filter((entry) =>
-    entry.decision === 'confirmed' && entry.isConfirmed3A && !entry.needsReview
+    (entry.decision === 'candidate' || entry.decision === 'confirmed') && !entry.needsReview
     && !entry.detailError && Boolean(entry.releaseDate),
   ).slice(0, limit);
 }
