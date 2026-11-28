@@ -26,7 +26,8 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        # 与 deploy.yml 保持一致（v6 是当前主线），版本号对齐 workbuddy/package.json 的 packageManager
+        uses: pnpm/action-setup@v6
         with:
           version: 10.34.5
 
@@ -67,6 +68,10 @@ jobs:
 
       - name: Commit and push
         if: ${{ !inputs.dry_run }}
+        env:
+          # GITHUB_TOKEN 产生的 push 不会触发新的工作流运行，deploy.yml 就不会被唤起。
+          # 配了 PAT（COLLECTOR_PUSH_TOKEN，classic、repo 权限）才推得动部署。
+          PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -76,4 +81,9 @@ jobs:
             exit 0
           fi
           git commit -m 'collect(games): 自动采集游戏条目'
-          git push
+          if [ -n "${PUSH_TOKEN}" ]; then
+            git push "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+          else
+            echo '::warning::未配置 COLLECTOR_PUSH_TOKEN：本次推送不会自动触发 deploy.yml，需手动推一次或点一次部署'
+            git push origin HEAD:main
+          fi
