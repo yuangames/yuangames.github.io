@@ -7,7 +7,8 @@ import Analytics from '../components/common/Analytics.astro';
 import DemoBar from '../components/common/DemoBar.astro';
 import ThemeToggle from '../components/common/ThemeToggle.astro';
 import BrandMark from '../components/common/BrandMark.astro';
-import { features, nav, site } from '../config';
+import { Image } from 'astro:assets';
+import { contact, features, nav, site } from '../config';
 import { t } from '../i18n';
 
 // The left end of the sticky bar. `brand: 'static'` prints the bare wordmark every page but
@@ -110,6 +111,29 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
           </p>
           <p class="text-muted mt-1 font-mono text-xs uppercase tracking-wide">{site.tagline}</p>
           <p class="text-muted mt-3 text-sm">{site.description}</p>
+        </div>
+        {/* The contact block takes the slot the social list used to: the account to follow and
+            the address that reaches it. The code is fixed at 84px and set on white, because a
+            photograph-coloured ground is exactly what a reader's scanner will balk at. */}
+        <div class="flex items-start gap-5">
+          <Image
+            class="size-[84px] shrink-0 border-border bg-white p-1"
+            src={contact.qr}
+            alt={`${site.name}${contact.wechatLabel}二维码`}
+            width={84}
+            height={84}
+            format="png"
+            loading="lazy"
+          />
+          <div>
+            <p class="font-ui text-sm font-bold">{contact.wechatLabel}</p>
+            <a
+              class="hover:text-primary font-mono text-xs underline"
+              href={`mailto:${contact.email}`}
+            >
+              <span class="text-muted inline-block py-1.5">{contact.email}</span>
+            </a>
+          </div>
         </div>
         {nav.footer.map((group) => (
           <nav aria-label={group.title}>
