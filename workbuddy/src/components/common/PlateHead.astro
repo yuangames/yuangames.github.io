@@ -9,6 +9,9 @@ interface Props {
   spot?: boolean; // the label box in the spot colour, for a standing rubric
   title: string;
   deck?: string;
+  // A small line under the deck where the plate carries a folio: a folded series prints its
+  // page count here, since the card folio it would use on a grid does not exist up on a plate.
+  note?: string;
   href?: string; // absent on an article's own hero: the headline is the page
   as?: 'h1' | 'h2';
   id?: string;
@@ -19,6 +22,7 @@ const {
   spot = false,
   title,
   deck,
+  note,
   href,
   as: Heading = 'h1',
   id,
@@ -49,6 +53,14 @@ const {
       style="color: var(--on-plate-muted)"
     >
       {deck}
+    </p>
+  )}
+  {note && (
+    <p
+      class="font-mono mt-3 text-[0.6875rem] uppercase"
+      style="color: var(--on-plate-muted)"
+    >
+      {note}
     </p>
   )}
 </div>

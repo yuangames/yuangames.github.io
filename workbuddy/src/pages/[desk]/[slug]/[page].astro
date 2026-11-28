@@ -1,0 +1,24 @@
+---
+// Screen B, continuations: /<desk>/<series>/<n>. Only series pages past the first land here;
+// page one is claimed by the parent route, and an article without a series never is filed.
+import ArticleView from '../../../components/article/ArticleView.astro';
+import { getArticles, getSeriesPages, type Article } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  return (await getArticles())
+    .filter((article) => article.data.series && (article.data.page ?? 1) > 1)
+    .map((article) => ({
+      params: {
+        desk: article.data.desk.id,
+        slug: article.data.series!,
+        page: String(article.data.page ?? 1),
+      },
+      props: { article },
+    }));
+}
+
+const { article } = Astro.props as { article: Article };
+const pages = await getSeriesPages(article);
+---
+
+<ArticleView article={article} pages={pages} />

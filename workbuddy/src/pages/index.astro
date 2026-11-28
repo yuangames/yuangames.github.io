@@ -8,10 +8,18 @@ import CoverLines from '../components/common/CoverLines.astro';
 import PlateHead from '../components/common/PlateHead.astro';
 import Card from '../components/article/Card.astro';
 import { coverLines, site } from '../config';
-import { deskHref, deskSpan, getArticles, getDesks, presentAll } from '../lib/content';
+import {
+  collapseSeries,
+  deskHref,
+  deskSpan,
+  getArticles,
+  getDesks,
+  presentAll,
+} from '../lib/content';
 import { t } from '../i18n';
 
-const items = await presentAll(await getArticles());
+// 同一攻略系列只占一席，卡片取第 1 页并标注页数，封面与目录也不会被续页刷屏。
+const items = collapseSeries(await presentAll(await getArticles()));
 
 // The plate wants a lead and coverLines.max teasers. Editors nominate them with `featured`;
 // where they have nominated too few, the newest pieces fill the rest of the column rather
@@ -65,6 +73,7 @@ const ui = t(Astro.currentLocale ?? site.locale);
           kicker={lead.kicker}
           title={lead.data.title}
           deck={lead.data.deck}
+          note={lead.seriesPages ? ui.totalPages(lead.seriesPages) : undefined}
           href={lead.href}
         />
 

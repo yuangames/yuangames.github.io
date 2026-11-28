@@ -42,6 +42,12 @@ const ko: Strings = {
   older: '이전 →',
   pageOf: (n, total) => `${total}쪽 중 ${n}쪽`,
 
+  prevPage: '← 이전',
+  nextPage: '다음 →',
+  seriesToc: '이 시리즈 목차',
+  pageLabel: (n) => `${n}쪽`,
+  totalPages: (n) => `총 ${n}쪽`,
+
   notFound: '페이지를 찾을 수 없습니다',
   notFoundLine: '찾으시는 페이지가 여기에 없습니다.',
   backHome: '첫 화면으로',

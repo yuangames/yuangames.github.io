@@ -1,0 +1,23 @@
+{
+  "name": "guide-collector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "定时采集 3A 全流程图文攻略并按「一个游戏 = 一个多页系列」发布到 /guides 栏目。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "node src/index.js",
+    "check": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "sharp": "^0.34.5"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp"
+    ]
+  }
+}

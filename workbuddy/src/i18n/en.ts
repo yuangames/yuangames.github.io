@@ -49,6 +49,13 @@ export default {
   older: 'Older →',
   pageOf: (n: number, total: number) => `Page ${n} of ${total}`,
 
+  // A guide series runs page to page; the first page doubles as its table of contents.
+  prevPage: '← Previous',
+  nextPage: 'Next →',
+  seriesToc: 'In this series',
+  pageLabel: (n: number) => `Page ${n}`,
+  totalPages: (n: number) => `${n === 1 ? '1 page' : `${n} pages`}`,
+
   // 404
   notFound: 'Page not found',
   notFoundLine: 'The page you asked for is not here.',

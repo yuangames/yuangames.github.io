@@ -6,8 +6,9 @@
 // arrangement, `size` the headline's weight in the hierarchy; the order is picture, label,
 // headline, deck, folio, every time, because that is the order a reader scans them.
 import { Image } from 'astro:assets';
-import { blog } from '../../config';
+import { blog, site } from '../../config';
 import type { Item } from '../../lib/content';
+import { t } from '../../i18n';
 
 interface Props {
   item: Item;
@@ -32,6 +33,7 @@ const {
 } = Astro.props;
 const lead = size === 'lead';
 const row = layout === 'row';
+const ui = t(Astro.currentLocale ?? site.locale);
 const widths = row ? [256, 512] : lead ? [640, 960, 1400] : [400, 640, 960];
 const sizes = row
   ? '(min-width: 640px) 16rem, 7rem'
@@ -75,6 +77,7 @@ const sizes = row
     <p class="text-muted mt-2 font-mono text-[0.6875rem] uppercase">
       By {item.byline}
       {blog.showReadingTime && ` · ${item.minutes} min`}
+      {item.seriesPages && ` · ${ui.totalPages(item.seriesPages)}`}
     </p>
   </div>
 </article>

@@ -291,6 +291,17 @@
     font-size: 0.6875rem;
     line-height: 1.5;
   }
+  /*
+    资料来源行：正文之后固定一行灰色小字，纯文本、不含链接。沿用图注的等宽字体与最小字号
+    语言，不干扰正文阅读；采集器只填站名，不填可点击的原文地址。
+  */
+  .article-body > .source-line {
+    margin-block-start: 2em;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: 1.5;
+  }
 
   .article-body table {
     inline-size: 100%;
