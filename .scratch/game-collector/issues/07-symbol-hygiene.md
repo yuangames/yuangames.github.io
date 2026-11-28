@@ -1,25 +1,12 @@
-# 07 发布内容符号规范（emoji 与书名号）
+# 07: 发布内容符号规范
 
-Status: open
+**What to build:** 采集产出的标题、副标题、导语、正文与界面文案中不再出现 emoji 与中文书名号。这是机械保证而非仅靠提示词约束：机器返回的内容先做剥离清洗，清洗后仍不合规则回退到模板正文并留下告警，确保禁用字符不会流入仓库与线上页面。
 
-Type: task
+**Blocked by:** None (can start immediately)
 
-批次：A
+**Status:** ready-for-agent
 
-## 内容
-
-- 新增 `src/sanitize.js`：剥离 emoji（含变体选择符 U+FE0F）与「」、『』等中文引号对，并压缩因剥离产生的空白。
-- 应用点：正文生成结果、frontmatter 的 title / subtitle / deck / heroAlt / sourceName。
-- 三重手段：提示词中明确禁止、生成后机械剥离、剥离后仍异常则回退模板正文并告警。
-- i18n 三个语言文件做一次排查，清除现存的书名号与 emoji（若存在）。
-- 源码注释与 README 顺手清理，不作硬性验收项。
-
-## 影响文件
-
-- 新增 `tools/game-collector/src/sanitize.js`，修改 `src/article.js`、`src/llm.js`、`src/config.js`
-- `workbuddy/src/i18n/*.ts`
-
-## 验收
-
-- 单测断言：含 emoji 与书名号的输入被清除，正文不因此崩。
-- 生成的 Markdown 中不含目标字符集（构建前可扫描校验）。
+- [ ] 含 emoji 与书名号的输入经处理后不含目标字符集
+- [ ] 剥离操作不破坏原有排版与段落结构
+- [ ] 生成结果始终通过校验，不合格时回退且日志可追溯
+- [ ] 三个语言文件的界面文案完成同类排查
