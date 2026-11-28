@@ -37,9 +37,9 @@ export function renderArticle({ game, images, body, slug }) {
   const lines = [
     '---',
     `title: ${scalar(sanitizeText(game.nameCn))}`,
-    // 英文原名固定在副标题位；deck 首段再出现一次，作为导语。
+    // 英文原名固定在副标题位；导语只保留中文事实，不重复标题。
     `subtitle: ${scalar(sanitizeText(game.nameEn))}`,
-    `deck: ${scalar(sanitizeText(`${game.nameEn}｜${game.deckLine}`))}`,
+    `deck: ${scalar(sanitizeText(game.deckLine))}`,
     `desk: 'games'`,
     `kicker: '游戏条目'`,
     `byline: ['yuangames-games']`,
@@ -50,9 +50,14 @@ export function renderArticle({ game, images, body, slug }) {
     `heroFocus: 'center'`,
     `format: 'brief'`,
     `featured: false`,
-    game.developer ? `developer: ${scalar(game.developer)}` : null,
-    game.publisher ? `publisher: ${scalar(game.publisher)}` : null,
+    game.developer ? `developer: ${scalar(sanitizeText(game.developer))}` : null,
+    game.developerSource ? `developerSource: ${scalar(game.developerSource)}` : null,
+    game.publisher ? `publisher: ${scalar(sanitizeText(game.publisher))}` : null,
+    game.publisherSource ? `publisherSource: ${scalar(game.publisherSource)}` : null,
     game.releaseDate ? `releaseDate: '${game.releaseDate}'` : null,
+    game.sourceVersion ? `version: ${scalar(sanitizeText(game.sourceVersion))}` : null,
+    game.sourceUpdatedAt ? `sourceUpdatedAt: ${scalar(sanitizeText(game.sourceUpdatedAt))}` : null,
+    typeof game.isConfirmed3A === 'boolean' ? `isConfirmed3A: ${game.isConfirmed3A}` : null,
     `platforms: ${list(game.platforms)}`,
     `genres: ${list(game.genres)}`,
     `storeLinks: ${JSON.stringify(
@@ -63,8 +68,7 @@ export function renderArticle({ game, images, body, slug }) {
     )}`,
     game.pcMinimum?.length ? `pcMinimum: ${list(game.pcMinimum)}` : null,
     game.pcRecommended?.length ? `pcRecommended: ${list(game.pcRecommended)}` : null,
-    `sourceName: ${scalar('byrutgame（原始条目）')}`,
-    `sourceUrl: ${scalar(game.url ?? game.storeUrl ?? '')}`,
+    `sourceUrl: ${scalar(game.sourceUrl ?? game.url ?? game.storeUrl ?? '')}`,
     `tags: ${list([
       ...(game.tags ?? []),
       ...(typeof game.isConfirmed3A === 'boolean' ? [game.isConfirmed3A ? '3A' : '3A 候选'] : []),

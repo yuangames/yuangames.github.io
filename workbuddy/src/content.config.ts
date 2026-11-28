@@ -66,6 +66,11 @@ const articles = defineCollection({
       pcRecommended: z.array(z.string()).optional(),
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
+      version: z.string().optional(), // raw version string from the source page
+      sourceUpdatedAt: z.string().optional(), // source page's game-version update time
+      isConfirmed3A: z.boolean().optional(), // absent on articles collected before classification
+      developerSource: z.enum(['steam', 'byrutgame']).optional(),
+      publisherSource: z.enum(['steam', 'byrutgame']).optional(),
       // A guide series files one game's walkthrough across several pages, so a desk list would
       // otherwise print N cards that all open the same story. Absent means single-page, which
       // is every article written before the field existed.

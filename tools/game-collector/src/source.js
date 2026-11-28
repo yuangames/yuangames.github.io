@@ -66,10 +66,21 @@ export function parseTopPage(html) {
   }));
 }
 
-/** 详情页：仅在 Steam 查不到时兜底用，取截图与简介文字。 */
-export function parseDetailPage(html) {
+/** 详情页：提取事实字段，不碰下载表单、磁力链与破解说明。 */
+export function parseDetailPage(html, pageUrl = '') {
   const $ = cheerio.load(html);
   const title = $('h1').first().text().trim();
+  const clean = (value) => (value ?? '').replace(/\s+/g, ' ').trim();
+  const detailValue = (label) => $('.ul-details li')
+    .filter((_, el) => clean($(el).find('.ul-details__label').first().text()).startsWith(label))
+    .first()
+    .clone()
+    .children('.ul-details__label')
+    .remove()
+    .end()
+    .text();
+  const developer = detailValue('Разработчик');
+  const publisher = detailValue('Издатель');
   const images = [...new Set(
     $('div.game-window__body img, .full-story img, .news-text img')
       .map((_, el) => absolute($(el).attr('src') ?? ''))
@@ -90,12 +101,18 @@ export function parseDetailPage(html) {
     .join(' ');
   return {
     title,
+    url: absolute($('link[rel="canonical"]').attr('href') ?? pageUrl),
+    sourceVersion: clean($('.subhnamever.js-ver').first().text()),
+    sourceUpdatedAt: clean($('.tquote time').first().text()),
+    developer: clean(developer),
+    publisher: clean(publisher),
     images,
     description,
     downloadSizes,
     releaseText,
     earlyAccess: /ранний доступ|early access/i.test(statusText),
-    unofficialPort: /неофиц|unofficial|эмулятор|emulat/i.test(statusText),
+    // “без эмулятора” 表示无模拟器，是原生移植的正面信号，不能当成排除理由。
+    unofficialPort: /неофиц|unofficial|эмулятор|emulat/i.test(statusText.replace(/без\s+эмулятора/gi, '')),
   };
 }
 
@@ -152,5 +169,5 @@ export async function collectCandidates(pages = config.listPages) {
 }
 
 export async function fetchDetail(url) {
-  return parseDetailPage(await fetchText(url));
+  return parseDetailPage(await fetchText(url), url);
 }

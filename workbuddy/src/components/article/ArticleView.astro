@@ -107,6 +107,14 @@ const jsonLd = [
             article has one column and the headline belongs at the head of it. */}
       <div class="max-w-content mx-auto w-full">
         <PlateHead kicker={item.kicker} title={item.data.title} />
+        {item.data.subtitle && (
+          <p
+            class="font-ui mt-3 max-w-[32rem] text-[0.9375rem] leading-relaxed"
+            style="color: var(--on-plate-muted)"
+          >
+            {item.data.subtitle}
+          </p>
+        )}
       </div>
     </Plate>
   ) : (
@@ -116,6 +124,11 @@ const jsonLd = [
         <h1 class="font-ui mt-3 text-[clamp(2rem,5.2vw,3.25rem)] leading-[0.95] font-extrabold tracking-[-0.03em]">
           {item.data.title}
         </h1>
+        {item.data.subtitle && (
+          <p class="text-muted font-ui mt-3 text-[1.0625rem] leading-relaxed">
+            {item.data.subtitle}
+          </p>
+        )}
       </div>
     </header>
   )}

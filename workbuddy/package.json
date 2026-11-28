@@ -11,6 +11,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
+    "test": "node --test test/*.test.mjs",
     "check:contrast": "node scripts/check-contrast.mjs",
     "lint": "eslint .",
     "format": "prettier --write ."

@@ -11,7 +11,7 @@ import {
   parseDetailPage,
   sourceIdFromUrl,
 } from '../src/source.js';
-import { isReleasedPcGame, parseSpecLines, toIsoDate } from '../src/steam.js';
+import { isReleasedPcGame, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
 import { renderArticle, slugify } from '../src/article.js';
 import { hashGame, stableStringify } from '../src/state.js';import { config } from '../src/config.js';
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
@@ -19,7 +19,7 @@ import { fallbackBody } from '../src/config.js';
 import { absorbName, nameKey } from '../src/namemap.js';
 import { translatorUrl } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
-import { prepareDailyCandidates, recordFailure, clearRetry, MAX_RETRIES } from '../src/index.js';
+import { prepareDailyCandidates, recordFailure, clearRetry, resolveGame, MAX_RETRIES } from '../src/index.js';
 import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
 
 const listHtml = `
@@ -137,6 +137,26 @@ test('parseDetailPage 取截图与简介', () => {
   assert.match(detail.description, /描述/);
 });
 
+test('parseDetailPage 保留来源站版本、更新时间、开发商与当前详情 URL', () => {
+  const detail = parseDetailPage(`
+    <head><link rel="canonical" href="https://byrutgame.org/4483-current.html"></head>
+    <div class="game_details">
+      <h1>The Witcher 3: Wild Hunt - Remastered</h1>
+      <div class="subhnamever js-ver">v 5.02 [Новая версия]</div>
+      <ul class="ul-details">
+        <li><span class="dateym">18 мая 2015</span></li>
+        <li><span class="ul-details__label">Разработчик:</span> CD PROJEKT RED</li>
+        <li><span class="ul-details__label">Издатель:</span> CD PROJEKT RED</li>
+      </ul>
+      <div class="tquote">Обновлено - <time datetime="2026-11-27T15:12:50+03:00">27 ноября 2026, 15:12</time></div>
+    </div>`, 'https://byrutgame.org/4483-old.html');
+  assert.equal(detail.sourceVersion, 'v 5.02 [Новая версия]');
+  assert.equal(detail.sourceUpdatedAt, '27 ноября 2026, 15:12');
+  assert.equal(detail.developer, 'CD PROJEKT RED');
+  assert.equal(detail.publisher, 'CD PROJEKT RED');
+  assert.equal(detail.url, 'https://byrutgame.org/4483-current.html');
+});
+
 test('parseDetailPage 提取全部下载规格与发售排除信号', () => {
   const detail = parseDetailPage(`
     <h1>Example</h1><span class="dateym">19 нояб. 2026</span>
@@ -154,6 +174,14 @@ test('parseDetailPage 提取全部下载规格与发售排除信号', () => {
   assert.equal(detail.unofficialPort, true);
 });
 
+test('parseDetailPage 不把原生无模拟器移植误判为非官方内容', () => {
+  const detail = parseDetailPage(`
+    <h1>Native Port</h1>
+    <span class="hv-badge" data-info="Нативный порт с консоли, без эмулятора">PORT</span>`);
+  assert.equal(detail.unofficialPort, false);
+  assert.equal(parseDetailPage('<h1>Unofficial</h1><span class="subver">Неофициальный порт с эмулятором</span>').unofficialPort, true);
+});
+
 test('parseSpecLines 把 HTML 拆成行', () => {
   const lines = parseSpecLines(
     '<ul><li><strong>OS:</strong> Windows 10</li><li><strong>Processor:</strong> i5</li></ul>',
@@ -164,10 +192,37 @@ test('parseSpecLines 把 HTML 拆成行', () => {
 
 test('toIsoDate 覆盖中/俄/英三种写法', () => {
   assert.equal(toIsoDate('2015年5月18日'), '2015-05-18');
+  assert.equal(toIsoDate('2015 年 5 月 18 日'), '2015-05-18');
   assert.equal(toIsoDate('18 мая 2015'), '2015-05-18');
   assert.equal(toIsoDate('19 нояб. 2027'), '2027-11-19');
   assert.equal(toIsoDate('May 18, 2015'), '2015-05-18');
   assert.equal(toIsoDate(' soon'), '');
+});
+
+test('Steam 解析保留官方英文名中的冒号与重制版后缀', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  globalThis.fetch = async (url) => {
+    assert.match(String(url), /appdetails\?appids=292030/);
+    return new Response(JSON.stringify({
+      292030: {
+        success: true,
+        data: {
+          steam_appid: 292030,
+          name: '巫师3：狂猎 — 重制版',
+          release_date: { date: '2015 年 5 月 18 日' },
+          developers: ['CD PROJEKT RED'],
+          publishers: ['CD PROJEKT RED'],
+          genres: [{ description: '角色扮演' }],
+          platforms: { windows: true },
+        },
+      },
+    }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+  };
+  const game = await resolve({ appid: '292030', title: 'The Witcher 3: Wild Hunt - Remastered' });
+  assert.equal(game.nameCn, '巫师3：狂猎 — 重制版');
+  assert.equal(game.nameEn, 'The Witcher 3: Wild Hunt - Remastered');
+  assert.equal(game.releaseDate, '2015-05-18');
 });
 
 test('Steam 资料只允许已发售 PC，缺失日期或未来日期均不发布', () => {
@@ -210,6 +265,35 @@ test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', 
   assert.match(md, /## 概览/);
   // 发行商为空时不应写出空值行。
   assert.doesNotMatch(md, /publisher: ""/);
+  // 旧文章没有新字段时仍按原结构生成，不写入空占位。
+  assert.doesNotMatch(md, /^(version|sourceUpdatedAt|isConfirmed3A|developerSource|publisherSource):/m);
+});
+
+test('基础资料页 frontmatter 写入来源字段且导语不重复英文名', () => {
+  const md = renderArticle({
+    game: {
+      nameCn: '巫师3：狂猎 重制版', nameEn: 'The Witcher 3: Wild Hunt - Remastered',
+      deckLine: 'CD PROJEKT RED 开发、发行的角色扮演作品。',
+      developer: 'CD PROJEKT RED', developerSource: 'byrutgame',
+      publisher: 'CD PROJEKT RED', publisherSource: 'steam',
+      releaseDate: '2015-05-18', platforms: ['PC'], genres: ['角色扮演'],
+      isConfirmed3A: true, sourceVersion: 'v 5.02 [Новая версия]',
+      sourceUpdatedAt: '27 ноября 2026, 15:12',
+      sourceUrl: 'https://byrutgame.org/4483-current.html',
+      storeUrl: 'https://store.steampowered.com/app/292030/', coverAlt: '封面',
+    },
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '正文', slug: 'game-x',
+  });
+  assert.match(md, /^subtitle: "The Witcher 3: Wild Hunt - Remastered"$/m);
+  assert.match(md, /^deck: "CD PROJEKT RED 开发、发行的角色扮演作品。"$/m);
+  assert.match(md, /^version: "v 5\.02 \[Новая версия\]"$/m);
+  assert.match(md, /^sourceUpdatedAt: "27 ноября 2026, 15:12"$/m);
+  assert.match(md, /^sourceUrl: "https:\/\/byrutgame\.org\/4483-current\.html"$/m);
+  assert.match(md, /^isConfirmed3A: true$/m);
+  assert.match(md, /^developerSource: "byrutgame"$/m);
+  assert.match(md, /^publisherSource: "steam"$/m);
+  assert.doesNotMatch(md, /^sourceName:/m);
 });
 
 test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
@@ -476,6 +560,52 @@ test('每日候选准备合并榜单与列表、按 appid 去重并逐项补详�
   assert.equal(report.candidates[3].maxDownloadGb, 8);
   assert.deepEqual(report.candidates[3].reasonCodes, ['download-size', 'detail-fetch-failed']);
   assert.deepEqual(report.excluded.map((entry) => entry.sourceId), ['6']);
+});
+
+test('候选经报告与 Steam 解析后保留基础资料及来源口径', async () => {
+  const entry = {
+    sourceId: '4483', appid: '292030', title: 'The Witcher 3: Wild Hunt - Remastered',
+    url: 'https://byrutgame.org/4483-old.html', year: 2015, topRank: 10,
+  };
+  const { report, entries } = await prepareDailyCandidates([], [entry], [
+    { appid: '292030', sourceId: '4483', confirmedBy: '维护者' },
+  ], {
+    today: '2026-11-28',
+    fetchDetail: async () => ({
+      releaseText: '18 мая 2015', downloadSizes: ['50 ГБ'],
+      url: 'https://byrutgame.org/4483-current.html',
+      sourceVersion: 'v 5.02 [Новая версия]',
+      sourceUpdatedAt: '27 ноября 2026, 15:12',
+      developer: 'CD PROJEKT RED',
+      publisher: 'CD PROJEKT RED',
+    }),
+  });
+  const candidate = publicationCandidates(report)[0];
+  assert.equal(candidate.decision, 'confirmed');
+  const game = await resolveGame({ ...entries[0], ...candidate }, {}, {
+    currentDate: '2026-11-28',
+    resolveSteam: async () => ({
+      appid: '292030', nameCn: '巫师3：狂猎 — 重制版',
+      nameEn: 'The Witcher 3: Wild Hunt - Remastered', developer: '',
+      publisher: '', releaseDate: '2015-05-18', releaseText: '2015年5月18日',
+      genres: ['RPG', 'Open World'], platforms: ['Windows', 'macOS'],
+      storeUrl: 'https://store.steampowered.com/app/292030/?l=schinese',
+    }),
+  });
+  assert.equal(game.nameCn, '巫师3：狂猎 — 重制版');
+  assert.equal(game.nameEn, 'The Witcher 3: Wild Hunt - Remastered');
+  assert.equal(game.deckLine.includes(game.nameEn), false);
+  assert.equal(game.isConfirmed3A, true);
+  assert.deepEqual(game.platforms, ['PC', 'macOS']);
+  assert.deepEqual(game.genres, ['角色扮演', '开放世界']);
+  assert.equal(game.releaseDate, '2015-05-18');
+  assert.equal(game.developer, 'CD PROJEKT RED');
+  assert.equal(game.developerSource, 'byrutgame');
+  assert.equal(game.publisher, 'CD PROJEKT RED');
+  assert.equal(game.publisherSource, 'byrutgame');
+  assert.equal(game.sourceVersion, 'v 5.02 [Новая версия]');
+  assert.equal(game.sourceUpdatedAt, '27 ноября 2026, 15:12');
+  assert.equal(game.url, 'https://byrutgame.org/4483-current.html');
 });
 
 test('旧发布池对象同步本轮确认依据，未确认对象不得残留', () => {
