@@ -3,7 +3,7 @@
     "id": "yuangames-editor",
     "name": "游戏源生编辑部",
     "role": "总编辑",
-    "bio": "游戏源生的编辑与作者。文章均在实际游戏或赛事中采写，配图注明来源。",
+    "bio": "游戏源生的编辑与作者。栏目仍在筹备，条目以可核实的公开资料整理为主，配图注明来源。",
     "portrait": "../assets/sample/portrait-linnea-holm.avif",
     "links": [
       {
@@ -17,7 +17,7 @@
     "id": "yuangames-reviews",
     "name": "评测组",
     "role": "评测编辑",
-    "bio": "负责评测栏目：跑帧、试手感、核对版本差异，结论以实机版本为依据。",
+    "bio": "负责评测栏目，栏目筹备中：内容以可核实的公开资料与官方信息为准，不做未经核实的宣称。",
     "portrait": "../assets/sample/portrait-mira-halvorsen.avif",
     "order": 2
   },
@@ -25,7 +25,7 @@
     "id": "yuangames-esports",
     "name": "电竞组",
     "role": "赛事记者",
-    "bio": "跟踪赛程与战队动态，报道以官方赛果与可核实的转会信息为准。",
+    "bio": "负责电竞栏目，栏目筹备中：内容以官方赛果与可核实的信息为准，不宣称原创赛事报道。",
     "portrait": "../assets/sample/portrait-rafael-viana.avif",
     "order": 3
   },
