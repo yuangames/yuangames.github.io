@@ -51,10 +51,12 @@ export const config = {
   image: {
     // 封面走 1920×620 库横图，故上限对齐其宽度；配图保持 1600 亦足够。
     maxWidth: 1920,
+    // 低于此宽度的来源站封面/截图回退 Steam，Logo 不受此限制。
+    minWidth: 960,
     quality: 90,
     maxBytes: 500 * 1024,
-    // 每篇最多保留几张图（1 封面 + 配图）。
-    maxPerEntry: int(process.env.COLLECTOR_MAX_IMAGES, 5),
+    // 固定六图：1 封面 + 4 截图 + 1 Logo，不允许配置缩减画廊。
+    screenshotCount: 4,
     // 整个图床目录的累计上限，超过就停止下载新图。
     repoBudget: 500 * 1024 * 1024,
   },

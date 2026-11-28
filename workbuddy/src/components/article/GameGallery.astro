@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import type { Item } from '../../lib/content';
+import { t } from '../../i18n';
+import { site } from '../../config';
+
+const { item } = Astro.props as { item: Item };
+const images = item.data.images;
+const ui = t(Astro.currentLocale ?? site.locale);
+---
+{images && (
+  <section class:list={['mx-auto mt-8 max-w-content px-4']} aria-label={ui.gameScreenshots}>
+    <figure class="mx-auto flex max-h-56 max-w-lg items-center justify-center">
+      <Image
+        class="max-h-56 w-auto max-w-full object-contain"
+        src={images.logo}
+        alt={images.logoAlt}
+        widths={[320, 640]}
+        format="webp"
+        loading="eager"
+      />
+    </figure>
+    <div class="mt-8 grid gap-5 sm:grid-cols-2">
+      {images.screenshots.map((screenshot, index) => (
+        <figure>
+          <Image
+            class="aspect-video w-full object-cover"
+            src={screenshot}
+            alt={images.screenshotAlts[index]}
+            widths={[640, 960, 1400, 1920]}
+            format="webp"
+            loading="lazy"
+            sizes="(min-width: 640px) 42rem, 100vw"
+          />
+        </figure>
+      ))}
+    </div>
+  </section>
+)}

@@ -16,6 +16,7 @@ const ko: Strings = {
   emptyDesk: '아직 게재된 기사가 없습니다.',
 
   gameInfo: '게임 정보',
+  gameScreenshots: '게임 스크린샷',
   originalName: '원제',
   developer: '개발사',
   publisher: '배급사',

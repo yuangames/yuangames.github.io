@@ -45,6 +45,11 @@ export function coverCandidatesFor(appid, capsule = '') {
   return [...list, capsule].filter(Boolean);
 }
 
+/** Steam 托管的透明游戏标识；失败即缺少 Logo 素材，不用截图冒充。 */
+export function logoCandidatesFor(appid) {
+  return appid ? [`https://cdn.cloudflare.steamstatic.com/steam/apps/${appid}/logo.png`] : [];
+}
+
 /** pc_requirements 是 HTML 片段，拆成一行一条的纯文本。 */
 export function parseSpecLines(html = '') {
   if (!html) return [];
@@ -194,7 +199,7 @@ function normalize(data, fallbackName, reviewSummary) {
     screenshots: (data.screenshots ?? [])
       .map((shot) => shot.path_full ?? '')
       .filter(Boolean)
-      .slice(0, config.image.maxPerEntry),
+      .slice(0, config.image.screenshotCount),
     storeUrl: `https://store.steampowered.com/app/${data.steam_appid}/?l=schinese`,
   };
 }

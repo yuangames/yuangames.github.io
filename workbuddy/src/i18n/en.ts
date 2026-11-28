@@ -20,6 +20,7 @@ export default {
 
   // The fact sheet on a collected game entry.
   gameInfo: 'Game details',
+  gameScreenshots: 'Game screenshots',
   originalName: 'Original title',
   developer: 'Developer',
   publisher: 'Publisher',
