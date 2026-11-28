@@ -1,6 +1,6 @@
 # 游戏源生（YuanGames）
 
-游戏资讯站，基于 [Astro](https://astro.build) 与 [Halftone](https://github.com/ondelva/astro-theme-halftone)（MIT）主题构建，部署到 <https://yuangames.github.io>。
+游戏资料与实用信息站，基于 [Astro](https://astro.build) 与 [Halftone](https://github.com/ondelva/astro-theme-halftone)（MIT）主题构建，部署到 <https://yuangames.github.io>。
 
 ## 结构
 
@@ -61,7 +61,7 @@
 
 示例与旧演示稿件已清空。**游戏库由 `tools/game-collector` 每日自动填充**，从零开始累积；其它栏目需手动维护。
 
-站点在**零文章**状态下可正常构建与部署：`/colophon` 的「开站于」字段会自动省略，RSS 为空，各栏目页存在但列表为空。因此采集器尚未产出首批条目时，线上站点依然可用、部署不会失败。
+站点在**零文章**状态下可正常构建与部署：`/colophon` 的「开站于」字段会自动省略，各栏目页存在但列表为空。因此采集器尚未产出首批条目时，线上站点依然可用、部署不会失败。
 
 ## 本地开发
 
@@ -82,7 +82,7 @@ pnpm check:contrast # WCAG AA 配色检查
 pnpm build          # 产物在 dist/
 ```
 
-构建前设置 `SITE_URL=https://yuangames.github.io`，canonical、RSS、sitemap 与分享卡片均按该地址生成绝对 URL。
+构建前设置 `SITE_URL=https://yuangames.github.io`，canonical、sitemap 与分享卡片均按该地址生成绝对 URL。
 
 ## 文章填充
 
@@ -259,5 +259,5 @@ git push origin main
 
 - 评测栏目暂无评分字段。Halftone 原生不提供 score / pros / cons，如需结构化评分需在 `src/content.config.ts` 扩展 schema 并在组件中渲染。
 - `src/assets/sample/` 下为主题自带的程序生成占位图，正式内容上线前应替换为实际截图。
-- 空站可正常构建：无任何文章时 `/colophon` 不再因取「开站于」日期而报错，folio 会省略该段。但栏目页、首页与 RSS 为空属预期状态，采集开始后会自然填充。
+- 空站可正常构建：无任何文章时 `/colophon` 不再因取「开站于」日期而报错，folio 会省略该段。但栏目页与首页为空属预期状态，采集开始后会自然填充。
 - 子目录 `workbuddy/.github/workflows/ci.yml` 不会被 GitHub Actions 执行（Actions 只读取仓库根 `.github/workflows/`）。若需 CI 生效，需将其迁移到仓库根；本地校验命令见上。

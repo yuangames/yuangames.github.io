@@ -8,7 +8,10 @@ import Author from '../components/common/Author.astro';
 import PageHead from '../components/common/PageHead.astro';
 import WechatQr from '../components/common/WechatQr.astro';
 import { site } from '../config';
+import { t } from '../i18n';
 import { formatDate, getArticles, getDesks } from '../lib/content';
+
+const ui = t(Astro.currentLocale ?? site.locale);
 
 const authors = (await getCollection('authors')).sort((a, b) => a.data.order - b.data.order);
 // A masthead groups by title and keeps the qualifier beside the name: `Editor, Technology`
@@ -40,7 +43,7 @@ const since = articles.length > 0 ? formatDate(articles[articles.length - 1].dat
       kicker="关于"
       title="关于本站"
       lede={`${site.name}（${site.tagline}）是一处游戏资料与实用信息站。游戏库条目以资料整理为主，核对开发商、发行商、发售日、配置需求与正版获取途径，数据均注明来源；攻略与 MOD 提供流程与改动指南，正在逐步填充。本站只提供正版获取途径，不收录任何下载、破解或绕过 DRM 的内容。`}
-      folio={`${articles.length} 篇报道 · ${desks.length} 个栏目${since ? ` · 开站于 ${since}` : ''}`}
+      folio={`${ui.stories(articles.length)} · ${desks.length} 个栏目${since ? ` · 开站于 ${since}` : ''}`}
     />
 
     <section class="mt-14 sm:mt-20" aria-labelledby="masthead">
