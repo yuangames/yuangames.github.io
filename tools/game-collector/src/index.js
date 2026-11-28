@@ -1,6 +1,7 @@
 // 采集主流程。分阶段、单条容错：任何一条失败都只是被跳过并记原因，不会拖垮整轮。
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { config } from './config.js';
 import { collectCandidates } from './source.js';
 import { resolve as resolveSteam } from './steam.js';
@@ -36,10 +37,10 @@ function score(game) {
 const gameKey = (game) => String(game.appid ?? game.sourceId);
 
 /** 连续失败达到阈值即转入放弃清单，避免同一款游戏每轮都白试。 */
-const MAX_RETRIES = 3;
+export const MAX_RETRIES = 3;
 
 /** 记录一次解析失败；返回 true 表示已放弃该条目。 */
-function recordFailure(state, entry, reason) {
+export function recordFailure(state, entry, reason) {
   const key = gameKey(entry);
   const attempt = (state.retry[key]?.count ?? 0) + 1;
   state.retry[key] = { count: attempt, title: entry.title, reason };
@@ -309,7 +310,10 @@ async function main() {
   console.log('[run] 完成');
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+// 直接运行时才启动采集；被测试导入时不触发。
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}

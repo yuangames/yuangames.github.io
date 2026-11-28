@@ -10,6 +10,7 @@ import { fallbackBody } from '../src/config.js';
 import { absorbName, nameKey } from '../src/namemap.js';
 import { translatorUrl } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
+import { recordFailure, clearRetry, MAX_RETRIES } from '../src/index.js';
 
 const listHtml = `
 <html><body>
@@ -232,4 +233,24 @@ test('维基条目名去掉消歧义后缀', () => {
   assert.equal(stripDisambiguationForTest('某游戏 (游戏)'), '某游戏');
   assert.equal(stripDisambiguationForTest('某游戏 (2015年游戏)'), '某游戏');
   assert.equal(stripDisambiguationForTest('某游戏'), '某游戏');
+});
+
+test('解析失败按次数入队，达到阈值转放弃', () => {
+  const state = { retry: {}, abandoned: {} };
+  const entry = { sourceId: '9999', appid: '4242', title: 'Broken Game' };
+  // 前两次只入队，不放弃。
+  assert.equal(recordFailure(state, entry, 'Steam 解析失败'), false);
+  assert.equal(recordFailure(state, entry, 'Steam 解析失败'), false);
+  assert.equal(state.retry['4242'].count, 2);
+  assert.deepEqual(Object.keys(state.abandoned), []);
+  // 第三次触发放弃并留下原因。
+  assert.equal(recordFailure(state, entry, 'Steam 解析失败'), true);
+  assert.equal(state.retry['4242'], undefined);
+  assert.equal(state.abandoned['4242'].reason, 'Steam 解析失败');
+  assert.equal(state.abandoned['4242'].count, MAX_RETRIES);
+  // 成功后销账。
+  clearRetry(state, { sourceId: '1', appid: '7' });
+  state.retry['7'] = { count: 1 };
+  clearRetry(state, { sourceId: '1', appid: '7' });
+  assert.equal(state.retry['7'], undefined);
 });
