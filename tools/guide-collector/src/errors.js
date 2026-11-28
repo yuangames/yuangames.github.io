@@ -42,3 +42,17 @@ export class PageFetchError extends GuideFetchError {
     super(message, 'page-fetch', options);
   }
 }
+
+/** 落盘阶段失败：已写的页面会回滚，不留半成品。 */
+export class GuideWriteError extends GuideFetchError {
+  constructor(message, options = {}) {
+    super(message, 'write-error', options);
+  }
+}
+
+/** 配图失败：封面拿不到，整系列不成稿。 */
+export class GuideImageError extends GuideFetchError {
+  constructor(message, options = {}) {
+    super(message, 'image-error', options);
+  }
+}

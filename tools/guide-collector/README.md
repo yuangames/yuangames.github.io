@@ -27,8 +27,38 @@ node test/fixtures-demo.js         # fixture 演示：多页映射 + h2 切分
 | `src/http.js` | 统一 HTTP 出口：UA、Referer、超时、指数退避重试 |
 | `src/source.js` | `fetchSeries(pick)`：发现分页 → 逐页抓取 → 规范化 block 序列 |
 | `src/split.js` | 单页长文按 `h2` 边界自动切页 |
+| `src/filters.js` | 站名变体 / 水印 / 裸链接词表（清洗与门禁共用） |
+| `src/clean.js` | HTML→Markdown：保留原文措辞，去站名、解包 `<a>`、删水印与源站图 |
+| `src/images.js` | Steam 官方素材（CDN 白名单）下载压缩入库 `assets/guides/<series>/` |
+| `src/llm.js` | 只生成 `deck`/`tags`/`heroAlt`/分节标题规范化；无密钥回退模板 |
+| `src/article.js` | frontmatter 组装、schema 校验、写盘（失败回滚） |
+| `src/gates.js` | 质量门硬指标与 `measurePages` |
+| `src/pipeline.js` | 系列级编排：清洗 → 配图 → LLM → 组装 → 门禁 |
+| `src/meta.js` / `src/steam.js` | GameMeta 回填（游戏库条目优先，Steam appdetails 兜底）与官方素材地址 |
+| `src/demo.js` / `data/demo/` | dry-run 的内置 fixture 全链路演示（不落仓库盘） |
 | `src/channels/` | 六个渠道适配器（gamersky / 3dmgame / ali213 / 17173 / tgbus / taptap） |
 | `test/fixtures/` | 本地 HTML fixture，测试与演示均离线运行 |
+
+## 下游链路（04）
+
+- **清洗**：HTML→Markdown，原句逐字保留；删除第三方站名及变体、所有 `<a>`（保留文字）、水印文本与版权角标；源站图片一律丢弃。词表在 `src/filters.js`，可用 `config.clean` 或调用参数覆盖。
+- **配图**：只从 Steam 官方 CDN（`*.steampowered.com` / `*.steamstatic.com`，排除商店页）取胶囊图/头图/截图，压缩为 WebP（长边 ≤1600、单张 ≤300KB、单系列 ≤12 张、图床累计 ≤300MB）。
+- **质量门**：全系列合计 ≥3000 字且单页 ≥400 字、h2 ≥5、配图 ≥8 且第 1 页有封面、无残留站名/外链/水印、frontmatter 通过 schema；`--force` 绕过全部并在 state 标记 `forced: true`。任一不过只跳过该系列，不落半成品；写盘失败自动回滚已写页面。
+- **落盘命名**：第 1 页 `<series>.md`，续页 `<series>-<n>.md`，与 `[page].astro` 的 `/<desk>/<series>/<n>` 路由一致；每页带 `series`/`page`/`sourceLine`，文末追加纯文本「资料来源：<站名>」。
+
+## 环境变量（05 自动化用）
+
+| 变量 | 用途 | 默认 |
+| --- | --- | --- |
+| `GUIDES_LIMIT` / `COLLECTOR_GUIDES_LIMIT` | 本轮最多发布几个系列 | 3 |
+| `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` | 元数据 LLM（OpenAI 兼容），缺失时回退模板 | 空（回退） |
+| `COLLECTOR_MAX_IMAGES` | 单系列图片上限 | 12 |
+| `COLLECTOR_IMAGE_REPO_BUDGET` | 图床目录累计字节上限 | 314572800 |
+| `COLLECTOR_MIN_TOTAL_CHARS` / `COLLECTOR_MIN_PAGE_CHARS` / `COLLECTOR_MIN_H2` / `COLLECTOR_MIN_IMAGES` | 质量门阈值 | 3000 / 400 / 5 / 8 |
+| `COLLECTOR_FETCH_TIMEOUT_MS` / `COLLECTOR_FETCH_RETRIES` / `COLLECTOR_FETCH_INTERVAL_MS` / `COLLECTOR_MAX_PAGES` | 抓取节奏 | 30000 / 2 / 800 / 120 |
+| `COLLECTOR_STEAM_COOKIES` | Steam appdetails 过年龄闸 cookie | 内置默认值 |
+
+脚本入口：`pnpm collect -- --dry-run | --force <a,b,c> | --limit <n> | --channel <id>`（工作目录 `tools/guide-collector`）；测试入口 `pnpm check`。
 
 ## 抓取约定（03）
 

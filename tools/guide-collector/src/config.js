@@ -2,6 +2,7 @@
 // 环境变量沿用游戏库采集器的 COLLECTOR_* 前缀，Secrets 可直接复用。
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { SITE_NAME_VARIANTS, WATERMARK_PATTERNS } from './filters.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const repoRoot = path.resolve(here, '..', '..', '..');
@@ -45,10 +46,30 @@ export const config = {
     picksFile: path.join(repoRoot, 'tools', 'guide-collector', 'data', 'picks.json'),
   },
 
+  // 质量门硬指标：任一门禁不过就跳过整个系列，不落盘半成品。
+  quality: {
+    totalChars: int(process.env.COLLECTOR_MIN_TOTAL_CHARS, 3000),
+    minPageChars: int(process.env.COLLECTOR_MIN_PAGE_CHARS, 400),
+    minHeadings: int(process.env.COLLECTOR_MIN_H2, 5),
+    minImages: int(process.env.COLLECTOR_MIN_IMAGES, 8),
+  },
+
+  // 清洗词表：站名变体与水印/版权角标。可整体替换（测试或新渠道）。
+  clean: {
+    siteNames: [...SITE_NAME_VARIANTS],
+    watermarks: WATERMARK_PATTERNS.map((re) => re.source),
+  },
+
+  steam: {
+    cookies: process.env.COLLECTOR_STEAM_COOKIES ?? 'birthtime=0; lastagecheckage=1-January-1970; mature_content=1',
+  },
+
   image: {
     maxWidth: 1600,
     quality: 80,
     maxBytes: 300 * 1024,
     maxPerSeries: int(process.env.COLLECTOR_MAX_IMAGES, 12),
+    // 图床目录累计上限，超过就停止下载新图（沿用游戏库采集器口径）。
+    repoBudget: int(process.env.COLLECTOR_IMAGE_REPO_BUDGET, 300 * 1024 * 1024),
   },
 };

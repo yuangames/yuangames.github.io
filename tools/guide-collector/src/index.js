@@ -1,10 +1,16 @@
-// 攻略采集主入口：选品演算 → 逐系列抓取/切分（03）。03 只负责把 block 材料取回来并打印，
-// 清洗、配图、组装与质量门在 04 接入；任一系列抓取失败只 markSkipped，不拖垮整轮。
+// 攻略采集主入口：选品演算 → 逐系列抓取/切分（03）→ 清洗/配图/组装/质量门（04）→ 落盘 + 幂等。
+// 任一系列失败只 markSkipped，不拖垮整轮；--dry-run 用内置 fixture 演示完整链路且不写仓库文件。
 import { config } from './config.js';
 import { parseArgs, HELP_TEXT } from './cli.js';
 import { readPicks, validatePicks } from './picks.js';
 import { selectSeries } from './plan.js';
-import { loadState, saveState, occupiedSlugs, markSkipped } from './state.js';
+import { loadState, saveState, occupiedSlugs, markSkipped, markPublished } from './state.js';
+import { processSeries } from './pipeline.js';
+import { writePages } from './article.js';
+import { readGameEntry, metaFromGameEntry, mergeMeta } from './meta.js';
+import { fetchSteamDetails, normalizeSteamData } from './steam.js';
+import { getChannel } from './channels/index.js';
+import { runDemoPipeline } from './demo.js';
 
 /** 抓取模块接口（03 实现）：给定系列条目，返回多页正文材料或抛出错误。缺失时优雅降级。 */
 async function loadFetcher() {
@@ -12,10 +18,48 @@ async function loadFetcher() {
     const module = await import('./source.js');
     return typeof module.fetchSeries === 'function' ? module : null;
   } catch (error) {
-    // 本票不含真实抓取：src/source.js 未落地就是预期状态，不是异常。
     if (error?.code === 'ERR_MODULE_NOT_FOUND') return null;
     throw error;
   }
+}
+
+const today = () => new Date().toISOString().slice(0, 10);
+
+async function publishSeries(state, item, fetcher) {
+  const fetched = await fetcher.fetchSeries(item, { channel: item.channelOverride ?? null });
+  const channelLabel = getChannel(fetched.channel)?.label ?? fetched.channel ?? '网络';
+
+  // GameMeta 回填：Steam appdetails 兜底，游戏库条目覆盖。
+  const gameEntry = await readGameEntry(item.gameSlug);
+  const steamData = await fetchSteamDetails({ appid: item.steamAppid });
+  const normalized = normalizeSteamData(steamData, item.title);
+  const meta = mergeMeta(normalized.meta, metaFromGameEntry(gameEntry));
+
+  const result = await processSeries({
+    pick: item,
+    fetched: { ...fetched, channelLabel },
+    meta,
+    assets: normalized.assets,
+  });
+
+  if (!result.ok) {
+    const reason = `质量门未通过：${(result.reasons ?? []).join('；')}`;
+    console.warn(`[run] ${item.series} ${reason}`);
+    markSkipped(state, item.series, reason, { sourceUrl: fetched.sourceUrl });
+    return;
+  }
+
+  // 全部门禁通过后才落盘；写出失败由 writePages 回滚并转成 markSkipped。
+  const files = await writePages(result.pages);
+  markPublished(state, {
+    series: item.series,
+    sourceUrl: fetched.sourceUrl,
+    contentHash: fetched.contentHash,
+    pages: result.state.pages,
+    forced: Boolean(item.forced),
+    publishedAt: today(),
+  });
+  console.log(`[run] ${item.series} 已发布 ${files.length} 页，配图 ${result.images.length} 张`);
 }
 
 async function main() {
@@ -56,9 +100,16 @@ async function main() {
     console.log(`  - ${item.series} 跳过：${item.reason}${item.forced ? ' [forced]' : ''}`);
   }
 
-  // dry-run 只演算不落盘：包括 state.json 也不写。
+  // dry-run 只演算不落盘：包括 state.json 也不写。随后用内置 fixture 演示完整下游链路。
   if (options.dryRun) {
-    console.log('[run] dry-run 结束，未写任何文件');
+    try {
+      await runDemoPipeline();
+    } catch (error) {
+      console.error(`[demo] 离线演示失败：${error?.stack ?? error?.message ?? error}`);
+      process.exitCode = 1;
+      return;
+    }
+    console.log('[run] dry-run 结束，未写任何仓库文件');
     return;
   }
 
@@ -66,7 +117,6 @@ async function main() {
   if (!fetcher) {
     console.log('[run] 抓取尚未接入（src/source.js 未实现），本轮只做选品演算，正常退出。');
     for (const item of skipped) {
-      // 跳过原因落盘，下一轮不会反复打印同一条。
       if (item.reason === 'duplicate') continue;
       markSkipped(state, item.series, item.reason);
     }
@@ -78,17 +128,11 @@ async function main() {
 
   for (const item of queue) {
     try {
-      const result = await fetcher.fetchSeries(item, { channel: options.channel ?? null });
-      console.log(
-        `[run] ${item.series} 抓取成功：${result.pages} 页（${result.splitMode}，${result.channel}），hash=${result.contentHash.slice(0, 12)}…`,
-      );
-      for (const block of result.blocks) {
-        console.log(`  - p${block.page} ${block.title}｜${block.textLength} 字｜${block.sourceUrl}`);
-      }
+      await publishSeries(state, { ...item, channelOverride: options.channel ?? null }, fetcher);
     } catch (error) {
-      const reason = `抓取失败：${error.code ?? error.name}：${error.message}`;
-      console.error(`[run] ${item.series} ${reason}`);
-      markSkipped(state, item.series, reason, {
+      const reason = `${error.code ?? error.name}：${error.message}`;
+      console.error(`[run] ${item.series} 处理失败：${reason}`);
+      markSkipped(state, item.series, `处理失败：${reason}`, {
         sourceUrl: item.sourceUrl ?? item.seriesUrl ?? item.entryUrl ?? '',
       });
     }
