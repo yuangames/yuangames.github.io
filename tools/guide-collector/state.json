@@ -1,4 +1,35 @@
 {
   "version": 1,
-  "series": {}
+  "series": {
+    "elden-ring": {
+      "sourceUrl": "",
+      "contentHash": "",
+      "pages": 0,
+      "publishedAt": null,
+      "forced": false,
+      "fetchedAt": null,
+      "authorization": null,
+      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=elden-ring）"
+    },
+    "baldurs-gate-3": {
+      "sourceUrl": "",
+      "contentHash": "",
+      "pages": 0,
+      "publishedAt": null,
+      "forced": false,
+      "fetchedAt": null,
+      "authorization": null,
+      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=baldurs-gate-3）"
+    },
+    "cyberpunk-2077": {
+      "sourceUrl": "",
+      "contentHash": "",
+      "pages": 0,
+      "publishedAt": null,
+      "forced": false,
+      "fetchedAt": null,
+      "authorization": null,
+      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=cyberpunk-2077）"
+    }
+  }
 }
