@@ -72,7 +72,7 @@ const MONTHS = {
 /** "2015年5月18日" / "18 мая 2015" / "May 18, 2015" -> YYYY-MM-DD；解析不出返回空串。 */
 export function toIsoDate(text = '') {
   const value = text.trim().replace(/([A-Za-zА-Яа-я]+)\./g, '$1');
-  let match = value.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+  let match = value.match(/(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/);
   if (match) return `${match[1]}-${match[2].padStart(2, '0')}-${match[3].padStart(2, '0')}`;
 
   const monthNumber = (name) => {
@@ -94,13 +94,6 @@ export function toIsoDate(text = '') {
   return '';
 }
 
-/** 资料片与 DLC 名不属于游戏本体，副标题统一还原为本体名。 */
-function stripExpansion(name) {
-  return String(name ?? '')
-    .replace(/\s*(?:Expansion\s*|—\s*|- |:\s*).+$/i, '')
-    .trim();
-}
-
 function normalize(data, fallbackName) {
   if (!data || data.success === false) return null;
   const release = data.release_date?.date ?? '';
@@ -109,9 +102,9 @@ function normalize(data, fallbackName) {
   return {
     appid: String(data.steam_appid ?? ''),
     // schinese 下的 name 即官方中文名；未本地化时退回英文，此时与副标题相同。
-    // 源站标题可能带 DLC/资料片后缀，作为副标题时要还原为本体名。
+    // 副标题保留来源站完整英文名，冒号、重制版与资料片后缀都属于游戏名。
     nameCn: (data.name ?? fallbackName ?? '').trim(),
-    nameEn: stripExpansion(fallbackName ?? data.name ?? ''),
+    nameEn: (fallbackName ?? data.name ?? '').trim(),
     developer: firstOf(data.developers) ?? '',
     publisher: firstOf(data.publishers) ?? '',
     releaseText: release,

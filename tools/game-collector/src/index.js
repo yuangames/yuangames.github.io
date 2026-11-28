@@ -98,11 +98,9 @@ function pureChinese(name, nameEn) {
   if (en && out.toLowerCase().includes(en.toLowerCase())) {
     out = out.replace(new RegExp(en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig'), ' ');
   }
-  // Steam 偶有「名 (后缀)」的残渣，连同空括号一并清掉。
+  // 官方中文名里的重制版、资料片等后缀是标题的一部分，不做截断。
   out = out
     .replace(/[\s:：\-–—]*[（(]\s*[)）]/g, '')
-    // DLC、资料片一类的扩展名不属于游戏本体名，整体剔除。
-    .replace(/\s*(?:Expansion\s*|—\s*|- |-|:\s*).*$/i, '')
     .replace(/\s{2,}/g, ' ')
     .replace(/^[\s:：\-–—]+|[\s:：\-–—]+$/g, '')
     .trim();
@@ -135,15 +133,16 @@ async function chineseName(game, confirmedMap) {
   return null;
 }
 
-async function resolveGame(entry, confirmedMap) {
-  const raw = await resolveSteam(entry);
+export async function resolveGame(entry, confirmedMap, options = {}) {
+  const resolve = options.resolveSteam ?? resolveSteam;
+  const raw = await resolve(entry);
   if (!raw) return null;
   // 免费游玩不在 3A 范围，不占用重试额度（属于明确的排除而非失败）。
   if (raw.isFree) {
     console.log(`[steam] ${entry.title} 是免费游玩，不在 3A 范围，跳过`);
     return null;
   }
-  if (!isReleasedPcGame(raw, today())) {
+  if (!isReleasedPcGame(raw, options.currentDate ?? today())) {
     console.log(`[steam] ${entry.title} 不是已发售 PC 游戏，跳过`);
     return null;
   }
@@ -152,12 +151,25 @@ async function resolveGame(entry, confirmedMap) {
   const resolved = await chineseName(raw, confirmedMap);
   if (!resolved) return null;
   const { nameCn, source: nameSource } = resolved;
+  const detail = entry.detail ?? {};
+  const developer = raw.developer || detail.developer || '';
+  const publisher = raw.publisher || detail.publisher || '';
+  const platforms = ['PC', ...(raw.platforms ?? []).filter((platform) => platform !== 'Windows')];
   const game = {
     ...entry,
     ...raw,
     nameCn,
     nameSource,
     genres,
+    platforms,
+    developer,
+    developerSource: raw.developer ? 'steam' : detail.developer ? 'byrutgame' : undefined,
+    publisher,
+    publisherSource: raw.publisher ? 'steam' : detail.publisher ? 'byrutgame' : undefined,
+    url: detail.url || entry.url,
+    sourceUrl: detail.url || entry.url,
+    sourceVersion: detail.sourceVersion,
+    sourceUpdatedAt: detail.sourceUpdatedAt,
     tags: [...genres.slice(0, 3), '游戏库'],
     deckLine:
       `${raw.developer || '原开发团队'} 开发、${raw.publisher || '发行方'} 发行` +
