@@ -2,6 +2,9 @@
 // Screen C: a desk front. Page one is a cover for the section -- the desk name where the
 // wordmark sits on the home page, then its newest piece and two cover lines. The list picks
 // up from where the plate stopped, so nothing on the page prints twice.
+//
+// A desk with nothing filed yet still gets a page: the navigation names it, so linking to it
+// must not fail. It opens on an empty state rather than the plate.
 import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/article/Card.astro';
@@ -29,16 +32,30 @@ export const getStaticPaths = (async ({ paginate }) => {
 }) satisfies GetStaticPaths;
 
 const { page, desk, span } = Astro.props;
+const ui = t(Astro.currentLocale ?? site.locale);
 const first = page.currentPage === 1;
+// Empty is a state of its own, so the plate is only ever reached with something to put on it.
+const empty = page.data.length === 0;
 const [lead, ...rest] = page.data;
 const lines = first ? rest.slice(0, 2) : [];
 const cards = first ? rest.slice(2) : page.data;
-const ui = t(Astro.currentLocale ?? site.locale);
 const folio = `${span} · ${ui.pageOf(page.currentPage, page.lastPage)}`;
 ---
 
 <Base title={desk.data.name} description={desk.data.blurb} image={lead?.data.hero}>
-  {first ? (
+  {empty ? (
+    <div class="max-w-article mx-auto px-4 pt-16 sm:pt-24">
+      <h1 class="font-ui text-spot text-[clamp(2.75rem,10vw,7rem)] leading-[0.8] font-black tracking-[-0.045em]">
+        {desk.data.name}
+      </h1>
+      {desk.data.blurb && (
+        <p class="text-muted mt-4 max-w-[32rem] text-[0.9375rem] leading-relaxed">{desk.data.blurb}</p>
+      )}
+      <p class="text-muted mt-12 border-t-2 border-current pt-4 font-mono text-xs uppercase">
+        {ui.emptyDesk}
+      </p>
+    </div>
+  ) : first ? (
     <Plate
       class="flex min-h-[32rem] flex-col justify-between gap-10 px-4 py-8 sm:min-h-[70vh] sm:py-12"
       image={lead.data.hero}
@@ -65,7 +82,7 @@ const folio = `${span} · ${ui.pageOf(page.currentPage, page.lastPage)}`;
 
       <div class="max-w-wide mx-auto w-full">
         {/* The desk name is the heading overhead, so a label box repeating it is dropped
-              here and in the cover lines below; a piece with its own rubric keeps one. */}
+            here and in the cover lines below; a piece with its own rubric keeps one. */}
         <PlateHead
           kicker={lead.kicker === desk.data.name ? undefined : lead.kicker}
           title={lead.data.title}
@@ -92,7 +109,7 @@ const folio = `${span} · ${ui.pageOf(page.currentPage, page.lastPage)}`;
   {/* The index is set to the width of an article rather than the full container: a row of
       picture and type reads as a column of entries, not as a spread. */}
   <div class="max-w-article mx-auto px-4">
-    {first && (
+    {!empty && first && (
       <p class="text-muted mt-14 border-b-2 border-current pb-2 font-mono text-xs sm:mt-20">
         {folio}
       </p>

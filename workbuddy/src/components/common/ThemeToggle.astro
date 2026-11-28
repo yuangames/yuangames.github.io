@@ -1,40 +1,75 @@
 ---
 // Light/dark switch. The value lands on <html data-theme>, which flips
 // color-scheme so every light-dark() token switches with it. No class variant.
----
+//
+// The button is an icon, not a word: three glyphs are printed and the one matching the current
+// mode is shown. The words live in data-label-* so they reach the screen reader and the tooltip
+// without ever being printed, and stay in the language of the page.
+import { Icon } from 'astro-icon/components';
+import { site } from '../../config';
+import { t } from '../../i18n';
 
-<button type="button" data-theme-toggle aria-pressed="false" class="font-ui text-sm">
-  <span data-theme-label>System</span>
+const ui = t(Astro.currentLocale ?? site.locale);
+---
+<button
+  type="button"
+  data-theme-toggle
+  aria-pressed="false"
+  aria-label={ui.themeSystem}
+  title={ui.themeSystem}
+  data-label-system={ui.themeSystem}
+  data-label-light={ui.themeLight}
+  data-label-dark={ui.themeDark}
+  class="text-muted hover:text-primary inline-flex size-7 items-center justify-center"
+>
+  <span data-icon="system"><Icon name="lucide:monitor" class="size-4" /></span>
+  <span data-icon="light" hidden><Icon name="lucide:sun" class="size-4" /></span>
+  <span data-icon="dark" hidden><Icon name="lucide:moon" class="size-4" /></span>
 </button>
 
-<script>
-  const KEY = 'theme';
-  const root = document.documentElement;
-  const button = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
-  const label = button?.querySelector('[data-theme-label]');
-  const order = ['system', 'light', 'dark'] as const;
+<script is:inline>
+  // Runs where it sits, after the button, so the right glyph is already showing before first
+  // paint -- the head script only sets data-theme, it does not touch the icons.
+  (function () {
+    const KEY = 'theme';
+    const root = document.documentElement;
+    const button = document.querySelector('[data-theme-toggle]');
+    if (!button) return;
 
-  const read = () => {
-    try {
-      return localStorage.getItem(KEY) ?? 'system';
-    } catch {
-      return 'system';
-    }
-  };
+    const icons = Array.from(button.querySelectorAll('[data-icon]'));
+    const labels = {
+      system: button.getAttribute('data-label-system') || 'System',
+      light: button.getAttribute('data-label-light') || 'Light',
+      dark: button.getAttribute('data-label-dark') || 'Dark',
+    };
+    const order = ['system', 'light', 'dark'];
 
-  const apply = (value: string) => {
-    if (value === 'system') root.removeAttribute('data-theme');
-    else root.setAttribute('data-theme', value);
-    if (label) label.textContent = value[0].toUpperCase() + value.slice(1);
-    button?.setAttribute('aria-pressed', String(value === 'dark'));
-  };
+    const read = () => {
+      try {
+        return localStorage.getItem(KEY) || 'system';
+      } catch {
+        return 'system';
+      }
+    };
 
-  apply(read());
-  button?.addEventListener('click', () => {
-    const next = order[(order.indexOf(read() as (typeof order)[number]) + 1) % order.length];
-    try {
-      localStorage.setItem(KEY, next);
-    } catch {}
-    apply(next);
-  });
+    const apply = (value) => {
+      if (value === 'system') root.removeAttribute('data-theme');
+      else root.setAttribute('data-theme', value);
+      icons.forEach((el) => {
+        el.hidden = el.getAttribute('data-icon') !== value;
+      });
+      button.setAttribute('aria-pressed', String(value === 'dark'));
+      button.setAttribute('aria-label', labels[value]);
+      button.setAttribute('title', labels[value]);
+    };
+
+    apply(read());
+    button.addEventListener('click', () => {
+      const next = order[(order.indexOf(read()) + 1) % order.length];
+      try {
+        localStorage.setItem(KEY, next);
+      } catch {}
+      apply(next);
+    });
+  })();
 </script>

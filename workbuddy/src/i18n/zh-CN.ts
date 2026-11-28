@@ -5,6 +5,24 @@ export default {
   skip: '跳转到正文',
   desks: '栏目',
 
+  themeSystem: '跟随系统',
+  themeLight: '浅色模式',
+  themeDark: '深色模式',
+
+  emptyDesk: '本栏目持续更新中，敬请期待。',
+
+  gameInfo: '游戏资料',
+  originalName: '原名',
+  developer: '开发商',
+  publisher: '发行商',
+  releaseDate: '发售日',
+  genres: '类型',
+  platforms: '平台',
+  minimumSpecs: '最低配置',
+  recommendedSpecs: '推荐配置',
+  whereToBuy: '获取途径',
+  source: '资料来源',
+
   // Counts and datelines. `stories` 是版次统计用的量词。
   by: '作者',
   minutes: (n: number) => `${n} 分钟`,

@@ -1,0 +1,90 @@
+// 源站解析：只取事实性字段，不碰下载表单、磁力链与破解说明。
+import * as cheerio from 'cheerio';
+import { config } from './config.js';
+import { fetchText } from './http.js';
+
+const absolute = (href) => (href ? new URL(href, config.sourceBase).href : '');
+
+/** 列表页里带分页路径的数字 id，如 /4483-the-witcher-3.html -> 4483。 */
+export const sourceIdFromUrl = (url) => {
+  const match = /\.html$/i.test(url) ? url.match(/\/(\d+)-[^/]*\.html$/i) : url.match(/\/(\d+)\/?$/);
+  return match?.[1] ?? null;
+};
+
+const number = (text) => {
+  const digits = (text ?? '').replace(/[^\d]/g, '');
+  return digits ? Number.parseInt(digits, 10) : 0;
+};
+
+/**
+ * 一页列表。条目的外层是 article.short_item；置顶轮播区里的条目是编辑推荐的重复项，
+ * 排除掉，否则同一款游戏会在候选池里反复出现。
+ */
+export function parseListPage(html) {
+  const $ = cheerio.load(html);
+  const entries = [];
+
+  $('article.short_item')
+    .not('.pinned_line article, .carusel-box article, .fixnews article')
+    .each((_, el) => {
+      const $el = $(el);
+      const link = $el.find('.short_title a').first();
+      const url = absolute(link.attr('href') ?? '');
+      if (!url) return;
+
+      const sourceId = sourceIdFromUrl(url);
+      if (!sourceId) return;
+
+      const img = $el.find('.short_img img').first();
+      const cover = img.attr('data-src') ?? img.attr('src') ?? '';
+      const appid = $el.find('.short_img').attr('data-appid');
+
+      entries.push({
+        sourceId,
+        url,
+        // 源站标题基本就是英文原名，正好用作副标题。
+        title: (link.text() ?? '').trim(),
+        year: number($el.find('.short_year').first().text()),
+        downloads: number($el.find('.downloads').first().text()),
+        appid: appid && /^\d+$/.test(appid) ? appid : null,
+        cover: cover.startsWith('data:') ? '' : absolute(cover),
+      });
+    });
+
+  return entries;
+}
+
+/** 详情页：仅在 Steam 查不到时兜底用，取截图与简介文字。 */
+export function parseDetailPage(html) {
+  const $ = cheerio.load(html);
+  const title = $('h1').first().text().trim();
+  const images = [...new Set(
+    $('div.game-window__body img, .full-story img, .news-text img')
+      .map((_, el) => absolute($(el).attr('src') ?? ''))
+      .get()
+      .filter((src) => src && !src.startsWith('data:')),
+  )];
+  const description = ($('.full-story, .news-text, #news-text').first().text() ?? '').trim();
+  return { title, images, description };
+}
+
+/** 抓前 N 页，按 sourceId 去重。 */
+export async function collectCandidates(pages = config.listPages) {
+  const seen = new Map();
+  for (let page = 1; page <= pages; page += 1) {
+    const url = page === 1 ? `${config.sourceBase}/` : `${config.sourceBase}/page/${page}/`;
+    try {
+      const html = await fetchText(url);
+      for (const entry of parseListPage(html)) {
+        if (!seen.has(entry.sourceId)) seen.set(entry.sourceId, entry);
+      }
+    } catch (error) {
+      console.warn(`[source] 第 ${page} 页抓取失败，跳过：${error.message}`);
+    }
+  }
+  return [...seen.values()];
+}
+
+export async function fetchDetail(url) {
+  return parseDetailPage(await fetchText(url));
+}

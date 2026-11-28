@@ -10,6 +10,27 @@ export default {
   skip: 'Skip to content',
   desks: 'Desks', // the header nav, named for what is in it
 
+  // The theme switch is an icon, so these words are read out rather than printed.
+  themeSystem: 'System',
+  themeLight: 'Light',
+  themeDark: 'Dark',
+
+  // A desk front with nothing filed to it yet.
+  emptyDesk: 'Nothing filed here yet.',
+
+  // The fact sheet on a collected game entry.
+  gameInfo: 'Game details',
+  originalName: 'Original title',
+  developer: 'Developer',
+  publisher: 'Publisher',
+  releaseDate: 'Release date',
+  genres: 'Genres',
+  platforms: 'Platforms',
+  minimumSpecs: 'Minimum specs',
+  recommendedSpecs: 'Recommended specs',
+  whereToBuy: 'Where to buy',
+  source: 'Source',
+
   // Counts and datelines. `stories` is what a folio counts.
   by: 'By',
   minutes: (n: number) => `${n} min`,

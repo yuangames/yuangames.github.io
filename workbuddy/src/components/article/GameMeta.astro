@@ -1,0 +1,129 @@
+---
+// The structured half of a collected game entry: who made it, when it shipped, what it needs
+// and where to get it legitimately. Nothing here prints on a news or review piece -- the whole
+// block is skipped unless at least one field is present, so the editorial articles are
+// untouched.
+import { site } from '../../config';
+import { formatDate, type Item } from '../../lib/content';
+import { t } from '../../i18n';
+
+const { item } = Astro.props as { item: Item };
+const ui = t(Astro.currentLocale ?? site.locale);
+const d = item.data;
+
+const specs = [
+  { label: ui.minimumSpecs, lines: d.pcMinimum },
+  { label: ui.recommendedSpecs, lines: d.pcRecommended },
+].filter((group): group is { label: string; lines: string[] } => !!group.lines && group.lines.length > 0);
+
+const hasList = (list: string[] | undefined) => !!list && list.length > 0;
+const showSpecs = specs.length > 0;
+const showStore = hasList(d.storeLinks?.map((link) => link.href));
+const showSource = !!(d.sourceName || d.sourceUrl);
+const show = !!(
+  d.subtitle ||
+  d.developer ||
+  d.publisher ||
+  d.releaseDate ||
+  hasList(d.genres) ||
+  hasList(d.platforms) ||
+  showSpecs ||
+  showStore ||
+  showSource
+);
+const sourceLabel = `${ui.source}: `;
+---
+{
+  show && (
+    <section class="border-foreground mt-8 border-t-2 pt-5" aria-label={ui.gameInfo}>
+      <h2 class="font-mono text-xs font-semibold uppercase">{ui.gameInfo}</h2>
+
+      <dl class="mt-4 grid gap-y-3 text-base">
+        {d.subtitle && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.originalName}</dt>
+            <dd class="font-ui">{d.subtitle}</dd>
+          </div>
+        )}
+        {d.developer && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.developer}</dt>
+            <dd>{d.developer}</dd>
+          </div>
+        )}
+        {d.publisher && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.publisher}</dt>
+            <dd>{d.publisher}</dd>
+          </div>
+        )}
+        {d.releaseDate && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.releaseDate}</dt>
+            <dd>{formatDate(d.releaseDate)}</dd>
+          </div>
+        )}
+        {d.genres && d.genres.length > 0 && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.genres}</dt>
+            <dd>{d.genres.join(' / ')}</dd>
+          </div>
+        )}
+        {d.platforms && d.platforms.length > 0 && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.platforms}</dt>
+            <dd>{d.platforms.join(' / ')}</dd>
+          </div>
+        )}
+      </dl>
+
+      {showSpecs && (
+        <div class="mt-6 grid gap-6 sm:grid-cols-2">
+          {specs.map((group) => (
+            <div>
+              <h3 class="font-mono text-xs font-semibold uppercase">{group.label}</h3>
+              <ul class="text-muted mt-3 list-disc space-y-1 pl-4 text-sm">
+                {group.lines.map((line) => (
+                  <li>{line}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {d.storeLinks && d.storeLinks.length > 0 && (
+        <div class="mt-6">
+          <h3 class="font-mono text-xs font-semibold uppercase">{ui.whereToBuy}</h3>
+          <ul class="mt-3 flex flex-wrap gap-2">
+            {d.storeLinks.map((link) => (
+              <li>
+                <a
+                  class="border-foreground hover:text-primary border px-3 py-1.5 font-ui text-sm no-underline"
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {d.sourceName && (
+        <p class="text-muted mt-6 font-mono text-xs uppercase">
+          {sourceLabel}
+          {d.sourceUrl ? (
+            <a class="hover:text-primary" href={d.sourceUrl} target="_blank" rel="noopener noreferrer">
+              {d.sourceName}
+            </a>
+          ) : (
+            d.sourceName
+          )}
+        </p>
+      )}
+    </section>
+  )
+}

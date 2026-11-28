@@ -11,6 +11,7 @@ import Plate from '../../components/common/Plate.astro';
 import PlateHead from '../../components/common/PlateHead.astro';
 import Rail from '../../components/article/Rail.astro';
 import Rundown from '../../components/article/Rundown.astro';
+import GameMeta from '../../components/article/GameMeta.astro';
 import { blog, site } from '../../config';
 import {
   deskHref,
@@ -163,6 +164,7 @@ const jsonLd = [
         -- a code block, a wide table -- would otherwise widen the whole page instead of
         scrolling inside its own box. */}
     <div class="article-body max-w-content min-w-0">
+      <GameMeta item={item} />
       <Content />
     </div>
     {rail && (

@@ -4,3 +4,6 @@
 # 编辑器与系统
 .DS_Store
 Thumbs.db
+
+# 依赖目录：站点的在 workbuddy/，采集器的在 tools/game-collector/
+node_modules/

@@ -1,0 +1,88 @@
+// 采集任务的单一配置入口。路径全部相对仓库根解析，脚本从任何工作目录调用都指向同一处。
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+export const repoRoot = path.resolve(here, '..', '..', '..');
+
+const int = (value, fallback) => {
+  const n = Number.parseInt(value ?? '', 10);
+  return Number.isFinite(n) && n > 0 ? n : fallback;
+};
+
+export const config = {
+  sourceBase: process.env.COLLECTOR_SOURCE_BASE ?? 'https://byrutgame.org',
+  // 列表页抓取深度。首页 + 前 N 页构成候选池，足以覆盖 50 款 3A 的首期目标。
+  listPages: int(process.env.COLLECTOR_LIST_PAGES, 8),
+  // 首期只收录这么多款；之后进入增量模式，仅补录源站新出现的条目。
+  seedPoolSize: int(process.env.COLLECTOR_SEED_POOL_SIZE, 50),
+  maxPool: int(process.env.COLLECTOR_MAX_POOL, 200),
+  // 单次运行最多发布几篇，避免一次性刷屏。
+  perRunLimit: int(process.env.COLLECTOR_LIMIT, 3),
+  // 早于该年份的条目不收录：再往前多是复刻、重制与老游戏，不在「3A」范围。
+  minYear: int(process.env.COLLECTOR_MIN_YEAR, 2015),
+  // 评分阶段最多考察多少条候选（按源站热度取前 N）。
+  scorePoolSize: int(process.env.COLLECTOR_SCORE_POOL_SIZE, 120),
+
+  steam: {
+    language: 'schinese',
+    country: 'CN',
+    // appdetails 对部分成熟内容会插年龄确认页，带这三个 cookie 直接过闸。
+    cookies: 'birthtime=0; lastagecheckage=1-January-1970; mature_content=1',
+  },
+
+  llm: {
+    baseUrl: process.env.COLLECTOR_LLM_BASE_URL ?? '',
+    apiKey: process.env.COLLECTOR_LLM_API_KEY ?? '',
+    model: process.env.COLLECTOR_LLM_MODEL ?? '',
+    timeoutMs: 90_000,
+  },
+
+  paths: {
+    articles: path.join(repoRoot, 'workbuddy', 'src', 'content', 'articles'),
+    assets: path.join(repoRoot, 'workbuddy', 'src', 'assets', 'games'),
+    stateFile: path.join(repoRoot, 'tools', 'game-collector', 'state.json'),
+    nameMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'name-map.json'),
+    genreMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'genre-map.json'),
+    majorStudios: path.join(repoRoot, 'tools', 'game-collector', 'data', 'major-studios.json'),
+  },
+
+  image: {
+    maxWidth: 1600,
+    quality: 80,
+    maxBytes: 300 * 1024,
+    // 每篇最多保留几张图（1 封面 + 配图）。
+    maxPerEntry: int(process.env.COLLECTOR_MAX_IMAGES, 5),
+    // 整个图床目录的累计上限，超过就停止下载新图。
+    repoBudget: 300 * 1024 * 1024,
+  },
+};
+
+/** 正文没有 LLM 时的兜底文案模板；有 LLM 时这段只作为校验失败的退路。 */
+export const fallbackBody = (g) =>
+  [
+    `## 一句话概览`,
+    '',
+    `${g.nameCn}（${g.nameEn}）由 ${g.developer || '原开发团队'} 开发、${g.publisher || '发行方'} 发行，` +
+      `${g.releaseDate ? `于 ${g.releaseDate} 发售` : '已发售'}，平台为 ${g.platforms?.join(' / ') || 'PC'}。` +
+      `本作属于 ${g.genres?.slice(0, 3).join(' / ') || '动作'} 类型。`,
+    '',
+    `## 这是什么游戏`,
+    '',
+    `${g.nameCn}是${g.genres?.[0] ? `一款${g.genres[0]}题材` : '一款'}的 PC 作品。` +
+      `本条为目的性资料整理：官方商店页提供了完整的截图、配置需求与版本信息，` +
+      `想了解实际手感与通关体验，建议以官方页面与实机评测为准。`,
+    '',
+    `## 配置需求`,
+    '',
+    (g.pcRecommended?.length ? g.pcRecommended : g.pcMinimum ?? []).map((l) => `- ${l}`).join('\n') ||
+      '- 官方尚未公布文本配置需求，请以商店页为准。',
+    '',
+    `## 获取方式`,
+    '',
+    '本条目只提供正版获取途径，不收录任何第三方下载入口：',
+    '',
+    ...(g.storeLinks?.length
+      ? g.storeLinks.map((l) => `- ${l.label}：${l.href}`)
+      : ['- Steam 商店页（见页首「获取途径」）']),
+  ].join('\n');

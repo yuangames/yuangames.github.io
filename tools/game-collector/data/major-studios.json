@@ -1,0 +1,25 @@
+{
+  "comment": "用于给候选条目打 3A 倾向分。命中开发商或发行商任一即视为大作厂牌；列表按需扩充。",
+  "studios": [
+    "CD PROJEKT RED", "CD PROJEKT", "Ubisoft", "Ubisoft Entertainment",
+    "Electronic Arts", "EA", "Rockstar Games", "Take-Two Interactive", "2K",
+    "Bethesda Game Studios", "Bethesda Softworks", "id Software", "MachineGames", "Arkane Studios",
+    "Naughty Dog", "Santa Monica Studio", "Guerrilla Games", "Insomniac Games", "Polyphony Digital",
+    "Sony Interactive Entertainment", "PlayStation Studios", "Xbox Game Studios", "343 Industries",
+    "The Coalition", "Turn 10 Studios", "Playground Games", "Bungie",
+    "Nintendo", "Valve", "Blizzard Entertainment", "Activision",
+    "Sledgehammer Games", "Infinity Ward", "Treyarch", "Raven Software",
+    "Capcom", "Square Enix", "Crystal Dynamics", "Eidos-Montréal", "IO Interactive",
+    "Bandai Namco Entertainment", "SEGA", "Atlus", "Koei Tecmo", "Team Ninja",
+    "Konami", "FromSoftware", "Larian Studios", "BioWare", "Obsidian Entertainment", "inXile Entertainment",
+    "Warner Bros. Games", "WB Games", "NetherRealm Studios", "Rocksteady Studios", "Monolith Productions",
+    "Remedy Entertainment", "Epic Games", "DICE", "Respawn Entertainment", "Motive Studio",
+    "Ubisoft Montreal", "Ubisoft Toronto", "Ubisoft Massive", "Ubisoft Reflections",
+    "Deep Silver", "THQ Nordic", "Focus Entertainment", "Plaion", "Titus Interactive",
+    "Firaxis Games", "Creative Assembly", "Relic Entertainment", "4A Games", "GSC Game World",
+    "Kojima Productions", "Double Fine", "Saber Interactive", "Warhorse Studios", "Avalanche Studios",
+    "Massive Entertainment", "The Astronauts", "People Can Fly", "Techland", "CI Games",
+    "Rebellion Developments", "Sumo Digital", "Frontier Developms", "Frontier Developments",
+    "Paradox Interactive", "CD Projekt Red", "11 bit studios", "Techland"
+  ]
+}

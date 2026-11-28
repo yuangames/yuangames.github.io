@@ -28,5 +28,12 @@
     "bio": "跟踪赛程与战队动态，报道以官方赛果与可核实的转会信息为准。",
     "portrait": "../assets/sample/portrait-rafael-viana.avif",
     "order": 3
+  },
+  {
+    "id": "yuangames-games",
+    "name": "游戏数据组",
+    "role": "资料整理",
+    "bio": "由定时采集任务维护：核对元数据、配置需求与正版来源，正文为原创中文撰写。",
+    "order": 4
   }
 ]

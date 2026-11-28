@@ -17,9 +17,10 @@ export const site = {
 
 export const nav = {
   header: [
-    { label: '新闻', href: '/news' },
-    { label: '评测', href: '/reviews' },
-    { label: '电竞', href: '/esports' },
+    { label: '首页', href: '/' },
+    { label: '游戏库', href: '/games' },
+    { label: '攻略', href: '/guides' },
+    { label: 'MOD', href: '/mods' },
     { label: '关于', href: '/colophon' },
   ],
   footer: [

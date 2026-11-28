@@ -52,6 +52,20 @@ const articles = defineCollection({
       // the foot of a piece, so two pieces that share one are offered for each other.
       tags: z.array(z.string()).optional(),
       draft: z.boolean().default(false),
+      // The structured half of a game entry. All of it is optional because the rest of the
+      // collection -- news, reviews, esports -- has none of it, and GameMeta prints only what
+      // is present.
+      subtitle: z.string().optional(), // the original English name, under the Chinese title
+      developer: z.string().optional(),
+      publisher: z.string().optional(),
+      releaseDate: z.coerce.date().optional(),
+      genres: z.array(z.string()).optional(),
+      platforms: z.array(z.string()).optional(),
+      storeLinks: z.array(z.object({ label: z.string(), href: z.url() })).optional(),
+      pcMinimum: z.array(z.string()).optional(),
+      pcRecommended: z.array(z.string()).optional(),
+      sourceName: z.string().optional(), // who published the fact sheet being reported
+      sourceUrl: z.url().optional(),
     }),
 });
 

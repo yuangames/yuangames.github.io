@@ -1,0 +1,23 @@
+{
+  "name": "game-collector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "定时采集游戏条目并生成中文资讯文章，供 yuangames.github.io 的游戏库栏目使用。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "node src/index.js",
+    "check": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "sharp": "^0.34.5"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp"
+    ]
+  }
+}

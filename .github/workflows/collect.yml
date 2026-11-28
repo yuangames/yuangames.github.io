@@ -1,0 +1,79 @@
+name: Collect games
+
+on:
+  schedule:
+    # 每日一次（UTC 16:17，北京时间次日 00:17）。错开整点，避开 Actions 的高峰排队。
+    - cron: '17 16 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '只演算不落盘'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: game-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.5
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: |
+            workbuddy/pnpm-lock.yaml
+            tools/game-collector/pnpm-lock.yaml
+
+      - name: Install collector dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: tools/game-collector
+
+      - name: Install site dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: workbuddy
+
+      - name: Collect
+        id: collect
+        run: node src/index.js ${{ inputs.dry_run && '--dry-run' || '' }}
+        working-directory: tools/game-collector
+        env:
+          COLLECTOR_LIMIT: '3'
+          COLLECTOR_LLM_BASE_URL: ${{ secrets.COLLECTOR_LLM_BASE_URL }}
+          COLLECTOR_LLM_API_KEY: ${{ secrets.COLLECTOR_LLM_API_KEY }}
+          COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
+
+      # 先验证再推送：frontmatter 有问题就在这一步失败，而不是等部署时才发现。
+      - name: Verify site build
+        if: ${{ !inputs.dry_run }}
+        run: pnpm build
+        working-directory: workbuddy
+        env:
+          SITE_URL: https://yuangames.github.io
+
+      - name: Commit and push
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add workbuddy/src/content/articles workbuddy/src/assets/games tools/game-collector/state.json
+          if [ -z "$(git status --porcelain --untracked-files=no)" ]; then
+            echo '没有变更，跳过提交'
+            exit 0
+          fi
+          git commit -m 'collect(games): 自动采集游戏条目'
+          git push

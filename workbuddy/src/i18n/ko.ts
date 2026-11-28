@@ -9,6 +9,24 @@ const ko: Strings = {
   skip: '본문으로 건너뛰기',
   desks: '부서',
 
+  themeSystem: '시스템',
+  themeLight: '밝은 화면',
+  themeDark: '어두운 화면',
+
+  emptyDesk: '아직 게재된 기사가 없습니다.',
+
+  gameInfo: '게임 정보',
+  originalName: '원제',
+  developer: '개발사',
+  publisher: '배급사',
+  releaseDate: '출시일',
+  genres: '장르',
+  platforms: '플랫폼',
+  minimumSpecs: '최소 사양',
+  recommendedSpecs: '권장 사양',
+  whereToBuy: '구매처',
+  source: '출처',
+
   by: '글',
   minutes: (n) => `${n}분`,
   stories: (n) => `기사 ${n}편`,
