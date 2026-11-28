@@ -2,6 +2,7 @@
 // 这样不必为一次性的键值引入 yaml 依赖，引号与换行也不会写坏。
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { randomUUID } from 'node:crypto';
 import { config } from './config.js';
 import { sanitizeText, hasForbidden } from './sanitize.js';
 
@@ -131,9 +132,17 @@ export function bodyIsClean(text) {
   return !hasForbidden(text);
 }
 
-export async function writeArticle(slug, markdown) {
+export async function writeArticle(slug, markdown, options = {}) {
   await fs.mkdir(config.paths.articles, { recursive: true });
   const file = path.join(config.paths.articles, `${slug}.md`);
-  await fs.writeFile(file, markdown, 'utf8');
+  // 同目录临时文件保证 rename 不跨文件系统；失败时正式稿件仍保持原样。
+  const temporary = path.join(config.paths.articles, `.${slug}.${process.pid}.${randomUUID()}.tmp`);
+  try {
+    await (options.writeFile ?? fs.writeFile)(temporary, markdown, 'utf8');
+    await (options.rename ?? fs.rename)(temporary, file);
+  } catch (error) {
+    await fs.rm(temporary, { force: true }).catch(() => {});
+    throw error;
+  }
   return file;
 }

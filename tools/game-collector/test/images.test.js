@@ -100,6 +100,25 @@ test('图片缺图或压缩失败时拒绝六图并保留旧目录', async (t) =
   assert.equal(await fs.readFile(path.join(oldDir, 'cover.webp'), 'utf8'), 'old-cover');
 });
 
+test('延迟图片提交后可回滚新目录并恢复旧图', async (t) => {
+  const { dir, buffers } = await fixtures();
+  t.after(() => fs.rm(dir, { recursive: true, force: true }));
+  const oldDir = path.join(dir, 'game-test');
+  await fs.mkdir(oldDir, { recursive: true });
+  await fs.writeFile(path.join(oldDir, 'cover.webp'), 'old-cover');
+  const publication = await fetchImages(completeGame, 'game-test', {
+    assetsDir: dir,
+    deferCommit: true,
+    download: async (url) => url.endsWith('.png') ? buffers.png : buffers.jpg,
+  });
+  assert.equal(await fs.readFile(path.join(oldDir, 'cover.webp'), 'utf8'), 'old-cover');
+  await publication.commit();
+  assert.equal((await fs.readFile(path.join(oldDir, 'cover.webp'))).subarray(0, 4).toString(), 'RIFF');
+  await publication.rollback();
+  assert.equal(await fs.readFile(path.join(oldDir, 'cover.webp'), 'utf8'), 'old-cover');
+  assert.deepEqual(await fs.readdir(dir), ['game-test']);
+});
+
 test('来源图清晰度不足时按角色使用 Steam 截图', async (t) => {
   const { dir, buffers } = await fixtures();
   t.after(() => fs.rm(dir, { recursive: true, force: true }));

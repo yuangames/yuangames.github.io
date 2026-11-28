@@ -297,32 +297,63 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
     console.log(`[namemap] 已收录 ${game.nameEn} <- ${game.nameCn}（${game.nameSource}）`);
   }
 
-  // 图片先于正文与文章写入；六图不全时只记待审，绝不覆盖旧文章。
+  // 图片先准备但延迟提交；六图不全时只记待审，绝不覆盖旧文章。
+  let imagePublication;
   let images;
   try {
-    images = dryRun
-      ? ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'].map((role) => ({
-          role, url: '', source: 'byrutgame', file: path.join(config.paths.assets, slug, `${role}.webp`),
-        }))
-      : await (options.fetchImages ?? fetchImages)(game, slug);
+    if (dryRun) {
+      images = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'].map((role) => ({
+        role, url: '', source: 'byrutgame', file: path.join(config.paths.assets, slug, `${role}.webp`),
+      }));
+    } else {
+      const prepared = await (options.fetchImages ?? fetchImages)(game, slug, { deferCommit: true });
+      // 兼容既有测试边界直接返回图片数组；正式实现返回可提交、可回滚的发布句柄。
+      imagePublication = Array.isArray(prepared) ? null : prepared;
+      images = imagePublication?.images ?? prepared;
+    }
   } catch (error) {
     recordFailure(state, game, `图片采集失败：${error.message}`);
     console.warn(`[publish] ${game.nameCn} 六图未齐，进入待审：${error.message}`);
     return false;
   }
 
-  const body = dryRun ? '（dry-run，不写正文）' : await (options.writeBody ?? writeBody)(game);
-  const markdown = renderArticle({
-    game: { ...game, publishedAt: previous?.postedAt, contentUpdatedAt: (options.today ?? today)() }, images, body, slug,
-    date: options.today ?? today,
-  });
+  let markdown;
+  try {
+    const body = dryRun ? '（dry-run，不写正文）' : await (options.writeBody ?? writeBody)(game);
+    markdown = renderArticle({
+      game: { ...game, publishedAt: previous?.postedAt, contentUpdatedAt: (options.today ?? today)() }, images, body, slug,
+      date: options.today ?? today,
+    });
+  } catch (error) {
+    await imagePublication?.rollback();
+    throw error;
+  }
 
   if (dryRun) {
     console.log(markdown.split('\n').slice(0, 22).join('\n'));
     return true;
   }
 
-  const file = await (options.writeArticle ?? writeArticle)(slug, markdown);
+  try {
+    await imagePublication?.commit();
+  } catch (error) {
+    recordFailure(state, game, `图片提交失败：${error.message}`);
+    console.warn(`[publish] ${game.nameCn} 图片提交失败：${error.message}`);
+    return false;
+  }
+
+  let file;
+  try {
+    file = await (options.writeArticle ?? writeArticle)(slug, markdown);
+  } catch (error) {
+    try {
+      await imagePublication?.rollback();
+    } catch (restoreError) {
+      throw new Error(`文章写入失败且图片回滚失败：${error.message}`, { cause: restoreError });
+    }
+    throw error;
+  }
+  await imagePublication?.finish();
   // appid 为主键：同一款游戏只占一条；资料变化时原地更新，发布日期不变。
   state.games[key] = {
     slug,
