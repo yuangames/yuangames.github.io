@@ -54,7 +54,7 @@ function galleryFields(game, images) {
 }
 
 /** 组装 frontmatter 与正文，返回完整 Markdown 文本。 */
-export function renderArticle({ game, images, body, slug }) {
+export function renderArticle({ game, images, body, slug, date = today }) {
   if (game.descriptionStatus === 'pending-review') {
     throw new Error(`简介待审，禁止成稿：${game.descriptionReviewReason || 'unknown'}`);
   }
@@ -70,7 +70,8 @@ export function renderArticle({ game, images, body, slug }) {
     `desk: 'games'`,
     `kicker: '游戏条目'`,
     `byline: ['yuangames-games']`,
-    `date: ${today()}`,
+    `date: '${game.publishedAt ?? date()}'`,
+    game.contentUpdatedAt ? `contentUpdatedAt: '${game.contentUpdatedAt}'` : null,
     `hero: '${relativeToArticle(cover.file)}'`,
     `heroAlt: ${scalar(coverAlt)}`,
     `heroCredit: ${scalar(`封面来源：${cover.source === 'steam' ? 'Steam 官方素材' : 'byrutgame'}`)}`,

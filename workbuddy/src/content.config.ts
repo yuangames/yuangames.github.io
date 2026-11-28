@@ -108,6 +108,7 @@ const articles = defineCollection({
         .optional(),
       version: z.string().optional(), // raw version string from the source page
       sourceUpdatedAt: z.string().optional(), // source page's game-version update time
+      contentUpdatedAt: z.string().optional(), // collector's internal content refresh date
       isConfirmed3A: z.boolean().optional(), // absent on articles collected before classification
       developerSource: z.enum(['steam', 'byrutgame']).optional(),
       publisherSource: z.enum(['steam', 'byrutgame']).optional(),
