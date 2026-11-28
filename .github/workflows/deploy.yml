@@ -25,9 +25,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      # 包管理器必须由 setup-node 安装：它会读取 packageManager 字段并缓存 pnpm。
-      # 不要在此之前 `corepack enable`——它已在同一个 bin 目录写入 pnpm/pnpm.cmd shim，
-      # 会让随后任何 `npm i -g pnpm` 以 EEXIST 失败。
+      # pnpm 必须先装好：setup-node 只负责缓存，不会安装包管理器
+      # （cache: pnpm 会在 PATH 中查找 pnpm，找不到即失败）。
+      # 顺序取自官方 pnpm 缓存示例：pnpm/action-setup 在 setup-node 之前。
+      # 版本与 workbuddy/package.json 的 packageManager 保持一致（不含 +sha512 完整性后缀）。
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 10.34.5
+
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
