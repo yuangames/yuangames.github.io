@@ -5,7 +5,8 @@
 // untouched. `details` places language, requirements and store facts after the description.
 import { site } from '../../config';
 import { formatDate, type Item } from '../../lib/content';
-import { gameClassification, gameLanguageRows, gameRatingRows, gameSpecRows } from '../../lib/game-meta';
+import { gameClassification, gameDescriptionAttribution, gameLanguageRows, gameRatingRows, gameSpecRows } from '../../lib/game-meta';
+import GameDescription from './GameDescription.astro';
 import { t } from '../../i18n';
 
 const { item, details = false } = Astro.props as { item: Item; details?: boolean };
@@ -29,6 +30,7 @@ const hasList = (list: string[] | undefined) => !!list && list.length > 0;
 const showSpecs = specs.length > 0;
 const showStore = hasList(d.storeLinks?.map((link) => link.href));
 const classification = gameClassification(d);
+const showDescription = !!gameDescriptionAttribution(d);
 // The full source address is visible below the store links, not hidden behind a button label.
 const showFacts = !!(
   d.developer ||
@@ -43,9 +45,10 @@ const showFacts = !!(
   d.steamRating ||
   d.steamReviewCount
 );
-const showDetails = languages.length > 0 || showSpecs || showStore || !!d.sourceUrl;
+const showDetails = languages.length > 0 || showDescription || showSpecs || showStore || !!d.sourceUrl;
 const show = details ? showDetails : showFacts;
 ---
+
 {
   show && (
     <section class="border-foreground mt-8 border-t-2 pt-5" aria-label={ui.gameInfo}>
@@ -117,6 +120,8 @@ const show = details ? showDetails : showFacts;
           </div>
         )}
       </dl>}
+
+      {details && <GameDescription item={item} />}
 
       {details && languages.length > 0 && (
         <div class="mt-6">
@@ -195,7 +200,6 @@ const show = details ? showDetails : showFacts;
           </a>
         </div>
       )}
-
     </section>
   )
 }

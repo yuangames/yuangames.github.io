@@ -3,6 +3,7 @@ import * as cheerio from 'cheerio';
 import { config } from './config.js';
 import { fetchText } from './http.js';
 import { parseRequirements } from './requirements.js';
+import { extractDescriptionParagraphs } from './description.js';
 
 const absolute = (href) => (href ? new URL(href, config.sourceBase).href : '');
 
@@ -121,7 +122,6 @@ export function parseDetailPage(html, pageUrl = '') {
       .get()
       .filter((src) => src && !src.startsWith('data:')),
   )];
-  const description = ($('.full-story, .news-text, #news-text').first().text() ?? '').trim();
   const downloadSizes = [...new Set(
     $('.itemdown_size, .dist_size')
       .map((_, el) => ($(el).text() ?? '').replace(/\s+/g, ' ').trim())
@@ -133,15 +133,19 @@ export function parseDetailPage(html, pageUrl = '') {
     .map((_, el) => `${$(el).attr('data-info') ?? ''} ${$(el).text() ?? ''}`)
     .get()
     .join(' ');
+  const url = absolute($('link[rel="canonical"]').attr('href') ?? pageUrl);
+  const description = extractDescriptionParagraphs($, $('.game_desc').first());
   return {
     title,
-    url: absolute($('link[rel="canonical"]').attr('href') ?? pageUrl),
+    url,
     sourceVersion: clean($('.subhnamever.js-ver').first().text()),
     sourceUpdatedAt: clean($('.tquote time').first().text()),
     developer: clean(developer),
     publisher: clean(publisher),
     images,
-    description,
+    descriptionParagraphs: description.paragraphs,
+    descriptionError: description.error,
+    descriptionSourceUrl: url,
     downloadSizes,
     releaseText,
     languages: parseLanguages($),

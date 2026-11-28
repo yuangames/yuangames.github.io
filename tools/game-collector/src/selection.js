@@ -100,9 +100,28 @@ export function buildCandidateReport(entries, whitelist = [], options = {}) {
         reasonCodes.push('download-size');
         reasons.push(`任一下载规格达到 ${maxDownloadGb}GB，进入 8GB 候选`);
       }
+      const detail = entry.detail ?? {};
+      const descriptionError = text(detail.descriptionError);
+      const hasDescriptionField = Object.prototype.hasOwnProperty.call(detail, 'descriptionParagraphs')
+        || Boolean(descriptionError);
+      const descriptionMissing = hasDescriptionField && (
+        descriptionError === 'missing-game-desc' || descriptionError === 'empty-game-desc'
+        || (!descriptionError && (!Array.isArray(detail.descriptionParagraphs) || detail.descriptionParagraphs.length === 0))
+      );
+      const descriptionInvalid = hasDescriptionField && Boolean(descriptionError) && !descriptionMissing;
+      if (descriptionMissing) {
+        reasonCodes.push('description-missing');
+        reasons.push('缺少完整 .game_desc 简介，待人工复核');
+      } else if (descriptionInvalid) {
+        reasonCodes.push('description-invalid');
+        reasons.push('.game_desc 简介包含禁止内容或解析异常，待人工复核');
+      }
+      const needsDescriptionReview = descriptionMissing || descriptionInvalid;
+      const confirmed = whitelisted || manualConfirmed;
       candidates.push({
         ...base,
-        decision: whitelisted || manualConfirmed ? 'confirmed' : 'candidate',
+        decision: needsDescriptionReview ? 'pending-review' : confirmed ? 'confirmed' : 'candidate',
+        needsReview: needsDescriptionReview,
         priority: topCandidate || whitelisted ? 1 : manualConfirmed ? 2 : 3,
         reasonCodes,
         reasons,
