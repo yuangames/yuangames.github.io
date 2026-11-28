@@ -1,6 +1,6 @@
 {
-  "comment": "Steam 未本地化时的中文名兜底。键为源站英文标题的小写归一形式。",
-  "names": {
+  "comment": "中文译名表：confirmed 由 Steam 或维基自动写入，pending 需人工核对",
+  "confirmed": {
     "starker 2: heart of chornobyl": "潜行者2：切尔诺贝利之心",
     "stalker 2: heart of chornobyl": "潜行者2：切尔诺贝利之心",
     "the first berserker: khazan": "第一狂战士：卡赞",
@@ -17,6 +17,13 @@
     "dead space remake": "死亡空间 重制版",
     "baldur's gate 3": "博德之门3",
     "hogwarts legacy": "霍格沃茨之遗",
-    "anno 1800": "纪元1800"
-  }
+    "anno 1800": "纪元1800",
+    "oxygen not included": "缺氧",
+    "grim dawn": "邪恶黎明",
+    "pillars of eternity ii deadfire": "永恒之柱2：亡焰",
+    "the witcher 3 wild hunt remastered": "巫师3：狂猎 — 重制版",
+    "kingdoms and castles": "王国与城堡",
+    "factorio": "异星工厂"
+  },
+  "pending": {}
 }

@@ -2,7 +2,7 @@
 import * as cheerio from 'cheerio';
 
 const SPEC_LABELS = [
-  ['os', /^(?:操作系统|операционная система|ОС|OS)\s*[:：]/i],
+  ['os', /^(?:操作系统|операционная система|ОС|OS)(?:\s*\*)?\s*[:：]/i],
   ['processor', /^(?:处理器|процессор|processor|cpu)\s*[:：]/i],
   ['memory', /^(?:内存|оперативная память|memory|ram)\s*[:：]/i],
   ['graphics', /^(?:显卡|видеокарта|graphics|video card|gpu)\s*[:：]/i],

@@ -124,7 +124,7 @@ export function renderArticle({ game, images, body, slug, date = today }) {
     bodyIsClean(body) ? body.replace(/\n{3,}/g, '\n\n').trim() : sanitizeText(body),
     '',
   ];
-  return lines.filter((line) => line !== null).join('\n');
+  return lines.filter((line) => line !== null).join('\n').replace(/\n+$/, '\n');
 }
 
 /** 正文是否已符合符号规范；不合规则由调用方决定回退还是清洗。 */

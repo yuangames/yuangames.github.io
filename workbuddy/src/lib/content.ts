@@ -78,7 +78,7 @@ export const formatMonth = (date: Date, locale: string = site.locale) =>
 // instead, at 500 a minute against 200 words. Both rates are editorial guesses worth tuning.
 const cjk = /[\u3000-\u30ff\u3400-\u9fff\uac00-\ud7af\uf900-\ufaff]/g;
 export const readingTime = (article: Article) => {
-  const body = article.body!.trim();
+  const body = article.body?.trim() ?? '';
   const characters = body.match(cjk)?.length ?? 0;
   const words = body.replace(cjk, ' ').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 200 + characters / 500));

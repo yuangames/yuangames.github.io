@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": 1,
+  "mode": "apply",
+  "generatedAt": "2026-11-28T19:31:07.523Z",
+  "summary": {
+    "inputCount": 12,
+    "uniqueCount": 11,
+    "duplicateCount": 1,
+    "translationCount": 11,
+    "wouldUpdate": 0,
+    "unchanged": 6,
+    "blocked": 5,
+    "failed": 0,
+    "applied": 0
+  },
+  "inputs": [
+    {
+      "slug": "game-baldis-basics-plus",
+      "appid": "1275890",
+      "title": "巴迪的基础教育 Plus",
+      "subtitle": "Baldi's Basics Plus",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/8059-baldis-basics-plus.html",
+      "storeUrl": "https://store.steampowered.com/app/1275890/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/1275890/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-baldis-basics-plus.translation.json"
+    },
+    {
+      "slug": "game-factorio",
+      "appid": "427520",
+      "title": "异星工厂",
+      "subtitle": "Factorio",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/1946-factorio.html",
+      "storeUrl": "https://store.steampowered.com/app/427520/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/427520/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-factorio.translation.json"
+    },
+    {
+      "slug": "game-grim-dawn",
+      "appid": "219990",
+      "title": "邪恶黎明",
+      "subtitle": "Grim Dawn",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+      "storeUrl": "https://store.steampowered.com/app/219990/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/219990/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-grim-dawn.translation.json"
+    },
+    {
+      "slug": "game-kingdoms-and-castles",
+      "appid": "569480",
+      "title": "王国与城堡",
+      "subtitle": "Kingdoms and Castles",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+      "storeUrl": "https://store.steampowered.com/app/569480/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/569480/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-kingdoms-and-castles.translation.json"
+    },
+    {
+      "slug": "game-mindustry",
+      "appid": "1127400",
+      "title": "心智工业",
+      "subtitle": "Mindustry",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/7425-mindustry.html",
+      "storeUrl": "https://store.steampowered.com/app/1127400/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/1127400/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-mindustry.translation.json"
+    },
+    {
+      "slug": "game-no-mans-sky",
+      "appid": "275850",
+      "title": "无人深空",
+      "subtitle": "No Man's Sky",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/997-no-mans-sky.html",
+      "storeUrl": "https://store.steampowered.com/app/275850/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/275850/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-no-mans-sky.translation.json"
+    },
+    {
+      "slug": "game-oxygen-not-included-2",
+      "appid": "457140",
+      "title": "缺氧",
+      "subtitle": "Oxygen Not Included",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "storeUrl": "https://store.steampowered.com/app/457140/?l=schinese",
+      "legacySourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "duplicateOf": "game-oxygen-not-included",
+      "translationFile": null
+    },
+    {
+      "slug": "game-oxygen-not-included",
+      "appid": "457140",
+      "title": "缺氧",
+      "subtitle": "Oxygen Not Included",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "storeUrl": "https://store.steampowered.com/app/457140/?l=schinese",
+      "legacySourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-oxygen-not-included.translation.json"
+    },
+    {
+      "slug": "game-pillars-of-eternity-2-deadfire",
+      "appid": "560130",
+      "title": "永恒之柱2：亡焰",
+      "subtitle": "Pillars of Eternity II: Deadfire",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+      "storeUrl": "https://store.steampowered.com/app/560130/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/560130/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-pillars-of-eternity-2-deadfire.translation.json"
+    },
+    {
+      "slug": "game-pixark",
+      "appid": "593600",
+      "title": "方块方舟",
+      "subtitle": "PixARK",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/1899-pixark.html",
+      "storeUrl": "https://store.steampowered.com/app/593600/?l=schinese",
+      "legacySourceUrl": "https://byrutgame.org/1899-pixark.html",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-pixark.translation.json"
+    },
+    {
+      "slug": "game-rimworld",
+      "appid": "294100",
+      "title": "边缘世界",
+      "subtitle": "RimWorld",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/4659-rimworld.html",
+      "storeUrl": "https://store.steampowered.com/app/294100/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/294100/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-rimworld.translation.json"
+    },
+    {
+      "slug": "game-the-witcher-3-wild-hunt-remastered",
+      "appid": "292030",
+      "title": "巫师3：狂猎 — 重制版",
+      "subtitle": "The Witcher 3: Wild Hunt - Remastered",
+      "date": "2026-11-28",
+      "sourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+      "storeUrl": "https://store.steampowered.com/app/292030/?l=schinese",
+      "legacySourceUrl": "https://store.steampowered.com/app/292030/?l=schinese",
+      "duplicateOf": null,
+      "translationFile": "tools/game-collector/data/backfill/translations/game-the-witcher-3-wild-hunt-remastered.translation.json"
+    }
+  ],
+  "duplicates": [
+    {
+      "appid": "457140",
+      "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "inputSlug": "game-oxygen-not-included-2",
+      "canonicalSlug": "game-oxygen-not-included",
+      "date": "2026-11-28"
+    }
+  ],
+  "games": [
+    {
+      "slug": "game-baldis-basics-plus",
+      "appid": "1275890",
+      "sourceId": "8059",
+      "sourceUrl": "https://byrutgame.org/8059-baldis-basics-plus.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "巴迪的基础教育 Plus",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-baldis-basics-plus.translation.json",
+      "translationSha256": "e21b25a4f6523aef0be8eacceac47a0f650d9956d51ee89ca39d3e034e18a749",
+      "sourceSha256": "4c0aefc7a438f114ba3d9d8e1f28db28f8a7b5f5c31957c27725bd27184d2830",
+      "sourceParagraphCount": 6,
+      "status": "blocked",
+      "beforeArticleSha256": "781a03c8b57604ef6fd516f8df8b9f4ddabcc1e18e3a5c07f0d0fe85595a9793",
+      "afterArticleSha256": null,
+      "file": "workbuddy/src/content/articles/game-baldis-basics-plus.md",
+      "images": [],
+      "validations": {},
+      "error": {
+        "code": "publication-fields-missing",
+        "message": "发布硬必填项缺失：pc-recommended,early-access"
+      }
+    },
+    {
+      "slug": "game-factorio",
+      "appid": "427520",
+      "sourceId": "1946",
+      "sourceUrl": "https://byrutgame.org/1946-factorio.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "异星工厂",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-factorio.translation.json",
+      "translationSha256": "ba1006597ba6793af105355727183af0820187749c554c9f71204752745a94c5",
+      "sourceSha256": "57eced465438c98840a3f8aeb7a701057e7531a78aa9715ce74c55556ff06dde",
+      "sourceParagraphCount": 6,
+      "status": "unchanged",
+      "beforeArticleSha256": "0eaee6ac97175aee1f327d7fb44792e633db4483cb66f442435884238f18853a",
+      "afterArticleSha256": "0eaee6ac97175aee1f327d7fb44792e633db4483cb66f442435884238f18853a",
+      "file": "workbuddy/src/content/articles/game-factorio.md",
+      "images": [
+        {
+          "role": "cover",
+          "file": "workbuddy/src/assets/games/game-factorio/cover.webp",
+          "status": "verified",
+          "sha256": "c8f5ac59000d80e1e220c757bf0864ff7008788e67613987b4182b05b4bba89e"
+        },
+        {
+          "role": "shot-1",
+          "file": "workbuddy/src/assets/games/game-factorio/shot-1.webp",
+          "status": "verified",
+          "sha256": "373dccb75b85f754afd7884c107ca3e402b1a1f0633702c70cc746fc180fcf06"
+        },
+        {
+          "role": "shot-2",
+          "file": "workbuddy/src/assets/games/game-factorio/shot-2.webp",
+          "status": "verified",
+          "sha256": "a7885b7267354eedc24d32a9efa14008d5d3b1b9929cf72a1bfa89cfbea7fda0"
+        },
+        {
+          "role": "shot-3",
+          "file": "workbuddy/src/assets/games/game-factorio/shot-3.webp",
+          "status": "verified",
+          "sha256": "d82193ae3a5ffe011ca3a7019d2bcf196406479c483a50221c6341e81517decf"
+        },
+        {
+          "role": "shot-4",
+          "file": "workbuddy/src/assets/games/game-factorio/shot-4.webp",
+          "status": "verified",
+          "sha256": "dce616c2e41646237be45e409827f11683f14a11ac97d0f0b8a604a56d445fab"
+        },
+        {
+          "role": "logo",
+          "file": "workbuddy/src/assets/games/game-factorio/logo.webp",
+          "status": "verified",
+          "sha256": "04fd78ac9a05f842620316b643d6caa50075202234d54f440030ebf943100388"
+        }
+      ],
+      "validations": {
+        "url": true,
+        "appid": true,
+        "sourceParagraphCount": true,
+        "sourceSha256": true,
+        "translatedParagraphCount": true,
+        "nonempty": true,
+        "chinese": true,
+        "noCyrillic": true,
+        "noForbiddenContent": true,
+        "requiredFields": true,
+        "sixLocalWebp": true
+      },
+      "error": null,
+      "hash": "0bf48afacde88f51c62efd9e2f6f6758782240b238e1ae58e5c63bbdedb5123d",
+      "game": {
+        "slug": "game-factorio",
+        "appid": "427520",
+        "title": "Factorio",
+        "subtitle": "Factorio",
+        "date": "2026-11-28",
+        "sourceUrl": "https://byrutgame.org/1946-factorio.html",
+        "storeUrl": "https://store.steampowered.com/app/427520/?l=schinese",
+        "legacySourceUrl": "https://store.steampowered.com/app/427520/?l=schinese",
+        "translation": {
+          "translation": {
+            "slug": "game-factorio",
+            "appid": "427520",
+            "sourceUrl": "https://byrutgame.org/1946-factorio.html",
+            "sourceParagraphCount": 6,
+            "sourceSha256": "57eced465438c98840a3f8aeb7a701057e7531a78aa9715ce74c55556ff06dde",
+            "paragraphs": [
+              "在新星球上，应当具备一切，让人们能够舒适、安宁地生活。Factorio 是一款采用 2D 画面的沙盒游戏，你需要全面装备一颗新星球，为人类未来的生活做好准备。刚抵达这个新地方时，我们必须开采资源，用资源组合成各种元件，建造设施，好让人们将来能够定居并平静地生活。不要忘记，这颗星球会对殖民者作出激烈反应。",
+              "自由模式，也就是剧情模式，让你按自己的需要使用角色。他可以在地图上自由移动，地图大小由你提前规定。待探索的星球拥有丰富的自然资源——水、植被、矿产和建筑材料，但你必须使用专门的技术设备才能抵达它们，而这些设备不会一开始就有。你可以手工采集，也可以借助专用设备。不过，将来无论如何，你都必须建造开采设施，并配套建设加工站。当你的角色无法同时处理所有事务，也就是无法完成全部产品加工时，游戏会让你明白，是时候安装新的加工站了。在 Factorio 中，你需要建立加工链，记录成果，并不断升级自己的生产流程。",
+              "建造能够加工资源的功能性设施；",
+              "创建将这些材料运送到基地的路线；",
+              "不要忘记那些节肢动物，它们因星球受到污染而试图摧毁你的生产。必须借助石墙、炮塔和地雷来抵挡它们的攻击。你可以用坦克、重型火炮和其他武器摧毁它们的巢穴。",
+              "简短的剧情告诉我们，我们是一名在这颗星球上遭遇坠毁事故的宇航员。幸运的是，他是一位工程学专家，能够制造外骨骼、输电线路和炼油厂……他能成功应对吗？可以游玩合作模式，也可以在编辑器中创建地图和场景。"
+            ],
+            "translatedAt": "2026-11-29",
+            "translationMethod": "assistant-ru-zh-full"
+          },
+          "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\tools\\game-collector\\data\\backfill\\translations\\game-factorio.translation.json",
+          "text": "{\n  \"slug\": \"game-factorio\",\n  \"appid\": \"427520\",\n  \"sourceUrl\": \"https://byrutgame.org/1946-factorio.html\",\n  \"sourceParagraphCount\": 6,\n  \"sourceSha256\": \"57eced465438c98840a3f8aeb7a701057e7531a78aa9715ce74c55556ff06dde\",\n  \"paragraphs\": [\n    \"在新星球上，应当具备一切，让人们能够舒适、安宁地生活。Factorio 是一款采用 2D 画面的沙盒游戏，你需要全面装备一颗新星球，为人类未来的生活做好准备。刚抵达这个新地方时，我们必须开采资源，用资源组合成各种元件，建造设施，好让人们将来能够定居并平静地生活。不要忘记，这颗星球会对殖民者作出激烈反应。\",\n    \"自由模式，也就是剧情模式，让你按自己的需要使用角色。他可以在地图上自由移动，地图大小由你提前规定。待探索的星球拥有丰富的自然资源——水、植被、矿产和建筑材料，但你必须使用专门的技术设备才能抵达它们，而这些设备不会一开始就有。你可以手工采集，也可以借助专用设备。不过，将来无论如何，你都必须建造开采设施，并配套建设加工站。当你的角色无法同时处理所有事务，也就是无法完成全部产品加工时，游戏会让你明白，是时候安装新的加工站了。在 Factorio 中，你需要建立加工链，记录成果，并不断升级自己的生产流程。\",\n    \"建造能够加工资源的功能性设施；\",\n    \"创建将这些材料运送到基地的路线；\",\n    \"不要忘记那些节肢动物，它们因星球受到污染而试图摧毁你的生产。必须借助石墙、炮塔和地雷来抵挡它们的攻击。你可以用坦克、重型火炮和其他武器摧毁它们的巢穴。\",\n    \"简短的剧情告诉我们，我们是一名在这颗星球上遭遇坠毁事故的宇航员。幸运的是，他是一位工程学专家，能够制造外骨骼、输电线路和炼油厂……他能成功应对吗？可以游玩合作模式，也可以在编辑器中创建地图和场景。\"\n  ],\n  \"translatedAt\": \"2026-11-29\",\n  \"translationMethod\": \"assistant-ru-zh-full\"\n}\n",
+          "sha256": "ba1006597ba6793af105355727183af0820187749c554c9f71204752745a94c5"
+        },
+        "sourceId": "1946",
+        "detail": {
+          "title": "Factorio",
+          "url": "https://byrutgame.org/1946-factorio.html",
+          "sourceVersion": "v 2.1.25b Build 26700955 + DLC [Новая версия]",
+          "sourceUpdatedAt": "27 ноября 2026, 13:05",
+          "developer": "Wube Software LTD.",
+          "publisher": "",
+          "images": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr12.webp"
+          ],
+          "cover": "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+          "screenshots": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr12.webp"
+          ],
+          "logo": "https://img.byrutgame.org/uploads/posts/2026-09/factorio-logo.webp",
+          "descriptionParagraphs": [
+            "На новой планете должно быть всё, чтобы обеспечить людям комфортное, спокойное существование. Factorio - это песочница в 2D графике, где бы должно полностью оборудовать новую планету для будущей жизни людей. Только прибыв в новое место, нам надо добывать ресурсы, компоновать из них элементы, строить сооружения, чтобы люди в будущем могли заселиться и спокойно существовать. Не забывайте, что планета агрессивно реагирует на колонизаторов.",
+            "Свободный режим игры - он же сюжетный - предлагает вам использовать персонажа для своих нужд. Он беспрепятственно перемещается по карте, размер которой вы регламентируете заранее. Исследуемая планета богата природными ресурсами - водой, растительностью, полезными ископаемыми и строительными ресурсами, но для этого необходимо добраться до них на специальной технике, которая появляется не сразу. Добывать вы можете руками, а можете с помощью специальной техники. В будущем, так или иначе, вам придется ставить добывающие сооружения, а к ним дополнительно перерабатывающие станции. Игра сама даст вам понять, что пришло время устанавливать новые перерабатывающие станции, когда ваш персонаж не сможет заниматься сразу всем, в смысле переработки продукции. В Factorio вам предстоит создать перерабатывающие цепочки, зафиксировать результат и заниматься постоянной модернизацией своих процессов.",
+            "Стройте функциональные строения, способные переработать ресурсы;",
+            "Создавайте пути доставки этих материалов на базу;",
+            "Не забывайте про членистоногих, которые пытаются уничтожить ваше производство из-за загрязнения планеты. Их атаки надо отражать с помощью каменных стен, турелей и мин. Можно уничтожить их логово с помощью танков, тяжелой артиллерии и прочего вооружения.",
+            "Короткий сюжет рассказывает, что мы - астронавт, который потерпел крушение на этой планете. Хорошо, что он является специалистом в области инженерии, и способен создать экзоскетет, ЛЭП, нефтеперерабатывающую фабрику… Справится? Можно играть в кооперативном режиме, а также создавать карты и сценарии в редакторе."
+          ],
+          "descriptionError": "",
+          "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
+          "downloadSizes": [
+            "4.26 ГБ",
+            "6.29 ГБ",
+            "8.56 ГБ",
+            "4.34 ГБ",
+            "1.49 ГБ",
+            "4.13 ГБ"
+          ],
+          "releaseText": "14 авг. 2020",
+          "earlyAccess": false,
+          "unofficialPort": false
+        },
+        "nameCn": "异星工厂",
+        "nameEn": "Factorio",
+        "developer": "Wube Software LTD.",
+        "publisher": "Wube Software LTD.",
+        "releaseText": "2020 年 8 月 14 日",
+        "releaseDate": "2020-08-14",
+        "releaseYear": 2020,
+        "criticRating": 90,
+        "steamRating": 94.6,
+        "steamReviewCount": 11718,
+        "genres": [
+          "休闲",
+          "独立",
+          "模拟",
+          "策略"
+        ],
+        "languages": {
+          "interface": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "匈牙利语",
+            "荷兰语",
+            "挪威语",
+            "波兰语",
+            "葡萄牙语 - 葡萄牙",
+            "葡萄牙语 - 巴西",
+            "罗马尼亚语",
+            "芬兰语",
+            "瑞典语",
+            "捷克语",
+            "俄语",
+            "乌克兰语",
+            "日语",
+            "简体中文",
+            "繁体中文",
+            "韩语",
+            "土耳其语",
+            "希腊语",
+            "西班牙语 - 拉丁美洲",
+            "泰语",
+            "越南语",
+            "白俄罗斯语",
+            "加泰罗尼亚语",
+            "哈萨克语",
+            "格鲁吉亚语"
+          ],
+          "interfaceSource": "steam",
+          "audio": [],
+          "subtitles": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "匈牙利语",
+            "荷兰语",
+            "挪威语",
+            "波兰语",
+            "葡萄牙语 - 葡萄牙",
+            "葡萄牙语 - 巴西",
+            "罗马尼亚语",
+            "芬兰语",
+            "瑞典语",
+            "捷克语",
+            "俄语",
+            "乌克兰语",
+            "日语",
+            "简体中文",
+            "繁体中文",
+            "韩语",
+            "土耳其语",
+            "希腊语",
+            "西班牙语 - 拉丁美洲",
+            "泰语",
+            "越南语",
+            "白俄罗斯语",
+            "加泰罗尼亚语",
+            "哈萨克语",
+            "格鲁吉亚语"
+          ],
+          "subtitlesSource": "steam"
+        },
+        "shortDescription": "「异星工厂」Factorio 是一款2D生产建设模拟游戏，在这里你需要设计并建设出不同的自动生产流水线，不断生产出愈加复杂的工业品。尽情开动你的想象力，将传送带、机械臂、组装机等简单的设备精密结合，创造出属于你自己的自动化流水生产建筑群。同时别忘了在异星虫子的威胁下保护好你的工业帝国。",
+        "platforms": [
+          "PC",
+          "macOS",
+          "Linux"
+        ],
+        "pcMinimum": {
+          "os": "Windows 11, 10",
+          "processor": "Quad core 3Ghz+",
+          "memory": "8 GB RAM",
+          "graphics": "DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 DirectX 版本: 11",
+          "storage": "需要 5 GB 可用空间",
+          "directx": "",
+          "notes": "Normal sprite resolution, Low quality compression, 1080p resolution",
+          "source": "steam"
+        },
+        "pcRecommended": {
+          "os": "Windows 11, 10",
+          "processor": "Quad core 4Ghz+ from 2020 or newer",
+          "memory": "16 GB RAM",
+          "graphics": "DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc DirectX 版本: 11",
+          "storage": "需要 10 GB 可用空间",
+          "directx": "",
+          "notes": "High sprite resolution, High quality compression",
+          "source": "steam"
+        },
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+        "isFree": false,
+        "coverCandidates": [
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/library_hero.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/header.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/capsule_616x353.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343"
+        ],
+        "screenshots": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.1920x1080.jpg?t=1792752343",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.1920x1080.jpg?t=1792752343",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.1920x1080.jpg?t=1792752343",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
+        ],
+        "nameSource": "existing-article",
+        "developerSource": "steam",
+        "publisherSource": "steam",
+        "url": "https://byrutgame.org/1946-factorio.html",
+        "sourceVersion": "v 2.1.25b Build 26700955 + DLC [Новая версия]",
+        "sourceUpdatedAt": "27 ноября 2026, 13:05",
+        "descriptionStatus": "ready",
+        "descriptionReviewReason": "",
+        "descriptionParagraphs": [
+          "在新星球上，应当具备一切，让人们能够舒适、安宁地生活。Factorio 是一款采用 2D 画面的沙盒游戏，你需要全面装备一颗新星球，为人类未来的生活做好准备。刚抵达这个新地方时，我们必须开采资源，用资源组合成各种元件，建造设施，好让人们将来能够定居并平静地生活。不要忘记，这颗星球会对殖民者作出激烈反应。",
+          "自由模式，也就是剧情模式，让你按自己的需要使用角色。他可以在地图上自由移动，地图大小由你提前规定。待探索的星球拥有丰富的自然资源——水、植被、矿产和建筑材料，但你必须使用专门的技术设备才能抵达它们，而这些设备不会一开始就有。你可以手工采集，也可以借助专用设备。不过，将来无论如何，你都必须建造开采设施，并配套建设加工站。当你的角色无法同时处理所有事务，也就是无法完成全部产品加工时，游戏会让你明白，是时候安装新的加工站了。在 Factorio 中，你需要建立加工链，记录成果，并不断升级自己的生产流程。",
+          "建造能够加工资源的功能性设施；",
+          "创建将这些材料运送到基地的路线；",
+          "不要忘记那些节肢动物，它们因星球受到污染而试图摧毁你的生产。必须借助石墙、炮塔和地雷来抵挡它们的攻击。你可以用坦克、重型火炮和其他武器摧毁它们的巢穴。",
+          "简短的剧情告诉我们，我们是一名在这颗星球上遭遇坠毁事故的宇航员。幸运的是，他是一位工程学专家，能够制造外骨骼、输电线路和炼油厂……他能成功应对吗？可以游玩合作模式，也可以在编辑器中创建地图和场景。"
+        ],
+        "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
+        "tags": [
+          "休闲",
+          "独立",
+          "模拟",
+          "游戏库"
+        ],
+        "deckLine": "Wube Software LTD. 开发、Wube Software LTD. 发行，2020 年 8 月 14 日 发售的休闲作品。",
+        "coverAlt": "异星工厂（Factorio）官方封面图",
+        "reviewReasons": [],
+        "needsReview": false
+      }
+    },
+    {
+      "slug": "game-grim-dawn",
+      "appid": "219990",
+      "sourceId": "1705",
+      "sourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "邪恶黎明",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-grim-dawn.translation.json",
+      "translationSha256": "7edfaf90a69ae7e446b4beed36ed97dadd83675e11850e84c7a99854de99ed8a",
+      "sourceSha256": "36a30ad6d3a9fa80979a2d00b411cfeaae81b7d25055543bf26e8400e941d0d3",
+      "sourceParagraphCount": 3,
+      "status": "unchanged",
+      "beforeArticleSha256": "538a74f24bf394b135d30ef56d3b02fed325f0a47b86d3b2bd12df7d252103c5",
+      "afterArticleSha256": "538a74f24bf394b135d30ef56d3b02fed325f0a47b86d3b2bd12df7d252103c5",
+      "file": "workbuddy/src/content/articles/game-grim-dawn.md",
+      "images": [
+        {
+          "role": "cover",
+          "file": "workbuddy/src/assets/games/game-grim-dawn/cover.webp",
+          "status": "verified",
+          "sha256": "7590c0768b233cc51f4323867076cbd09a52e98c963d6b66f95aae35d5689433"
+        },
+        {
+          "role": "shot-1",
+          "file": "workbuddy/src/assets/games/game-grim-dawn/shot-1.webp",
+          "status": "verified",
+          "sha256": "81853e9b7212c26d989c4e37f2f64244aa7b7ec57a9a7d26568b69fb603feb8e"
+        },
+        {
+          "role": "shot-2",
+          "file": "workbuddy/src/assets/games/game-grim-dawn/shot-2.webp",
+          "status": "verified",
+          "sha256": "98455356fa5f729b1e7c883f848ce1f49676471f5a41dd4c5f30b226691700e6"
+        },
+        {
+          "role": "shot-3",
+          "file": "workbuddy/src/assets/games/game-grim-dawn/shot-3.webp",
+          "status": "verified",
+          "sha256": "6c760bf9908cc9fac903072db4989b6cd6f8b94051221672820a54838787a1e7"
+        },
+        {
+          "role": "shot-4",
+          "file": "workbuddy/src/assets/games/game-grim-dawn/shot-4.webp",
+          "status": "verified",
+          "sha256": "b28330f3cf4eb74cc3643fb7712420371eacd6f1be6517bd27ee2cc2b99d0c09"
+        },
+        {
+          "role": "logo",
+          "file": "workbuddy/src/assets/games/game-grim-dawn/logo.webp",
+          "status": "verified",
+          "sha256": "76f87629680ceabb2ed9e5e3f0219b40f03d8fcdce11e0f65ab9754c0a7eaa6e"
+        }
+      ],
+      "validations": {
+        "url": true,
+        "appid": true,
+        "sourceParagraphCount": true,
+        "sourceSha256": true,
+        "translatedParagraphCount": true,
+        "nonempty": true,
+        "chinese": true,
+        "noCyrillic": true,
+        "noForbiddenContent": true,
+        "requiredFields": true,
+        "sixLocalWebp": true
+      },
+      "error": null,
+      "hash": "d5126145535b1796648dcf125ac2ded30ef4932070928bce4c3627ca4d6c3bf0",
+      "game": {
+        "slug": "game-grim-dawn",
+        "appid": "219990",
+        "title": "Grim Dawn",
+        "subtitle": "Grim Dawn",
+        "date": "2026-11-28",
+        "sourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+        "storeUrl": "https://store.steampowered.com/app/219990/?l=schinese",
+        "legacySourceUrl": "https://store.steampowered.com/app/219990/?l=schinese",
+        "translation": {
+          "translation": {
+            "slug": "game-grim-dawn",
+            "appid": "219990",
+            "sourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+            "sourceParagraphCount": 3,
+            "sourceSha256": "36a30ad6d3a9fa80979a2d00b411cfeaae81b7d25055543bf26e8400e941d0d3",
+            "paragraphs": [
+              "《Grim Dawn》中阴郁的黎明表明，既有宇宙的结构过于脆弱，因此凯恩接纳了强盗、匪徒、法师以及成群的各种怪物和不死生物，将它们拥入怀中。凯恩的领土陷入了黑暗时代。但此后，人类并未放弃攻击敌人的尝试，而是从另一个世界召唤来了外星人。人类为他们开启传送门，并放入了几个个体，以获取以太。显然，来自另一个世界的敌人被关进了专门的监狱。",
+              "在以太的影响下，人类变得强大了一个数量级，但完全失去了自我控制。他们唱着歌被派往前线，只要他们一路上杀人、掠夺，并在途中逐渐将世界从外星人和各种邪恶存在中解放出来。然而，人类不再因以太的作用而死亡，并自称以太族。此后，一部分最有能力的人被关进一座由方尖碑建造的特殊监狱——方尖碑是唯一不会受到以太伤害的存在。我们的英雄在这里开始了他的旅程。",
+              "我们的任务是摧毁以太的主要来源，让敌人开始与真正的敌人战斗；此后，我们就有可能与不死生物和各种怪物结盟，只要它们拿走所需之物，并永远离开凯恩。在游戏过程中，核心将是刷取和采集资源，这些资源会从敌人身上掉落，很少会自行散落在地上。这是一款融合了 RPG 元素的第三人称角色扮演游戏，一定会让你长久沉迷其中。"
+            ],
+            "translatedAt": "2026-11-29",
+            "translationMethod": "assistant-ru-zh-full"
+          },
+          "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\tools\\game-collector\\data\\backfill\\translations\\game-grim-dawn.translation.json",
+          "text": "{\n  \"slug\": \"game-grim-dawn\",\n  \"appid\": \"219990\",\n  \"sourceUrl\": \"https://byrutgame.org/1705-grim-dawn.html\",\n  \"sourceParagraphCount\": 3,\n  \"sourceSha256\": \"36a30ad6d3a9fa80979a2d00b411cfeaae81b7d25055543bf26e8400e941d0d3\",\n  \"paragraphs\": [\n    \"《Grim Dawn》中阴郁的黎明表明，既有宇宙的结构过于脆弱，因此凯恩接纳了强盗、匪徒、法师以及成群的各种怪物和不死生物，将它们拥入怀中。凯恩的领土陷入了黑暗时代。但此后，人类并未放弃攻击敌人的尝试，而是从另一个世界召唤来了外星人。人类为他们开启传送门，并放入了几个个体，以获取以太。显然，来自另一个世界的敌人被关进了专门的监狱。\",\n    \"在以太的影响下，人类变得强大了一个数量级，但完全失去了自我控制。他们唱着歌被派往前线，只要他们一路上杀人、掠夺，并在途中逐渐将世界从外星人和各种邪恶存在中解放出来。然而，人类不再因以太的作用而死亡，并自称以太族。此后，一部分最有能力的人被关进一座由方尖碑建造的特殊监狱——方尖碑是唯一不会受到以太伤害的存在。我们的英雄在这里开始了他的旅程。\",\n    \"我们的任务是摧毁以太的主要来源，让敌人开始与真正的敌人战斗；此后，我们就有可能与不死生物和各种怪物结盟，只要它们拿走所需之物，并永远离开凯恩。在游戏过程中，核心将是刷取和采集资源，这些资源会从敌人身上掉落，很少会自行散落在地上。这是一款融合了 RPG 元素的第三人称角色扮演游戏，一定会让你长久沉迷其中。\"\n  ],\n  \"translatedAt\": \"2026-11-29\",\n  \"translationMethod\": \"assistant-ru-zh-full\"\n}\n",
+          "sha256": "7edfaf90a69ae7e446b4beed36ed97dadd83675e11850e84c7a99854de99ed8a"
+        },
+        "sourceId": "1705",
+        "detail": {
+          "title": "Grim Dawn",
+          "url": "https://byrutgame.org/1705-grim-dawn.html",
+          "sourceVersion": "v 1.3.1.2 (95347) + DLC - Definitive Edition [Новая версия]",
+          "sourceUpdatedAt": "27 ноября 2026, 14:21",
+          "developer": "Crate Entertainment",
+          "publisher": "",
+          "images": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/a9b8fc2069_grim-dawn.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr12.webp"
+          ],
+          "cover": "https://img.byrutgame.org/uploads/posts/2026-09/a9b8fc2069_grim-dawn.webp",
+          "screenshots": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr12.webp"
+          ],
+          "logo": "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-logo.webp",
+          "descriptionParagraphs": [
+            "Мрачный рассвет в Grim Dawn показал, что ткани созданной вселенной слишком слабы, поэтому Каирн принял разбойников, бандитов, магов и кучу всякой твари и нежити в свои объятия. На территории Каирна наступили темные времена. Но после этого люди не бросили попытку атаковать врагов, и призвали в мир инопланетян. Они открыли для них порталы, и впустили несколько особей для получения эфира. Ясное дело, что для противников из другого мира были созданы специальные тюрьмы.",
+            "Под воздействием эфира люди становились на порядок сильнее, но полностью теряли контроль над собой. Их отправили вперед и с песней, лишь бы они убивали и грабили всё, на своём пути, постепенно освобождая мир от пришельцев и всякой нечисти. Однако люди перестали погибать под действием эфира, и прозвали себя расой Эфириалов. После этого часть наиболее способных людей поместили в специальную тюрьму созданную из Обелисков — единственных существ, на которых не распространяется повреждения от эфира. Здесь наш герой начинает своё путешествие.",
+            "Наша задача — уничтожить главный источник эфира, чтобы противники начали бороться с реальными врагами, а после этого в наших возможностях будет объединение с нежитью и тварями, лишь бы они забрали то, что им нужно, и ушли из Каирна навсегда. Внутри игрового процесса главным будет фарм и добыча ресурсов, которые выпадают из противников и редко валяются сами по себе. Это ролевая игра с примесью RPG от третьего лица, которая точно затянет вас надолго."
+          ],
+          "descriptionError": "",
+          "descriptionSourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+          "downloadSizes": [
+            "20.62 ГБ",
+            "13.81 ГБ",
+            "11.53 ГБ",
+            "10.46 ГБ",
+            "4 ГБ",
+            "11 ГБ"
+          ],
+          "releaseText": "25 февр. 2016",
+          "earlyAccess": false,
+          "unofficialPort": false
+        },
+        "nameCn": "邪恶黎明",
+        "nameEn": "Grim Dawn",
+        "developer": "Crate Entertainment",
+        "publisher": "Crate Entertainment",
+        "releaseText": "2016 年 2 月 25 日",
+        "releaseDate": "2016-02-25",
+        "releaseYear": 2016,
+        "criticRating": 83,
+        "steamRating": 89.8,
+        "steamReviewCount": 22607,
+        "genres": [
+          "动作",
+          "冒险",
+          "独立",
+          "角色扮演"
+        ],
+        "languages": {
+          "interface": [
+            "英语",
+            "法语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "捷克语",
+            "日语",
+            "俄语",
+            "简体中文",
+            "葡萄牙语 - 巴西",
+            "意大利语",
+            "韩语",
+            "越南语",
+            "波兰语"
+          ],
+          "interfaceSource": "steam",
+          "audio": [
+            "英语",
+            "法语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "捷克语",
+            "日语",
+            "俄语",
+            "简体中文",
+            "葡萄牙语 - 巴西",
+            "意大利语",
+            "韩语",
+            "越南语",
+            "波兰语"
+          ],
+          "audioSource": "steam",
+          "subtitles": [
+            "英语",
+            "法语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "捷克语",
+            "日语",
+            "俄语",
+            "简体中文",
+            "葡萄牙语 - 巴西",
+            "意大利语",
+            "韩语",
+            "越南语",
+            "波兰语"
+          ],
+          "subtitlesSource": "steam"
+        },
+        "shortDescription": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting and quests with choice &amp; consequence.",
+        "platforms": [
+          "PC"
+        ],
+        "pcMinimum": {
+          "os": "Windows XP / Windows Vista / Windows 7 / Windows 8 / Windows 10",
+          "processor": "x86 compatible 2.3GHz or faster processor (Intel 2nd generation core i-series or equivalent)",
+          "memory": "2 GB RAM",
+          "graphics": "512MB NVIDIA GeForce 6800 series or ATI Radeon X800 series or better DirectX 版本: 9.0c",
+          "storage": "需要 5 GB 可用空间 声卡: DirectX 9.0c compatible 16-bit sound card",
+          "directx": "",
+          "notes": "4GB of memory is required to host multiplayer games",
+          "source": "steam"
+        },
+        "pcRecommended": {
+          "os": "Windows 7 / Windows 10",
+          "processor": "x86 compatible 3.2GHz or faster processor (Intel 4th generation core i-series or better)",
+          "memory": "6 GB RAM",
+          "graphics": "1.5GB NVIDIA GeForce 500 series or ATI Radeon 6000 series or better DirectX 版本: 11 网络: 宽带互联网连接",
+          "storage": "需要 5 GB 可用空间",
+          "directx": "",
+          "notes": "",
+          "source": "steam"
+        },
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/capsule_231x87.jpg?t=1791567021",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg?t=1791567021",
+        "isFree": false,
+        "coverCandidates": [
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/library_hero.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/header.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/capsule_616x353.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/capsule_231x87.jpg?t=1791567021"
+        ],
+        "screenshots": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_163bf567dd0b246da53cf4d7d0724ac8d8a7e075.1920x1080.jpg?t=1791567021",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_7e12dbc4516313d3a89b83505be1de648e311bc7.1920x1080.jpg?t=1791567021",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_4ae08a6567d5595756cf62f51b234c06cb1a4f03.1920x1080.jpg?t=1791567021",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_43dccbbb39253442ef98d9a7ef444ceff81780e8.1920x1080.jpg?t=1791567021"
+        ],
+        "nameSource": "existing-article",
+        "developerSource": "steam",
+        "publisherSource": "steam",
+        "url": "https://byrutgame.org/1705-grim-dawn.html",
+        "sourceVersion": "v 1.3.1.2 (95347) + DLC - Definitive Edition [Новая версия]",
+        "sourceUpdatedAt": "27 ноября 2026, 14:21",
+        "descriptionStatus": "ready",
+        "descriptionReviewReason": "",
+        "descriptionParagraphs": [
+          "《Grim Dawn》中阴郁的黎明表明，既有宇宙的结构过于脆弱，因此凯恩接纳了强盗、匪徒、法师以及成群的各种怪物和不死生物，将它们拥入怀中。凯恩的领土陷入了黑暗时代。但此后，人类并未放弃攻击敌人的尝试，而是从另一个世界召唤来了外星人。人类为他们开启传送门，并放入了几个个体，以获取以太。显然，来自另一个世界的敌人被关进了专门的监狱。",
+          "在以太的影响下，人类变得强大了一个数量级，但完全失去了自我控制。他们唱着歌被派往前线，只要他们一路上杀人、掠夺，并在途中逐渐将世界从外星人和各种邪恶存在中解放出来。然而，人类不再因以太的作用而死亡，并自称以太族。此后，一部分最有能力的人被关进一座由方尖碑建造的特殊监狱——方尖碑是唯一不会受到以太伤害的存在。我们的英雄在这里开始了他的旅程。",
+          "我们的任务是摧毁以太的主要来源，让敌人开始与真正的敌人战斗；此后，我们就有可能与不死生物和各种怪物结盟，只要它们拿走所需之物，并永远离开凯恩。在游戏过程中，核心将是刷取和采集资源，这些资源会从敌人身上掉落，很少会自行散落在地上。这是一款融合了 RPG 元素的第三人称角色扮演游戏，一定会让你长久沉迷其中。"
+        ],
+        "descriptionSourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+        "tags": [
+          "动作",
+          "冒险",
+          "独立",
+          "游戏库"
+        ],
+        "deckLine": "Crate Entertainment 开发、Crate Entertainment 发行，2016 年 2 月 25 日 发售的动作作品。",
+        "coverAlt": "邪恶黎明（Grim Dawn）官方封面图",
+        "reviewReasons": [],
+        "needsReview": false
+      }
+    },
+    {
+      "slug": "game-kingdoms-and-castles",
+      "appid": "569480",
+      "sourceId": "1545",
+      "sourceUrl": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "王国与城堡",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-kingdoms-and-castles.translation.json",
+      "translationSha256": "e86c6de250c6f152bcc2d5371e816032ade2df733370104bc1fbb5c79b733e9d",
+      "sourceSha256": "c7507df1a296e870ff48bfadcde9009e05024cc51a053056553611456531fc2c",
+      "sourceParagraphCount": 2,
+      "status": "unchanged",
+      "beforeArticleSha256": "765413df0dca1c1dd04d773fb8f65572600723752dc25013ddd4cb99ea505625",
+      "afterArticleSha256": "765413df0dca1c1dd04d773fb8f65572600723752dc25013ddd4cb99ea505625",
+      "file": "workbuddy/src/content/articles/game-kingdoms-and-castles.md",
+      "images": [
+        {
+          "role": "cover",
+          "file": "workbuddy/src/assets/games/game-kingdoms-and-castles/cover.webp",
+          "status": "verified",
+          "sha256": "01136fe4bf38cc8bb4a0700eca3e51ada5a3cc3fbfc9df1c7a4365c28da5fcfb"
+        },
+        {
+          "role": "shot-1",
+          "file": "workbuddy/src/assets/games/game-kingdoms-and-castles/shot-1.webp",
+          "status": "verified",
+          "sha256": "4a6326b83d26080219718f08c8b84849e667bca2091086cea1efdbf783bc33ca"
+        },
+        {
+          "role": "shot-2",
+          "file": "workbuddy/src/assets/games/game-kingdoms-and-castles/shot-2.webp",
+          "status": "verified",
+          "sha256": "468fae9f14168b17766d45a9024ef75f4acc6a8c9de5b4bf633a0860769bd158"
+        },
+        {
+          "role": "shot-3",
+          "file": "workbuddy/src/assets/games/game-kingdoms-and-castles/shot-3.webp",
+          "status": "verified",
+          "sha256": "c1893e406b6bf930b5c3a02bb77c305dddb170ce3304e66b2dd527ec817701b5"
+        },
+        {
+          "role": "shot-4",
+          "file": "workbuddy/src/assets/games/game-kingdoms-and-castles/shot-4.webp",
+          "status": "verified",
+          "sha256": "cac5e1b50bbb7e6eec6af542ffa5dc0be228c7801356cd57834892599bfe00cb"
+        },
+        {
+          "role": "logo",
+          "file": "workbuddy/src/assets/games/game-kingdoms-and-castles/logo.webp",
+          "status": "verified",
+          "sha256": "8a63f8aca001907f4f4c049efad83d8b13e5d3c7aac871513651323033ed0300"
+        }
+      ],
+      "validations": {
+        "url": true,
+        "appid": true,
+        "sourceParagraphCount": true,
+        "sourceSha256": true,
+        "translatedParagraphCount": true,
+        "nonempty": true,
+        "chinese": true,
+        "noCyrillic": true,
+        "noForbiddenContent": true,
+        "requiredFields": true,
+        "sixLocalWebp": true
+      },
+      "error": null,
+      "hash": "c02a8807cebf61557567478e6e2089df02f8960c23143e2c2568860ac26418d9",
+      "game": {
+        "slug": "game-kingdoms-and-castles",
+        "appid": "569480",
+        "title": "Kingdoms and Castles",
+        "subtitle": "Kingdoms and Castles",
+        "date": "2026-11-28",
+        "sourceUrl": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+        "storeUrl": "https://store.steampowered.com/app/569480/?l=schinese",
+        "legacySourceUrl": "https://store.steampowered.com/app/569480/?l=schinese",
+        "translation": {
+          "translation": {
+            "slug": "game-kingdoms-and-castles",
+            "appid": "569480",
+            "sourceUrl": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+            "sourceParagraphCount": 2,
+            "sourceSha256": "c7507df1a296e870ff48bfadcde9009e05024cc51a053056553611456531fc2c",
+            "paragraphs": [
+              "《王国与城堡》将让你在中世纪早期首批王国诞生之时，踏上一段宏伟旅程。你是一位小封建领主，必须把一座小聚落发展成一座拥有坚固城堡的大城市，否则难逃毁灭。中世纪早期，维京各部族开始积极探索西欧的领土。这些海上强盗不会止步于探索新土地，因为他们受到劫掠所有沿海地区这一目标的驱使。北方各民族无法自行耕种土地，因此宁愿掠夺邻国。",
+              "起初，你的村庄完全毫无防备——这里既没有士兵，也没有像样的防御工事。但随着聚落逐渐发展壮大，经济和资源流通规模不断扩大，就可以在聚落之上建起一座完整的城堡，足以抵挡任何进攻，甚至能保护臣民免受维京军队的侵袭。为了实现目标、不再惧怕敌人，你需要收集包括木材、石头和食物在内的资源，建造生产建筑、商业设施，当然还有防御工事。也不要忘记教堂和酒馆，它们能显著提升民众的情绪和战斗士气。游戏开发者还加入了天气状况与昼夜时间动态变化的机制。此外，这里的自然完全充满生机，例如，伐木工砍倒的树木会随着时间的推移重新长出来。"
+            ],
+            "translatedAt": "2026-11-29",
+            "translationMethod": "assistant-ru-zh-full"
+          },
+          "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\tools\\game-collector\\data\\backfill\\translations\\game-kingdoms-and-castles.translation.json",
+          "text": "{\n  \"slug\": \"game-kingdoms-and-castles\",\n  \"appid\": \"569480\",\n  \"sourceUrl\": \"https://byrutgame.org/1545-kingdoms-and-castles.html\",\n  \"sourceParagraphCount\": 2,\n  \"sourceSha256\": \"c7507df1a296e870ff48bfadcde9009e05024cc51a053056553611456531fc2c\",\n  \"paragraphs\": [\n    \"《王国与城堡》将让你在中世纪早期首批王国诞生之时，踏上一段宏伟旅程。你是一位小封建领主，必须把一座小聚落发展成一座拥有坚固城堡的大城市，否则难逃毁灭。中世纪早期，维京各部族开始积极探索西欧的领土。这些海上强盗不会止步于探索新土地，因为他们受到劫掠所有沿海地区这一目标的驱使。北方各民族无法自行耕种土地，因此宁愿掠夺邻国。\",\n    \"起初，你的村庄完全毫无防备——这里既没有士兵，也没有像样的防御工事。但随着聚落逐渐发展壮大，经济和资源流通规模不断扩大，就可以在聚落之上建起一座完整的城堡，足以抵挡任何进攻，甚至能保护臣民免受维京军队的侵袭。为了实现目标、不再惧怕敌人，你需要收集包括木材、石头和食物在内的资源，建造生产建筑、商业设施，当然还有防御工事。也不要忘记教堂和酒馆，它们能显著提升民众的情绪和战斗士气。游戏开发者还加入了天气状况与昼夜时间动态变化的机制。此外，这里的自然完全充满生机，例如，伐木工砍倒的树木会随着时间的推移重新长出来。\"\n  ],\n  \"translatedAt\": \"2026-11-29\",\n  \"translationMethod\": \"assistant-ru-zh-full\"\n}\n",
+          "sha256": "e86c6de250c6f152bcc2d5371e816032ade2df733370104bc1fbb5c79b733e9d"
+        },
+        "sourceId": "1545",
+        "detail": {
+          "title": "Kingdoms and Castles",
+          "url": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+          "sourceVersion": "v Build 26854949 [Новая версия]",
+          "sourceUpdatedAt": "27 ноября 2026, 18:17",
+          "developer": "Lion Shield, LLC",
+          "publisher": "",
+          "images": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/c12204baf8_kingdoms-and-castles.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/kingdoms-and-castles-scr9.webp"
+          ],
+          "cover": "https://img.byrutgame.org/uploads/posts/2026-09/c12204baf8_kingdoms-and-castles.webp",
+          "screenshots": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-scr9.webp"
+          ],
+          "logo": "https://img.byrutgame.org/uploads/posts/2026-09/kingdoms-and-castles-logo.webp",
+          "descriptionParagraphs": [
+            "Kingdoms and Castles позволит совершить грандиозное путешествие в период раннего средневековья, когда были созданы первые королевства. Вы – небольшой феодал, которому предстоит превратить небольшое поселение в крупный город и хорошо защищенный замок, иначе разорения не избежать. Ранее средневековье – это период, когда территорию Западной Европы начинают активно исследовать племена викингов. Одним изучением новых земель морские разбойники не заканчивают, так как ими движет цель ограбления всех прибережных территорий. Северные народы самостоятельно не могут возделывать землю, а потому предпочитают разорять соседей.",
+            "Сначала ваша деревня полностью беззащитна – здесь нет ни солдат, ни достойных укреплений. Но постепенно разрастаясь и увеличивая экономический и ресурсный оборот, можно из-за поселка построить целый замок, способный выдержать любую атаку и защитить подданных даже от армии викингов. Чтобы добиться цели и не бояться врагов, необходимо собирать ресурсы, включая дерево, камень, еду, возводить производственные здания, торговые объекты и конечно же, укрепления. Не стоит забывать о церквах и тавернах, которые значительно повышают настроение и боевой дух населения. Разработчики игры также добавили механику динамической смены погодных условий и времени суток. Также природа здесь абсолютно жива, к примеру, срубленные лесниками деревья со временем вырастают заново."
+          ],
+          "descriptionError": "",
+          "descriptionSourceUrl": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+          "downloadSizes": [
+            "485 МБ",
+            "681 МБ",
+            "484 МБ",
+            "377 МБ"
+          ],
+          "releaseText": "20 июля 2017",
+          "earlyAccess": false,
+          "unofficialPort": false
+        },
+        "nameCn": "王国与城堡",
+        "nameEn": "Kingdoms and Castles",
+        "developer": "Lion Shield, LLC",
+        "publisher": "Lion Shield, LLC",
+        "releaseText": "2017 年 7 月 20 日",
+        "releaseDate": "2017-07-20",
+        "releaseYear": 2017,
+        "criticRating": null,
+        "steamRating": 89.5,
+        "steamReviewCount": 2445,
+        "genres": [
+          "独立",
+          "模拟",
+          "策略"
+        ],
+        "languages": {
+          "interface": [
+            "英语",
+            "德语",
+            "法语",
+            "简体中文",
+            "繁体中文",
+            "荷兰语",
+            "葡萄牙语 - 巴西",
+            "意大利语",
+            "日语",
+            "韩语",
+            "挪威语",
+            "波兰语",
+            "罗马尼亚语",
+            "俄语",
+            "乌克兰语",
+            "瑞典语",
+            "土耳其语",
+            "西班牙语 - 拉丁美洲"
+          ],
+          "interfaceSource": "steam",
+          "audio": [],
+          "subtitles": [
+            "英语",
+            "德语",
+            "法语",
+            "简体中文",
+            "繁体中文",
+            "荷兰语",
+            "葡萄牙语 - 巴西",
+            "意大利语",
+            "日语",
+            "韩语",
+            "挪威语",
+            "波兰语",
+            "罗马尼亚语",
+            "俄语",
+            "乌克兰语",
+            "瑞典语",
+            "土耳其语",
+            "西班牙语 - 拉丁美洲"
+          ],
+          "subtitlesSource": "steam"
+        },
+        "shortDescription": "王国与城堡是一个关于王国发展的游戏。从一个小村庄慢慢发展成大城市甚至是宏伟的城堡。",
+        "platforms": [
+          "PC",
+          "macOS",
+          "Linux"
+        ],
+        "pcMinimum": {
+          "os": "Microsoft Windows XP/Vista/7/8/8.1 (64-bit)",
+          "processor": "Intel Core 2 Duo, 2.0GHz or AMD Athlon 64 X2 6400+, 2.5GHz",
+          "memory": "4 GB RAM",
+          "graphics": "nVIDIA GeForce GTX 260 256mb or ATI Radeon HD 5670 256mb or Intel HD Graphics 4600 DirectX 版本: 11",
+          "storage": "需要 1 GB 可用空间",
+          "directx": "",
+          "notes": "",
+          "source": "steam"
+        },
+        "pcRecommended": {
+          "os": "Microsoft Windows XP/Vista/7/8/8.1 (64-bit)",
+          "processor": "Intel Core i5-3470, 2.7GHz or AMD FX-6300, 3.2Ghz",
+          "memory": "4 GB RAM",
+          "graphics": "nVIDIA GeForce GTX 660, 1gb or AMD Radeon HD 7870, 1gb",
+          "storage": "需要 1 GB 可用空间",
+          "directx": "",
+          "notes": "",
+          "source": "steam"
+        },
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569480/821d17fc7a1af60d8f7fa2b8a3600d9ae4806eaf/capsule_231x87.jpg?t=1793662091",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569480/8d81f621d1d7a7ec4ca34e21d658f89bad8b2929/header.jpg?t=1793662091",
+        "isFree": false,
+        "coverCandidates": [
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/569480/library_hero.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/569480/header.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/569480/capsule_616x353.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569480/821d17fc7a1af60d8f7fa2b8a3600d9ae4806eaf/capsule_231x87.jpg?t=1793662091"
+        ],
+        "screenshots": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569480/ss_c720d04f507059f75d1f5dc040e5123dcf36826b.1920x1080.jpg?t=1793662091",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569480/ss_8edcd3c9cb93ee1e38df6ad676166ff567d4a7cb.1920x1080.jpg?t=1793662091",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569480/ss_b352f28aa3450b0813fab1a4f94e9eadd87a0be8.1920x1080.jpg?t=1793662091",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/569480/ss_cf083ffaa79178888ee345cbbfb6a01e92584280.1920x1080.jpg?t=1793662091"
+        ],
+        "nameSource": "existing-article",
+        "developerSource": "steam",
+        "publisherSource": "steam",
+        "url": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+        "sourceVersion": "v Build 26854949 [Новая версия]",
+        "sourceUpdatedAt": "27 ноября 2026, 18:17",
+        "descriptionStatus": "ready",
+        "descriptionReviewReason": "",
+        "descriptionParagraphs": [
+          "《王国与城堡》将让你在中世纪早期首批王国诞生之时，踏上一段宏伟旅程。你是一位小封建领主，必须把一座小聚落发展成一座拥有坚固城堡的大城市，否则难逃毁灭。中世纪早期，维京各部族开始积极探索西欧的领土。这些海上强盗不会止步于探索新土地，因为他们受到劫掠所有沿海地区这一目标的驱使。北方各民族无法自行耕种土地，因此宁愿掠夺邻国。",
+          "起初，你的村庄完全毫无防备——这里既没有士兵，也没有像样的防御工事。但随着聚落逐渐发展壮大，经济和资源流通规模不断扩大，就可以在聚落之上建起一座完整的城堡，足以抵挡任何进攻，甚至能保护臣民免受维京军队的侵袭。为了实现目标、不再惧怕敌人，你需要收集包括木材、石头和食物在内的资源，建造生产建筑、商业设施，当然还有防御工事。也不要忘记教堂和酒馆，它们能显著提升民众的情绪和战斗士气。游戏开发者还加入了天气状况与昼夜时间动态变化的机制。此外，这里的自然完全充满生机，例如，伐木工砍倒的树木会随着时间的推移重新长出来。"
+        ],
+        "descriptionSourceUrl": "https://byrutgame.org/1545-kingdoms-and-castles.html",
+        "tags": [
+          "独立",
+          "模拟",
+          "策略",
+          "游戏库"
+        ],
+        "deckLine": "Lion Shield, LLC 开发、Lion Shield, LLC 发行，2017 年 7 月 20 日 发售的独立作品。",
+        "coverAlt": "王国与城堡（Kingdoms and Castles）官方封面图",
+        "reviewReasons": [],
+        "needsReview": false
+      }
+    },
+    {
+      "slug": "game-mindustry",
+      "appid": "1127400",
+      "sourceId": "7425",
+      "sourceUrl": "https://byrutgame.org/7425-mindustry.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "心智工业",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-mindustry.translation.json",
+      "translationSha256": "f3e8e34a9d3e9cbc0e729c1095a3cf78459f1d6d9fbc0142c8a2e2a5a0682fab",
+      "sourceSha256": "567ae4359701440eb554d1317f87e5ce26db7ef363c8e54d21b869048a2b1ba5",
+      "sourceParagraphCount": 5,
+      "status": "blocked",
+      "beforeArticleSha256": "5b82a0bb3a8806a9bb0fa970381451e55a144a1d0688e68bea014414295ba437",
+      "afterArticleSha256": null,
+      "file": "workbuddy/src/content/articles/game-mindustry.md",
+      "images": [],
+      "validations": {},
+      "error": {
+        "code": "publication-fields-missing",
+        "message": "发布硬必填项缺失：pc-minimum,pc-recommended"
+      }
+    },
+    {
+      "slug": "game-no-mans-sky",
+      "appid": "275850",
+      "sourceId": "997",
+      "sourceUrl": "https://byrutgame.org/997-no-mans-sky.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "无人深空",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-no-mans-sky.translation.json",
+      "translationSha256": "928c5581fd7497322ee890ee65dacbe0a479a46541d7b1de0f3260864719b77a",
+      "sourceSha256": "0d6cd35c90d1b205dbb4e8663e9c9994022ee9cf2e192fd163e35209ed01b5a1",
+      "sourceParagraphCount": 10,
+      "status": "blocked",
+      "beforeArticleSha256": "f445b886fe97ee250418b3204dbc7f72498647c4f8c69c52129b68fbf8d10c2c",
+      "afterArticleSha256": null,
+      "file": "workbuddy/src/content/articles/game-no-mans-sky.md",
+      "images": [],
+      "validations": {},
+      "error": {
+        "code": "publication-fields-missing",
+        "message": "发布硬必填项缺失：pc-recommended"
+      }
+    },
+    {
+      "slug": "game-oxygen-not-included",
+      "appid": "457140",
+      "sourceId": "1290",
+      "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "缺氧",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-oxygen-not-included.translation.json",
+      "translationSha256": "c4db6f95dae89f7054931eb2cb49cd4ae893ee67032aa5f73274ea0ac08db36d",
+      "sourceSha256": "b91d298acc316c647ccdfc26244281939368eacaeeb825ec47103c29c403622f",
+      "sourceParagraphCount": 4,
+      "status": "unchanged",
+      "beforeArticleSha256": "d218a11fcf989a93eb8d0040ff34d21cccd0923499df19e2469a57dfd622c947",
+      "afterArticleSha256": "d218a11fcf989a93eb8d0040ff34d21cccd0923499df19e2469a57dfd622c947",
+      "file": "workbuddy/src/content/articles/game-oxygen-not-included.md",
+      "images": [
+        {
+          "role": "cover",
+          "file": "workbuddy/src/assets/games/game-oxygen-not-included/cover.webp",
+          "status": "verified",
+          "sha256": "d6145f959eb647fedcf74b247a404d3fb9a0358c76ea84b04c4eac70bf0eec1d"
+        },
+        {
+          "role": "shot-1",
+          "file": "workbuddy/src/assets/games/game-oxygen-not-included/shot-1.webp",
+          "status": "verified",
+          "sha256": "cbf01c8b76fe2b86765a38e5fb1f2f108dc0ce064ce7eabae29dc2386c4a7ff0"
+        },
+        {
+          "role": "shot-2",
+          "file": "workbuddy/src/assets/games/game-oxygen-not-included/shot-2.webp",
+          "status": "verified",
+          "sha256": "8d4acd30b2408d190ed0980ff344f58ee2fea6c78755dae0e43439cc3beb95f6"
+        },
+        {
+          "role": "shot-3",
+          "file": "workbuddy/src/assets/games/game-oxygen-not-included/shot-3.webp",
+          "status": "verified",
+          "sha256": "69d2f450a30f5fd7d36a3f857ae67e4ee8e83699c9cdf6f5bc6c314afae663a0"
+        },
+        {
+          "role": "shot-4",
+          "file": "workbuddy/src/assets/games/game-oxygen-not-included/shot-4.webp",
+          "status": "verified",
+          "sha256": "e971a2d1085a47b10b2827ce2f1b58e287fe12ca57227c39935fac692b3b02d7"
+        },
+        {
+          "role": "logo",
+          "file": "workbuddy/src/assets/games/game-oxygen-not-included/logo.webp",
+          "status": "verified",
+          "sha256": "eb4982fc0220fc3d1f10f0795753b50e625a931539661439a028ad962230e757"
+        }
+      ],
+      "validations": {
+        "url": true,
+        "appid": true,
+        "sourceParagraphCount": true,
+        "sourceSha256": true,
+        "translatedParagraphCount": true,
+        "nonempty": true,
+        "chinese": true,
+        "noCyrillic": true,
+        "noForbiddenContent": true,
+        "requiredFields": true,
+        "sixLocalWebp": true
+      },
+      "error": null,
+      "hash": "dc85dfb0ebcbb1b11681fb96a094659827f1d3235f4c84739ad9dcd86bb4210a",
+      "game": {
+        "slug": "game-oxygen-not-included",
+        "appid": "457140",
+        "title": "Oxygen Not Included",
+        "subtitle": "Oxygen Not Included",
+        "date": "2026-11-28",
+        "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "storeUrl": "https://store.steampowered.com/app/457140/?l=schinese",
+        "legacySourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "translation": {
+          "translation": {
+            "slug": "game-oxygen-not-included",
+            "appid": "457140",
+            "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+            "sourceParagraphCount": 4,
+            "sourceSha256": "b91d298acc316c647ccdfc26244281939368eacaeeb825ec47103c29c403622f",
+            "paragraphs": [
+              "在《缺氧》（Oxygen Not Included）中，玩家的任务是为复制人——他殖民地的居民——获取食物、水、氧气、宝贵资源和快乐。由于人类分散到了不同的地方，一半人前往了其他行星，而另一半则自称为复制人，决定踏上太空之旅，在小行星之间飞行。",
+              "披着战略外衣的最硬核生存模拟游戏——《缺氧》——的理念表明，维持一座属于自己的基地，并维持其中几个人的生活，是极其困难的事。我们的定居者的幸福度越低，他们抗议得就越多，工作表现和完成自身任务的能力也越差。重要的是，大多数定居者都有独特的性格。幸运的是，开发者没有做出数百名角色，而只做了十几名。",
+              "这款模拟器的真实感爆棚。例如，为了让你的人在你于开局选择的新小行星上安心生活，他们需要一座功能完备的基地。为了升级它，必须离开建筑，钻进峡谷开采矿物。此后，定居者会想要有充足储备的食物，随后还会要求一台用于休息的机器。一旦他们开始消耗掉沿途的一切，你就会有废弃物，进而引发一连串疾病。因此，在游戏中我们将解决一个问题，而它马上又会催生另一个问题。",
+              "殖民者会拥有一项在完成工作时练就的技能。例如，有人会很容易学习并制定计划；有人会轻松从事挖掘，因为使用工具对他而言并不陌生；有人则能出色地想出解决问题的创造性方案。每个人各司其职，但你必须密切关注自己定居者的膀胱充盈程度、压力和“忙碌程度”。"
+            ],
+            "translatedAt": "2026-11-29",
+            "translationMethod": "assistant-ru-zh-full"
+          },
+          "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\tools\\game-collector\\data\\backfill\\translations\\game-oxygen-not-included.translation.json",
+          "text": "{\n  \"slug\": \"game-oxygen-not-included\",\n  \"appid\": \"457140\",\n  \"sourceUrl\": \"https://byrutgame.org/1290-oxygen-not-included.html\",\n  \"sourceParagraphCount\": 4,\n  \"sourceSha256\": \"b91d298acc316c647ccdfc26244281939368eacaeeb825ec47103c29c403622f\",\n  \"paragraphs\": [\n    \"在《缺氧》（Oxygen Not Included）中，玩家的任务是为复制人——他殖民地的居民——获取食物、水、氧气、宝贵资源和快乐。由于人类分散到了不同的地方，一半人前往了其他行星，而另一半则自称为复制人，决定踏上太空之旅，在小行星之间飞行。\",\n    \"披着战略外衣的最硬核生存模拟游戏——《缺氧》——的理念表明，维持一座属于自己的基地，并维持其中几个人的生活，是极其困难的事。我们的定居者的幸福度越低，他们抗议得就越多，工作表现和完成自身任务的能力也越差。重要的是，大多数定居者都有独特的性格。幸运的是，开发者没有做出数百名角色，而只做了十几名。\",\n    \"这款模拟器的真实感爆棚。例如，为了让你的人在你于开局选择的新小行星上安心生活，他们需要一座功能完备的基地。为了升级它，必须离开建筑，钻进峡谷开采矿物。此后，定居者会想要有充足储备的食物，随后还会要求一台用于休息的机器。一旦他们开始消耗掉沿途的一切，你就会有废弃物，进而引发一连串疾病。因此，在游戏中我们将解决一个问题，而它马上又会催生另一个问题。\",\n    \"殖民者会拥有一项在完成工作时练就的技能。例如，有人会很容易学习并制定计划；有人会轻松从事挖掘，因为使用工具对他而言并不陌生；有人则能出色地想出解决问题的创造性方案。每个人各司其职，但你必须密切关注自己定居者的膀胱充盈程度、压力和“忙碌程度”。\"\n  ],\n  \"translatedAt\": \"2026-11-29\",\n  \"translationMethod\": \"assistant-ru-zh-full\"\n}\n",
+          "sha256": "c4db6f95dae89f7054931eb2cb49cd4ae893ee67032aa5f73274ea0ac08db36d"
+        },
+        "sourceId": "1290",
+        "detail": {
+          "title": "Oxygen Not Included",
+          "url": "https://byrutgame.org/1290-oxygen-not-included.html",
+          "sourceVersion": "v 763796 Build 26935396 + DLC | Complete Bundle [Новая версия]",
+          "sourceUpdatedAt": "28 ноября 2026, 13:57",
+          "developer": "Klei Entertainment",
+          "publisher": "",
+          "images": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr8.webp"
+          ],
+          "cover": "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+          "screenshots": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr8.webp"
+          ],
+          "logo": "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-logo.webp",
+          "descriptionParagraphs": [
+            "Задача игрока в Oxygen Not Included — добыча еды, воды, кислорода, ценных ресурсов и счастья для дупликантов — жителей его колонии. Мир расселился по разным частям, из-за этого половина людей отправилась на другие планеты, а вторая часть прозвала себя дубликантами и решила путешествовать по космосу, летая между астероидами.",
+            "Идея самого хардкорного симулятора выживания в стратегической оболочке - Oxygen Not Included — показывает, что содержание собственной базы и нескольких человек на ней — это невероятно сложно. Чем ниже счастье наших поселенцем, тем больше они протестуют, тем хуже работают и справляются со своими задачами. Важно, что большинство поселенцев обладают индивидуальным характером. Благо, что разработчики сделали не несколько сотен игроков, а всего десяток.",
+            "Реальность симулятора зашкаливает. Например, чтобы ваши люди спокойно чувствовали себя на новом астероиде, который вы выбираете в начале, им нужна полноценная база. Чтобы прокачать её, необходимо вылезать из здания и лезть в ущелья, чтобы добыть ископаемые. После этого поселенцы захотят достаточное количество еды с «запасом», а потом потребуют машину для отдыха. Как только они начинают поглощать всё на своём пути, у вас появляются отходы, которые ведут к череде заболеваний. Таким образом в игре мы будем справляться с одной проблемой, которая тут же порождает другую.",
+            "У колонистов будет свой навык, определяющийся во время выполнения работ. Например, кто-то будет легко обучаться и строить планы; кто-то легко заниматься рытьем, потому что применение инструмента для него не ново; кто-то отлично справится с созданием креативных решений проблем. Каждый делает свою работу, но вы должны внимательно следить за наполнением мочевого пузыря, стрессом и «загруженностью» своих поселенцев."
+          ],
+          "descriptionError": "",
+          "descriptionSourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+          "downloadSizes": [
+            "3.04 ГБ",
+            "1.45 ГБ",
+            "4.36 ГБ",
+            "1.78 ГБ",
+            "1.5 ГБ"
+          ],
+          "releaseText": "30 июля 2019",
+          "earlyAccess": false,
+          "unofficialPort": false
+        },
+        "nameCn": "缺氧",
+        "nameEn": "Oxygen Not Included",
+        "developer": "Klei Entertainment",
+        "publisher": "Klei Entertainment",
+        "releaseText": "2019 年 7 月 30 日",
+        "releaseDate": "2019-07-30",
+        "releaseYear": 2019,
+        "criticRating": 85,
+        "steamRating": 97.3,
+        "steamReviewCount": 47242,
+        "genres": [
+          "独立",
+          "模拟"
+        ],
+        "languages": {
+          "interface": [
+            "英语",
+            "简体中文",
+            "韩语",
+            "俄语"
+          ],
+          "interfaceSource": "steam",
+          "audio": [
+            "英语",
+            "简体中文",
+            "韩语",
+            "俄语"
+          ],
+          "audioSource": "steam",
+          "subtitles": [
+            "英语",
+            "简体中文",
+            "韩语",
+            "俄语"
+          ],
+          "subtitlesSource": "steam"
+        },
+        "shortDescription": "《缺氧》 是一款太空殖民模拟游戏。 在外太空岩深处，你手下的勤劳开拓者们需要熟练掌握科技，战胜新的陌生生命形式，以及利用难以置信的太空技术来生存。甚至，还有可能繁荣起来。",
+        "platforms": [
+          "PC",
+          "macOS",
+          "Linux"
+        ],
+        "pcMinimum": {
+          "os": "Windows 10 version 21H1 or later",
+          "processor": "Dual Core 2 GHz",
+          "memory": "8 GB RAM",
+          "graphics": "Intel HD 4600 (AMD or NVIDIA equivalent) DirectX 版本: 11",
+          "storage": "需要 3 GB 可用空间",
+          "directx": "",
+          "notes": "",
+          "source": "steam"
+        },
+        "pcRecommended": {
+          "os": "Windows 11",
+          "processor": "Intel Core i7-8700K or equivalent",
+          "memory": "16 GB RAM",
+          "graphics": "Dedicated graphic card with 2GB VRAM DirectX 版本: 11",
+          "storage": "需要 3 GB 可用空间",
+          "directx": "",
+          "notes": "",
+          "source": "steam"
+        },
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header_schinese.jpg?t=1795119151",
+        "isFree": false,
+        "coverCandidates": [
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/library_hero.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/header.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/capsule_616x353.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151"
+        ],
+        "screenshots": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_78d1c92edeecc7b17cafa9248867fe7d4390a0a0.1920x1080.jpg?t=1795119151",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_67ab224dd8c781d5a27ee52657173298873d439a.1920x1080.jpg?t=1795119151",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_ba2b8c362327add29b08182d13b04bf502e065cd.1920x1080.jpg?t=1795119151",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_c5e20abaf2c82f9156da9c80b2ec7c0aefc46254.1920x1080.jpg?t=1795119151"
+        ],
+        "nameSource": "steam",
+        "developerSource": "steam",
+        "publisherSource": "steam",
+        "url": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "sourceVersion": "v 763796 Build 26935396 + DLC | Complete Bundle [Новая версия]",
+        "sourceUpdatedAt": "28 ноября 2026, 13:57",
+        "descriptionStatus": "ready",
+        "descriptionReviewReason": "",
+        "descriptionParagraphs": [
+          "在《缺氧》（Oxygen Not Included）中，玩家的任务是为复制人——他殖民地的居民——获取食物、水、氧气、宝贵资源和快乐。由于人类分散到了不同的地方，一半人前往了其他行星，而另一半则自称为复制人，决定踏上太空之旅，在小行星之间飞行。",
+          "披着战略外衣的最硬核生存模拟游戏——《缺氧》——的理念表明，维持一座属于自己的基地，并维持其中几个人的生活，是极其困难的事。我们的定居者的幸福度越低，他们抗议得就越多，工作表现和完成自身任务的能力也越差。重要的是，大多数定居者都有独特的性格。幸运的是，开发者没有做出数百名角色，而只做了十几名。",
+          "这款模拟器的真实感爆棚。例如，为了让你的人在你于开局选择的新小行星上安心生活，他们需要一座功能完备的基地。为了升级它，必须离开建筑，钻进峡谷开采矿物。此后，定居者会想要有充足储备的食物，随后还会要求一台用于休息的机器。一旦他们开始消耗掉沿途的一切，你就会有废弃物，进而引发一连串疾病。因此，在游戏中我们将解决一个问题，而它马上又会催生另一个问题。",
+          "殖民者会拥有一项在完成工作时练就的技能。例如，有人会很容易学习并制定计划；有人会轻松从事挖掘，因为使用工具对他而言并不陌生；有人则能出色地想出解决问题的创造性方案。每个人各司其职，但你必须密切关注自己定居者的膀胱充盈程度、压力和“忙碌程度”。"
+        ],
+        "descriptionSourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "tags": [
+          "独立",
+          "模拟",
+          "游戏库"
+        ],
+        "deckLine": "Klei Entertainment 开发、Klei Entertainment 发行，2019 年 7 月 30 日 发售的独立作品。",
+        "coverAlt": "缺氧（Oxygen Not Included）官方封面图",
+        "reviewReasons": [],
+        "needsReview": false
+      }
+    },
+    {
+      "slug": "game-pillars-of-eternity-2-deadfire",
+      "appid": "560130",
+      "sourceId": "2474",
+      "sourceUrl": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "永恒之柱2：亡焰",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-pillars-of-eternity-2-deadfire.translation.json",
+      "translationSha256": "7799d84b096a862cee32fbc56a0d33a6bce7af49195a9d541cbc6557ff9b3a3d",
+      "sourceSha256": "593a441c18595d34a3f27b5ca81e4cfd3a02b5e7dcaefee2842a609731747450",
+      "sourceParagraphCount": 5,
+      "status": "unchanged",
+      "beforeArticleSha256": "c05ff9b0b4014e5a6daf0e7d7f920907e22b449bc59a51d7606886a8707b17f6",
+      "afterArticleSha256": "c05ff9b0b4014e5a6daf0e7d7f920907e22b449bc59a51d7606886a8707b17f6",
+      "file": "workbuddy/src/content/articles/game-pillars-of-eternity-2-deadfire.md",
+      "images": [
+        {
+          "role": "cover",
+          "file": "workbuddy/src/assets/games/game-pillars-of-eternity-2-deadfire/cover.webp",
+          "status": "verified",
+          "sha256": "3c7b0d20088e80e3d74cf91e029f1c08e894c66b178c8ea00b43c048ef8aa2ac"
+        },
+        {
+          "role": "shot-1",
+          "file": "workbuddy/src/assets/games/game-pillars-of-eternity-2-deadfire/shot-1.webp",
+          "status": "verified",
+          "sha256": "1310e98f267d4f08cbca0c492a9af203af4540397bba363f6dfbe3f3cebce164"
+        },
+        {
+          "role": "shot-2",
+          "file": "workbuddy/src/assets/games/game-pillars-of-eternity-2-deadfire/shot-2.webp",
+          "status": "verified",
+          "sha256": "8b7abc1319a93034066e68432cde984e1021fad1df24dbaae4b934c0c58e53a7"
+        },
+        {
+          "role": "shot-3",
+          "file": "workbuddy/src/assets/games/game-pillars-of-eternity-2-deadfire/shot-3.webp",
+          "status": "verified",
+          "sha256": "cd020838498029eaf6aed844ba58e8bd551c89db22a88d7e0327a1cccaa9f7b9"
+        },
+        {
+          "role": "shot-4",
+          "file": "workbuddy/src/assets/games/game-pillars-of-eternity-2-deadfire/shot-4.webp",
+          "status": "verified",
+          "sha256": "90081605065a8330a81c146d7a7b9f8d3861095fe0197bda22e25b3221251f51"
+        },
+        {
+          "role": "logo",
+          "file": "workbuddy/src/assets/games/game-pillars-of-eternity-2-deadfire/logo.webp",
+          "status": "verified",
+          "sha256": "bf116515fc74a119f6ec51473bcabe0b60cd2ede2d1542cbc298cd4759ee20e5"
+        }
+      ],
+      "validations": {
+        "url": true,
+        "appid": true,
+        "sourceParagraphCount": true,
+        "sourceSha256": true,
+        "translatedParagraphCount": true,
+        "nonempty": true,
+        "chinese": true,
+        "noCyrillic": true,
+        "noForbiddenContent": true,
+        "requiredFields": true,
+        "sixLocalWebp": true
+      },
+      "error": null,
+      "hash": "91740f5a7b6a2d9c8b87c9df011ae4adc52c42f80f9ef3246ae10d9bfe690a96",
+      "game": {
+        "slug": "game-pillars-of-eternity-2-deadfire",
+        "appid": "560130",
+        "title": "Pillars of Eternity II: Deadfire",
+        "subtitle": "Pillars of Eternity II: Deadfire",
+        "date": "2026-11-28",
+        "sourceUrl": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+        "storeUrl": "https://store.steampowered.com/app/560130/?l=schinese",
+        "legacySourceUrl": "https://store.steampowered.com/app/560130/?l=schinese",
+        "translation": {
+          "translation": {
+            "slug": "game-pillars-of-eternity-2-deadfire",
+            "appid": "560130",
+            "sourceUrl": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+            "sourceParagraphCount": 5,
+            "sourceSha256": "593a441c18595d34a3f27b5ca81e4cfd3a02b5e7dcaefee2842a609731747450",
+            "paragraphs": [
+              "《Pillars of Eternity 2: Deadfire》是广受关注的经典角色扮演游戏《Pillars of Eternity》的续作，由传奇工作室 Obsidian Entertainment 的开发人员打造。该工作室的成员曾参与创作大量采用等距视角的经典角色扮演游戏。本作于 2018 年年中正式发售。",
+              "在充分体验过各种类型、厌倦了角色扮演游戏领域的种种方向之后，Obsidian Entertainment 决定不再重新发明车轮，而是开始做自己最擅长的事：创作出色的经典角色扮演电子游戏。在这部续作中，我们将继续了解某位守护者的故事；他能够读取灵魂，并引导英雄们走向真理。画面表现几乎没有任何改变，只是纹理更加清晰，色彩更加明亮鲜艳。",
+              "角色扮演系统也没有改变。一切都保留原样，没有内容缺失，但加入了一段新故事，实际游玩总时长超过 40—50 小时。数百个有趣的任务，以及许多兆字节的对白脚本，让游戏世界更加引人入胜、更加真实。本作有自己的独门优势，尤其是与那些只需游玩一两次即可通关的动作角色扮演游戏和砍杀游戏相比。",
+              "《Pillars of Eternity II: Deadfire》的可重复游玩性十分出色，而这都要归功于其成熟的角色扮演系统。角色创建并不局限于生成外观。创建自己的英雄时，你塑造的是一个真正的角色；开局设定哪些属性，会影响游戏角色对你的英雄在整个游戏过程中的态度。",
+              "玩家将可以前往一个新地区：Deadfire。这里同样有港口和支线任务，你可以与自己的队伍和同伴一起完成。从同伴中组建队伍，他们能够发展与自身定位无关的职业和能力。完善你的船只，努力提升队伍实力，并以一种前所未有的方式完成游戏！"
+            ],
+            "translatedAt": "2026-11-29",
+            "translationMethod": "assistant-ru-zh-full"
+          },
+          "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\tools\\game-collector\\data\\backfill\\translations\\game-pillars-of-eternity-2-deadfire.translation.json",
+          "text": "{\n  \"slug\": \"game-pillars-of-eternity-2-deadfire\",\n  \"appid\": \"560130\",\n  \"sourceUrl\": \"https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html\",\n  \"sourceParagraphCount\": 5,\n  \"sourceSha256\": \"593a441c18595d34a3f27b5ca81e4cfd3a02b5e7dcaefee2842a609731747450\",\n  \"paragraphs\": [\n    \"《Pillars of Eternity 2: Deadfire》是广受关注的经典角色扮演游戏《Pillars of Eternity》的续作，由传奇工作室 Obsidian Entertainment 的开发人员打造。该工作室的成员曾参与创作大量采用等距视角的经典角色扮演游戏。本作于 2018 年年中正式发售。\",\n    \"在充分体验过各种类型、厌倦了角色扮演游戏领域的种种方向之后，Obsidian Entertainment 决定不再重新发明车轮，而是开始做自己最擅长的事：创作出色的经典角色扮演电子游戏。在这部续作中，我们将继续了解某位守护者的故事；他能够读取灵魂，并引导英雄们走向真理。画面表现几乎没有任何改变，只是纹理更加清晰，色彩更加明亮鲜艳。\",\n    \"角色扮演系统也没有改变。一切都保留原样，没有内容缺失，但加入了一段新故事，实际游玩总时长超过 40—50 小时。数百个有趣的任务，以及许多兆字节的对白脚本，让游戏世界更加引人入胜、更加真实。本作有自己的独门优势，尤其是与那些只需游玩一两次即可通关的动作角色扮演游戏和砍杀游戏相比。\",\n    \"《Pillars of Eternity II: Deadfire》的可重复游玩性十分出色，而这都要归功于其成熟的角色扮演系统。角色创建并不局限于生成外观。创建自己的英雄时，你塑造的是一个真正的角色；开局设定哪些属性，会影响游戏角色对你的英雄在整个游戏过程中的态度。\",\n    \"玩家将可以前往一个新地区：Deadfire。这里同样有港口和支线任务，你可以与自己的队伍和同伴一起完成。从同伴中组建队伍，他们能够发展与自身定位无关的职业和能力。完善你的船只，努力提升队伍实力，并以一种前所未有的方式完成游戏！\"\n  ],\n  \"translatedAt\": \"2026-11-29\",\n  \"translationMethod\": \"assistant-ru-zh-full\"\n}\n",
+          "sha256": "7799d84b096a862cee32fbc56a0d33a6bce7af49195a9d541cbc6557ff9b3a3d"
+        },
+        "sourceId": "2474",
+        "detail": {
+          "title": "Pillars of Eternity 2: Deadfire",
+          "url": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+          "sourceVersion": "v 5.1.0.266636 (95525) + DLC - Obsidian Edition [Новая версия]",
+          "sourceUpdatedAt": "27 ноября 2026, 13:48",
+          "developer": "Obsidian Entertainment",
+          "publisher": "",
+          "images": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/ee58c02442_pillars-of-eternity-2-deadfire.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/pillars-of-eternity-2-deadfire-scr12.webp"
+          ],
+          "cover": "https://img.byrutgame.org/uploads/posts/2026-09/ee58c02442_pillars-of-eternity-2-deadfire.webp",
+          "screenshots": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/pillars-of-eternity-2-deadfire-scr12.webp"
+          ],
+          "logo": "https://img.byrutgame.org/uploads/posts/2026-10/12e523306b4727fbe2fe_logo-2474.webp",
+          "descriptionParagraphs": [
+            "Pillars of Eternity 2: Deadfire представляет собой продолжение нашумевшей классической ролевой игры Pillars of Eternity, созданной разработчиками из легендарной студии Obsidian Entertainment, сотрудники которой в свое время приложили руку к созданию не малого количества культовых ролевых игр с изометрически расположенной камерой. Официальный релиз данной игры пришелся на середину 2018 года.",
+            "Вдоволь наигравшись с разнообразными жанрами, и устав от всевозможных направлений в мире РПГ, Obsidian Entertainment решила не изобретать во второй раз велосипед, и приступила к тому, что умеет делать лучше всего, а именно создавать отличные классические ролевые видеоигры. В этом сиквеле нас ждет продолжение истории о неком Хранителе, который способен считывать души и наставлять героев на путь истинны. Графическая обертка осталась практически без каких-либо изменений, единственное, текстуры стали более четкими, а цвета — более яркими и насыщенными.",
+            "Изменения не коснулись и ролевой системы. Все здесь осталось на своих местах, ничего не пропало, но появилась новая история занимающая в общей сложности более 40-50 часов реального времени. Сотни интересных квестов, многие мегабайты диалогового скрипта делают мир игры еще более захватывающим и аутентичным. У данного проекта есть свои козыри в рукаве, особенно если сравнивать его с молодецкими РПГ/слэшерами, прохождение которых ограничивается одним-двумя разами.",
+            "Pillars of Eternity II: Deadfire же отличается реиграбальностью, и все благодаря продвинутой ролевой системе. Выбор персонажа здесь не ограничен лишь одной только генерацией внешности. Создавая своя героя, вы создаете настоящую личность и от того, какие вы параметры зададите на старте, будет сказываться отношения игровых персонажей к вашему герою на протяжении всей игры.",
+            "Для игроков будет доступен новый регион: Дэдфайр. Здесь тоже есть порты и собственные квесты, которые вы сможете выполнить со своей командой и спутниками. Соберите команду из спутников, которые смогут развивать свои классы и способности в независимости от своего предназначения. Совершенствуйте корабль, старайтесь прокачать команду и пройдите игру так, как никто этого ещё не делал!"
+          ],
+          "descriptionError": "",
+          "descriptionSourceUrl": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+          "downloadSizes": [
+            "17.3 ГБ",
+            "24.35 ГБ",
+            "13.78 ГБ",
+            "14.54 ГБ",
+            "21.511 ГБ",
+            "25 ГБ"
+          ],
+          "releaseText": "8 мая 2018",
+          "earlyAccess": false,
+          "unofficialPort": false
+        },
+        "nameCn": "永恒之柱2：亡焰",
+        "nameEn": "Pillars of Eternity II: Deadfire",
+        "developer": "Obsidian Entertainment",
+        "publisher": "Versus Evil",
+        "releaseText": "2018 年 5 月 8 日",
+        "releaseDate": "2018-05-08",
+        "releaseYear": 2018,
+        "criticRating": 88,
+        "steamRating": 84.7,
+        "steamReviewCount": 2639,
+        "genres": [
+          "角色扮演"
+        ],
+        "languages": {
+          "interface": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "波兰语",
+            "俄语",
+            "简体中文",
+            "葡萄牙语 - 巴西"
+          ],
+          "interfaceSource": "steam",
+          "audio": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "波兰语",
+            "俄语",
+            "简体中文",
+            "葡萄牙语 - 巴西"
+          ],
+          "audioSource": "steam",
+          "subtitles": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "波兰语",
+            "俄语",
+            "简体中文",
+            "葡萄牙语 - 巴西"
+          ],
+          "subtitlesSource": "steam"
+        },
+        "shortDescription": "在荣获众多大奖的RPG游戏《永恒之柱》的世界中追随流浪之神踏遍天涯海角。指挥战船踏上海上冒险，探索人迹罕至而又广阔无比的死亡之火群岛海域。",
+        "platforms": [
+          "PC",
+          "macOS",
+          "Linux"
+        ],
+        "pcMinimum": {
+          "os": "Windows Vista 64-bit or newer",
+          "processor": "Intel Core i3-2100T @ 2.50 GHz / AMD Phenom II X3 B73",
+          "memory": "4 GB RAM",
+          "graphics": "DirectX 11 Compatible",
+          "storage": "需要 45 GB 可用空间 声卡: DirectX Compatible Sound Card",
+          "directx": "",
+          "notes": "",
+          "source": "steam"
+        },
+        "pcRecommended": {
+          "os": "Windows 10 64-bit or newer",
+          "processor": "Intel Core i5-2400 @ 3.10 GHz / AMD Phenom II X6 1100T",
+          "memory": "8 GB RAM",
+          "graphics": "NVIDIA GeForce GTX 960",
+          "storage": "需要 45 GB 可用空间 声卡: DirectX Compatible Sound Card",
+          "directx": "",
+          "notes": "",
+          "source": "steam"
+        },
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/capsule_231x87.jpg?t=1783357804",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/header.jpg?t=1783357804",
+        "isFree": false,
+        "coverCandidates": [
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/560130/library_hero.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/560130/header.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/560130/capsule_616x353.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/capsule_231x87.jpg?t=1783357804"
+        ],
+        "screenshots": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/ss_a94a39544efd153a63926edb5e1f528f3dc612e6.1920x1080.jpg?t=1783357804",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/ss_4f8695a72b5e2855bef51ddcd3aa29b90d223226.1920x1080.jpg?t=1783357804",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/ss_2311bb56410e0ae8d8819332192c207681b977ba.1920x1080.jpg?t=1783357804",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/560130/ss_4eecbd71d4a99769187b4c3937eecc6242ce2a74.1920x1080.jpg?t=1783357804"
+        ],
+        "nameSource": "existing-article",
+        "developerSource": "steam",
+        "publisherSource": "steam",
+        "url": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+        "sourceVersion": "v 5.1.0.266636 (95525) + DLC - Obsidian Edition [Новая версия]",
+        "sourceUpdatedAt": "27 ноября 2026, 13:48",
+        "descriptionStatus": "ready",
+        "descriptionReviewReason": "",
+        "descriptionParagraphs": [
+          "《Pillars of Eternity 2: Deadfire》是广受关注的经典角色扮演游戏《Pillars of Eternity》的续作，由传奇工作室 Obsidian Entertainment 的开发人员打造。该工作室的成员曾参与创作大量采用等距视角的经典角色扮演游戏。本作于 2018 年年中正式发售。",
+          "在充分体验过各种类型、厌倦了角色扮演游戏领域的种种方向之后，Obsidian Entertainment 决定不再重新发明车轮，而是开始做自己最擅长的事：创作出色的经典角色扮演电子游戏。在这部续作中，我们将继续了解某位守护者的故事；他能够读取灵魂，并引导英雄们走向真理。画面表现几乎没有任何改变，只是纹理更加清晰，色彩更加明亮鲜艳。",
+          "角色扮演系统也没有改变。一切都保留原样，没有内容缺失，但加入了一段新故事，实际游玩总时长超过 40—50 小时。数百个有趣的任务，以及许多兆字节的对白脚本，让游戏世界更加引人入胜、更加真实。本作有自己的独门优势，尤其是与那些只需游玩一两次即可通关的动作角色扮演游戏和砍杀游戏相比。",
+          "《Pillars of Eternity II: Deadfire》的可重复游玩性十分出色，而这都要归功于其成熟的角色扮演系统。角色创建并不局限于生成外观。创建自己的英雄时，你塑造的是一个真正的角色；开局设定哪些属性，会影响游戏角色对你的英雄在整个游戏过程中的态度。",
+          "玩家将可以前往一个新地区：Deadfire。这里同样有港口和支线任务，你可以与自己的队伍和同伴一起完成。从同伴中组建队伍，他们能够发展与自身定位无关的职业和能力。完善你的船只，努力提升队伍实力，并以一种前所未有的方式完成游戏！"
+        ],
+        "descriptionSourceUrl": "https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html",
+        "tags": [
+          "角色扮演",
+          "游戏库"
+        ],
+        "deckLine": "Obsidian Entertainment 开发、Versus Evil 发行，2018 年 5 月 8 日 发售的角色扮演作品。",
+        "coverAlt": "永恒之柱2：亡焰（Pillars of Eternity II: Deadfire）官方封面图",
+        "reviewReasons": [],
+        "needsReview": false
+      }
+    },
+    {
+      "slug": "game-pixark",
+      "appid": "593600",
+      "sourceId": "1899",
+      "sourceUrl": "https://byrutgame.org/1899-pixark.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "方块方舟",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-pixark.translation.json",
+      "translationSha256": "af42fe9548dff6455b0fc95fe989577d7bafad898420f0020058d1957217eae8",
+      "sourceSha256": "e79a2a3202320cd6b5462b4cfae1cf02f34b7353cd252f2e68f501efd90a4425",
+      "sourceParagraphCount": 3,
+      "status": "blocked",
+      "beforeArticleSha256": null,
+      "afterArticleSha256": null,
+      "file": "workbuddy/src/content/articles/game-pixark.md",
+      "images": [],
+      "validations": {},
+      "error": {
+        "code": "publication-fields-missing",
+        "message": "发布硬必填项缺失：pc-recommended"
+      }
+    },
+    {
+      "slug": "game-rimworld",
+      "appid": "294100",
+      "sourceId": "4659",
+      "sourceUrl": "https://byrutgame.org/4659-rimworld.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "边缘世界",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-rimworld.translation.json",
+      "translationSha256": "b67ec8d1d6744a36f1c0a8c5dd847e654e027ae9924cfc7f2e35344e716dff30",
+      "sourceSha256": "00eeebec15ef37b932694ed1482a8335edad6c3b468af8ac5a083ae636882800",
+      "sourceParagraphCount": 2,
+      "status": "blocked",
+      "beforeArticleSha256": "f87ec6536671a10dff468cbfe22605b83cf3571ad4b3478efb9897f57c012114",
+      "afterArticleSha256": null,
+      "file": "workbuddy/src/content/articles/game-rimworld.md",
+      "images": [],
+      "validations": {},
+      "error": {
+        "code": "publication-fields-missing",
+        "message": "发布硬必填项缺失：pc-recommended"
+      }
+    },
+    {
+      "slug": "game-the-witcher-3-wild-hunt-remastered",
+      "appid": "292030",
+      "sourceId": "4483",
+      "sourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+      "originalDate": "2026-11-28",
+      "postedAt": "2026-11-28",
+      "baselineTitle": "巫师3：狂猎 — 重制版",
+      "translationFile": "tools/game-collector/data/backfill/translations/game-the-witcher-3-wild-hunt-remastered.translation.json",
+      "translationSha256": "e0677a9d0b6cd5d24ad05cd2f10cf4ab7c593f88579b58f5368cf3385bc666f1",
+      "sourceSha256": "099a232270af5edd9b2d47eff1dd1818a5217273561dc236b3086d24f51e5e39",
+      "sourceParagraphCount": 10,
+      "status": "unchanged",
+      "beforeArticleSha256": "4ff91cf41e540c8622e9e09932607bad99fe52a614aabc18cb2829821377c11f",
+      "afterArticleSha256": "4ff91cf41e540c8622e9e09932607bad99fe52a614aabc18cb2829821377c11f",
+      "file": "workbuddy/src/content/articles/game-the-witcher-3-wild-hunt-remastered.md",
+      "images": [
+        {
+          "role": "cover",
+          "file": "workbuddy/src/assets/games/game-the-witcher-3-wild-hunt-remastered/cover.webp",
+          "status": "verified",
+          "sha256": "53b0545dc1a2d44ad6c766023364356ea9261f859e1aa64f83e324069381659c"
+        },
+        {
+          "role": "shot-1",
+          "file": "workbuddy/src/assets/games/game-the-witcher-3-wild-hunt-remastered/shot-1.webp",
+          "status": "verified",
+          "sha256": "964c2d1ead991fd370c3ba190bea34b08d6a96d0723b601c259fae7fc612ac04"
+        },
+        {
+          "role": "shot-2",
+          "file": "workbuddy/src/assets/games/game-the-witcher-3-wild-hunt-remastered/shot-2.webp",
+          "status": "verified",
+          "sha256": "2d32929d99a144c61d34a24c53ebb6e32e058fad0529502c6223c1a1f7b39097"
+        },
+        {
+          "role": "shot-3",
+          "file": "workbuddy/src/assets/games/game-the-witcher-3-wild-hunt-remastered/shot-3.webp",
+          "status": "verified",
+          "sha256": "ed9c157783ec4368d8fc6f76c3e40b29d0da2412c7a39e116a5c91fa5d2600ea"
+        },
+        {
+          "role": "shot-4",
+          "file": "workbuddy/src/assets/games/game-the-witcher-3-wild-hunt-remastered/shot-4.webp",
+          "status": "verified",
+          "sha256": "ac0068eb6d54750aaf45334cd1f3be75efb2ca80d49e84f6636230ea00b2db39"
+        },
+        {
+          "role": "logo",
+          "file": "workbuddy/src/assets/games/game-the-witcher-3-wild-hunt-remastered/logo.webp",
+          "status": "verified",
+          "sha256": "716a210bbcffd5b1acf408387f13d3d1d896fdfeba68046d145219e3b83263c6"
+        }
+      ],
+      "validations": {
+        "url": true,
+        "appid": true,
+        "sourceParagraphCount": true,
+        "sourceSha256": true,
+        "translatedParagraphCount": true,
+        "nonempty": true,
+        "chinese": true,
+        "noCyrillic": true,
+        "noForbiddenContent": true,
+        "requiredFields": true,
+        "sixLocalWebp": true
+      },
+      "error": null,
+      "hash": "ac157ea6e5c61aff923b7f523ae062d2612a119f67dfcb5a228a783e5afadca4",
+      "game": {
+        "slug": "game-the-witcher-3-wild-hunt-remastered",
+        "appid": "292030",
+        "title": "The Witcher 3: Wild Hunt - Remastered",
+        "subtitle": "The Witcher 3: Wild Hunt - Remastered",
+        "date": "2026-11-28",
+        "sourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+        "storeUrl": "https://store.steampowered.com/app/292030/?l=schinese",
+        "legacySourceUrl": "https://store.steampowered.com/app/292030/?l=schinese",
+        "translation": {
+          "translation": {
+            "slug": "game-the-witcher-3-wild-hunt-remastered",
+            "appid": "292030",
+            "sourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+            "sourceParagraphCount": 10,
+            "sourceSha256": "099a232270af5edd9b2d47eff1dd1818a5217273561dc236b3086d24f51e5e39",
+            "paragraphs": [
+              "《The Witcher 3: Wild Hunt Remastered》是传奇角色扮演史诗的更新版本，融合了图形改进与基础系统重做。开发者大幅重新思考了虚拟世界的视觉呈现，加入先进的射线追踪算法、改进的照明以及细节丰富的环境纹理。本作提供的并非简单的表面修饰，而是在当前硬件平台上对游戏体验的深度重构。",
+              "战斗系统和角色移动经过了重大优化，使操作更加灵敏。在阴郁的大地上旅行时，玩家可以使用修改后的技能树、装备外观幻化系统和扩展后的照片模式，以记录史诗时刻。值得注意的是，在受支持的平台上拥有原版游戏的玩家，无需额外花费即可使用《石之心》和《血与酒》扩展内容，这使《The Witcher 3: Wild Hunt - Remastered》成为面向所有黑暗奇幻爱好者的完整版本。",
+              "除了基础冒险，创作者还准备了一个名为《Songs of the Past》的全新剧情分支。该扩展内容将把主人公送往田园诗般、却隐藏着黑暗秘密的莱滕（Letten）地区，在那里他将面对前所未见的怪物，并使用新装备化解致命危险。",
+              "《巫师 3》更新版本：重要的游戏世界更新与改进。",
+              "图形改进——先进的树叶着色器和射线追踪。",
+              "战斗——重新设计的攻击动画和猎魔人法印。",
+              "成长系统——完全更新的角色技能树。",
+              "装备自定义——用于改变装备外观的幻化功能。",
+              "新武器——锁链，可在交锋中扩充战斗手段。",
+              "平台整合——支持现代图形技术和云服务。"
+            ],
+            "translatedAt": "2026-11-29",
+            "translationMethod": "assistant-ru-zh-full"
+          },
+          "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\tools\\game-collector\\data\\backfill\\translations\\game-the-witcher-3-wild-hunt-remastered.translation.json",
+          "text": "{\n  \"slug\": \"game-the-witcher-3-wild-hunt-remastered\",\n  \"appid\": \"292030\",\n  \"sourceUrl\": \"https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html\",\n  \"sourceParagraphCount\": 10,\n  \"sourceSha256\": \"099a232270af5edd9b2d47eff1dd1818a5217273561dc236b3086d24f51e5e39\",\n  \"paragraphs\": [\n    \"《The Witcher 3: Wild Hunt Remastered》是传奇角色扮演史诗的更新版本，融合了图形改进与基础系统重做。开发者大幅重新思考了虚拟世界的视觉呈现，加入先进的射线追踪算法、改进的照明以及细节丰富的环境纹理。本作提供的并非简单的表面修饰，而是在当前硬件平台上对游戏体验的深度重构。\",\n    \"战斗系统和角色移动经过了重大优化，使操作更加灵敏。在阴郁的大地上旅行时，玩家可以使用修改后的技能树、装备外观幻化系统和扩展后的照片模式，以记录史诗时刻。值得注意的是，在受支持的平台上拥有原版游戏的玩家，无需额外花费即可使用《石之心》和《血与酒》扩展内容，这使《The Witcher 3: Wild Hunt - Remastered》成为面向所有黑暗奇幻爱好者的完整版本。\",\n    \"除了基础冒险，创作者还准备了一个名为《Songs of the Past》的全新剧情分支。该扩展内容将把主人公送往田园诗般、却隐藏着黑暗秘密的莱滕（Letten）地区，在那里他将面对前所未见的怪物，并使用新装备化解致命危险。\",\n    \"《巫师 3》更新版本：重要的游戏世界更新与改进。\",\n    \"图形改进——先进的树叶着色器和射线追踪。\",\n    \"战斗——重新设计的攻击动画和猎魔人法印。\",\n    \"成长系统——完全更新的角色技能树。\",\n    \"装备自定义——用于改变装备外观的幻化功能。\",\n    \"新武器——锁链，可在交锋中扩充战斗手段。\",\n    \"平台整合——支持现代图形技术和云服务。\"\n  ],\n  \"translatedAt\": \"2026-11-29\",\n  \"translationMethod\": \"assistant-ru-zh-full\"\n}\n",
+          "sha256": "e0677a9d0b6cd5d24ad05cd2f10cf4ab7c593f88579b58f5368cf3385bc666f1"
+        },
+        "sourceId": "4483",
+        "detail": {
+          "title": "The Witcher 3: Wild Hunt - Remastered",
+          "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+          "sourceVersion": "v 5.02 [Новая версия]",
+          "sourceUpdatedAt": "27 ноября 2026, 15:12",
+          "developer": "CD PROJEKT RED",
+          "publisher": "",
+          "images": [
+            "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/60da75dab7_scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/5d39ffd9bd_scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/f84c466965_scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/416d5a7510_scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/795ff8af33_scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/1590d94fa1_scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/d71a8798a5_scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/f88fa14b75_scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/c3b83d8d8a_scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/6d09fd1aa3_scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/09b131c40c_scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/aad604fc5d_scr12.webp"
+          ],
+          "cover": "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
+          "screenshots": [
+            "https://img.byrutgame.org/uploads/posts/2026-09/60da75dab7_scr1.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/5d39ffd9bd_scr2.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/f84c466965_scr3.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/416d5a7510_scr4.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/795ff8af33_scr5.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/1590d94fa1_scr6.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/d71a8798a5_scr7.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/f88fa14b75_scr8.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/c3b83d8d8a_scr9.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/6d09fd1aa3_scr10.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/09b131c40c_scr11.webp",
+            "https://img.byrutgame.org/uploads/posts/2026-09/aad604fc5d_scr12.webp"
+          ],
+          "logo": "https://img.byrutgame.org/uploads/posts/2026-09/598e034b80_the-witcher-3-wild-hunt-remastered-logo.webp",
+          "descriptionParagraphs": [
+            "The Witcher 3: Wild Hunt Remastered — обновленное издание культовой ролевой саги, объединяющее графические улучшения и переработку базовых систем. Разработчики существенно переосмыслили визуальную составляющую виртуального мира, добавив продвинутые алгоритмы трассировки лучей, улучшенное освещение и детализированные текстуры окружения. Проект предлагает игрокам не просто косметические правки, а глубокую перестройку игрового опыта на актуальных аппаратных платформах.",
+            "Боевая система и перемещение персонажа подверглись серьезной оптимизации, благодаря чему управление стало более отзывчивым. Путешествуя по мрачным землям, игроки получают доступ к измененному древу навыков, системе трансмогрификации и расширенному фоторежиму для запечатления эпических моментов. Примечательно, что владельцы оригинальной игры на поддерживаемых платформах получают доступ к расширениям Hearts of Stone и Blood and Wine без дополнительных затрат, что делает The Witcher 3: Wild Hunt - Remastered комплексным изданием для всех поклонников темного фэнтези.",
+            "Помимо базового приключения, создатели готовят совершенно новое сюжетное ответвление под названием Songs of the Past. Данное дополнение отправит протагониста в идиллический, но скрывающий мрачные тайны регион Леттен, где предстоит столкнуться с невиданными ранее монстрами и использовать новое снаряжение для нейтрализации смертельных опасностей.",
+            "Значимые обновления и улучшения мира Ведьмак 3 Обновленное издание:",
+            "Улучшенная графика — продвинутые шейдеры листвы и трассировка лучей.",
+            "Сражения — переработанные анимации атак и знаков ведьмака.",
+            "Система прокачки — полностью обновленное древо умений персонажа.",
+            "Кастомизация снаряжения — функция трансмогрификации внешнего вида экипировки.",
+            "Новое вооружение — цепь, расширяющая боевой набор в стычках.",
+            "Платформенная интеграция — поддержка современных графических технологий и облачных сервисов."
+          ],
+          "descriptionError": "",
+          "descriptionSourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+          "downloadSizes": [
+            "97.35 ГБ",
+            "132.28 ГБ",
+            "44.62 ГБ",
+            "55.79 ГБ",
+            "59.7 ГБ"
+          ],
+          "releaseText": "18 мая 2015",
+          "earlyAccess": false,
+          "unofficialPort": false
+        },
+        "nameCn": "巫师3：狂猎 — 重制版",
+        "nameEn": "The Witcher 3: Wild Hunt - Remastered",
+        "developer": "CD PROJEKT RED",
+        "publisher": "CD PROJEKT RED",
+        "releaseText": "2015 年 5 月 18 日",
+        "releaseDate": "2015-05-18",
+        "releaseYear": 2015,
+        "criticRating": 93,
+        "steamRating": 94.8,
+        "steamReviewCount": 195049,
+        "genres": [
+          "角色扮演"
+        ],
+        "languages": {
+          "interface": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "阿拉伯语",
+            "捷克语",
+            "匈牙利语",
+            "日语",
+            "韩语",
+            "波兰语",
+            "葡萄牙语 - 巴西",
+            "俄语",
+            "繁体中文",
+            "土耳其语",
+            "简体中文",
+            "西班牙语 - 拉丁美洲",
+            "乌克兰语"
+          ],
+          "interfaceSource": "steam",
+          "audio": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "阿拉伯语",
+            "捷克语",
+            "匈牙利语",
+            "日语",
+            "韩语",
+            "波兰语",
+            "葡萄牙语 - 巴西",
+            "俄语",
+            "繁体中文",
+            "土耳其语",
+            "简体中文",
+            "西班牙语 - 拉丁美洲",
+            "乌克兰语"
+          ],
+          "audioSource": "steam",
+          "subtitles": [
+            "英语",
+            "法语",
+            "意大利语",
+            "德语",
+            "西班牙语 - 西班牙",
+            "阿拉伯语",
+            "捷克语",
+            "匈牙利语",
+            "日语",
+            "韩语",
+            "波兰语",
+            "葡萄牙语 - 巴西",
+            "俄语",
+            "繁体中文",
+            "土耳其语",
+            "简体中文",
+            "西班牙语 - 拉丁美洲",
+            "乌克兰语"
+          ],
+          "subtitlesSource": "steam"
+        },
+        "shortDescription": "《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。",
+        "platforms": [
+          "PC"
+        ],
+        "pcMinimum": {
+          "os": "64-bit Windows 11",
+          "processor": "Core i5-8400 / Ryzen 5 2600",
+          "memory": "12 GB RAM",
+          "graphics": "GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580",
+          "storage": "需要 60 SSD GB 可用空间",
+          "directx": "",
+          "notes": "VRAM 6 GB",
+          "source": "steam"
+        },
+        "pcRecommended": {
+          "os": "64-bit Windows 11",
+          "processor": "Intel Core i7 8700K / AMD Ryzen 5 3600X",
+          "memory": "16 GB RAM",
+          "graphics": "RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580",
+          "storage": "需要 60 SSD GB 可用空间",
+          "directx": "",
+          "notes": "VRAM 8 GB",
+          "source": "steam"
+        },
+        "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/b51c7ae40dfd95c9af348b0f488df9519ad9b6fe/capsule_231x87_schinese.jpg?t=1793900434",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/595b56d6f2e468777cf038121983f6409291157d/header_schinese.jpg?t=1793900434",
+        "isFree": false,
+        "coverCandidates": [
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_hero.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+          "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/capsule_616x353.jpg",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/b51c7ae40dfd95c9af348b0f488df9519ad9b6fe/capsule_231x87_schinese.jpg?t=1793900434"
+        ],
+        "screenshots": [
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/0a38e4d0d57f15934772dbe09b322d08132d5518/ss_0a38e4d0d57f15934772dbe09b322d08132d5518.1920x1080.jpg?t=1793900434",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0/ss_19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0.1920x1080.jpg?t=1793900434",
+          "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e/ss_3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e.1920x1080.jpg?t=1793900434"
+        ],
+        "nameSource": "steam",
+        "developerSource": "steam",
+        "publisherSource": "steam",
+        "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+        "sourceVersion": "v 5.02 [Новая версия]",
+        "sourceUpdatedAt": "27 ноября 2026, 15:12",
+        "descriptionStatus": "ready",
+        "descriptionReviewReason": "",
+        "descriptionParagraphs": [
+          "《The Witcher 3: Wild Hunt Remastered》是传奇角色扮演史诗的更新版本，融合了图形改进与基础系统重做。开发者大幅重新思考了虚拟世界的视觉呈现，加入先进的射线追踪算法、改进的照明以及细节丰富的环境纹理。本作提供的并非简单的表面修饰，而是在当前硬件平台上对游戏体验的深度重构。",
+          "战斗系统和角色移动经过了重大优化，使操作更加灵敏。在阴郁的大地上旅行时，玩家可以使用修改后的技能树、装备外观幻化系统和扩展后的照片模式，以记录史诗时刻。值得注意的是，在受支持的平台上拥有原版游戏的玩家，无需额外花费即可使用《石之心》和《血与酒》扩展内容，这使《The Witcher 3: Wild Hunt - Remastered》成为面向所有黑暗奇幻爱好者的完整版本。",
+          "除了基础冒险，创作者还准备了一个名为《Songs of the Past》的全新剧情分支。该扩展内容将把主人公送往田园诗般、却隐藏着黑暗秘密的莱滕（Letten）地区，在那里他将面对前所未见的怪物，并使用新装备化解致命危险。",
+          "《巫师 3》更新版本：重要的游戏世界更新与改进。",
+          "图形改进——先进的树叶着色器和射线追踪。",
+          "战斗——重新设计的攻击动画和猎魔人法印。",
+          "成长系统——完全更新的角色技能树。",
+          "装备自定义——用于改变装备外观的幻化功能。",
+          "新武器——锁链，可在交锋中扩充战斗手段。",
+          "平台整合——支持现代图形技术和云服务。"
+        ],
+        "descriptionSourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+        "tags": [
+          "角色扮演",
+          "游戏库"
+        ],
+        "deckLine": "CD PROJEKT RED 开发、CD PROJEKT RED 发行，2015 年 5 月 18 日 发售的角色扮演作品。",
+        "coverAlt": "巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）官方封面图",
+        "reviewReasons": [],
+        "needsReview": false
+      }
+    }
+  ]
+}

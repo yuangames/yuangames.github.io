@@ -1,7 +1,7 @@
 // Steam 商店 API：中文名、开发商/发行商、发售日、类型、平台、配置需求与官方图片。
 import * as cheerio from 'cheerio';
 import { config } from './config.js';
-import { fetchJson } from './http.js';
+import { fetchJson, fetchText } from './http.js';
 import { parseRequirements } from './requirements.js';
 
 const apiUrl = (path) => new URL(path, 'https://store.steampowered.com/api/');
@@ -88,11 +88,25 @@ export function parseLanguages(html = '') {
 
   if (languages.interface.length || languages.audio.length || languages.subtitles.length) return languages;
 
-  let fullAudio = false;
+  if (!$('li').length) {
+    $('br').replaceWith('\n');
+    const fullAudio = /完整音频|完全音频|full audio/i.test($.text());
+    const plain = $('body').text().replace(/\r/g, '').split(/\n|<br\s*\/?>/i)
+      .map((line) => line.replace(/\s+/g, ' ').trim())
+      .filter((line) => line && !/^\*/.test(line) && !/完整音频|完全音频|full audio/i.test(line));
+    const names = plain.flatMap((line) => line.split(/[,，、]/).map((name) => name.replace(/\*+$/, '').trim())).filter(Boolean);
+    for (const name of names) {
+      add('interface', name);
+      add('subtitles', name);
+      if (fullAudio) add('audio', name);
+    }
+    if (languages.interface.length) return languages;
+  }
+
   $('p, li').each((_, el) => {
     if ($(el).parents('li').length) return;
     const text = $(el).text().replace(/\s+/g, ' ').trim();
-    if (/完整音频|full audio/i.test(text)) fullAudio = true;
+    if (/完整音频|full audio/i.test(text)) return;
     const name = $(el).find('b, strong').first().text().trim();
     if (name) {
       const note = $(el).find('li').text().replace(/\s+/g, ' ');
@@ -104,7 +118,7 @@ export function parseLanguages(html = '') {
     } else if (/^[^<>]+$/.test($.html(el)) && !/完整音频|full audio|不支持/i.test(text)) {
       add('interface', text);
       add('subtitles', text);
-      if (fullAudio) add('audio', text);
+      if (/完整音频|完全音频|full audio/i.test($.text())) add('audio', text);
     }
   });
   return languages;
@@ -178,7 +192,7 @@ function normalize(data, fallbackName, reviewSummary) {
       : undefined,
     steamReviewCount: Number.isInteger(total) && total > 0 ? total : undefined,
     genres: (data.genres ?? []).map((g) => g.description).filter(Boolean),
-    languages: parseLanguages(data.languages ?? ''),
+    languages: parseLanguages(data.languages ?? data.supported_languages ?? ''),
     shortDescription: (data.short_description ?? '')
       .replace(/<[^>]+>/g, ' ')
       .replace(/\s+/g, ' ')
@@ -219,19 +233,60 @@ export function isReleasedPcGame(game, currentDate = new Date().toISOString().sl
   return game.platforms?.includes('Windows') === true && Boolean(releaseDate) && releaseDate <= currentDate;
 }
 
-async function reviewSummary(appid) {
+const validReviewSummary = (summary) =>
+  Number.isInteger(summary?.total_positive) && Number.isInteger(summary?.total_negative)
+  && summary.total_positive > 0 && summary.total_negative >= 0;
+
+/** 当前商店页把全部评价汇总放在 app_reviews_hash 的 data-props，接口异常时作为官方兜底。 */
+export function parseStoreReviewSummary(html) {
+  const $ = cheerio.load(html);
+  const raw = $('[data-featuretarget="appreviews"]').first().attr('data-props');
+  if (!raw) return undefined;
   try {
-    const payload = await fetchJson(reviewsUrl(appid));
-    return payload?.success === 1 ? payload.query_summary : undefined;
-  } catch (error) {
-    // 评分缺失不能抹掉已取得的商店资料；resolveGame 会把缺项送入待审。
-    console.warn(`[steam] appid ${appid} 评价汇总失败：${error.message}`);
+    const props = JSON.parse(raw);
+    const totalPositive = props.summary_num_positive_reviews;
+    const total = props.summary_num_reviews;
+    if (!Number.isInteger(totalPositive) || !Number.isInteger(total) || totalPositive <= 0 || total < totalPositive) return undefined;
+    return { total_positive: totalPositive, total_negative: total - totalPositive };
+  } catch {
     return undefined;
   }
 }
 
-/** 先按 appid 直取，失败再按名字搜索。源站条目自带 data-appid 时最稳。 */
-export async function resolve({ appid, title }) {
+async function reviewSummary(appid) {
+  try {
+    const payload = await fetchJson(reviewsUrl(appid));
+    const summary = payload?.success === 1 ? payload.query_summary : undefined;
+    if (validReviewSummary(summary)) return summary;
+  } catch (error) {
+    console.warn(`[steam] appid ${appid} 评价汇总接口失败：${error.message}`);
+  }
+  try {
+    const html = await fetchText(`https://store.steampowered.com/app/${appid}/?l=${config.steam.language}`, {
+      headers: { Cookie: config.steam.cookies },
+    });
+    const summary = parseStoreReviewSummary(html);
+    if (validReviewSummary(summary)) return summary;
+  } catch (error) {
+    console.warn(`[steam] appid ${appid} 商店页评价汇总兜底失败：${error.message}`);
+  }
+  // 评分缺失不能抹掉已取得的商店资料；resolveGame 会把缺项送入待审。
+  return undefined;
+}
+
+/** 先按 appid 直取，失败再按名字搜索；strictAppid 用于必须保持既有身份的迁移。 */
+export async function resolve({ appid, title }, options = {}) {
+  if (options.strictAppid) {
+    if (!/^\d+$/.test(String(appid ?? ''))) return null;
+    try {
+      const data = await appDetails(appid);
+      if (!data || String(data.steam_appid) !== String(appid)) return null;
+      return normalize(data, title, await reviewSummary(appid));
+    } catch (error) {
+      console.warn(`[steam] appid ${appid} 严格查询失败：${error.message}`);
+      return null;
+    }
+  }
   try {
     if (appid) {
       const data = await appDetails(appid);
