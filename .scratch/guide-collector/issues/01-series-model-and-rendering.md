@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** resolved（f99a404；回归比对：16 页构建产物除新增 CSS 规则的文件名外逐字节一致，rss/sitemap md5 未变）
 
 - [ ] `content.config.ts` 新增可选字段 `series`（系列标识）、`page`（页码，正整数）、`sourceLine`（纯文本，不含链接）；旧文章不写即视为单页
 - [ ] `/guides/<series>` 渲染第 1 页，`/guides/<series>/<n>` 渲染续页；第 1 页额外给出本系列各页锚点列表充当目录

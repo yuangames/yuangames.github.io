@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** resolved（5d9f3e8；选品/幂等/参数解析离线测试覆盖）
 
 - [ ] 独立 `package.json` + 锁文件，依赖 `cheerio` 与 `sharp`，`pnpm.onlyBuiltDependencies` 声明 sharp
 - [ ] `data/picks.json` 初始种子（约 40 款经典与高热度 3A），含 `title` / `series` / `steamAppid` / `gameSlug` / `priority` / `status`

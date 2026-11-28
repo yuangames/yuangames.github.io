@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** resolved（0487569；docs/guides-template.md + README 攻略采集章节；文件名约定已于 4d55ea7 校正为 <series>-<n>.md）
 
 - [ ] `docs/guides-template.md` 包含完整 frontmatter 模板（含 `series` / `page` / `sourceLine` 与游戏信息字段）
 - [ ] 固定正文章节骨架：导语 → 游戏信息与版本说明 → 前期准备与系统要点 → 主线流程分节 → 收集要素与支线 → 常见问题 → 资料来源行

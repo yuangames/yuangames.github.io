@@ -4,7 +4,7 @@
 
 **Blocked by:** 05, 06
 
-**Status:** ready-for-agent
+**Status:** blocked（前置 05、06 已 resolved；本票需在 CI 环境跑真实外网采集，本地沙箱无法访问源站与 Steam CDN，无法执行）
 
 - [ ] 手动触发工作流，成功产出一个多页系列并自动部署
 - [ ] 线上 `/guides/<series>` 与其下分页均可达，页间导航正确

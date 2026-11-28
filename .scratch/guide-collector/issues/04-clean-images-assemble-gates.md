@@ -4,7 +4,7 @@
 
 **Blocked by:** 03
 
-**Status:** ready-for-agent
+**Status:** resolved（c3c3a79；清洗/配图/组装/门禁/回滚均有离线测试）
 
 - [ ] HTML→Markdown 清洗：保留原文句子的措辞，去除第三方站名、所有外链、水印文本
 - [ ] 图片统一取自 Steam 官方素材，下载压缩后入 `src/assets/guides/`；不使用源站图

@@ -4,7 +4,7 @@
 
 **Blocked by:** 02
 
-**Status:** ready-for-agent
+**Status:** resolved（8ff1a15；六渠道 fixture 单测，真实抓取待 CI）
 
 - [ ] 支持六个渠道的列表页与详情页解析（游民星空、3DMGAME、游侠网 & 17173、电玩巴士、TapTap 社区）
 - [ ] 从入口页发现分页结构，得到有序页清单

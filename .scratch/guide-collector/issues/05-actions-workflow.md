@@ -4,7 +4,7 @@
 
 **Blocked by:** 04
 
-**Status:** ready-for-agent
+**Status:** resolved（348a4a2；YAML 经 js-yaml 校验，cron = UTC 17:03）
 
 - [ ] `.github/workflows/collect-guides.yml`，cron 排在 UTC 17:03（北京次日 01:03），错开游戏库的 16:17
 - [ ] `workflow_dispatch` 输入 `dry_run`（布尔）与 `force_slug`（逗号分隔）
