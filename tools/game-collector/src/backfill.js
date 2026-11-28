@@ -5,13 +5,15 @@ import { pathToFileURL } from 'node:url';
 import { config, repoRoot } from './config.js';
 import { hasForbiddenDescriptionContent } from './description.js';
 import { sourceIdFromUrl, fetchDetail as defaultFetchDetail } from './source.js';
-import { gameReviewReasons, publish as defaultPublish, resolveGame as defaultResolveGame } from './index.js';
+import { publish as defaultPublish, resolveGame as defaultResolveGame } from './index.js';
+import { requiredGameReasons } from './quality.js';
 import { fetchImages as defaultFetchImages } from './images.js';
 import { resolve as resolveSteam } from './steam.js';
 import { writeArticle as defaultWriteArticle } from './article.js';
 import { hashGame, loadState, saveState as defaultSaveState } from './state.js';
 import { loadNameMap, saveNameMap as defaultSaveNameMap } from './namemap.js';
-import { hasRequirements, parseRequirements } from './requirements.js';
+
+export { requiredGameReasons } from './quality.js';
 
 export const sha256Text = (text) =>
   crypto.createHash('sha256').update(String(text), 'utf8').digest('hex');
@@ -199,50 +201,6 @@ async function discoverInputs(options) {
     translation: translations.get(entry.slug) ?? null,
   }));
   return { inputs: inputRecords, entries, duplicates: deduped.duplicates, translationCount: translations.size };
-}
-
-export function requiredGameReasons(game) {
-  const reasons = gameReviewReasons(game);
-  for (const [field, value] of Object.entries({
-    nameCn: game.nameCn, nameEn: game.nameEn, deckLine: game.deckLine, coverAlt: game.coverAlt,
-    developer: game.developer, publisher: game.publisher,
-    releaseDate: game.releaseDate, sourceVersion: game.sourceVersion, sourceUpdatedAt: game.sourceUpdatedAt,
-    sourceUrl: game.sourceUrl ?? game.url,
-  })) {
-    if (!String(value ?? '').trim()) reasons.push(field);
-  }
-  if (!/[一-鿿]/.test(game.nameCn ?? '')) reasons.push('name-cn');
-  if (!/[一-鿿]/.test(game.coverAlt ?? '')) reasons.push('cover-alt');
-  if (!game.genres?.length) reasons.push('genres');
-  if (game.genres?.some((genre) => /抢先体验|early access/i.test(genre))) reasons.push('early-access');
-  if (!game.platforms?.includes('PC')) reasons.push('platforms');
-  const completeRequirements = (group) => {
-    const parsed = Array.isArray(group) ? parseRequirements(group.join('\n')) : group;
-    return hasRequirements(parsed);
-  };
-  if (!completeRequirements(game.pcMinimum)) reasons.push('pc-minimum');
-  if (!completeRequirements(game.pcRecommended)) reasons.push('pc-recommended');
-  if (game.descriptionStatus !== 'ready' || !game.descriptionParagraphs?.length
-    || game.descriptionSourceUrl !== (game.sourceUrl ?? game.url)) reasons.push('description');
-  try {
-    const source = new URL(game.sourceUrl ?? game.url);
-    if (source.protocol !== 'https:' || !(source.hostname === 'byrutgame.org' || source.hostname.endsWith('.byrutgame.org'))
-      || !/^\/\d+-[^/]+\.html$/.test(source.pathname)) reasons.push('source-url');
-  } catch {
-    reasons.push('source-url');
-  }
-  try {
-    const store = new URL(game.storeUrl);
-    const match = store.pathname.match(/^\/app\/(\d+)(?:\/|$)/);
-    if (store.protocol !== 'https:' || store.hostname !== 'store.steampowered.com' || !match) {
-      reasons.push('steam-store-url');
-    } else if (match[1] !== String(game.appid)) {
-      reasons.push('steam-store-appid');
-    }
-  } catch {
-    reasons.push('steam-store-url');
-  }
-  return [...new Set(reasons)];
 }
 
 const GALLERY_ROLES = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'];

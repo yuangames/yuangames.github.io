@@ -121,7 +121,7 @@ export function parseLanguages(html = '') {
       if (/完整音频|完全音频|full audio/i.test($.text())) add('audio', text);
     }
   });
-  return languages;
+  return languages.interface.length || languages.audio.length || languages.subtitles.length ? languages : undefined;
 }
 
 function firstOf(list) {
@@ -207,7 +207,7 @@ function normalize(data, fallbackName, reviewSummary) {
     pcRecommended: parseRequirements(data.pc_requirements?.recommended, 'steam'),
     capsule: data.capsule_image ?? data.header_image ?? '',
     header: data.header_image ?? '',
-    // 免费游玩通常不在「3A 大作」范围内，采集时直接排除。
+    // 价格不参与候选判定；正式发售的 PC 游戏仍按榜单、白名单或体积信号处理。
     isFree: Boolean(data.is_free),
     coverCandidates: coverCandidatesFor(String(data.steam_appid ?? ''), data.capsule_image ?? ''),
     screenshots: (data.screenshots ?? [])

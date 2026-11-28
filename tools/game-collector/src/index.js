@@ -9,39 +9,28 @@ import { buildCandidateReport, loadWhitelist, renderCandidateReport } from './se
 import { isReleasedPcGame, resolve as resolveSteam } from './steam.js';
 import { toChineseGenres } from './genres.js';
 import { fetchImages } from './images.js';
-import { writeBody } from './llm.js';
 import { renderArticle, slugify, writeArticle } from './article.js';
 import { hashGame, loadState, saveState } from './state.js';
 import { lookupWikiName } from './wiki.js';
 import { candidatesFromLlm, translateDescriptionParagraphs, translateFromService } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
+import { gameReviewReasons, publicationReady, requiredGameReasons } from './quality.js';
+export { gameReviewReasons } from './quality.js';
 import { hasRequirements } from './requirements.js';
 
 const LANGUAGE_KINDS = ['interface', 'audio', 'subtitles'];
 
-/** 语言按类别取主来源，不能用某类别的 Steam 值掩盖其他类别的缺失。 */
+/** 语言按类别取主来源；Steam 明确返回空数组时表示该类别无支持，不得被来源站覆盖。 */
 function mergeLanguages(steam, source) {
   const result = {};
   for (const kind of LANGUAGE_KINDS) {
-    const values = steam?.[kind]?.length ? steam[kind] : source?.[kind] ?? [];
+    const steamValues = Array.isArray(steam?.[kind]) ? steam[kind] : undefined;
+    const sourceValues = Array.isArray(source?.[kind]) ? source[kind] : undefined;
+    const values = steamValues ?? sourceValues ?? [];
     result[kind] = [...new Set(values)];
-    result[`${kind}Source`] = values.length ? steam?.[kind]?.length ? 'steam' : 'byrutgame' : undefined;
+    result[`${kind}Source`] = steamValues ? 'steam' : sourceValues ? 'byrutgame' : undefined;
   }
   return result;
-}
-
-/** 本票新增硬必填项；Metacritic 明确可缺，不在此列表。 */
-export function gameReviewReasons(game) {
-  const reasons = [];
-  if (!(game.steamRating > 0 && game.steamRating <= 100)) reasons.push('steam-rating');
-  if (!Number.isInteger(game.steamReviewCount) || game.steamReviewCount <= 0) reasons.push('steam-review-count');
-  for (const kind of ['interface', 'subtitles']) {
-    if (!game.languages?.[kind]?.length) reasons.push(`language-${kind}`);
-  }
-  if (!Array.isArray(game.languages?.audio)) reasons.push('language-audio');
-  if (!hasRequirements(game.pcMinimum)) reasons.push('pc-minimum');
-  if (!hasRequirements(game.pcRecommended)) reasons.push('pc-recommended');
-  return reasons;
 }
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -116,11 +105,9 @@ export function clearRetry(state, game) {
   delete state.retry[gameKey(game)];
 }
 
-const publicationReady = (game) => game?.descriptionStatus === 'ready' && !game.needsReview;
-
 function resolutionFailureReason(game, fallback) {
   if (!game) return fallback;
-  const reasons = [...(game.reviewReasons ?? [])];
+  const reasons = [...new Set([...(game.reviewReasons ?? []), ...requiredGameReasons(game)])];
   if (game.descriptionStatus !== 'ready') {
     reasons.push(`简介待审：${game.descriptionReviewReason || 'missing-description'}`);
   }
@@ -194,11 +181,7 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
   const translateDescription = options.translateDescription ?? translateDescriptionParagraphs;
   const raw = await resolve(entry);
   if (!raw) return null;
-  // 免费游玩不在 3A 范围，不占用重试额度（属于明确的排除而非失败）。
-  if (raw.isFree) {
-    console.log(`[steam] ${entry.title} 是免费游玩，不在 3A 范围，跳过`);
-    return null;
-  }
+  // 候选范围只要求正式发售的 PC 游戏；免费不作为额外排除条件。
   if (!isReleasedPcGame(raw, options.currentDate ?? today())) {
     console.log(`[steam] ${entry.title} 不是已发售 PC 游戏，跳过`);
     return null;
@@ -321,15 +304,16 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
 
   let markdown;
   try {
-    const body = dryRun ? '（dry-run，不写正文）' : options.body ?? await (options.writeBody ?? writeBody)(game);
+    // Game pages render only the validated .game_desc translation, never generic body copy.
+    const body = '';
     markdown = renderArticle({
       game: {
         ...game,
         publishedAt: previous?.postedAt ?? options.postedAt,
         contentUpdatedAt: (options.today ?? today)(),
       },
-      images, body, slug,
-      date: options.today ?? today,
+      images, slug,
+      date: (options.today ?? today)(),
     });
   } catch (error) {
     await imagePublication?.rollback();
@@ -419,6 +403,22 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
   return true;
 }
 
+const artifactsComplete = async (record, options = {}) => {
+  if (!record?.file || !record.slug) return false;
+  const files = [record.file, ...['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']
+    .map((role) => path.join(options.assetsDir ?? config.paths.assets, record.slug, `${role}.webp`))];
+  try {
+    for (const file of files) {
+      const stat = await fs.stat(file);
+      if (!stat.isFile() || stat.size === 0) return false;
+    }
+    return true;
+  } catch (error) {
+    if (error.code === 'ENOENT') return false;
+    throw error;
+  }
+};
+
 const publishedRecord = (state, game) => {
   const key = gameKey(game);
   return state.games[key]
@@ -440,7 +440,6 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   const wait = options.sleep ?? sleep;
   const limit = Number.isInteger(options.limit) && options.limit >= 0 ? options.limit : 10;
   const candidates = report.candidates
-    .filter((entry) => entry.isConfirmed3A)
     .map((candidate) => {
       const entry = entries.find((item) => item.sourceId === candidate.sourceId || item.appid === candidate.appid) ?? {};
       return {
@@ -494,7 +493,8 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
     }
     seenGames.add(key);
     const previous = publishedRecord(state, game);
-    if (previous?.hash === hashGame(game)) {
+    const complete = await (options.artifactsComplete ?? artifactsComplete)(previous, options);
+    if (previous?.hash === hashGame(game) && complete) {
       result.unchanged += 1;
     } else {
       todo.push({ game, previous });

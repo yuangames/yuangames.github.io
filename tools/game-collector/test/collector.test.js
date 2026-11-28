@@ -16,14 +16,15 @@ import { isReleasedPcGame, logoCandidatesFor, parseLanguages, parseSpecLines, re
 import { parseRequirements } from '../src/requirements.js';
 import { buildImageCandidates, fetchImages, GalleryError } from '../src/images.js';
 import { renderArticle, slugify, writeArticle } from '../src/article.js';
-import { hashGame, stableStringify, migrateState, loadState } from '../src/state.js';import { config } from '../src/config.js';
+import { hashGame, stableStringify, migrateState, loadState, saveState } from '../src/state.js';import { config } from '../src/config.js';
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
-import { fallbackBody } from '../src/config.js';
+import { downloadBuffer } from '../src/http.js';
 import { absorbName, nameKey } from '../src/namemap.js';
 import { translatorUrl, translateDescriptionParagraphs } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
 import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, runDaily, MAX_RETRIES } from '../src/index.js';
 import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
+import { requiredGameReasons } from '../src/backfill.js';
 
 const listHtml = `
 <html><body>
@@ -580,6 +581,44 @@ const galleryImages = (slug) => ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4'
     source: role === 'logo' ? 'steam' : 'byrutgame',
   }));
 
+const completeGame = (overrides = {}) => ({
+  appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam',
+  descriptionStatus: 'ready', descriptionParagraphs: ['玩家探索开放世界。'],
+  descriptionSourceUrl: 'https://byrutgame.org/4483-the-witcher-3.html',
+  sourceUrl: 'https://byrutgame.org/4483-the-witcher-3.html',
+  url: 'https://byrutgame.org/4483-the-witcher-3.html',
+  coverAlt: '巫师3封面', deckLine: '开发商发行商发布的动作游戏。',
+  developer: 'Studio', publisher: 'Publisher', releaseDate: '2015-05-18',
+  sourceVersion: 'v1', sourceUpdatedAt: '2026-01-01', genres: ['动作'], platforms: ['PC'],
+  storeUrl: 'https://store.steampowered.com/app/292030/',
+  steamRating: 90, steamReviewCount: 100,
+  languages: { interface: ['简体中文'], audio: [], subtitles: ['简体中文'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
+  pcMinimum: { os: 'Windows 10', processor: 'i5', memory: '8 GB', graphics: 'GTX', storage: '40 GB', source: 'steam' },
+  pcRecommended: { os: 'Windows 10', processor: 'i7', memory: '16 GB', graphics: 'RTX', storage: '40 GB', source: 'steam' },
+  detail: {
+    cover: 'https://img.byrutgame.org/cover.jpg',
+    screenshots: [1, 2, 3, 4].map((n) => `https://img.byrutgame.org/shot-${n}.jpg`),
+    logo: 'https://img.byrutgame.org/logo.png',
+  },
+  ...overrides,
+});
+
+test('统一发布硬门覆盖模板字段、官方空配音与 Metacritic 例外', async () => {
+  const game = completeGame({ criticRating: null });
+  assert.deepEqual(requiredGameReasons(game), []);
+  for (const [field, value, code] of [
+    ['sourceVersion', '', 'sourceVersion'], ['publisher', '', 'publisher'],
+    ['languages', { interface: ['简体中文'], audio: undefined, subtitles: ['简体中文'] }, 'language-audio'],
+    ['steamRating', undefined, 'steam-rating'], ['descriptionStatus', 'pending-review', 'description'],
+    ['storeUrl', 'https://store.steampowered.com/app/1/', 'steam-store-appid'],
+  ]) {
+    assert.ok(requiredGameReasons({ ...game, [field]: value }).includes(code), field);
+  }
+  const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
+  assert.equal(await publish({ ...game, sourceVersion: '' }, state, new Set(), true, { confirmed: {}, pending: {} }), false);
+  assert.match(state.retry['292030'].reason, /sourceVersion/);
+});
+
 async function publicationFixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'collector-publish-'));
   const savedArticles = config.paths.articles;
@@ -598,15 +637,7 @@ async function publicationFixture(t) {
   await fs.mkdir(imageDir, { recursive: true });
   await fs.writeFile(file, '旧文章', 'utf8');
   await fs.writeFile(path.join(imageDir, 'cover.webp'), 'old-cover');
-  const game = {
-    appid: '292030', sourceId: '4483', nameCn: '测试游戏', nameEn: 'Test Game', nameSource: 'steam',
-    descriptionStatus: 'ready', coverAlt: '测试游戏封面', version: 'new',
-    detail: {
-      cover: 'https://img.byrutgame.org/cover.jpg',
-      screenshots: [1, 2, 3, 4].map((n) => `https://img.byrutgame.org/shot-${n}.jpg`),
-      logo: 'https://img.byrutgame.org/logo.png',
-    },
-  };
+  const game = completeGame({ version: 'new' });
   const state = {
     games: { '292030': { slug, hash: hashGame({ ...game, version: 'old' }), postedAt: '2020-01-02', file, sourceId: '4483' } },
     retry: {}, abandoned: {}, aliases: { '4483': '292030' },
@@ -646,7 +677,7 @@ test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', 
   assert.match(md, /hero: '\.\.\/\.\.\/assets\/games\/game-x\/cover\.webp'/);
   assert.match(md, /releaseDate: '2015-05-18'/);
   assert.match(md, /desk: 'games'/);
-  assert.match(md, /## 概览/);
+  assert.doesNotMatch(md, /## 概览/);
   // 发行商为空时不应写出空值行。
   assert.doesNotMatch(md, /publisher: ""/);
   // 旧文章没有新字段时仍按原结构生成，不写入空占位。
@@ -809,6 +840,40 @@ test('状态文件损坏时显式失败，不静默清空已发布记录', async
   await assert.rejects(loadState({ file }), SyntaxError);
 });
 
+test('状态迁移碰撞时规范 appid 记录优先于旧 sourceId 记录', () => {
+  const state = emptyStateForTest();
+  state.aliases = { '4483': '292030' };
+  state.games = {
+    '4483': { slug: 'legacy', sourceId: '4483', hash: 'old' },
+    '292030': { slug: 'canonical', sourceId: '4483', hash: 'new' },
+  };
+  migrateState(state);
+  assert.equal(state.games['292030'].slug, 'canonical');
+  assert.equal(state.aliases['4483'], '292030');
+});
+
+const emptyStateForTest = () => ({ version: 2, seeded: false, pool: [], games: {}, aliases: {}, retry: {}, abandoned: {} });
+
+test('state 写入经同目录临时文件原子替换且失败时清理', async () => {
+  const calls = [];
+  let written;
+  await saveState(emptyStateForTest(), {
+    file: '/repo/state.json', mkdir: async () => {},
+    writeFile: async (file, text) => { calls.push(['write', file]); written = text; },
+    rename: async (from, to) => { calls.push(['rename', from, to]); },
+    rm: async (file) => { calls.push(['rm', file]); },
+  });
+  assert.match(written, /"version": 2/);
+  assert.equal(path.basename(calls[0][1]).startsWith('.state.json.'), true);
+  assert.equal(path.resolve(calls[1][2]), path.resolve('/repo/state.json'));
+  await assert.rejects(saveState(emptyStateForTest(), {
+    file: '/repo/state.json', mkdir: async () => {},
+    writeFile: async (file) => { calls.push(['write', file]); },
+    rename: async () => { throw new Error('rename failed'); },
+    rm: async (file) => { calls.push(['rm', file]); },
+  }), /rename failed/);
+  assert.equal(calls.at(-1)[0], 'rm');
+});
 test('stableStringify 与 hashGame 对键序不敏感', () => {
   assert.equal(stableStringify({ a: 1, b: 2 }), stableStringify({ b: 2, a: 1 }));
   assert.equal(hashGame({ a: 1, b: [2, 3] }), hashGame({ b: [2, 3], a: 1 }));
@@ -885,31 +950,10 @@ test('renderArticle 的获取途径同时给出 Steam 与源站入口', () => {
   assert.doesNotMatch(md, /获取方式/);
 });
 
-test('兜底正文不含获取方式小节', () => {
-  const body = fallbackBody({
-    nameCn: '无人深空',
-    nameEn: "No Man's Sky",
-    developer: 'Hello Games',
-    publisher: 'Hello Games',
-    releaseDate: '2016-08-12',
-    platforms: ['Windows'],
-    genres: ['动作'],
-    pcRecommended: ['OS: Windows 10'],
-    storeLinks: [{ label: 'Steam 商店页', href: 'https://example.invalid' }],
-  });
-  assert.doesNotMatch(body, /获取方式|获取途径/);
-  assert.match(body, /一句话概览/);
-  assert.match(body, /配置需求/);
-});
-
-test('兜底正文同样读取结构化配置，不误报官方未公布', () => {
-  const body = fallbackBody({
-    nameCn: '游戏', nameEn: 'Game', developer: 'Studio', publisher: 'Studio', genres: ['动作'],
-    pcRecommended: { os: 'Windows 11', processor: 'i7', memory: '16 GB RAM', graphics: 'RTX', storage: '40 GB', directx: '12', notes: '', source: 'steam' },
-  });
-  assert.match(body, /操作系统: Windows 11/);
-  assert.match(body, /DirectX: 12/);
-  assert.doesNotMatch(body, /官方尚未公布/);
+test('游戏文章不生成通用正文或下载地址', () => {
+  const markdown = renderArticle({ game: completeGame(), images: galleryImages('x'), slug: 'game-test', body: '兜底正文' });
+  assert.doesNotMatch(markdown, /兜底正文|一句话概览|下载地址/);
+  assert.match(markdown, /descriptionParagraphs/);
 });
 
 test('词表回写按来源分流，机翻只进待核对区', () => {
@@ -1313,6 +1357,31 @@ test('简介来源不是 byrutgame 时进入待审且不调用翻译', async () 
   assert.equal(game.descriptionParagraphs, undefined);
 });
 
+test('免费但已正式发售的 PC 游戏仍按候选规则处理，不自动确认为 3A', async () => {
+  const game = await resolveGame({
+    sourceId: '1', appid: '1', title: 'Free Game', isConfirmed3A: false,
+    url: 'https://byrutgame.org/1-free-game.html',
+    detail: {
+      url: 'https://byrutgame.org/1-free-game.html', releaseText: '1 января 2020',
+      descriptionParagraphs: ['Игрок исследует открытый мир.'],
+    },
+  }, {}, {
+    resolveSteam: async () => ({
+      appid: '1', nameCn: '免费游戏', nameEn: 'Free Game', isFree: true,
+      developer: 'Studio', publisher: 'Studio', releaseDate: '2020-01-01', releaseText: '1 января 2020',
+      genres: ['动作'], platforms: ['Windows'], steamRating: 90, steamReviewCount: 100,
+      languages: { interface: ['简体中文'], audio: [], subtitles: ['简体中文'], source: 'steam' },
+      pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB', source: 'steam' },
+      pcRecommended: { os: 'Windows 10', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB', source: 'steam' },
+      storeUrl: 'https://store.steampowered.com/app/1/',
+    }),
+    translateDescription: async () => ({ paragraphs: ['玩家探索开放世界。'] }),
+  });
+  assert.ok(game);
+  assert.equal(game.isFree, true);
+  assert.equal(game.isConfirmed3A, false);
+});
+
 test('语言与配置以 Steam 为先，仅缺失类别用来源站并保留逐项来源', async () => {
   const game = await resolveGame({
     sourceId: '1', appid: '1', title: 'Game', detail: {
@@ -1333,9 +1402,9 @@ test('语言与配置以 Steam 为先，仅缺失类别用来源站并保留逐�
   });
   assert.equal(game.criticRating, null);
   assert.deepEqual(game.languages.interface, ['简体中文']);
-  assert.deepEqual(game.languages.audio, ['Русский']);
+  assert.deepEqual(game.languages.audio, []);
   assert.equal(game.languages.interfaceSource, 'steam');
-  assert.equal(game.languages.audioSource, 'byrutgame');
+  assert.equal(game.languages.audioSource, 'steam');
   assert.equal(game.pcMinimum.os, 'Windows 11');
   assert.equal(game.pcMinimum.source, 'steam');
   assert.equal(game.pcRecommended.processor, 'i7');
@@ -1409,14 +1478,15 @@ test('自动发布拒绝详情失败、发售日期未知或仍待审的确认�
   assert.deepEqual(publicationCandidates(report, 10).map((entry) => entry.sourceId), ['4']);
 });
 
-test('自动发布只取正式确认且详情完整的候选，严格保持报告顺序', () => {
+test('自动发布允许有效候选与正式确认项，并严格保持报告顺序', () => {
   const report = buildCandidateReport([
     { sourceId: '1', title: 'Top only', topRank: 1, downloads: 999, detail: { releaseText: '1 января 2020' } },
     { sourceId: '2', title: 'Confirmed', downloads: 2, detail: { releaseText: '1 января 2020' } },
     { sourceId: '3', title: 'Manual', downloads: 1, confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+    { sourceId: '4', title: 'Large', detail: { releaseText: '1 января 2020', downloadSizes: ['8 ГБ'] } },
   ], [{ sourceId: '2', title: 'Confirmed', confirmedBy: '维护者' }]);
   report.candidates.find((entry) => entry.sourceId === '2').needsReview = true;
-  assert.deepEqual(publicationCandidates(report, 10).map((entry) => entry.sourceId), ['3']);
+  assert.deepEqual(publicationCandidates(report, 10).map((entry) => entry.sourceId), ['1', '3', '4']);
   assert.deepEqual(publicationCandidates(report, 0), []);
 });
 
@@ -1450,10 +1520,7 @@ test('内容变化时原地更新并保持 URL 与首次发布日期', async () 
     retry: {}, abandoned: {}, aliases: { '4483': '292030' },
   };
   const writes = [];
-  const game = {
-    appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam',
-    descriptionStatus: 'ready', coverAlt: '封面', version: 'new',
-  };
+  const game = completeGame({ version: 'new' });
   const published = await publish(game, state, new Set(['game-witcher']), false, { confirmed: {}, pending: {} }, {
     fetchImages: async (_game, slug) => galleryImages(slug),
     writeBody: async () => '## 新正文\n\n更新后的内容。',
@@ -1465,7 +1532,7 @@ test('内容变化时原地更新并保持 URL 与首次发布日期', async () 
   assert.equal(writes[0].slug, 'game-witcher');
   assert.match(writes[0].markdown, /^date: '2020-01-02'$/m);
   assert.match(writes[0].markdown, /^contentUpdatedAt: '2026-11-29'$/m);
-  assert.match(writes[0].markdown, /更新后的内容/);
+  assert.doesNotMatch(writes[0].markdown, /更新后的内容/);
   assert.deepEqual(state.games['292030'], {
     slug: 'game-witcher', hash: hashGame(game), postedAt: '2020-01-02', updatedAt: '2026-11-29',
     file: 'articles/game-witcher.md', sourceId: '4483',
@@ -1552,7 +1619,7 @@ test('文章与六图成功提交并保持 URL、首次发布日期和状态哈�
   assert.match(markdown, /^date: '2020-01-02'$/m);
   assert.match(markdown, /^contentUpdatedAt: '2026-11-29'$/m);
   assert.match(markdown, /^hero: '\.\.\/assets\/games\/game-test\/cover\.webp'$/m);
-  assert.match(markdown, /更新后的内容/);
+  assert.doesNotMatch(markdown, /更新后的内容/);
   assert.deepEqual((await fs.readdir(imageDir)).sort(), [
     'cover.webp', 'logo.webp', 'shot-1.webp', 'shot-2.webp', 'shot-3.webp', 'shot-4.webp',
   ]);
@@ -1569,10 +1636,7 @@ test('文章与六图成功提交并保持 URL、首次发布日期和状态哈�
 test('dry-run 不采集图片、不写正文或文章且不改变发布状态', async () => {
   const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
   const previousState = structuredClone(state);
-  const game = {
-    appid: '292030', sourceId: '4483', nameCn: '测试游戏', nameEn: 'Test Game', nameSource: 'steam',
-    descriptionStatus: 'ready', coverAlt: '测试游戏封面',
-  };
+  const game = completeGame({ nameCn: '测试游戏', nameEn: 'Test Game' });
   const published = await publish(game, state, new Set(), true, { confirmed: {}, pending: {} }, {
     fetchImages: async () => { throw new Error('dry-run 不应采集图片'); },
     writeBody: async () => { throw new Error('dry-run 不应写正文'); },
@@ -1582,12 +1646,37 @@ test('dry-run 不采集图片、不写正文或文章且不改变发布状态', 
   assert.deepEqual(state, previousState);
 });
 
+test('每日运行发布 TOP250 与 8GB 候选并保留非正式 3A 分类', async () => {
+  const top = completeGame({ appid: '1', sourceId: '1', nameCn: '榜单游戏', nameEn: 'Top Game', isConfirmed3A: false,
+    storeUrl: 'https://store.steampowered.com/app/1/' });
+  const large = completeGame({ appid: '2', sourceId: '2', nameCn: '大包游戏', nameEn: 'Large Game', isConfirmed3A: false,
+    sourceUrl: 'https://byrutgame.org/2-large-game.html', url: 'https://byrutgame.org/2-large-game.html',
+    descriptionSourceUrl: 'https://byrutgame.org/2-large-game.html', storeUrl: 'https://store.steampowered.com/app/2/' });
+  const report = buildCandidateReport([
+    { ...top, title: 'Top Game', topRank: 1, detail: { releaseText: '1 января 2020' } },
+    { ...large, title: 'Large Game', detail: { releaseText: '1 января 2020', downloadSizes: ['8 ГБ'] } },
+  ]);
+  const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
+  const markdown = [];
+  const result = await runDaily(report, [top, large], state, { confirmed: {}, pending: {} }, {
+    resolveGame: async (entry) => entry.appid === '1' ? top : large,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeBody: async () => '',
+    writeArticle: async (slug, text) => { markdown.push(text); return `${slug}.md`; },
+    sleep: async () => {},
+  });
+  assert.equal(result.added, 2);
+  assert.equal(result.failed, 0);
+  assert.equal(markdown.length, 2);
+  assert.ok(markdown.every((text) => /^isConfirmed3A: false$/m.test(text)));
+  assert.ok(markdown.every((text) => /"3A 候选"/.test(text)));
+});
+
 test('每日运行只新增缺失文章，哈希相同条目不重复发布', async () => {
-  const unchanged = {
-    appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam',
-    descriptionStatus: 'ready', coverAlt: '封面',
-  };
-  const fresh = { ...unchanged, appid: '275850', sourceId: '997', nameCn: '无人深空', nameEn: 'No Mans Sky', coverAlt: '无人深空封面' };
+  const unchanged = completeGame();
+  const fresh = completeGame({ appid: '275850', sourceId: '997', nameCn: '无人深空', nameEn: 'No Mans Sky',
+    sourceUrl: 'https://byrutgame.org/997-no-mans-sky.html', url: 'https://byrutgame.org/997-no-mans-sky.html',
+    descriptionSourceUrl: 'https://byrutgame.org/997-no-mans-sky.html', storeUrl: 'https://store.steampowered.com/app/275850/' });
   const state = {
     games: { '292030': { slug: 'game-witcher', hash: hashGame(unchanged), postedAt: '2020-01-02', file: 'old.md' } },
     retry: {}, abandoned: {}, aliases: { '4483': '292030' },
@@ -1599,6 +1688,7 @@ test('每日运行只新增缺失文章，哈希相同条目不重复发布', as
   const writes = [];
   const result = await runDaily(report, [unchanged, fresh], state, { confirmed: {}, pending: {} }, {
     resolveGame: async (entry) => entry.appid === '292030' ? unchanged : fresh,
+    artifactsComplete: async () => true,
     fetchImages: async (_game, slug) => galleryImages(slug),
     writeBody: async () => '正文',
     writeArticle: async (slug, markdown) => { writes.push({ slug, markdown }); return `${slug}.md`; },
@@ -1620,10 +1710,7 @@ test('Steam 解析后同一 appid 只发布一次并登记来源站别名', asyn
   const report = buildCandidateReport(candidates);
   const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
   const result = await runDaily(report, candidates, state, { confirmed: {}, pending: {} }, {
-    resolveGame: async (entry) => ({
-      appid: '292030', sourceId: entry.sourceId, nameCn: '巫师3', nameEn: 'Witcher',
-      nameSource: 'steam', descriptionStatus: 'ready', coverAlt: '封面',
-    }),
+    resolveGame: async (entry) => completeGame({ sourceId: entry.sourceId }),
     fetchImages: async (_game, slug) => galleryImages(slug),
     writeBody: async () => '正文', writeArticle: async (slug) => `${slug}.md`, sleep: async () => {},
   });
@@ -1632,8 +1719,49 @@ test('Steam 解析后同一 appid 只发布一次并登记来源站别名', asyn
   assert.deepEqual(state.aliases, { '1': '292030', '2': '292030' });
 });
 
+test('哈希相同但文章或六图缺失时进入修复而非 unchanged', async (t) => {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'collector-repair-'));
+  const savedArticles = config.paths.articles;
+  const savedAssets = config.paths.assets;
+  config.paths.articles = path.join(root, 'articles');
+  config.paths.assets = path.join(root, 'assets');
+  t.after(async () => {
+    config.paths.articles = savedArticles;
+    config.paths.assets = savedAssets;
+    await fs.rm(root, { recursive: true, force: true });
+  });
+  const game = completeGame();
+  const slug = 'game-witcher';
+  const file = path.join(config.paths.articles, `${slug}.md`);
+  const imageDir = path.join(config.paths.assets, slug);
+  await fs.mkdir(config.paths.articles, { recursive: true });
+  await fs.mkdir(imageDir, { recursive: true });
+  await fs.writeFile(file, '旧文章');
+  await fs.writeFile(path.join(imageDir, 'cover.webp'), 'cover');
+  const state = { games: { '292030': { slug, hash: hashGame(game), file } }, retry: {}, abandoned: {}, aliases: {} };
+  const report = buildCandidateReport([{ ...game, title: game.nameEn, confirmed3A: true }]);
+  const result = await runDaily(report, [game], state, { confirmed: {}, pending: {} }, {
+    resolveGame: async () => game,
+    fetchImages: async (_game, target) => {
+      await fs.mkdir(path.join(config.paths.assets, target), { recursive: true });
+      for (const role of ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']) {
+        await fs.writeFile(path.join(config.paths.assets, target, `${role}.webp`), role);
+      }
+      return ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'].map((role) => ({
+        role, source: 'byrutgame', file: path.join(config.paths.assets, target, `${role}.webp`),
+      }));
+    },
+    sleep: async () => {},
+  });
+  assert.equal(result.updated, 1);
+  assert.equal(result.unchanged, 0);
+  assert.equal((await fs.readdir(imageDir)).length, 6);
+});
+
 test('每日运行更新已发布内容并保留原文件与首次发布日期', async () => {
-  const previousGame = { appid: '10', sourceId: '1', nameCn: '游戏', nameEn: 'Game', descriptionStatus: 'ready', coverAlt: '封面', version: 'old' };
+  const previousGame = completeGame({ appid: '10', sourceId: '1', nameCn: '游戏', nameEn: 'Game',
+    sourceUrl: 'https://byrutgame.org/1-game.html', url: 'https://byrutgame.org/1-game.html',
+    descriptionSourceUrl: 'https://byrutgame.org/1-game.html', storeUrl: 'https://store.steampowered.com/app/10/', version: 'old' });
   const changed = { ...previousGame, version: 'new' };
   const state = {
     games: { '10': { slug: 'game-game', hash: hashGame(previousGame), postedAt: '2021-02-03', file: 'game-game.md' } },
@@ -1658,8 +1786,10 @@ test('每日运行更新已发布内容并保留原文件与首次发布日期',
 
 test('每日发布默认上限十篇且配置可覆盖，更新也计入限额', async () => {
   const entries = Array.from({ length: 12 }, (_, index) => ({
-    appid: String(index + 1), sourceId: String(index + 1), nameCn: `游戏${index + 1}`, nameEn: `Game ${index + 1}`,
-    nameSource: 'steam', descriptionStatus: 'ready', coverAlt: '封面', version: `v${index + 1}`,
+    ...completeGame({ appid: String(index + 1), sourceId: String(index + 1), nameCn: `游戏${index + 1}`, nameEn: `Game ${index + 1}`,
+      sourceUrl: `https://byrutgame.org/${index + 1}-game.html`, url: `https://byrutgame.org/${index + 1}-game.html`,
+      descriptionSourceUrl: `https://byrutgame.org/${index + 1}-game.html`, storeUrl: `https://store.steampowered.com/app/${index + 1}/`,
+      version: `v${index + 1}` }),
   }));
   const report = buildCandidateReport(entries.map((entry) => ({ ...entry, confirmed3A: true, downloads: 100 - Number(entry.appid) })));
   const run = async (limit) => {
@@ -1677,8 +1807,10 @@ test('每日发布默认上限十篇且配置可覆盖，更新也计入限额',
 });
 
 test('每日运行优先补偿待重试条目并在发布成功后销账', async () => {
-  const normal = { appid: '1', sourceId: '1', nameCn: '普通游戏', nameEn: 'Normal', descriptionStatus: 'ready', coverAlt: '封面' };
-  const retry = { ...normal, appid: '2', sourceId: '2', nameCn: '重试游戏', nameEn: 'Retry' };
+  const normal = completeGame({ appid: '1', sourceId: '1', nameCn: '普通游戏', nameEn: 'Normal', storeUrl: 'https://store.steampowered.com/app/1/' });
+  const retry = completeGame({ appid: '2', sourceId: '2', nameCn: '重试游戏', nameEn: 'Retry',
+    sourceUrl: 'https://byrutgame.org/2-retry.html', url: 'https://byrutgame.org/2-retry.html',
+    descriptionSourceUrl: 'https://byrutgame.org/2-retry.html', storeUrl: 'https://store.steampowered.com/app/2/' });
   const report = buildCandidateReport([
     { ...normal, downloads: 100, confirmed3A: true },
     { ...retry, downloads: 1, confirmed3A: true },
@@ -1701,7 +1833,7 @@ test('每日运行优先补偿待重试条目并在发布成功后销账', async
 
 test('连续失败保留旧文章，第三次记录原因并停止后续尝试', async () => {
   for (const kind of ['missing-fields', 'translation', 'images']) {
-    const old = { appid: '10', sourceId: '1', nameCn: '旧游戏', nameEn: 'Old Game', descriptionStatus: 'ready', coverAlt: '封面' };
+    const old = completeGame({ appid: '10', sourceId: '1', nameCn: '旧游戏', nameEn: 'Old Game', storeUrl: 'https://store.steampowered.com/app/10/' });
     const failed = kind === 'translation'
       ? { ...old, descriptionStatus: 'pending-review', descriptionReviewReason: 'translation-request-failed' }
       : kind === 'missing-fields' ? { ...old, needsReview: true, reviewReasons: ['steam-rating'] }
@@ -1739,7 +1871,7 @@ test('连续失败保留旧文章，第三次记录原因并停止后续尝试',
 
 test('发布遇到六图失败进入待审且不写文章或发布状态', async () => {
   const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
-  const game = { appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam', descriptionStatus: 'ready' };
+  const game = completeGame({ nameCn: '巫师3', nameEn: 'Witcher' });
   const options = { fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); } };
   const published = await publish(game, state, new Set(), false, { confirmed: {}, pending: {} }, options);
   assert.equal(published, false);

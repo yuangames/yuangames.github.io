@@ -55,7 +55,7 @@ function galleryFields(game, images) {
 }
 
 /** 组装 frontmatter 与正文，返回完整 Markdown 文本。 */
-export function renderArticle({ game, images, body, slug, date = today }) {
+export function renderArticle({ game, images, slug, date = today() }) {
   if (game.descriptionStatus === 'pending-review') {
     throw new Error(`简介待审，禁止成稿：${game.descriptionReviewReason || 'unknown'}`);
   }
@@ -71,7 +71,7 @@ export function renderArticle({ game, images, body, slug, date = today }) {
     `desk: 'games'`,
     `kicker: '游戏条目'`,
     `byline: ['yuangames-games']`,
-    `date: '${game.publishedAt ?? date()}'`,
+    `date: '${game.publishedAt ?? date}'`,
     game.contentUpdatedAt ? `contentUpdatedAt: '${game.contentUpdatedAt}'` : null,
     `hero: '${relativeToArticle(cover.file)}'`,
     `heroAlt: ${scalar(coverAlt)}`,
@@ -121,7 +121,6 @@ export function renderArticle({ game, images, body, slug, date = today }) {
     ])}`,
     '---',
     '',
-    bodyIsClean(body) ? body.replace(/\n{3,}/g, '\n\n').trim() : sanitizeText(body),
     '',
   ];
   return lines.filter((line) => line !== null).join('\n').replace(/\n+$/, '\n');
