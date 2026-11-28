@@ -1,6 +1,7 @@
 import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { gameGallerySchema } from './lib/game-gallery';
 
 // One row per desk. The id in desks.json IS the route segment (/world) and the value articles
 // put in `desk`, so there is no second slug field to fall out of sync with it.
@@ -32,6 +33,8 @@ const articles = defineCollection({
       heroCredit: z.string(), // a photograph that ships without its source is a liability
       // Where the plate crops when the cover lines sit over the picture.
       heroFocus: z.enum(['left', 'center', 'right']).default('center'),
+      // 新游戏必须六图齐全；旧文章不填则继续使用原有封面布局。
+      images: gameGallerySchema(image()).optional(),
       format: z.enum(['report', 'photoessay', 'brief']).default('report'),
       featured: z.boolean().default(false), // candidate for the home plate's cover lines
       // The article rail. `kind` is the discriminator: new rail blocks are added to this union
@@ -113,6 +116,12 @@ const articles = defineCollection({
         .string()
         .refine((value) => !/https?:\/\//i.test(value), 'sourceLine 不能含链接')
         .optional(),
+    }).superRefine((article, context) => {
+      if (!article.images) return;
+      const src = typeof article.hero === 'string' ? article.hero : (article.hero as { src?: string })?.src;
+      if (!src?.endsWith('/cover.webp')) {
+        context.addIssue({ code: 'custom', path: ['hero'], message: '六图画廊的封面必须为仓库内 cover.webp' });
+      }
     }),
 });
 

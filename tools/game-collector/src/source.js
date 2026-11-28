@@ -115,12 +115,43 @@ export function parseDetailPage(html, pageUrl = '') {
     .text();
   const developer = detailValue('Разработчик');
   const publisher = detailValue('Издатель');
+  const imageUrl = (el) => {
+    const $el = $(el);
+    const value = $el.attr('data-src') ?? $el.attr('src') ?? '';
+    if (value.startsWith('data:')) return '';
+    const url = absolute(value);
+    return /^https?:\/\//.test(url) ? url : '';
+  };
+  const content = $('article.main_content');
+  const contentImages = content.length > 0 ? content : $('body');
   const images = [...new Set(
-    $('div.game-window__body img, .full-story img, .news-text img')
-      .map((_, el) => absolute($(el).attr('src') ?? ''))
+    contentImages.find('div.game-window__body img, .full-story img, .news-text img, .scrblock img, .poster-imgbox img')
+      .map((_, el) => imageUrl(el))
       .get()
-      .filter((src) => src && !src.startsWith('data:')),
+      .filter(Boolean),
   )];
+  const coverImage = contentImages.find('div.game-window__body img, .poster-imgbox img').first();
+  const cover = imageUrl(coverImage);
+  const logoImage = $('img')
+    .filter((_, el) => /логотип|logo/i.test($(el).attr('alt') ?? '') || /(?:^|[/_-])logo\.(webp|png|jpe?g)$/i.test($(el).attr('src') ?? ''))
+    .first();
+  const logo = imageUrl(logoImage);
+  const screenshotUrl = (el) => {
+    const $el = $(el);
+    const link = $el.is('a') ? $el : $el.closest('a');
+    // 缩略图只用于页面展示，下载可点击的原图；推荐位指向其他页面的链接不能当截图。
+    const href = link.attr('href') ?? '';
+    const isImageLink = /\.(?:avif|webp|png|jpe?g)(?:[?#]|$)/i.test(href);
+    const full = isImageLink
+      ? new URL(href, href.startsWith('/') ? 'https://img.byrutgame.org' : config.sourceBase).href
+      : link.length ? '' : imageUrl($el);
+    return /^https?:\/\//.test(full) && full !== cover && full !== logo ? full : '';
+  };
+  const screenshots = [...new Set(
+    contentImages.find('.scrblock img, .screenshots img, .game-screenshots img, a[href] img')
+      .map((_, el) => screenshotUrl(el))
+      .get(),
+  )].filter((src) => src && !/\/thumbs\//.test(src));
   const description = ($('.full-story, .news-text, #news-text').first().text() ?? '').trim();
   const downloadSizes = [...new Set(
     $('.itemdown_size, .dist_size')
@@ -141,6 +172,9 @@ export function parseDetailPage(html, pageUrl = '') {
     developer: clean(developer),
     publisher: clean(publisher),
     images,
+    cover,
+    screenshots,
+    logo,
     description,
     downloadSizes,
     releaseText,

@@ -15,6 +15,7 @@ import PlateHead from '../common/PlateHead.astro';
 import Rail from './Rail.astro';
 import Rundown from './Rundown.astro';
 import GameMeta from './GameMeta.astro';
+import GameGallery from './GameGallery.astro';
 import Pager from './Pager.astro';
 import { blog, site } from '../../config';
 import {
@@ -42,6 +43,7 @@ const { Content } = await render(article);
 const authors = await getAuthors(article);
 
 const essay = item.data.format === 'photoessay';
+const gameGallery = item.desk.id === 'games' && item.data.images;
 const blocks = item.data.rail ?? [];
 // 系列的多页在推荐池里同样只占一席：否则同一故事的续页会互相成为「相关阅读」。
 const pool = collapseSeries(await presentAll(await getArticles((other) => other.id !== article.id)));
@@ -120,6 +122,22 @@ const jsonLd = [
   ) : (
     <header class:list={[shell, 'mx-auto px-4 pt-10 sm:pt-16']}>
       <div class="max-w-content">
+        {gameGallery && (
+          <figure class="mt-2 mb-8">
+            <Image
+              class="aspect-[3/2] w-full object-cover"
+              src={item.data.hero}
+              alt={item.data.heroAlt}
+              widths={[640, 960, 1400, 1920]}
+              format="webp"
+              sizes="(min-width: 768px) 42rem, 100vw"
+              loading="eager"
+              fetchpriority="high"
+              style={`object-position: ${item.data.heroFocus} center`}
+            />
+            <figcaption class="text-muted mt-2 font-mono text-[0.6875rem] leading-snug">{item.data.heroCredit}</figcaption>
+          </figure>
+        )}
         <span class="kicker">{item.kicker}</span>
         <h1 class="font-ui mt-3 text-[clamp(2rem,5.2vw,3.25rem)] leading-[0.95] font-extrabold tracking-[-0.03em]">
           {item.data.title}
@@ -132,6 +150,7 @@ const jsonLd = [
       </div>
     </header>
   )}
+  {gameGallery && <GameGallery item={item} />}
   <div class:list={[shell, 'mx-auto px-4', essay && 'pt-8']}>
     <div class="max-w-content">
       <p class="mt-5 text-[1.125rem] leading-relaxed sm:text-[1.25rem]">{standfirst}</p>
@@ -144,7 +163,7 @@ const jsonLd = [
   {
     /* The essay's picture is already the head of the page; the others set theirs under the
        headline, at the full width of the body and its rail where there is a rail to match. */
-    !essay && (
+    !essay && !gameGallery && (
       <figure class:list={[shell, 'mx-auto mt-8 px-4']}>
         <Image
           class="aspect-[3/2] w-full object-cover"

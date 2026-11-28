@@ -12,6 +12,7 @@ export default {
   emptyDesk: '本栏目持续更新中，敬请期待。',
 
   gameInfo: '游戏资料',
+  gameScreenshots: '游戏截图',
   originalName: '原名',
   developer: '开发商',
   publisher: '发行商',

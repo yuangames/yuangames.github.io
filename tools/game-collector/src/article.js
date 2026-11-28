@@ -29,10 +29,34 @@ const relativeToArticle = (file) =>
 
 const today = () => new Date().toISOString().slice(0, 10);
 
+/** 发布门：六个角色、WebP 文件名与中文 alt 缺一不可。 */
+function galleryFields(game, images) {
+  const roles = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'];
+  if (!Array.isArray(images) || images.length !== roles.length) throw new Error('画廊六图必须恰好包含六张图片');
+  const found = new Map(images.map((image) => [image.role, image]));
+  if (roles.some((role) => !found.has(role))) throw new Error('画廊必须包含封面、四张截图和 Logo 共六张图片');
+  for (const role of roles) {
+    const file = String(found.get(role).file ?? '').replace(/\\/g, '/');
+    if (!file.endsWith(`/${role}.webp`)) throw new Error(`画廊文件必须为 ${role}.webp`);
+  }
+  const cover = found.get('cover');
+  const shots = roles.slice(1, 5).map((role) => found.get(role));
+  const logo = found.get('logo');
+  const coverAlt = sanitizeText(game.coverAlt);
+  const name = sanitizeText(game.nameCn);
+  const subtitle = sanitizeText(game.nameEn);
+  const logoAlt = `${name}（${subtitle}）游戏 Logo`;
+  const screenshotAlts = shots.map((_, index) => `${name}（${subtitle}）游戏截图 ${index + 1}`);
+  if (!/[一-鿿]/.test(coverAlt) || !/[一-鿿]/.test(logoAlt) || screenshotAlts.some((alt) => !/[一-鿿]/.test(alt))) {
+    throw new Error('画廊六张图片必须提供中文 alt');
+  }
+  return { cover, coverAlt, shots, logo, logoAlt, screenshotAlts };
+}
+
 /** 组装 frontmatter 与正文，返回完整 Markdown 文本。 */
 export function renderArticle({ game, images, body, slug }) {
-  const cover = images.find((image) => image.role === 'cover');
-  if (!cover) throw new Error('缺少封面，无法成稿');
+  const gallery = galleryFields(game, images);
+  const { cover, coverAlt, shots, logo, logoAlt, screenshotAlts } = gallery;
 
   const lines = [
     '---',
@@ -45,8 +69,14 @@ export function renderArticle({ game, images, body, slug }) {
     `byline: ['yuangames-games']`,
     `date: ${today()}`,
     `hero: '${relativeToArticle(cover.file)}'`,
-    `heroAlt: ${scalar(sanitizeText(game.coverAlt))}`,
-    `heroCredit: '封面来源：Steam 官方商店素材'`,
+    `heroAlt: ${scalar(coverAlt)}`,
+    `heroCredit: ${scalar(`封面来源：${cover.source === 'steam' ? 'Steam 官方素材' : 'byrutgame'}`)}`,
+    `images: ${JSON.stringify({
+      logo: relativeToArticle(logo.file),
+      screenshots: shots.map((image) => relativeToArticle(image.file)),
+      logoAlt,
+      screenshotAlts,
+    })}`,
     `heroFocus: 'center'`,
     `format: 'brief'`,
     `featured: false`,

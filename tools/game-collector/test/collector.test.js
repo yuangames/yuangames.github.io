@@ -11,7 +11,8 @@ import {
   parseDetailPage,
   sourceIdFromUrl,
 } from '../src/source.js';
-import { isReleasedPcGame, parseLanguages, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
+import { isReleasedPcGame, logoCandidatesFor, parseLanguages, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
+import { buildImageCandidates, fetchImages, GalleryError } from '../src/images.js';
 import { renderArticle, slugify } from '../src/article.js';
 import { hashGame, stableStringify } from '../src/state.js';import { config } from '../src/config.js';
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
@@ -19,7 +20,7 @@ import { fallbackBody } from '../src/config.js';
 import { absorbName, nameKey } from '../src/namemap.js';
 import { translatorUrl } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
-import { prepareDailyCandidates, recordFailure, clearRetry, resolveGame, MAX_RETRIES } from '../src/index.js';
+import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, MAX_RETRIES } from '../src/index.js';
 import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
 
 const listHtml = `
@@ -135,6 +136,45 @@ test('parseDetailPage 取截图与简介', () => {
   assert.equal(detail.title, 'Witcher');
   assert.deepEqual(detail.images, ['https://byrutgame.org/a.jpg']);
   assert.match(detail.description, /描述/);
+});
+
+test('parseDetailPage 区分封面、四张以上原图截图与 Logo', () => {
+  const detail = parseDetailPage(`
+    <div class="game-window__body"><img src="//img.byrutgame.org/uploads/cover.webp"></div>
+    <div class="full-story"><img src="/uploads/body.webp"></div>
+    <h2>Скриншоты из игры</h2>
+    <a href="https://img.byrutgame.org/uploads/shot-1.webp"><img src="https://img.byrutgame.org/uploads/thumbs/shot-1.webp"></a>
+    <a href="https://img.byrutgame.org/uploads/shot-2.webp"><img src="/uploads/shot-2.webp"></a>
+    <a href="/uploads/shot-3.webp"><img data-src="//img.byrutgame.org/uploads/thumbs/shot-3.webp"></a>
+    <img src="/uploads/logo.webp" alt="Логотип Example">
+    <img src="/uploads/shot-2.webp" alt="重复截图">`);
+  assert.equal(detail.cover, 'https://img.byrutgame.org/uploads/cover.webp');
+  assert.deepEqual(detail.screenshots, [
+    'https://img.byrutgame.org/uploads/shot-1.webp',
+    'https://img.byrutgame.org/uploads/shot-2.webp',
+    'https://img.byrutgame.org/uploads/shot-3.webp',
+  ]);
+  assert.equal(detail.logo, 'https://byrutgame.org/uploads/logo.webp');
+});
+
+test('parseDetailPage 兼容新版 poster 与 scrblock，排除推荐位链接图片', () => {
+  const detail = parseDetailPage(`
+    <article class="main_content">
+      <div class="poster-imgbox"><img src="https://img.byrutgame.org/uploads/cover.webp" data-thumb="https://img.byrutgame.org/uploads/thumbs/cover.webp"></div>
+      <div class="scrblock">
+        <a href="/uploads/shot-1.webp" data-lightbox="game-screenshots"><img src="https://img.byrutgame.org/uploads/thumbs/shot-1.webp"></a>
+        <a href="/uploads/shot-2.webp"><img src="https://img.byrutgame.org/uploads/thumbs/shot-2.webp"></a>
+      </div>
+      <img src="/uploads/logo.webp" alt="Логотип Example">
+      <a href="/other-game.html"><img src="/uploads/related.webp"></a>
+      <a href="/"><img src="/uploads/non-image-link.webp"></a>
+    </article>`);
+  assert.equal(detail.cover, 'https://img.byrutgame.org/uploads/cover.webp');
+  assert.deepEqual(detail.screenshots, [
+    'https://img.byrutgame.org/uploads/shot-1.webp',
+    'https://img.byrutgame.org/uploads/shot-2.webp',
+  ]);
+  assert.equal(detail.logo, 'https://byrutgame.org/uploads/logo.webp');
 });
 
 test('parseDetailPage 保留来源站版本、更新时间、开发商与当前详情 URL', () => {
@@ -274,6 +314,7 @@ test('Steam 解析保留官方英文名中的冒号与重制版后缀', async (t
           publishers: ['CD PROJEKT RED'],
           genres: [{ description: '角色扮演' }],
           platforms: { windows: true },
+          screenshots: Array.from({ length: 6 }, (_, index) => ({ path_full: `https://cdn.cloudflare.steamstatic.com/steam/apps/292030/shot-${index + 1}.jpg` })),
         },
       },
     }), { status: 200, headers: { 'Content-Type': 'application/json' } });
@@ -282,6 +323,9 @@ test('Steam 解析保留官方英文名中的冒号与重制版后缀', async (t
   assert.equal(game.nameCn, '巫师3：狂猎 — 重制版');
   assert.equal(game.nameEn, 'The Witcher 3: Wild Hunt - Remastered');
   assert.equal(game.releaseDate, '2015-05-18');
+  assert.equal(game.screenshots.length, 4);
+  assert.match(game.screenshots[3], /shot-4\.jpg$/);
+  assert.deepEqual(logoCandidatesFor('292030'), ['https://cdn.cloudflare.steamstatic.com/steam/apps/292030/logo.png']);
 });
 
 test('Steam Metacritic 仅保留有效分数，缺失或 0 分为空且不阻断解析', async (t) => {
@@ -357,10 +401,41 @@ test('Steam 资料只允许已发售 PC，缺失日期或未来日期均不发�
   assert.equal(isReleasedPcGame({ platforms: ['Windows'], releaseDate: '' }, '2026-11-28'), false);
 });
 
+test('六图候选按角色保持 byrutgame 优先、Steam 兜底', () => {
+  const candidates = buildImageCandidates({
+    appid: '292030', cover: 'https://img.byrutgame.org/list.webp',
+    detail: {
+      cover: 'https://img.byrutgame.org/cover.webp', logo: 'https://img.byrutgame.org/logo.webp',
+      screenshots: Array.from({ length: 5 }, (_, i) => `https://img.byrutgame.org/shot-${i + 1}.webp`),
+    },
+    coverCandidates: ['https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_hero.jpg'],
+    screenshots: Array.from({ length: 5 }, (_, i) => `https://cdn.cloudflare.steamstatic.com/steam/apps/292030/steam-${i + 1}.jpg`),
+  });
+  assert.deepEqual(candidates.map((group) => group.role), ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']);
+  assert.deepEqual(candidates[0].urls.slice(0, 3), [
+    'https://img.byrutgame.org/cover.webp', 'https://img.byrutgame.org/list.webp',
+    'https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_hero.jpg',
+  ]);
+  assert.deepEqual(candidates[1].urls, [
+    'https://img.byrutgame.org/shot-1.webp', 'https://cdn.cloudflare.steamstatic.com/steam/apps/292030/steam-1.jpg',
+  ]);
+  assert.deepEqual(candidates[5].urls.slice(0, 2), [
+    'https://img.byrutgame.org/logo.webp', 'https://cdn.cloudflare.steamstatic.com/steam/apps/292030/logo.png',
+  ]);
+  assert.ok(candidates[1].urls.includes('https://img.byrutgame.org/shot-5.webp') === false);
+});
+
 test('slugify 归一为可用文件名', () => {
   assert.equal(slugify("Assassin's Creed Shadows", 'x'), 'assassins-creed-shadows');
   assert.equal(slugify('全是中文', '4483'), '4483');
 });
+
+const galleryImages = (slug) => ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']
+  .map((role) => ({
+    role,
+    file: path.join(config.paths.assets, `game-${slug}`, `${role}.webp`),
+    source: role === 'logo' ? 'steam' : 'byrutgame',
+  }));
 
 test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', () => {
   const md = renderArticle({
@@ -378,7 +453,7 @@ test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', 
       deckLine: 'CD PROJEKT RED 开发、2015年5月18日 发售的角色扮演作品。',
       coverAlt: '封面',
     },
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '## 概览\n\n正文。',
     slug: 'game-the-witcher-3',
   });
@@ -394,6 +469,26 @@ test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', 
   assert.doesNotMatch(md, /^(version|sourceUpdatedAt|isConfirmed3A|developerSource|publisherSource):/m);
 });
 
+test('六图 frontmatter 固定文件名、中文 alt 和真实图片来源', () => {
+  const md = renderArticle({
+    game: { nameCn: '巫师3：狂猎', nameEn: 'The Witcher 3', coverAlt: '自定义封面', deckLine: '导语' },
+    images: galleryImages('x'), body: '正文', slug: 'game-x',
+  });
+  assert.match(md, /^heroAlt: "自定义封面"$/m);
+  assert.match(md, /^heroCredit: "封面来源：byrutgame"$/m);
+  const images = JSON.parse(md.match(/^images: (.*)$/m)[1]);
+  assert.deepEqual(images, {
+    logo: '../../assets/games/game-x/logo.webp',
+    screenshots: [1, 2, 3, 4].map((n) => `../../assets/games/game-x/shot-${n}.webp`),
+    logoAlt: '巫师3：狂猎（The Witcher 3）游戏 Logo',
+    screenshotAlts: [1, 2, 3, 4].map((n) => `巫师3：狂猎（The Witcher 3）游戏截图 ${n}`),
+  });
+  assert.throws(() => renderArticle({
+    game: { nameCn: '巫师3：狂猎', nameEn: 'The Witcher 3', coverAlt: '封面', deckLine: '导语' },
+    images: galleryImages('x').filter((image) => image.role !== 'shot-4'), body: '正文', slug: 'game-x',
+  }), /六图/);
+});
+
 test('基础资料页 frontmatter 写入来源字段且导语不重复英文名', () => {
   const md = renderArticle({
     game: {
@@ -407,7 +502,7 @@ test('基础资料页 frontmatter 写入来源字段且导语不重复英文名'
       sourceUrl: 'https://byrutgame.org/4483-current.html',
       storeUrl: 'https://store.steampowered.com/app/292030/', coverAlt: '封面',
     },
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '正文', slug: 'game-x',
   });
   assert.match(md, /^subtitle: "The Witcher 3: Wild Hunt - Remastered"$/m);
@@ -430,7 +525,7 @@ test('文章写入评分、分类语言与结构化配置，缺失 Metacritic �
       pcMinimum: { os: 'Windows 11', processor: 'i5', source: 'steam' },
       pcRecommended: { os: 'Windows 11', processor: 'i7', source: 'byrutgame' },
     },
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '正文', slug: 'game-x',
   });
   assert.match(md, /^criticRating: null$/m);
@@ -452,7 +547,7 @@ test('旧配置数组仍兼容写入，来源站 0.0 不写成评分', () => {
   const md = renderArticle({
     game: { nameCn: '旧游戏', nameEn: 'Old Game', deckLine: '介绍', coverAlt: '封面', criticRating: 0,
       pcMinimum: ['OS: Windows 10'], pcRecommended: ['OS: Windows 11'] },
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '正文', slug: 'game-old',
   });
   assert.doesNotMatch(md, /^criticRating:/m);
@@ -467,7 +562,7 @@ test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
   };
   const render = (isConfirmed3A) => renderArticle({
     game: { ...game, isConfirmed3A },
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '正文', slug: 'game-x',
   });
   const tags = (markdown) => JSON.parse(markdown.match(/^tags: (.*)$/m)[1]);
@@ -511,7 +606,7 @@ test('renderArticle 清洗标题与导语中的禁用符号', () => {
       deckLine: 'Studio 开发的「动作」作品。',
       coverAlt: '封面😀',
     },
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '## 概览\n\n正文😀。',
     slug: 'game-some-game',
   });
@@ -538,7 +633,7 @@ test('renderArticle 的获取途径同时给出 Steam 与源站入口', () => {
       deckLine: 'Hello Games 开发、2016年8月12日 发售的动作作品。',
       coverAlt: '封面',
     },
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '## 一句话概览\n\n正文。',
     slug: 'game-no-mans-sky',
   });
@@ -830,7 +925,7 @@ test('Steam 好评率或评价数缺失进入待审，Metacritic 缺失不进入
 
 test('旧发布池对象同步本轮确认依据，未确认对象不得残留', () => {
   const pool = [
-    { sourceId: '1', appid: '10', nameCn: '旧对象', nameEn: 'Old Object', tags: ['动作'] },
+    { sourceId: '1', appid: '10', nameCn: '旧对象', nameEn: 'Old Object', tags: ['动作'], coverAlt: '旧对象封面' },
     { sourceId: '2', appid: '20', nameCn: '未确认', nameEn: 'Unconfirmed', tags: ['动作'] },
   ];
   const eligible = [{
@@ -844,7 +939,7 @@ test('旧发布池对象同步本轮确认依据，未确认对象不得残留',
   assert.deepEqual(reconciled[0].confirmation, eligible[0].confirmation);
   const markdown = renderArticle({
     game: reconciled[0],
-    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    images: galleryImages('x'),
     body: '正文', slug: 'game-x',
   });
   const tags = JSON.parse(markdown.match(/^tags: (.*)$/m)[1]);
@@ -897,6 +992,25 @@ test('白名单文件缺失返回空表，格式损坏必须显式失败', async
   assert.deepEqual(await loadWhitelist({ file }), []);
   await fs.writeFile(file, '{broken', 'utf8');
   await assert.rejects(loadWhitelist({ file }), SyntaxError);
+});
+
+test('发布遇到六图失败进入待审且不写文章或发布状态', async () => {
+  const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
+  const published = await publish({ appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam' }, state, new Set(), false, { confirmed: {}, pending: {} }, {
+    fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); },
+  });
+  assert.equal(published, false);
+  assert.deepEqual(state.games, {});
+  assert.equal(state.retry['292030'].count, 1);
+  assert.match(state.retry['292030'].reason, /logo\.webp/);
+  await publish({ appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam' }, state, new Set(), false, { confirmed: {}, pending: {} }, {
+    fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); },
+  });
+  await publish({ appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam' }, state, new Set(), false, { confirmed: {}, pending: {} }, {
+    fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); },
+  });
+  assert.equal(state.retry['292030'], undefined);
+  assert.equal(state.abandoned['292030'].count, MAX_RETRIES);
 });
 
 test('解析失败按次数入队，达到阈值转放弃', () => {

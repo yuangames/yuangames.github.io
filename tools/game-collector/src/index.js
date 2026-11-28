@@ -245,7 +245,7 @@ async function uniqueSlug(base, taken) {
   return slug;
 }
 
-async function publish(game, state, taken, dryRun, nameTable) {
+export async function publish(game, state, taken, dryRun, nameTable, options = {}) {
   const slug = await uniqueSlug(game.nameEn || game.title, taken);
   console.log(`[publish] ${game.nameCn} -> /games/${slug}`);
 
@@ -254,12 +254,17 @@ async function publish(game, state, taken, dryRun, nameTable) {
     console.log(`[namemap] 已收录 ${game.nameEn} <- ${game.nameCn}（${game.nameSource}）`);
   }
 
-  // dry-run 只演算不落盘，封面路径先占位，便于检视生成的 frontmatter。
-  const images = dryRun
-    ? [{ role: 'cover', url: '', file: path.join(config.paths.assets, slug, 'cover.webp') }]
-    : await fetchImages(game, slug);
-  if (images.length === 0) {
-    console.warn(`[publish] ${game.nameCn} 未取到封面，跳过本轮`);
+  // 图片先于正文与文章写入；六图不全时只记待审，绝不覆盖旧文章。
+  let images;
+  try {
+    images = dryRun
+      ? ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'].map((role) => ({
+          role, url: '', source: 'byrutgame', file: path.join(config.paths.assets, slug, `${role}.webp`),
+        }))
+      : await (options.fetchImages ?? fetchImages)(game, slug);
+  } catch (error) {
+    recordFailure(state, game, `图片采集失败：${error.message}`);
+    console.warn(`[publish] ${game.nameCn} 六图未齐，进入待审：${error.message}`);
     return false;
   }
 
@@ -282,6 +287,7 @@ async function publish(game, state, taken, dryRun, nameTable) {
     file,
     sourceId: game.sourceId ?? null,
   };
+  clearRetry(state, game);
   state.aliases[game.sourceId] = key;
   return true;
 }
@@ -322,7 +328,7 @@ async function main() {
     for (const entry of retryEntries) {
       const game = await resolveGame(entry, nameTable.confirmed);
       if (game && !game.needsReview) {
-        clearRetry(state, game);
+        // 解析成功不等于发布成功；六图失败时保留原重试次数，成功后由 publish 销账。
         if (!state.pool.some((item) => gameKey(item) === gameKey(game))) state.pool.push(game);
       } else {
         recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析仍未成功');
@@ -343,7 +349,6 @@ async function main() {
     for (const entry of fresh) {
       const game = await resolveGame(entry, nameTable.confirmed);
       if (game && !game.needsReview) {
-        clearRetry(state, game);
         state.pool.push(game);
       } else {
         recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析失败');
