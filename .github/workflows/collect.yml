@@ -73,6 +73,7 @@ jobs:
           # 配了 PAT（COLLECTOR_PUSH_TOKEN，classic、repo 权限）才推得动部署。
           PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
         run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add workbuddy/src/content/articles workbuddy/src/assets/games tools/game-collector/state.json
@@ -81,9 +82,20 @@ jobs:
             exit 0
           fi
           git commit -m 'collect(games): 自动采集游戏条目'
-          if [ -n "${PUSH_TOKEN}" ]; then
-            git push "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
-          else
-            echo '::warning::未配置 COLLECTOR_PUSH_TOKEN：本次推送不会自动触发 deploy.yml，需手动推一次或点一次部署'
+
+          # 从网页复制 PAT 常带入尾部换行/空白，会使 git 报 URL malformed；这里统一剔除所有空白。
+          TOKEN="$(printf '%s' "${PUSH_TOKEN}" | tr -d '[:space:]')"
+          if [ -z "${TOKEN}" ]; then
+            echo '::warning::COLLECTOR_PUSH_TOKEN 为空：本次推送不会自动触发 deploy.yml，需手动推一次或点一次部署'
             git push origin HEAD:main
+            exit 0
           fi
+          # 只打印长度与前 4 位用于排查，绝不回显完整令牌
+          echo "PAT 校验：长度 ${#TOKEN}，前缀 ${TOKEN:0:4}"
+          if [[ ! "${TOKEN}" =~ ^[A-Za-z0-9_-]+$ ]]; then
+            echo '::warning::PAT 含非法字符，应为 ghp_ 或 github_pat_ 形式的字母数字串'
+          fi
+
+          # 用 Authorization 头而非把令牌拼进 URL：彻底绕开 URL 解析，且不落盘任何凭据文件。
+          AUTH="$(printf 'x-access-token:%s' "${TOKEN}" | base64 | tr -d '\n')"
+          git -c http.extraHeader="Authorization: Basic ${AUTH}" push origin HEAD:main
