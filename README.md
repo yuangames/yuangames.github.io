@@ -17,9 +17,11 @@
 │   ├── astro.config.mjs
 │   └── lighthouserc.cjs
 ├── tools/game-collector/  # 游戏库定时采集器（独立依赖与锁文件）
+├── tools/guide-collector/ # 攻略定时采集器（独立依赖与锁文件，随工单 02 落地）
 ├── .github/workflows/
-│   ├── deploy.yml        # 构建并部署到 GitHub Pages
-│   └── collect.yml       # 每日采集游戏条目并提交
+│   ├── deploy.yml          # 构建并部署到 GitHub Pages
+│   ├── collect.yml         # 每日采集游戏条目并提交
+│   └── collect-guides.yml  # 每日采集攻略系列并提交（随工单 05 落地）
 └── docs/                 # agent 约定与 ADR
 ```
 
@@ -48,7 +50,7 @@
 | --- | --- | --- | --- |
 | 首页 | `/` | 是 | — |
 | 游戏库 | `games` | 是 | 可开始 |
-| 攻略 | `guides` | 是 | 可开始 |
+| 攻略 | `guides` | 是 | 已就绪，由 guide-collector 供给 |
 | MOD | `mods` | 是 | 可开始 |
 | 关于 | `/colophon` | 是 | — |
 | 新闻 | `news` | 否（仅 `footer`） | 待注册 |
@@ -59,7 +61,7 @@
 
 ### 当前内容状态
 
-示例与旧演示稿件已清空。**游戏库由 `tools/game-collector` 每日自动填充**，从零开始累积；其它栏目需手动维护。
+示例与旧演示稿件已清空。**游戏库由 `tools/game-collector` 每日自动填充**，从零开始累积；**攻略由 `tools/guide-collector` 按多页系列供给**；其它栏目需手动维护。
 
 站点在**零文章**状态下可正常构建与部署：`/colophon` 的「开站于」字段会自动省略，RSS 为空，各栏目页存在但列表为空。因此采集器尚未产出首批条目时，线上站点依然可用、部署不会失败。
 
@@ -116,7 +118,24 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 
 
 可用环境变量（均有默认值）：`COLLECTOR_LIST_PAGES`、`COLLECTOR_SEED_POOL_SIZE`、`COLLECTOR_MAX_POOL`、`COLLECTOR_LIMIT`、`COLLECTOR_MIN_YEAR`、`COLLECTOR_MAX_IMAGES`，以及 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`（留空则使用模板正文）。
 
-> 其它栏目（攻略 / MOD / 新闻 / 评测 / 电竞）目前没有采集器，按下方方式二手动维护；若后续要自动化，可复用同一套 frontmatter 规范新增 workflow。
+> 其它栏目（MOD / 新闻 / 评测 / 电竞）目前没有采集器，按下方方式二手动维护；若后续要自动化，可复用同一套 frontmatter 规范新增 workflow。攻略的采集见下节。
+
+### 方式一（续）：定时任务自动采集（攻略）
+
+采集器位于 `tools/guide-collector/`，产出的是「一个游戏 = 一个多页系列」，而非单篇资讯：正文搬运源站图文并保留原文句子，仅做 HTML→Markdown 清洗；配图统一改用 Steam 官方素材，不使用源站图；文末固定一行灰色小字标注来源站名，不含链接。与游戏库采集的差异在于：游戏库是一篇一条结构化元数据、走 3A 评分选池；攻略是多篇拼接成一个系列，走质量门阈值与 `--force` 旁路。模板、字段口径与质量门阈值以 [docs/guides-template.md](docs/guides-template.md) 为唯一来源，内容来源口径见 [ADR-0003](docs/adr/0003-guide-content-sourcing.md)。
+
+```bash
+cd tools/guide-collector
+pnpm install
+pnpm collect                 # 正式运行，写入多页稿件与图片并更新 state.json
+pnpm collect -- --dry-run    # 只演算，不落盘
+```
+
+GitHub Actions 每日自动执行一次（`.github/workflows/collect-guides.yml`，UTC 17:03 / 北京次日 01:03，错开游戏库的 16:17），也支持手动触发与 dry-run。
+
+可用环境变量：`GUIDES_LIMIT`（补库期 3 篇，系列库存 < 30 时回落至 1 篇，回落逻辑由脚本判定），以及复用的 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`。
+
+> 质量门硬指标：全系列合计 ≥3000 字且单页 ≥400 字、h2 分节 ≥5、配图 ≥8 张且第 1 页必有封面、正文无残留站名/外链/水印、frontmatter 通过 schema。命中任一项即跳过该系列；`--force <series>` 可绕过全部门槛发布指定游戏，并在提交信息中标注 forced。采集器本体随工单 02–04 落地，命令路径以上述为准。
 
 ### 方式二：手动放置
 
