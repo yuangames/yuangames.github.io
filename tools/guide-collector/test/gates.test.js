@@ -64,11 +64,18 @@ test('全系列合计字数不足 → 拒绝', () => {
   assert.ok(gate.reasons.some((r) => r.includes('低于 3000')), gate.reasons.join('；'));
 });
 
-test('单页字数不足 → 拒绝（即使总量达标）', () => {
+test('单页字数不足 → 拒绝（合并后仍不达标时，即使总量达标）', () => {
   const pages = [...passingPages().slice(0, 6), makePage(7, { chars: 300 })];
   const gate = evaluateGates({ pages, images: passingImages() });
   assert.equal(gate.ok, false);
   assert.ok(gate.reasons.some((r) => r.includes('低于 400')), gate.reasons.join('；'));
+});
+
+test('过短页已在切分阶段并入相邻页时，门禁按合并结果放行', () => {
+  // 两个短页（各 300 字）合并成第 1 页（600 字），其余保持达标。
+  const merged = Array.from({ length: 6 }, (_, i) => makePage(i + 1));
+  const gate = evaluateGates({ pages: merged, images: [coverImage, ...shotImages(8)] });
+  assert.equal(gate.ok, true, gate.reasons.join('；'));
 });
 
 test('h2 分节不足 → 拒绝', () => {

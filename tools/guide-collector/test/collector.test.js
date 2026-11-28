@@ -46,6 +46,33 @@ test('--force 无视 priority 排序与 status，并标记 forced', () => {
   assert.ok(queue.every((item) => item.forced === true));
 });
 
+test('--force 点名已发布过的系列：忽略幂等去重，照常入队', () => {
+  const state = emptyState();
+  markPublished(state, { series: 'b-game', sourceUrl: 'https://gamersky.com/a/', pages: 5 });
+  const { queue, skipped } = selectSeries({
+    picks,
+    state,
+    taken: new Set(['b-game']),
+    limit: 3,
+    forced: ['b-game'],
+  });
+  assert.deepEqual(queue.map((item) => item.series), ['b-game']);
+  assert.equal(queue[0].forced, true);
+  assert.deepEqual(skipped, []);
+});
+
+test('--force 点名不存在的 slug：静默跳过，不影响其它条目', () => {
+  const { queue, skipped } = selectSeries({
+    picks,
+    state: emptyState(),
+    taken: new Set(),
+    limit: 3,
+    forced: ['nope-game', 'a-game'],
+  });
+  assert.deepEqual(queue.map((item) => item.series), ['a-game']);
+  assert.deepEqual(skipped, []);
+});
+
 test('幂等：state 里已有该系列时不重复发布', () => {
   const state = emptyState();
   markPublished(state, { series: 'b-game', sourceUrl: 'https://gamersky.com/a/', pages: 5 });
@@ -54,9 +81,52 @@ test('幂等：state 里已有该系列时不重复发布', () => {
   assert.deepEqual(skipped.map((item) => item.series), ['b-game']);
 });
 
-test('幂等：已占用文件名参与去重', () => {
-  const taken = new Set(['b-game-1']);
-  const { queue } = selectSeries({ picks, state: emptyState(), taken, limit: 3 });
+test('幂等：已占用文件名参与去重（第 1 页与任意续页 slug）', () => {
+  // 无 state 记录时也要靠 taken 命中：第 1 页 <series>.md、历史 <series>-1、任意续页 -<n>。
+  for (const occupied of ['b-game', 'b-game-1', 'b-game-2', 'b-game-7']) {
+    const { queue } = selectSeries({
+      picks,
+      state: emptyState(),
+      taken: new Set([occupied]),
+      limit: 3,
+    });
+    assert.deepEqual(
+      queue.map((item) => item.series),
+      ['a-game'],
+      `占用 ${occupied} 时应跳过 b-game`,
+    );
+  }
+});
+
+test('幂等：state 记录里的各续页 slug 也参与去重', () => {
+  const state = emptyState();
+  markPublished(state, {
+    series: 'b-game',
+    sourceUrl: 'https://gamersky.com/a/',
+    pages: [
+      { page: 1, sourceUrl: 'https://gamersky.com/a/', splitMode: 'source-page' },
+      { page: 2, sourceUrl: 'https://gamersky.com/a_2.shtml', splitMode: 'source-page' },
+    ],
+  });
+  // 清空被占用的第 1 页文件名，只留续页占用：仍应判定重复。
+  const taken = new Set(['b-game-2']);
+  const { queue } = selectSeries({ picks, state, taken, limit: 3 });
+  assert.deepEqual(queue.map((item) => item.series), ['a-game']);
+});
+
+test('state.pages[] 新形态也能枚举续页 slug', () => {
+  const state = emptyState();
+  markPublished(state, {
+    series: 'b-game',
+    sourceUrl: 'https://gamersky.com/a/',
+    pages: [
+      { page: 1, sourceUrl: 'https://gamersky.com/a/' },
+      { page: 2, sourceUrl: 'https://gamersky.com/a_2.shtml' },
+      { page: 3, sourceUrl: 'https://gamersky.com/a_3.shtml' },
+    ],
+  });
+  const taken = new Set(['b-game-3']);
+  const { queue } = selectSeries({ picks, state, taken, limit: 3 });
   assert.deepEqual(queue.map((item) => item.series), ['a-game']);
 });
 
@@ -81,6 +151,37 @@ test('markSkipped 记录原因且不覆盖 publishedAt', () => {
   markSkipped(state, 'z-game', '质量门未通过');
   assert.equal(state.series['z-game'].skippedReason, '质量门未通过');
   assert.equal(state.series['z-game'].pages, 0);
+});
+
+test('markPublished 记录 ADR-0003 追溯字段：fetchedAt / authorization / pages[]', () => {
+  const state = emptyState();
+  const record = markPublished(state, {
+    series: 'elden-ring',
+    sourceUrl: 'https://gamersky.com/a/',
+    contentHash: 'hash',
+    pages: 7,
+    forced: true,
+    publishedAt: '2026-11-28',
+    fetchedAt: '2026-11-28T09:00:00.000Z',
+    authorization: 'manual-review',
+    pageRecords: [
+      { page: 1, sourceUrl: 'https://gamersky.com/a/', splitMode: 'source-page' },
+      { page: 2, sourceUrl: 'https://gamersky.com/a_2.shtml', splitMode: 'source-page' },
+    ],
+  });
+  // 兼容旧调用：只给数字页数也能正常写记录。
+  assert.equal(record.fetchedAt, '2026-11-28T09:00:00.000Z');
+  assert.equal(record.authorization, 'manual-review');
+  assert.deepEqual(record.pages, [
+    { page: 1, sourceUrl: 'https://gamersky.com/a/', splitMode: 'source-page' },
+    { page: 2, sourceUrl: 'https://gamersky.com/a_2.shtml', splitMode: 'source-page' },
+  ]);
+  // 旧记录缺字段时 loadState + markSkipped/markPublished 都不报错，也不补造数据。
+  const legacy = { version: 1, series: { old: { sourceUrl: 'https://x.com/a', pages: 3 } } };
+  markSkipped(legacy, 'old', '门禁不过');
+  assert.equal(legacy.series.old.pages, 3);
+  assert.equal(legacy.series.old.fetchedAt, null);
+  assert.equal(legacy.series.old.skippedReason, '门禁不过');
 });
 
 test('parseArgs 解析 --dry-run 与 --force 列表', () => {

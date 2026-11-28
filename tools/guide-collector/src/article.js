@@ -42,7 +42,13 @@ export function validateFrontmatter(fm) {
   need(typeof fm.heroAlt === 'string' && fm.heroAlt.trim(), 'heroAlt 缺失');
   need(typeof fm.heroCredit === 'string' && fm.heroCredit.trim(), 'heroCredit 缺失');
   need(['report', 'photoessay', 'brief'].includes(fm.format), `format 非法：${String(fm.format)}`);
-  need(typeof fm.series === 'string' && SERIES_PATTERN.test(fm.series), `series 不是合法 slug：${String(fm.series)}`);
+  // series 同时是路由段与文件名前缀：必须是 kebab，且不再使用 guide- 前缀。
+  need(
+    typeof fm.series === 'string'
+      && SERIES_PATTERN.test(fm.series)
+      && !/^guide-/.test(fm.series),
+    `series 不是合法 slug：${String(fm.series)}`,
+  );
   need(Number.isInteger(fm.page) && fm.page > 0, `page 必须是正整数：${String(fm.page)}`);
   need(
     typeof fm.sourceLine === 'string' && fm.sourceLine.trim() && !/https?:\/\//.test(fm.sourceLine),
@@ -103,6 +109,7 @@ function insertImages(markdown, images, base, altText) {
  * @param {object} [params.meta] GameMeta 回填字段
  * @param {object} [params.content] LLM 元数据 {deck,tags,heroAlt,headings}
  * @param {string} [params.date] 发布日期 YYYY-MM-DD
+ * @param {string} [params.splitMode] 切分方式（source-page | by-h2），随页落盘溯源
  */
 export function assembleSeries({
   pick,
@@ -112,6 +119,7 @@ export function assembleSeries({
   meta = {},
   content = {},
   date = new Date().toISOString().slice(0, 10),
+  splitMode = '',
 }) {
   if (!pick?.series) throw new Error('assembleSeries 需要 pick.series');
   const title = sanitizeTitle(pick.title || '攻略') || '攻略';
@@ -122,9 +130,12 @@ export function assembleSeries({
   const tags = [
     ...new Set([...(content.tags ?? []).filter(Boolean), ...(meta.genres ?? []).slice(0, 3), '攻略']),
   ].slice(0, 8);
-  const heroImage = images.find((image) => image.role === 'cover');
+  const heroImage = images.find((image) => image.role === 'cover' || image.page === 1);
+  // 无封面时组装阶段就失败：调用方（pipeline）必须先把配图问题降级成占位素材再进来。
   if (!heroImage) throw new Error('assembleSeries 缺少封面，无法成稿');
-  const heroAlt = content.heroAlt?.trim() || `${title} Steam 官方封面素材`;
+  // --force 且官方素材整体不可用时，封面是中性占位图：文案如实说明，不假装是官方素材。
+  const heroAlt = content.heroAlt?.trim()
+    || (heroImage.placeholder ? `${title}（本系列暂无官方素材）` : `${title} Steam 官方封面素材`);
 
   const shotsByPage = new Map();
   for (const image of images) {
@@ -140,10 +151,14 @@ export function assembleSeries({
         ? [{ label: 'Steam 商店页', href: `https://store.steampowered.com/app/${pick.steamAppid}/?l=schinese` }]
         : [];
 
+  // splitMode 从调用方透传（fetchSeries 的结果）；缺省时按空串落记录，不伪造。
+  const fetchedSplitMode = typeof splitMode === 'string' ? splitMode : '';
   const usedTitles = new Set();
   const pages = cleaned.map((block, index) => {
     const page = block.page ?? index + 1;
     const slug = pageSlug(pick.series, page);
+    // 每页的来源与切分方式随页落盘，供 state.json 的 pages[] 记录（ADR-0003 溯源）。
+    const pageSourceUrl = block.sourceUrl || '';
     let pageTitle = block.title ? sanitizeTitle(block.title) : '';
     if (!pageTitle || pageTitle === baseTitle || usedTitles.has(pageTitle)) {
       pageTitle = `${baseTitle}（第 ${page} 页）`;
@@ -163,8 +178,14 @@ export function assembleSeries({
     }
 
     markdown = insertImages(markdown, shotsByPage.get(page) ?? [], config.paths.articles, '实机画面');
+    // 来源行只由 frontmatter.sourceLine 驱动渲染（ArticleView.astro），正文不再手写同一行，
+    // 否则每页会出现两行来源信息。
     const sourceLine = `资料来源：${channelLabel}`;
-    markdown = `${markdown.replace(/\n+$/, '')}\n\n${sourceLine}\n`;
+    markdown = `${markdown.replace(/\n+$/, '')}\n`;
+    if (heroImage.placeholder) {
+      // 强制发布且官方素材不可用：正文如实说明，读者不会以为存在缺失的官方图。
+      markdown += '\n> 本系列暂无官方素材，配图为占位示意图。\n';
+    }
 
     const frontmatter = {
       title: pageTitle,
@@ -195,6 +216,8 @@ export function assembleSeries({
     return {
       slug,
       page,
+      sourceUrl: pageSourceUrl,
+      splitMode: fetchedSplitMode,
       frontmatter,
       markdown,
       file: `${slug}.md`,

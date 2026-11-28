@@ -97,15 +97,52 @@ test('回填 GameMeta 并自动生成 Steam 商店链接', () => {
   assert.ok(!/gamersky|3dmgame/i.test(JSON.stringify(fm)));
 });
 
-test('hero 为相对图片路径；文末来源行为纯文本无链接', () => {
+test('hero 为相对图片路径；来源行只走 frontmatter，正文不手写', () => {
   const { pages } = build();
   for (const page of pages) {
     assert.equal(page.frontmatter.hero, '../../assets/guides/elden-ring/cover.webp');
-    assert.match(page.markdown.trimEnd().split('\n').at(-1), /^资料来源：游民星空$/);
+    assert.equal(page.frontmatter.sourceLine, '资料来源：游民星空');
+    // 正文里不应再出现「资料来源」，渲染由 ArticleView.astro 依据 sourceLine 完成。
+    assert.equal((page.markdown.match(/资料来源/g) ?? []).length, 0);
     assert.ok(!/\[.*\]\(http/.test(page.markdown));
     assert.ok(page.output.startsWith('---'));
     assert.match(page.output, /desk: "guides"/);
   }
+});
+
+test('每页携带 sourceUrl 与 splitMode，供 state.pages[] 溯源', () => {
+  const cleanedWithSource = cleaned.map((block, index) => ({
+    ...block,
+    sourceUrl: `https://gamersky.com/a_${index + 1}.shtml`,
+  }));
+  const { pages } = assembleSeries({
+    pick: { title: '艾尔登法环', series, steamAppid: 1245620, gameSlug: '' },
+    channelLabel: '游民星空',
+    cleaned: cleanedWithSource,
+    images,
+    meta,
+    content: {},
+    splitMode: 'source-page',
+  });
+  assert.deepEqual(pages.map((page) => page.splitMode), ['source-page', 'source-page', 'source-page']);
+  assert.deepEqual(
+    pages.map((page) => page.sourceUrl),
+    cleanedWithSource.map((block) => block.sourceUrl),
+  );
+});
+
+test('--force 且官方素材不可用：占位封面的 heroAlt 如实说明', () => {
+  const placeholderCover = { role: 'cover', placeholder: true, file: path.join(config.paths.assets, series, 'placeholder.webp') };
+  const { pages } = assembleSeries({
+    pick: { title: '艾尔登法环', series, steamAppid: 1245620, gameSlug: '' },
+    channelLabel: '游民星空',
+    cleaned,
+    images: [placeholderCover],
+    meta,
+    content: {},
+  });
+  assert.match(pages[0].frontmatter.heroAlt, /本系列暂无官方素材/);
+  assert.match(pages[0].markdown, /本系列暂无官方素材/);
 });
 
 test('正文插图引用本地图，且配图不重复占位', () => {
@@ -144,6 +181,7 @@ test('validateFrontmatter 逐字段拒绝非法值', () => {
   assert.ok(validateFrontmatter({ ...good, format: 'longread' }).length > 0);
   assert.ok(validateFrontmatter({ ...good, sourceLine: '资料来源：https://x.com' }).some((i) => i.includes('sourceLine')));
   assert.ok(validateFrontmatter({ ...good, series: 'Bad Slug' }).length > 0);
+  assert.ok(validateFrontmatter({ ...good, series: 'guide-elden-ring' }).some((i) => i.includes('series')));
   assert.ok(validateFrontmatter({ ...good, hero: 'https://cdn/x.webp' }).some((i) => i.includes('hero')));
 });
 

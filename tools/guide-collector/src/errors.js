@@ -50,9 +50,10 @@ export class GuideWriteError extends GuideFetchError {
   }
 }
 
-/** 配图失败：封面拿不到，整系列不成稿。 */
+/** 配图失败：封面拿不到。created 记录本轮已落盘的新图，供上层回滚，不留孤儿素材。 */
 export class GuideImageError extends GuideFetchError {
-  constructor(message, options = {}) {
+  constructor(message, { created = [], ...options } = {}) {
     super(message, 'image-error', options);
+    this.created = created;
   }
 }

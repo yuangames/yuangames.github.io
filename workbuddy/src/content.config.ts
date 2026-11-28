@@ -69,11 +69,20 @@ const articles = defineCollection({
       // A guide series files one game's walkthrough across several pages, so a desk list would
       // otherwise print N cards that all open the same story. Absent means single-page, which
       // is every article written before the field existed.
-      series: z.string().optional(), // doubles as the route segment of the first page
+      // It also doubles as the route segment and the filename prefix, so anything but a
+      // lowercase kebab slug would break both -- hence the regex, not just "a string".
+      series: z
+        .string()
+        .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'series 必须是小写 kebab-case')
+        .refine((value) => !/^guide-/.test(value), 'series 不再加 guide- 前缀')
+        .optional(),
       page: z.coerce.number().int().positive().optional(), // its place in the series, from 1
       // The grey line at the foot of the page: plain text, never a link, because it credits
       // the source rather than sending readers off-site.
-      sourceLine: z.string().optional(),
+      sourceLine: z
+        .string()
+        .refine((value) => !/https?:\/\//i.test(value), 'sourceLine 不能含链接')
+        .optional(),
     }),
 });
 

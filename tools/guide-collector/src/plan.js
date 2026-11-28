@@ -5,9 +5,9 @@ import { isDuplicate } from './state.js';
 /**
  * 选出本轮候选。limit <= 0 表示不限量。返回 { queue, skipped }。
  *
- * - 正常模式：只看 status === 'pending'，按 priority 从高到低取，受 limit 约束。
- * - --force 模式：只发布会被点名的系列，忽略 priority 排序、status 与 limit，但仍受幂等约束；
- *   被点名却已发布过的记为 skipped(reason=duplicate)。
+ * - 正常模式：只看 status === 'pending'，按 priority 从高到低取，受 limit 约束，受幂等约束。
+ * - --force 模式：只发布会被点名的系列，忽略 priority 排序、status、limit 与幂等去重——
+ *   手动越门的语义就是「即使已发布过也要再发一次」，重复请求是操作失误而非状态异常。
  */
 export function selectSeries({ picks, state, taken = new Set(), limit = 3, forced = [] }) {
   const forcedSet = new Set(forced.map((slug) => String(slug).trim()).filter(Boolean));
@@ -20,10 +20,11 @@ export function selectSeries({ picks, state, taken = new Set(), limit = 3, force
   const skipped = [];
   const seen = new Set();
 
-  const push = (pick, forcedRun) => {
+  const push = (pick, forcedRun, { ignoreDuplicate = false } = {}) => {
     if (seen.has(pick.series)) return;
     seen.add(pick.series);
-    const duplicate = isDuplicate({ series: pick.series, sourceUrl: pick.sourceUrl }, state, taken);
+    const duplicate = !ignoreDuplicate
+      && isDuplicate({ series: pick.series, sourceUrl: pick.sourceUrl }, state, taken);
     if (duplicate) {
       skipped.push({ series: pick.series, reason: 'duplicate', forced: forcedRun });
       return;
@@ -36,7 +37,7 @@ export function selectSeries({ picks, state, taken = new Set(), limit = 3, force
     const bySeries = new Map(ordered.map((pick) => [pick.series, pick]));
     for (const slug of forced) {
       const pick = bySeries.get(slug);
-      if (pick) push(pick, true);
+      if (pick) push(pick, true, { ignoreDuplicate: true });
     }
     return { queue, skipped };
   }

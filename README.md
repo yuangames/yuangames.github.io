@@ -133,9 +133,9 @@ pnpm collect -- --dry-run    # 只演算，不落盘
 
 GitHub Actions 每日自动执行一次（`.github/workflows/collect-guides.yml`，UTC 17:03 / 北京次日 01:03，错开游戏库的 16:17），也支持手动触发与 dry-run。
 
-可用环境变量：`GUIDES_LIMIT`（补库期 3 篇，系列库存 < 30 时回落至 1 篇，回落逻辑由脚本判定），以及复用的 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`。
+节奏回落由 workflow 决定、不靠脚本自判：`collect-guides.yml` 的 `Plan cadence` 步骤先统计 `state.json` 里已有 `publishedAt` 的系列数，**库存 < 30（补库期）**用 `GUIDES_LIMIT=3`（每日 3 篇），**库存 ≥ 30（维持期）**在采集命令追加 `--limit 1`（每日 1 篇）。可用环境变量：`GUIDES_LIMIT`（默认上限 3）、`COLLECTOR_LIMIT` 与 `COLLECTOR_BACKLOG_THRESHOLD`，以及复用的 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`。
 
-> 质量门硬指标：全系列合计 ≥3000 字且单页 ≥400 字、h2 分节 ≥5、配图 ≥8 张且第 1 页必有封面、正文无残留站名/外链/水印、frontmatter 通过 schema。命中任一项即跳过该系列；`--force <series>` 可绕过全部门槛发布指定游戏，并在提交信息中标注 forced。采集器本体随工单 02–04 落地，命令路径以上述为准。
+> 质量门硬指标：全系列合计 ≥3000 字且单页 ≥400 字（过短分页章节先并入相邻页，合并后仍不足才拒发）、h2 分节 ≥5、配图 ≥8 张且第 1 页必有封面、正文无残留站名/外链/水印、frontmatter 通过 schema。命中任一项即跳过该系列；`--force <series>` 可绕过全部门槛与幂等去重发布指定游戏，官方素材不可用时以占位图降级发布，并在提交信息中标注 forced。采集器本体随工单 02–04 落地，命令路径以上述为准。
 
 ### 方式二：手动放置
 

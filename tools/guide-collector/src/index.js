@@ -26,6 +26,8 @@ async function loadFetcher() {
 const today = () => new Date().toISOString().slice(0, 10);
 
 async function publishSeries(state, item, fetcher) {
+  const forced = Boolean(item.forced);
+  const startedAt = new Date().toISOString();
   const fetched = await fetcher.fetchSeries(item, { channel: item.channelOverride ?? null });
   const channelLabel = getChannel(fetched.channel)?.label ?? fetched.channel ?? '网络';
 
@@ -40,6 +42,7 @@ async function publishSeries(state, item, fetcher) {
     fetched: { ...fetched, channelLabel },
     meta,
     assets: normalized.assets,
+    deps: { forced },
   });
 
   if (!result.ok) {
@@ -50,14 +53,30 @@ async function publishSeries(state, item, fetcher) {
   }
 
   // 全部门禁通过后才落盘；写出失败由 writePages 回滚并转成 markSkipped。
-  const files = await writePages(result.pages);
+  // 图片的回滚交给 processSeries 的失败分支，这里只处理页面写盘失败后的清理。
+  let files;
+  try {
+    files = await writePages(result.pages);
+  } catch (error) {
+    console.error(`[run] ${item.series} 写盘失败：${error.message}`);
+    markSkipped(state, item.series, `写盘失败：${error.message}`, { sourceUrl: fetched.sourceUrl });
+    return;
+  }
   markPublished(state, {
     series: item.series,
     sourceUrl: fetched.sourceUrl,
     contentHash: fetched.contentHash,
     pages: result.state.pages,
-    forced: Boolean(item.forced),
+    pageRecords: result.pages.map((page) => ({
+      page: page.page,
+      sourceUrl: page.sourceUrl,
+      splitMode: fetched.splitMode,
+    })),
+    forced,
     publishedAt: today(),
+    fetchedAt: startedAt,
+    // 采集路线已在 ADR-0003 下确认授权口径；此处如实登记，便于追溯。
+    authorization: 'manual-review',
   });
   console.log(`[run] ${item.series} 已发布 ${files.length} 页，配图 ${result.images.length} 张`);
 }

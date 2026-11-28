@@ -5,6 +5,10 @@ import { findResidualNoise } from './filters.js';
 import { countChars, countH2 } from './clean.js';
 import { validateFrontmatter } from './article.js';
 
+/**
+ * 剥掉可能的「资料来源」行再量字数。来源行现在只由 frontmatter 的 sourceLine 渲染，
+ * 正文不再手写；这里保留兼容，是为了不把历史遗留或外部喂进来的残留行误计入正文字数。
+ */
 const bodyWithoutSourceLine = (page) =>
   String(page.markdown ?? '')
     .split('\n')
@@ -68,7 +72,8 @@ export function evaluateGates({ pages = [], images = [], forced = false }) {
     reasons.push('第 1 页缺少封面');
   }
 
-  // 残留站名/外链/水印：逐页扫（文末「资料来源」行是白名单，它本来就该带站名）。
+  // 残留站名/外链/水印：逐页扫。来源行只走 frontmatter.sourceLine 渲染，正文里本就不该有；
+  // bodyWithoutSourceLine 只是兼容旧稿，命中残留即按噪声报出，不另开白名单。
   const hits = new Set();
   for (const page of pages) {
     for (const hit of findResidualNoise(bodyWithoutSourceLine(page))) hits.add(hit);

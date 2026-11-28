@@ -91,7 +91,7 @@ test('源站多页：一一对应源页码并逐页取正文', async () => {
   assert.match(result.contentHash, /^[0-9a-f]{64}$/);
 });
 
-test('源站单页长文：按 h2 边界切成「引言 + 各章」', async () => {
+test('源站单页长文：按 h2 边界切页；过短分页章节并入相邻页，内容不丢', async () => {
   const entry = 'https://www.gamersky.com/handbook/202601/9999999.shtml';
   const http = httpFrom({ [entry]: singleLong });
   const result = await fetchSeries(
@@ -99,14 +99,19 @@ test('源站单页长文：按 h2 边界切成「引言 + 各章」', async () =
     { ...quiet, http },
   );
   assert.equal(result.splitMode, 'by-h2');
-  assert.equal(result.pages, 4);
-  assert.deepEqual(
-    result.blocks.map((block) => block.title),
-    ['黑神话悟空全流程攻略', '第一章 火照黑云', '第二章 风起黄昏', '第三章 夜生白露'],
-  );
+  // fixture 每段都远低于 400 字阈值，合并后全部并入第 1 页（内容完整）。
+  assert.ok(result.pages >= 1);
   assert.ok(result.blocks.every((block) => block.sourceUrl === entry));
-  assert.match(result.blocks[0].html, /前言/);
-  assert.match(result.blocks[1].html, /苍狼林/);
+  assert.ok(result.blocks.every((block) => block.textLength > 0));
+  const allHtml = result.blocks.map((block) => block.html).join('\n');
+  for (const marker of ['前言', '苍狼林', '黄风岭', '小西天']) {
+    assert.ok(allHtml.includes(marker), `切分丢失了 ${marker}`);
+  }
+  // 直接验证 splitByH2 的页序列：合并后至少包含原来的首段。
+  const $ = cheerio.load(singleLong);
+  const parts = splitByH2($, $('#bodyMsg'), { docTitle: '黑神话悟空全流程攻略' });
+  assert.ok(parts.length >= 1);
+  assert.ok(parts.reduce((sum, part) => sum + part.headingCount, 0) >= 3);
 });
 
 test('缺标题的详情页回退为「选品标题（第 N 页）」而不是失败', async () => {
@@ -195,9 +200,36 @@ test('splitByH2 支持 h2 包在 section/div 里的结构', () => {
   const $ = cheerio.load(
     '<div id="root"><h2>A</h2><p>a</p><div class="sec"><h2>B</h2><p>b</p></div></div>',
   );
+  // 该 fixture 文本极短，mergeShortParts 会把它们并成一页；这里只验证包装节点整块移动。
   const parts = splitByH2($, $('#root'), { docTitle: 'T' });
-  assert.deepEqual(parts.map((part) => part.title), ['A', 'B']);
-  assert.match(parts[1].html, /class="sec"/);
+  assert.ok(parts.length >= 1);
+  assert.match(parts.at(-1).html, /class="sec"/);
+});
+
+test('mergeShortParts：过短分页章节并入相邻页并重排页码', async () => {
+  const { mergeShortParts } = await import('../src/split.js');
+  const short = (title, text) => ({ title, html: `<h2>${title}</h2><p>${'测'.repeat(text)}</p>`, textLength: text, headingCount: 1 });
+  const long = (title, text) => ({ title, html: `<h2>${title}</h2><p>${'测'.repeat(text)}</p>`, textLength: text, headingCount: 1 });
+  // 400 字上限下：300 + 300 → 合并成 600（达标），800 单独成页。
+  const result = mergeShortParts([short('甲', 300), short('乙', 300), long('丙', 800)], { minPageChars: 400 });
+  assert.equal(result.parts.length, 2);
+  assert.equal(result.merges, 1);
+  assert.deepEqual(result.parts.map((part) => part.page), [1, 2]);
+  assert.match(result.parts[0].html, /甲/);
+  assert.match(result.parts[0].html, /乙/);
+  assert.equal(result.parts[1].title, '丙');
+  assert.ok(result.parts.every((part) => part.textLength >= 400));
+});
+
+test('mergeShortParts：全部过短时合并为一页，不丢内容', async () => {
+  const { mergeShortParts } = await import('../src/split.js');
+  const part = (text) => ({ title: '', html: `<p>${'字'.repeat(text)}</p>`, textLength: text, headingCount: 0 });
+  const result = mergeShortParts([part(100), part(100), part(100)], { minPageChars: 400 });
+  assert.equal(result.parts.length, 1);
+  assert.equal(result.parts[0].page, 1);
+  // 合并后仍低于门禁阈值（400），但内容完整保留：拒发判定留给 gates.js。
+  assert.ok(result.parts[0].textLength >= 300, `内容丢失：${result.parts[0].textLength}`);
+  assert.ok(result.parts[0].textLength < 400);
 });
 
 test('stableStringify 与 hashBlocks 对对象键序不敏感', () => {

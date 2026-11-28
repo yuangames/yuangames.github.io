@@ -58,13 +58,34 @@ async function toWebp(buffer) {
   return null;
 }
 
-async function saveImage(url, file, download) {
+async function saveImage(url, file, download, created) {
   const buffer = Buffer.from(await download(url));
   const webp = await toWebp(buffer);
   if (!webp) throw new Error(`压缩后仍超过 ${config.image.maxBytes} 字节：${url}`);
   await fs.mkdir(path.dirname(file), { recursive: true });
+  // 只有「下载前不存在」的文件才算本轮新增：回滚时不能把上一轮的资产一起删掉。
+  const existed = await fs.stat(file).then(() => true).catch(() => false);
   await fs.writeFile(file, webp);
+  if (!existed) created.push(file);
   return { file, bytes: webp.length };
+}
+
+/**
+ * 强制发布时的降级素材：官方图全部不可用，但正文仍要发。
+ * 一张中性的深色占位图充当封面，alt 文案说明原因；真实资产恢复后再次采集会覆盖它。
+ */
+export async function writePlaceholderImage({ series, dir = config.paths.assets, created = [] }) {
+  const file = path.join(dir, series, 'placeholder.webp');
+  const webp = await sharp({
+    create: { width: 1280, height: 720, channels: 3, background: { r: 28, g: 28, b: 30 } },
+  })
+    .webp({ quality: 80 })
+    .toBuffer();
+  await fs.mkdir(path.dirname(file), { recursive: true });
+  const existed = await fs.stat(file).then(() => true).catch(() => false);
+  await fs.writeFile(file, webp);
+  if (!existed) created.push(file);
+  return { role: 'cover', placeholder: true, url: '', file, bytes: webp.length };
 }
 
 /**
@@ -76,7 +97,7 @@ async function saveImage(url, file, download) {
  * @param {string} params.series 系列 slug，决定落盘目录
  * @param {Function} [params.download] 可注入的下载器 (url) => ArrayBuffer|Buffer
  * @param {string} [params.dir] 落盘根目录，默认 config.paths.assets
- * @returns {Promise<{images:Array,failures:string[]}>}
+ * @returns {Promise<{images:Array,failures:string[],created:string[]}>}
  */
 export async function fetchGuideImages({ appid, assets = {}, series, download, dir = config.paths.assets }) {
   if (!appid) throw new Error('fetchGuideImages 需要 steamAppid');
@@ -109,11 +130,13 @@ export async function fetchGuideImages({ appid, assets = {}, series, download, d
     return res.arrayBuffer();
   });
 
+  // 本轮新增的文件：门禁不过或写盘失败时回滚，不留孤儿素材。既有资产不动。
+  const created = [];
   const failures = [];
   let cover = null;
   for (const url of coverCandidates) {
     try {
-      const saved = await saveImage(url, path.join(target, 'cover.webp'), fetcher);
+      const saved = await saveImage(url, path.join(target, 'cover.webp'), fetcher, created);
       cover = { role: 'cover', url, ...saved };
       break;
     } catch (error) {
@@ -121,18 +144,21 @@ export async function fetchGuideImages({ appid, assets = {}, series, download, d
     }
   }
   if (!cover) {
-    throw new GuideImageError(`封面下载失败，无法成稿：${failures.join('；') || '没有可用封面素材'}`);
+    throw new GuideImageError(
+      `封面下载失败：${failures.join('；') || '没有可用封面素材'}`,
+      { created },
+    );
   }
 
   const images = [cover];
   for (let index = 0; index < shotUrls.length; index += 1) {
     const url = shotUrls[index];
     try {
-      const saved = await saveImage(url, path.join(target, `shot-${index + 1}.webp`), fetcher);
+      const saved = await saveImage(url, path.join(target, `shot-${index + 1}.webp`), fetcher, created);
       images.push({ role: `shot-${index + 1}`, url, ...saved });
     } catch (error) {
       failures.push(`shot-${index + 1}：${error.message}`);
     }
   }
-  return { images, failures };
+  return { images, failures, created };
 }

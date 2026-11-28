@@ -18,7 +18,7 @@ node test/fixtures-demo.js         # fixture 演示：多页映射 + h2 切分
 | 路径 | 作用 |
 | --- | --- |
 | `data/picks.json` | 选品池种子（人工维护），每条含 `title`/`series`/`steamAppid`/`gameSlug`/`priority`/`status` |
-| `state.json` | 幂等进度：每个系列的 `sourceUrl`、`contentHash`、`pages`、`publishedAt`、`forced`、`skippedReason` |
+| `state.json` | 幂等进度：每个系列的 `sourceUrl`、`contentHash`、`pages`（数字或每页 `{page,sourceUrl,splitMode}`）、`publishedAt`、`forced`、`fetchedAt`、`authorization`、`skippedReason` |
 | `src/config.js` | 路径、环境变量与抓取节奏（超时/重试/页间间隔/页数上限） |
 | `src/picks.js` | 选品池读取与字段校验 |
 | `src/plan.js` | 选品排序、limit 截断、幂等去重 |
@@ -43,8 +43,8 @@ node test/fixtures-demo.js         # fixture 演示：多页映射 + h2 切分
 
 - **清洗**：HTML→Markdown，原句逐字保留；删除第三方站名及变体、所有 `<a>`（保留文字）、水印文本与版权角标；源站图片一律丢弃。词表在 `src/filters.js`，可用 `config.clean` 或调用参数覆盖。
 - **配图**：只从 Steam 官方 CDN（`*.steampowered.com` / `*.steamstatic.com`，排除商店页）取胶囊图/头图/截图，压缩为 WebP（长边 ≤1600、单张 ≤300KB、单系列 ≤12 张、图床累计 ≤300MB）。
-- **质量门**：全系列合计 ≥3000 字且单页 ≥400 字、h2 ≥5、配图 ≥8 且第 1 页有封面、无残留站名/外链/水印、frontmatter 通过 schema；`--force` 绕过全部并在 state 标记 `forced: true`。任一不过只跳过该系列，不落半成品；写盘失败自动回滚已写页面。
-- **落盘命名**：第 1 页 `<series>.md`，续页 `<series>-<n>.md`，与 `[page].astro` 的 `/<desk>/<series>/<n>` 路由一致；每页带 `series`/`page`/`sourceLine`，文末追加纯文本「资料来源：<站名>」。
+- **质量门**：全系列合计 ≥3000 字且单页 ≥400 字（切分阶段先把过短分页章节并入相邻页，门禁再复核，合并后仍不足才拒发）、h2 ≥5、配图 ≥8 且第 1 页有封面、无残留站名/外链/水印、frontmatter 通过 schema；`--force` 绕过全部门槛**与幂等去重**并在 state 标记 `forced: true`，官方素材整体不可用时以占位图降级发布（正文注明「本系列暂无官方素材」）。任一不过只跳过该系列，不落半成品；门禁不过或写盘失败都会回滚本轮新下载的图片。
+- **落盘命名**：第 1 页 `<series>.md`，续页 `<series>-<n>.md`，与 `[page].astro` 的 `/<desk>/<series>/<n>` 路由一致；每页带 `series`/`page`/`sourceLine`，来源行只由 `sourceLine` 字段渲染，正文不手写第二行。
 
 ## 环境变量（05 自动化用）
 

@@ -4,7 +4,7 @@ import { config } from './config.js';
 
 const SYSTEM = [
   '你是中文游戏站的攻略编辑。只输出 JSON，不要输出解释文字。',
-  '根据游戏资料与既有小节标题，生成：deck（1-2 句中文导语）、tags（3-6 个标签）、heroAlt（封面图替代文本）、headings（逐条规范化后的小节标题数组）。',
+  '根据游戏资料与既有分页章节标题，生成：deck（1-2 句中文导语）、tags（3-6 个标签）、heroAlt（封面图替代文本）、headings（逐条规范化后的分页章节标题数组）。',
   '硬性要求：不得改写、扩写或翻译正文句子；headings 数量必须与输入的 titles 数量一致，按原顺序一一对应，只做去站名、去标点、去多余空白这类规范化。',
 ].join('\n');
 
@@ -91,7 +91,7 @@ export async function generateMeta({ title, meta = {}, headings = [] }, deps = {
       meta.publisher ? `发行商：${meta.publisher}` : '',
       meta.releaseDate ? `发售：${meta.releaseDate}` : '',
       (meta.genres ?? []).length ? `类型：${meta.genres.join(' / ')}` : '',
-      headings.length ? `既有小节标题（按顺序，共 ${headings.length} 条）：\n${headings.map((h, i) => `${i + 1}. ${h}`).join('\n')}` : '',
+      headings.length ? `既有分页章节标题（按顺序，共 ${headings.length} 条）：\n${headings.map((h, i) => `${i + 1}. ${h}`).join('\n')}` : '',
     ]
       .filter(Boolean)
       .join('\n');
