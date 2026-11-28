@@ -1,0 +1,23 @@
+---
+// The WeChat QR code shared by the footer and the colophon: the account readers follow, set
+// on white at 84px and kept png so the build does not soften its modules. Pass the contact
+// rows that sit beside it as children.
+import { Image } from 'astro:assets';
+import { contact, site } from '../../config';
+---
+
+<div class="flex items-start gap-5">
+  <Image
+    class="size-[84px] shrink-0 border-border bg-white p-1"
+    src={contact.qr}
+    alt={`${site.name}${contact.wechatLabel}二维码`}
+    width={84}
+    height={84}
+    format="png"
+    loading="lazy"
+  />
+  <div>
+    <p class="font-ui text-sm font-bold">{contact.wechatLabel}</p>
+    <slot />
+  </div>
+</div>
