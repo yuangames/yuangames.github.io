@@ -2,6 +2,7 @@
 // Astro 的 image() 只认仓库内路径，所以图床就是仓库本身。
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { randomUUID } from 'node:crypto';
 import sharp from 'sharp';
 import { config } from './config.js';
 import { downloadBuffer } from './http.js';
@@ -95,22 +96,39 @@ async function saveCandidate(url, role, filePath, download) {
 }
 
 /**
- * 六图全部成功才替换目录；任一角色耗尽候选都抛 GalleryError，由发布流程记入待审。
- * 先写临时目录，失败时旧图与旧文章均不受影响。
+ * 六图全部成功才进入提交；deferCommit 时由调用方协调文章提交并在成功后清理旧图备份。
+ * 临时目录与正式目录位于同一文件系统，提交失败或调用方回滚时恢复旧目录。
  */
 export async function fetchImages(game, slug, options = {}) {
   const assetsDir = options.assetsDir ?? config.paths.assets;
   const download = options.download ?? downloadBuffer;
+  const rename = options.rename ?? fs.rename;
   const dir = path.join(assetsDir, slug);
   const before = await bytes(assetsDir);
   if (before >= config.image.repoBudget) {
     throw new GalleryError('图床已达累计上限，六图无法齐备');
   }
 
-  const staging = path.join(assetsDir, `.${slug}-${process.pid}-${Date.now()}`);
+  const staging = path.join(assetsDir, `.${slug}-${process.pid}-${randomUUID()}`);
   const backup = `${staging}-old`;
   const saved = [];
   let backedUp = false;
+  let committed = false;
+  let finished = false;
+
+  const rollback = async () => {
+    if (finished) return;
+    try {
+      if (committed) await rename(dir, staging);
+      if (backedUp) await rename(backup, dir);
+    } catch (error) {
+      throw new Error(`图片回滚失败，备份保留在 ${backup}`, { cause: error });
+    }
+    committed = false;
+    backedUp = false;
+    await fs.rm(staging, { recursive: true, force: true });
+  };
+
   try {
     await fs.mkdir(staging, { recursive: true });
     for (const { role, urls } of buildImageCandidates(game)) {
@@ -138,25 +156,47 @@ export async function fetchImages(game, slug, options = {}) {
       }
     }
     if (saved.length !== GALLERY_ROLES.length) throw new GalleryError('画廊不足六张，进入待审');
-    // 目录切换也保留回滚点：重命名失败时恢复旧图，而不是先删除旧内容。
-    try {
-      await fs.access(dir);
-      await fs.rename(dir, backup);
-      backedUp = true;
-    } catch (error) {
-      if (error.code !== 'ENOENT') throw error;
-    }
-    await fs.rename(staging, dir);
-    backedUp = false;
-    await fs.rm(backup, { recursive: true, force: true }).catch((error) => {
-      console.warn(`[images] 旧图备份清理失败：${error.message}`);
-    });
-    return saved.map((image) => ({ ...image, file: path.join(dir, path.basename(image.file)) }));
   } catch (error) {
-    if (backedUp) await fs.rename(backup, dir).catch((restoreError) => {
-      console.error(`[images] 旧图恢复失败，备份保留在 ${backup}：${restoreError.message}`);
-    });
     await fs.rm(staging, { recursive: true, force: true });
     throw error;
   }
+
+  const images = saved.map((image) => ({ ...image, file: path.join(dir, path.basename(image.file)) }));
+  const commit = async () => {
+    if (finished || committed) return images;
+    try {
+      try {
+        await fs.access(dir);
+        await rename(dir, backup);
+        backedUp = true;
+      } catch (error) {
+        if (error.code !== 'ENOENT') throw error;
+      }
+      await rename(staging, dir);
+      committed = true;
+    } catch (error) {
+      try {
+        await rollback();
+      } catch (restoreError) {
+        throw new AggregateError([error, restoreError], '图片提交失败且回滚失败');
+      }
+      throw error;
+    }
+    return images;
+  };
+  const finish = async () => {
+    if (finished || !committed) return;
+    if (backedUp) {
+      await fs.rm(backup, { recursive: true, force: true }).catch((error) => {
+        console.warn(`[images] 旧图备份清理失败，备份保留在 ${backup}：${error.message}`);
+      });
+    }
+    backedUp = false;
+    finished = true;
+  };
+
+  if (options.deferCommit) return { images, commit, rollback, finish };
+  await commit();
+  await finish();
+  return images;
 }

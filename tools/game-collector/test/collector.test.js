@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import sharp from 'sharp';
 import {
   collectTopCandidates,
   parseListPage,
@@ -13,7 +14,7 @@ import {
 } from '../src/source.js';
 import { isReleasedPcGame, logoCandidatesFor, parseLanguages, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
 import { buildImageCandidates, fetchImages, GalleryError } from '../src/images.js';
-import { renderArticle, slugify } from '../src/article.js';
+import { renderArticle, slugify, writeArticle } from '../src/article.js';
 import { hashGame, stableStringify, migrateState, loadState } from '../src/state.js';import { config } from '../src/config.js';
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
 import { fallbackBody } from '../src/config.js';
@@ -462,6 +463,27 @@ test('六图候选按角色保持 byrutgame 优先、Steam 兜底', () => {
   assert.ok(candidates[1].urls.includes('https://img.byrutgame.org/shot-5.webp') === false);
 });
 
+test('文章写入或提交失败时保留旧稿并清理同目录临时文件', async (t) => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'collector-article-'));
+  const savedArticles = config.paths.articles;
+  config.paths.articles = dir;
+  t.after(async () => {
+    config.paths.articles = savedArticles;
+    await fs.rm(dir, { recursive: true, force: true });
+  });
+  const file = path.join(dir, 'game-test.md');
+  await fs.writeFile(file, '旧文章', 'utf8');
+  for (const stage of ['write', 'rename']) {
+    const fail = async () => { throw Object.assign(new Error(`${stage} disk full`), { code: 'ENOSPC' }); };
+    const options = stage === 'write'
+      ? { writeFile: async (...args) => { await fs.writeFile(...args); await fail(); } }
+      : { rename: fail };
+    await assert.rejects(writeArticle('game-test', '新文章', options), new RegExp(`${stage} disk full`));
+    assert.equal(await fs.readFile(file, 'utf8'), '旧文章');
+    assert.deepEqual(await fs.readdir(dir), ['game-test.md']);
+  }
+});
+
 test('slugify 归一为可用文件名', () => {
   assert.equal(slugify("Assassin's Creed Shadows", 'x'), 'assassins-creed-shadows');
   assert.equal(slugify('全是中文', '4483'), '4483');
@@ -473,6 +495,47 @@ const galleryImages = (slug) => ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4'
     file: path.join(config.paths.assets, `game-${slug}`, `${role}.webp`),
     source: role === 'logo' ? 'steam' : 'byrutgame',
   }));
+
+async function publicationFixture(t) {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'collector-publish-'));
+  const savedArticles = config.paths.articles;
+  const savedAssets = config.paths.assets;
+  config.paths.articles = path.join(root, 'articles');
+  config.paths.assets = path.join(root, 'assets', 'games');
+  t.after(async () => {
+    config.paths.articles = savedArticles;
+    config.paths.assets = savedAssets;
+    await fs.rm(root, { recursive: true, force: true });
+  });
+  await fs.mkdir(config.paths.articles, { recursive: true });
+  const slug = 'game-test';
+  const file = path.join(config.paths.articles, `${slug}.md`);
+  const imageDir = path.join(config.paths.assets, slug);
+  await fs.mkdir(imageDir, { recursive: true });
+  await fs.writeFile(file, '旧文章', 'utf8');
+  await fs.writeFile(path.join(imageDir, 'cover.webp'), 'old-cover');
+  const game = {
+    appid: '292030', sourceId: '4483', nameCn: '测试游戏', nameEn: 'Test Game', nameSource: 'steam',
+    descriptionStatus: 'ready', coverAlt: '测试游戏封面', version: 'new',
+    detail: {
+      cover: 'https://img.byrutgame.org/cover.jpg',
+      screenshots: [1, 2, 3, 4].map((n) => `https://img.byrutgame.org/shot-${n}.jpg`),
+      logo: 'https://img.byrutgame.org/logo.png',
+    },
+  };
+  const state = {
+    games: { '292030': { slug, hash: hashGame({ ...game, version: 'old' }), postedAt: '2020-01-02', file, sourceId: '4483' } },
+    retry: {}, abandoned: {}, aliases: { '4483': '292030' },
+  };
+  const opaque = await sharp({ create: { width: 1000, height: 500, channels: 3, background: '#456789' } }).jpeg().toBuffer();
+  const logo = await sharp({ create: { width: 400, height: 180, channels: 4, background: { r: 12, g: 34, b: 56, alpha: 0.4 } } }).png().toBuffer();
+  const imageOptions = {
+    assetsDir: config.paths.assets,
+    deferCommit: true,
+    download: async (url) => url.endsWith('.png') ? logo : opaque,
+  };
+  return { slug, file, imageDir, game, state, imageOptions };
+}
 
 test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', () => {
   const md = renderArticle({
@@ -1322,6 +1385,116 @@ test('内容变化时原地更新并保持 URL 与首次发布日期', async () 
     slug: 'game-witcher', hash: hashGame(game), postedAt: '2020-01-02', updatedAt: '2026-11-29',
     file: 'articles/game-witcher.md', sourceId: '4483',
   });
+});
+
+test('文章写入失败时回滚已提交图片并保留旧文章', async (t) => {
+  const { slug, file, imageDir, game, state, imageOptions } = await publicationFixture(t);
+  const previousState = structuredClone(state);
+  await assert.rejects(publish(game, state, new Set([slug]), false, { confirmed: {}, pending: {} }, {
+    fetchImages: (_game, slug) => fetchImages(_game, slug, imageOptions),
+    writeBody: async () => '新正文',
+    writeArticle: (slug, markdown) => writeArticle(slug, markdown, {
+      rename: async () => { throw Object.assign(new Error('article disk full'), { code: 'ENOSPC' }); },
+    }),
+    today: () => '2026-11-29',
+  }), /article disk full/);
+  assert.equal(await fs.readFile(file, 'utf8'), '旧文章');
+  assert.equal(await fs.readFile(path.join(imageDir, 'cover.webp'), 'utf8'), 'old-cover');
+  assert.deepEqual(await fs.readdir(path.dirname(imageDir)), [slug]);
+  assert.deepEqual(await fs.readdir(path.dirname(file)), [`${slug}.md`]);
+  assert.deepEqual(state, previousState);
+});
+
+test('图片提交失败时恢复旧图且不写新文章或发布状态', async (t) => {
+  const { slug, file, imageDir, game, state, imageOptions } = await publicationFixture(t);
+  const previousState = structuredClone(state);
+  let renameCalls = 0;
+  let articleWrites = 0;
+  const published = await publish(game, state, new Set([slug]), false, { confirmed: {}, pending: {} }, {
+    fetchImages: (_game, slug) => fetchImages(_game, slug, {
+      ...imageOptions,
+      rename: async (from, to) => {
+        renameCalls += 1;
+        if (renameCalls === 2) throw Object.assign(new Error('image disk full'), { code: 'ENOSPC' });
+        return fs.rename(from, to);
+      },
+    }),
+    writeBody: async () => '新正文',
+    writeArticle: async () => { articleWrites += 1; },
+    today: () => '2026-11-29',
+  });
+  assert.equal(published, false);
+  assert.equal(articleWrites, 0);
+  assert.equal(await fs.readFile(file, 'utf8'), '旧文章');
+  assert.equal(await fs.readFile(path.join(imageDir, 'cover.webp'), 'utf8'), 'old-cover');
+  assert.deepEqual(await fs.readdir(path.dirname(imageDir)), [slug]);
+  assert.deepEqual(await fs.readdir(path.dirname(file)), [`${slug}.md`]);
+  assert.deepEqual(state.games, previousState.games);
+  assert.equal(state.retry['292030'].count, 1);
+  assert.match(state.retry['292030'].reason, /图片提交失败：image disk full/);
+});
+
+test('新文章写入失败时不得留下新图片目录', async (t) => {
+  const { file, imageDir, game, state, imageOptions } = await publicationFixture(t);
+  await fs.rm(file);
+  await fs.rm(imageDir, { recursive: true });
+  state.games = {};
+  state.aliases = {};
+  await assert.rejects(publish(game, state, new Set(), false, { confirmed: {}, pending: {} }, {
+    fetchImages: (_game, slug) => fetchImages(_game, slug, imageOptions),
+    writeBody: async () => '新正文',
+    writeArticle: (slug, markdown) => writeArticle(slug, markdown, {
+      rename: async () => { throw Object.assign(new Error('new article disk full'), { code: 'ENOSPC' }); },
+    }),
+  }), /new article disk full/);
+  await assert.rejects(fs.access(file), { code: 'ENOENT' });
+  await assert.rejects(fs.access(imageDir), { code: 'ENOENT' });
+  assert.deepEqual(await fs.readdir(path.dirname(imageDir)), []);
+  assert.deepEqual(await fs.readdir(path.dirname(file)), []);
+  assert.deepEqual(state.games, {});
+});
+
+test('文章与六图成功提交并保持 URL、首次发布日期和状态哈希', async (t) => {
+  const { slug, file, imageDir, game, state, imageOptions } = await publicationFixture(t);
+  state.retry['292030'] = { count: 1, reason: 'offline' };
+  const published = await publish(game, state, new Set([slug]), false, { confirmed: {}, pending: {} }, {
+    fetchImages: (_game, slug) => fetchImages(_game, slug, imageOptions),
+    writeBody: async () => '## 新正文\n\n更新后的内容。',
+    today: () => '2026-11-29',
+  });
+  assert.equal(published, true);
+  const markdown = await fs.readFile(file, 'utf8');
+  assert.match(markdown, /^date: '2020-01-02'$/m);
+  assert.match(markdown, /^contentUpdatedAt: '2026-11-29'$/m);
+  assert.match(markdown, /^hero: '\.\.\/assets\/games\/game-test\/cover\.webp'$/m);
+  assert.match(markdown, /更新后的内容/);
+  assert.deepEqual((await fs.readdir(imageDir)).sort(), [
+    'cover.webp', 'logo.webp', 'shot-1.webp', 'shot-2.webp', 'shot-3.webp', 'shot-4.webp',
+  ]);
+  assert.equal((await fs.readFile(path.join(imageDir, 'cover.webp'))).subarray(0, 4).toString(), 'RIFF');
+  assert.deepEqual(await fs.readdir(path.dirname(imageDir)), [slug]);
+  assert.deepEqual(await fs.readdir(path.dirname(file)), [`${slug}.md`]);
+  assert.deepEqual(state.games['292030'], {
+    slug, hash: hashGame(game), postedAt: '2020-01-02', updatedAt: '2026-11-29', file, sourceId: '4483',
+  });
+  assert.equal(state.retry['292030'], undefined);
+  assert.equal(state.aliases['4483'], '292030');
+});
+
+test('dry-run 不采集图片、不写正文或文章且不改变发布状态', async () => {
+  const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
+  const previousState = structuredClone(state);
+  const game = {
+    appid: '292030', sourceId: '4483', nameCn: '测试游戏', nameEn: 'Test Game', nameSource: 'steam',
+    descriptionStatus: 'ready', coverAlt: '测试游戏封面',
+  };
+  const published = await publish(game, state, new Set(), true, { confirmed: {}, pending: {} }, {
+    fetchImages: async () => { throw new Error('dry-run 不应采集图片'); },
+    writeBody: async () => { throw new Error('dry-run 不应写正文'); },
+    writeArticle: async () => { throw new Error('dry-run 不应写文章'); },
+  });
+  assert.equal(published, true);
+  assert.deepEqual(state, previousState);
 });
 
 test('每日运行只新增缺失文章，哈希相同条目不重复发布', async () => {
