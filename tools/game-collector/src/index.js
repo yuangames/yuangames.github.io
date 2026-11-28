@@ -14,6 +14,33 @@ import { hashGame, loadState, saveState } from './state.js';
 import { lookupWikiName } from './wiki.js';
 import { candidatesFromLlm, translateFromService } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
+import { hasRequirements } from './requirements.js';
+
+const LANGUAGE_KINDS = ['interface', 'audio', 'subtitles'];
+
+/** 语言按类别取主来源，不能用某类别的 Steam 值掩盖其他类别的缺失。 */
+function mergeLanguages(steam, source) {
+  const result = {};
+  for (const kind of LANGUAGE_KINDS) {
+    const values = steam?.[kind]?.length ? steam[kind] : source?.[kind] ?? [];
+    result[kind] = [...new Set(values)];
+    result[`${kind}Source`] = values.length ? steam?.[kind]?.length ? 'steam' : 'byrutgame' : undefined;
+  }
+  return result;
+}
+
+/** 本票新增硬必填项；Metacritic 明确可缺，不在此列表。 */
+export function gameReviewReasons(game) {
+  const reasons = [];
+  if (!(game.steamRating > 0 && game.steamRating <= 100)) reasons.push('steam-rating');
+  if (!Number.isInteger(game.steamReviewCount) || game.steamReviewCount <= 0) reasons.push('steam-review-count');
+  for (const kind of LANGUAGE_KINDS) {
+    if (!game.languages?.[kind]?.length) reasons.push(`language-${kind}`);
+  }
+  if (!hasRequirements(game.pcMinimum)) reasons.push('pc-minimum');
+  if (!hasRequirements(game.pcRecommended)) reasons.push('pc-recommended');
+  return reasons;
+}
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const today = () => new Date().toISOString().slice(0, 10);
@@ -160,12 +187,18 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
     ...raw,
     nameCn,
     nameSource,
+    criticRating: Number.isInteger(raw.criticRating) && raw.criticRating > 0 && raw.criticRating <= 100
+      ? raw.criticRating
+      : null,
     genres,
     platforms,
     developer,
     developerSource: raw.developer ? 'steam' : detail.developer ? 'byrutgame' : undefined,
     publisher,
     publisherSource: raw.publisher ? 'steam' : detail.publisher ? 'byrutgame' : undefined,
+    languages: mergeLanguages(raw.languages, detail.languages),
+    pcMinimum: hasRequirements(raw.pcMinimum) ? raw.pcMinimum : detail.pcMinimum,
+    pcRecommended: hasRequirements(raw.pcRecommended) ? raw.pcRecommended : detail.pcRecommended,
     url: detail.url || entry.url,
     sourceUrl: detail.url || entry.url,
     sourceVersion: detail.sourceVersion,
@@ -176,6 +209,8 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
       `${raw.releaseText ? `，${raw.releaseText} 发售` : ''}的${genres[0] || '动作'}作品。`,
     coverAlt: `${nameCn}（${raw.nameEn}）官方封面图`,
   };
+  game.reviewReasons = gameReviewReasons(game);
+  game.needsReview = game.reviewReasons.length > 0;
   return game;
 }
 
@@ -189,11 +224,11 @@ async function seedPool(candidates, confirmedMap, state) {
   for (const entry of ranked) {
     // Steam 对请求频率敏感，串行加节流比并发碰运气稳。
     const game = await resolveGame(entry, confirmedMap);
-    if (game) {
+    if (game && !game.needsReview) {
       clearRetry(state, game);
       resolved.push(game);
     } else {
-      recordFailure(state, entry, 'Steam 解析失败');
+      recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析失败');
     }
     await sleep(350);
   }
@@ -286,11 +321,11 @@ async function main() {
     console.log(`[retry] 待补采 ${retryEntries.length} 条`);
     for (const entry of retryEntries) {
       const game = await resolveGame(entry, nameTable.confirmed);
-      if (game) {
+      if (game && !game.needsReview) {
         clearRetry(state, game);
         if (!state.pool.some((item) => gameKey(item) === gameKey(game))) state.pool.push(game);
       } else {
-        recordFailure(state, entry, 'Steam 解析仍未成功');
+        recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析仍未成功');
       }
       await sleep(350);
     }
@@ -307,11 +342,11 @@ async function main() {
       .slice(0, config.scorePoolSize);
     for (const entry of fresh) {
       const game = await resolveGame(entry, nameTable.confirmed);
-      if (game) {
+      if (game && !game.needsReview) {
         clearRetry(state, game);
         state.pool.push(game);
       } else {
-        recordFailure(state, entry, 'Steam 解析失败');
+        recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析失败');
       }
       await sleep(350);
     }

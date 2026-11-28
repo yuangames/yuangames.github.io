@@ -2,6 +2,7 @@
 import * as cheerio from 'cheerio';
 import { config } from './config.js';
 import { fetchJson } from './http.js';
+import { parseRequirements } from './requirements.js';
 
 const apiUrl = (path) => new URL(path, 'https://store.steampowered.com/api/');
 
@@ -18,6 +19,15 @@ function detailsUrl(appid) {
   url.searchParams.set('appids', String(appid));
   url.searchParams.set('l', config.steam.language);
   url.searchParams.set('cc', config.steam.country);
+  return url.href;
+}
+
+function reviewsUrl(appid) {
+  const url = new URL(`https://store.steampowered.com/appreviews/${appid}`);
+  url.searchParams.set('json', '1');
+  url.searchParams.set('language', 'all');
+  url.searchParams.set('purchase_type', 'all');
+  url.searchParams.set('num_per_page', '0');
   return url.href;
 }
 
@@ -52,6 +62,47 @@ export function parseSpecLines(html = '') {
   }
   // 去掉 Steam 惯常附带的「*32 位与 64 位」脚注之外的冗余空行。
   return lines.filter((line) => line.length > 1).slice(0, 12);
+}
+
+/** Steam 语言表：兼容支持标记表格与旧版带语言附注的列表。 */
+export function parseLanguages(html = '') {
+  const $ = cheerio.load(Array.isArray(html) ? html.join('') : html);
+  const languages = { interface: [], audio: [], subtitles: [], source: 'steam' };
+  const add = (kind, name) => {
+    if (name && !languages[kind].includes(name)) languages[kind].push(name);
+  };
+
+  $('tr').each((_, row) => {
+    const cells = $(row).find('td');
+    if (cells.length < 4) return;
+    const name = cells.eq(0).text().trim();
+    ['interface', 'audio', 'subtitles'].forEach((kind, index) => {
+      if (/[✔✓√]|yes|支持/i.test(cells.eq(index + 1).text())) add(kind, name);
+    });
+  });
+
+  if (languages.interface.length || languages.audio.length || languages.subtitles.length) return languages;
+
+  let fullAudio = false;
+  $('p, li').each((_, el) => {
+    if ($(el).parents('li').length) return;
+    const text = $(el).text().replace(/\s+/g, ' ').trim();
+    if (/完整音频|full audio/i.test(text)) fullAudio = true;
+    const name = $(el).find('b, strong').first().text().trim();
+    if (name) {
+      const note = $(el).find('li').text().replace(/\s+/g, ' ');
+      add('interface', name);
+      add('subtitles', name);
+      if (/不支持配音|not voice|no voice|не озвуч/i.test(note)) return;
+      if (/仅[^。]*字幕|subtitles only|только субтитр/i.test(note)) return;
+      if (/配音|voice|озвуч/i.test(note)) add('audio', name);
+    } else if (/^[^<>]+$/.test($.html(el)) && !/完整音频|full audio|不支持/i.test(text)) {
+      add('interface', text);
+      add('subtitles', text);
+      if (fullAudio) add('audio', text);
+    }
+  });
+  return languages;
 }
 
 function firstOf(list) {
@@ -94,10 +145,13 @@ export function toIsoDate(text = '') {
   return '';
 }
 
-function normalize(data, fallbackName) {
+function normalize(data, fallbackName, reviewSummary) {
   if (!data || data.success === false) return null;
   const release = data.release_date?.date ?? '';
   const yearMatch = release.match(/\d{4}/);
+  const positive = reviewSummary?.total_positive;
+  const negative = reviewSummary?.total_negative;
+  const total = positive + negative;
 
   return {
     appid: String(data.steam_appid ?? ''),
@@ -110,7 +164,16 @@ function normalize(data, fallbackName) {
     releaseText: release,
     releaseDate: toIsoDate(release),
     releaseYear: yearMatch ? Number.parseInt(yearMatch[0], 10) : null,
+    // 来源站的 0.0 不是评分；Steam 未提供或分数无效时保持缺失。
+    criticRating: Number.isInteger(data.metacritic?.score) && data.metacritic.score > 0 && data.metacritic.score <= 100
+      ? data.metacritic.score
+      : undefined,
+    steamRating: Number.isInteger(positive) && Number.isInteger(negative) && positive > 0 && negative >= 0 && total > 0
+      ? Math.round((positive / total) * 1000) / 10
+      : undefined,
+    steamReviewCount: Number.isInteger(total) && total > 0 ? total : undefined,
     genres: (data.genres ?? []).map((g) => g.description).filter(Boolean),
+    languages: parseLanguages(data.languages ?? ''),
     shortDescription: (data.short_description ?? '')
       .replace(/<[^>]+>/g, ' ')
       .replace(/\s+/g, ' ')
@@ -121,8 +184,8 @@ function normalize(data, fallbackName) {
       data.platforms?.mac ? 'macOS' : '',
       data.platforms?.linux ? 'Linux' : '',
     ].filter(Boolean),
-    pcMinimum: parseSpecLines(data.pc_requirements?.minimum),
-    pcRecommended: parseSpecLines(data.pc_requirements?.recommended),
+    pcMinimum: parseRequirements(data.pc_requirements?.minimum, 'steam'),
+    pcRecommended: parseRequirements(data.pc_requirements?.recommended, 'steam'),
     capsule: data.capsule_image ?? data.header_image ?? '',
     header: data.header_image ?? '',
     // 免费游玩通常不在「3A 大作」范围内，采集时直接排除。
@@ -151,12 +214,23 @@ export function isReleasedPcGame(game, currentDate = new Date().toISOString().sl
   return game.platforms?.includes('Windows') === true && Boolean(releaseDate) && releaseDate <= currentDate;
 }
 
+async function reviewSummary(appid) {
+  try {
+    const payload = await fetchJson(reviewsUrl(appid));
+    return payload?.success === 1 ? payload.query_summary : undefined;
+  } catch (error) {
+    // 评分缺失不能抹掉已取得的商店资料；resolveGame 会把缺项送入待审。
+    console.warn(`[steam] appid ${appid} 评价汇总失败：${error.message}`);
+    return undefined;
+  }
+}
+
 /** 先按 appid 直取，失败再按名字搜索。源站条目自带 data-appid 时最稳。 */
 export async function resolve({ appid, title }) {
   try {
     if (appid) {
       const data = await appDetails(appid);
-      if (data) return normalize(data, title);
+      if (data) return normalize(data, title, await reviewSummary(appid));
     }
   } catch (error) {
     console.warn(`[steam] appid ${appid} 查询失败：${error.message}`);
@@ -167,7 +241,7 @@ export async function resolve({ appid, title }) {
     const hit = items?.[0];
     if (!hit?.id) return null;
     const data = await appDetails(hit.id);
-    return normalize(data, title);
+    return normalize(data, title, await reviewSummary(hit.id));
   } catch (error) {
     console.warn(`[steam] 按名称搜索「${title}」失败：${error.message}`);
     return null;

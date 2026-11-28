@@ -11,7 +11,7 @@ import {
   parseDetailPage,
   sourceIdFromUrl,
 } from '../src/source.js';
-import { isReleasedPcGame, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
+import { isReleasedPcGame, parseLanguages, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
 import { renderArticle, slugify } from '../src/article.js';
 import { hashGame, stableStringify } from '../src/state.js';import { config } from '../src/config.js';
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
@@ -174,6 +174,42 @@ test('parseDetailPage 提取全部下载规格与发售排除信号', () => {
   assert.equal(detail.unofficialPort, true);
 });
 
+test('来源站仅提取明确的语言分类与配置事实，不从 Repack 描述推断语言', () => {
+  const detail = parseDetailPage(`
+    <h1>Example</h1>
+    <span class="subver">Repack by R.G. Mechanics</span>
+    <ul class="ul-details">
+      <li><span class="ul-details__label">Язык интерфейса:</span> Русский, Английский</li>
+      <li><span class="ul-details__label">Язык озвучки:</span> Русский</li>
+      <li><span class="ul-details__label">Язык субтитров:</span> Английский</li>
+    </ul><p>Русский язык озвучки в этом Repack</p>`);
+  assert.deepEqual(detail.languages, {
+    interface: ['Русский', 'Английский'], audio: ['Русский'], subtitles: ['Английский'], source: 'byrutgame',
+  });
+});
+
+test('来源站最低与推荐配置分别解析，缺失时不从另一组补字段', () => {
+  const detail = parseDetailPage(`
+    <h1>Example</h1><section class="sysreq">
+      <h3>Минимальные системные требования</h3><div>
+        <dt>ОС:</dt><dd>Windows 10</dd><dt>Процессор:</dt><dd>i5</dd>
+        <dt>Оперативная память:</dt><dd>8 ГБ</dd><dt>Видеокарта:</dt><dd>GTX 960</dd>
+        <dt>Место на диске:</dt><dd>40 ГБ</dd><dt>DirectX:</dt><dd>11</dd>
+      </div>
+      <h3>Рекомендуемые системные требования</h3><div>
+        <dt>ОС:</dt><dd>Windows 11</dd><dt>Процессор:</dt><dd>i7</dd>
+      </div>
+    </section>`);
+  assert.equal(detail.pcMinimum.os, 'Windows 10');
+  assert.equal(detail.pcMinimum.memory, '8 ГБ');
+  assert.equal(detail.pcMinimum.directx, '11');
+  assert.equal(detail.pcMinimum.source, 'byrutgame');
+  assert.equal(detail.pcRecommended.os, 'Windows 11');
+  assert.equal(detail.pcRecommended.processor, 'i7');
+  assert.equal(detail.pcRecommended.memory, '');
+  assert.equal(detail.pcRecommended.source, 'byrutgame');
+});
+
 test('parseDetailPage 不把原生无模拟器移植误判为非官方内容', () => {
   const detail = parseDetailPage(`
     <h1>Native Port</h1>
@@ -190,6 +226,26 @@ test('parseSpecLines 把 HTML 拆成行', () => {
   assert.deepEqual(parseSpecLines(''), []);
 });
 
+test('Steam 配置统一为字段对象并保留同组 DirectX 与附注', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  globalThis.fetch = async () => new Response(JSON.stringify({ 1: { success: true, data: {
+    steam_appid: 1, name: '游戏', release_date: { date: '2020-01-01' }, platforms: { windows: true },
+    pc_requirements: {
+      minimum: '<ul><li><strong>OS:</strong> Windows 10</li><li><strong>Processor:</strong> i5</li><li><strong>Memory:</strong> 8 GB RAM</li><li><strong>Graphics:</strong> GTX 960</li><li><strong>Storage:</strong> 40 GB</li><li><strong>DirectX:</strong> Version 11</li></ul>',
+      recommended: '<ul><li><strong>OS:</strong> Windows 11</li><li><strong>Processor:</strong> i7</li></ul>',
+    },
+  } } }));
+  const game = await resolve({ appid: '1', title: '游戏' });
+  assert.deepEqual(game.pcMinimum, {
+    os: 'Windows 10', processor: 'i5', memory: '8 GB RAM', graphics: 'GTX 960', storage: '40 GB',
+    directx: 'Version 11', notes: '', source: 'steam',
+  });
+  assert.equal(game.pcRecommended.os, 'Windows 11');
+  assert.equal(game.pcRecommended.processor, 'i7');
+  assert.equal(game.pcRecommended.memory, '');
+});
+
 test('toIsoDate 覆盖中/俄/英三种写法', () => {
   assert.equal(toIsoDate('2015年5月18日'), '2015-05-18');
   assert.equal(toIsoDate('2015 年 5 月 18 日'), '2015-05-18');
@@ -203,6 +259,9 @@ test('Steam 解析保留官方英文名中的冒号与重制版后缀', async (t
   const originalFetch = globalThis.fetch;
   t.after(() => { globalThis.fetch = originalFetch; });
   globalThis.fetch = async (url) => {
+    if (String(url).includes('appreviews')) {
+      return new Response(JSON.stringify({ success: 1 }));
+    }
     assert.match(String(url), /appdetails\?appids=292030/);
     return new Response(JSON.stringify({
       292030: {
@@ -223,6 +282,72 @@ test('Steam 解析保留官方英文名中的冒号与重制版后缀', async (t
   assert.equal(game.nameCn, '巫师3：狂猎 — 重制版');
   assert.equal(game.nameEn, 'The Witcher 3: Wild Hunt - Remastered');
   assert.equal(game.releaseDate, '2015-05-18');
+});
+
+test('Steam Metacritic 仅保留有效分数，缺失或 0 分为空且不阻断解析', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  let data = {
+    steam_appid: 1, name: '游戏', release_date: { date: '2020-01-01' },
+    platforms: { windows: true }, metacritic: { score: 0 },
+  };
+  globalThis.fetch = async () => new Response(JSON.stringify({ 1: { success: true, data } }));
+  assert.equal((await resolve({ appid: '1', title: '游戏' })).criticRating, undefined);
+  data = { ...data, metacritic: { score: 92 } };
+  assert.equal((await resolve({ appid: '1', title: '游戏' })).criticRating, 92);
+});
+
+test('Steam 好评率按评价汇总计算，缺失时保持待审信号且不借用 Metacritic', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  const data = {
+    steam_appid: 1, name: '游戏', release_date: { date: '2020-01-01' }, platforms: { windows: true },
+    metacritic: { score: 90 },
+  };
+  let summary = undefined;
+  globalThis.fetch = async (url) => {
+    const payload = String(url).includes('appreviews')
+      ? { success: 1, query_summary: summary }
+      : { 1: { success: true, data } };
+    return new Response(JSON.stringify(payload));
+  };
+  let game = await resolve({ appid: '1', title: '游戏' });
+  assert.equal(game.steamRating, undefined);
+  assert.equal(game.steamReviewCount, undefined);
+  summary = { total_positive: 90, total_negative: 10, total_reviews: 100 };
+  game = await resolve({ appid: '1', title: '游戏' });
+  assert.equal(game.steamRating, 90);
+  assert.equal(game.steamReviewCount, 100);
+});
+
+test('Steam 语言表按界面、配音、字幕分类并忽略不支持与仅英语附注', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  globalThis.fetch = async () => new Response(JSON.stringify({ 1: { success: true, data: {
+    steam_appid: 1, name: '游戏', release_date: { date: '2020-01-01' }, platforms: { windows: true },
+    languages: `<div><strong>*</strong>具有完整音频支持的语言</div><ul>
+      <li><b>简体中文</b><ul><li>普通话配音</li></ul></li>
+      <li><b>英语</b><ul><li>不支持配音</li></ul></li>
+      <li><b>俄语</b><ul><li>仅界面与字幕</li></ul></li>
+      <li><b>日语</b><ul><li>字幕</li></ul></li>
+    </ul>`,
+  } } }));
+  const game = await resolve({ appid: '1', title: '游戏' });
+  assert.deepEqual(game.languages, {
+    interface: ['简体中文', '英语', '俄语', '日语'], audio: ['简体中文'], subtitles: ['简体中文', '英语', '俄语', '日语'], source: 'steam',
+  });
+});
+
+test('Steam 语言支持表格按三列勾选状态分类', () => {
+  const languages = parseLanguages(`<table>
+    <tr><th>语言</th><th>界面</th><th>配音</th><th>字幕</th></tr>
+    <tr><td>简体中文</td><td>✔</td><td>✔</td><td>✔</td></tr>
+    <tr><td>英语</td><td>✔</td><td>—</td><td>✔</td></tr>
+    <tr><td>日语</td><td>—</td><td>—</td><td>✔</td></tr>
+  </table>`);
+  assert.deepEqual(languages.interface, ['简体中文', '英语']);
+  assert.deepEqual(languages.audio, ['简体中文']);
+  assert.deepEqual(languages.subtitles, ['简体中文', '英语', '日语']);
 });
 
 test('Steam 资料只允许已发售 PC，缺失日期或未来日期均不发布', () => {
@@ -294,6 +419,44 @@ test('基础资料页 frontmatter 写入来源字段且导语不重复英文名'
   assert.match(md, /^developerSource: "byrutgame"$/m);
   assert.match(md, /^publisherSource: "steam"$/m);
   assert.doesNotMatch(md, /^sourceName:/m);
+});
+
+test('文章写入评分、分类语言与结构化配置，缺失 Metacritic 显式为空', () => {
+  const md = renderArticle({
+    game: {
+      nameCn: '游戏', nameEn: 'Game', deckLine: '介绍', coverAlt: '封面', criticRating: null,
+      steamRating: 96.8, steamReviewCount: 12345,
+      languages: { interface: ['简体中文'], interfaceSource: 'steam', audio: ['俄语'], audioSource: 'byrutgame', subtitles: ['英语'], subtitlesSource: 'steam' },
+      pcMinimum: { os: 'Windows 11', processor: 'i5', source: 'steam' },
+      pcRecommended: { os: 'Windows 11', processor: 'i7', source: 'byrutgame' },
+    },
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '正文', slug: 'game-x',
+  });
+  assert.match(md, /^criticRating: null$/m);
+  assert.match(md, /^steamRating: 96\.8$/m);
+  assert.match(md, /^steamReviewCount: 12345$/m);
+  const languages = JSON.parse(md.match(/^languages: (.*)$/m)[1]);
+  assert.deepEqual(languages.interface, ['简体中文']);
+  assert.deepEqual(languages.audio, ['俄语']);
+  assert.deepEqual(languages.subtitles, ['英语']);
+  assert.equal(languages.audioSource, 'byrutgame');
+  const pcMinimum = JSON.parse(md.match(/^pcMinimum: (.*)$/m)[1]);
+  assert.equal(pcMinimum.os, 'Windows 11');
+  assert.equal(pcMinimum.processor, 'i5');
+  assert.equal(pcMinimum.source, 'steam');
+  assert.match(md, /^pcRecommended: .*"source":"byrutgame"/m);
+});
+
+test('旧配置数组仍兼容写入，来源站 0.0 不写成评分', () => {
+  const md = renderArticle({
+    game: { nameCn: '旧游戏', nameEn: 'Old Game', deckLine: '介绍', coverAlt: '封面', criticRating: 0,
+      pcMinimum: ['OS: Windows 10'], pcRecommended: ['OS: Windows 11'] },
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '正文', slug: 'game-old',
+  });
+  assert.doesNotMatch(md, /^criticRating:/m);
+  assert.match(md, /^pcMinimum: \["OS: Windows 10"\]$/m);
 });
 
 test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
@@ -402,6 +565,16 @@ test('兜底正文不含获取方式小节', () => {
   assert.doesNotMatch(body, /获取方式|获取途径/);
   assert.match(body, /一句话概览/);
   assert.match(body, /配置需求/);
+});
+
+test('兜底正文同样读取结构化配置，不误报官方未公布', () => {
+  const body = fallbackBody({
+    nameCn: '游戏', nameEn: 'Game', developer: 'Studio', publisher: 'Studio', genres: ['动作'],
+    pcRecommended: { os: 'Windows 11', processor: 'i7', memory: '16 GB RAM', graphics: 'RTX', storage: '40 GB', directx: '12', notes: '', source: 'steam' },
+  });
+  assert.match(body, /操作系统: Windows 11/);
+  assert.match(body, /DirectX: 12/);
+  assert.doesNotMatch(body, /官方尚未公布/);
 });
 
 test('词表回写按来源分流，机翻只进待核对区', () => {
@@ -606,6 +779,53 @@ test('候选经报告与 Steam 解析后保留基础资料及来源口径', asyn
   assert.equal(game.sourceVersion, 'v 5.02 [Новая версия]');
   assert.equal(game.sourceUpdatedAt, '27 ноября 2026, 15:12');
   assert.equal(game.url, 'https://byrutgame.org/4483-current.html');
+});
+
+test('语言与配置以 Steam 为先，仅缺失类别用来源站并保留逐项来源', async () => {
+  const game = await resolveGame({
+    sourceId: '1', appid: '1', title: 'Game', detail: {
+      releaseText: '1 января 2020',
+      languages: { interface: ['Русский'], audio: ['Русский'], subtitles: ['Русский'], source: 'byrutgame' },
+      pcMinimum: { os: 'Windows 7', processor: 'old', memory: '4 GB', graphics: 'old GPU', storage: '20 GB', source: 'byrutgame' },
+      pcRecommended: { os: 'Windows 7', processor: 'old', memory: '4 GB', graphics: 'old GPU', storage: '20 GB', source: 'byrutgame' },
+    },
+  }, {}, {
+    resolveSteam: async () => ({
+      appid: '1', nameCn: '游戏', nameEn: 'Game', releaseDate: '2020-01-01', releaseText: '2020-01-01',
+      platforms: ['Windows'], genres: ['动作'], criticRating: 0,
+      steamRating: 95, steamReviewCount: 100,
+      languages: { interface: ['简体中文'], audio: [], subtitles: ['简体中文'], source: 'steam' },
+      pcMinimum: { os: 'Windows 11', processor: 'i5', memory: '8 GB', graphics: 'GTX', storage: '40 GB', source: 'steam' },
+      pcRecommended: { os: 'Windows 11', processor: 'i7', memory: '16 GB', graphics: 'RTX', storage: '40 GB', source: 'steam' },
+    }),
+  });
+  assert.equal(game.criticRating, null);
+  assert.deepEqual(game.languages.interface, ['简体中文']);
+  assert.deepEqual(game.languages.audio, ['Русский']);
+  assert.equal(game.languages.interfaceSource, 'steam');
+  assert.equal(game.languages.audioSource, 'byrutgame');
+  assert.equal(game.pcMinimum.os, 'Windows 11');
+  assert.equal(game.pcMinimum.source, 'steam');
+  assert.equal(game.pcRecommended.processor, 'i7');
+  assert.equal(game.needsReview, false);
+});
+
+test('Steam 好评率或评价数缺失进入待审，Metacritic 缺失不进入待审', async () => {
+  const base = {
+    appid: '1', nameCn: '游戏', nameEn: 'Game', releaseDate: '2020-01-01', releaseText: '2020-01-01',
+    platforms: ['Windows'], genres: ['动作'],
+    languages: { interface: ['简体中文'], audio: ['简体中文'], subtitles: ['简体中文'], source: 'steam' },
+    pcMinimum: { os: 'Windows 11', processor: 'i5', memory: '8 GB', graphics: 'GTX', storage: '40 GB', source: 'steam' },
+    pcRecommended: { os: 'Windows 11', processor: 'i7', memory: '16 GB', graphics: 'RTX', storage: '40 GB', source: 'steam' },
+  };
+  const resolveWith = (resolveSteam) => resolveGame({ sourceId: '1', title: 'Game', detail: {} }, {}, { resolveSteam });
+  const missing = await resolveWith(async () => ({ ...base, steamRating: 90 }));
+  assert.equal(missing.needsReview, true);
+  assert.deepEqual(missing.reviewReasons, ['steam-review-count']);
+  const partial = await resolveWith(async () => ({ ...base, steamRating: 90, steamReviewCount: 100, pcRecommended: { os: 'Windows 11', source: 'steam' } }));
+  assert.deepEqual(partial.reviewReasons, ['pc-recommended']);
+  const ready = await resolveWith(async () => ({ ...base, criticRating: undefined, steamRating: 90, steamReviewCount: 100 }));
+  assert.equal(ready.needsReview, false);
 });
 
 test('旧发布池对象同步本轮确认依据，未确认对象不得残留', () => {

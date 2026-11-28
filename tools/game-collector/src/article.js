@@ -55,6 +55,11 @@ export function renderArticle({ game, images, body, slug }) {
     game.publisher ? `publisher: ${scalar(sanitizeText(game.publisher))}` : null,
     game.publisherSource ? `publisherSource: ${scalar(game.publisherSource)}` : null,
     game.releaseDate ? `releaseDate: '${game.releaseDate}'` : null,
+    typeof game.criticRating === 'number' && game.criticRating > 0 ? `criticRating: ${game.criticRating}` : null,
+    game.criticRating === null ? 'criticRating: null' : null,
+    typeof game.steamRating === 'number' && game.steamRating > 0 ? `steamRating: ${game.steamRating}` : null,
+    Number.isInteger(game.steamReviewCount) && game.steamReviewCount > 0 ? `steamReviewCount: ${game.steamReviewCount}` : null,
+    game.languages ? `languages: ${JSON.stringify(game.languages)}` : null,
     game.sourceVersion ? `version: ${scalar(sanitizeText(game.sourceVersion))}` : null,
     game.sourceUpdatedAt ? `sourceUpdatedAt: ${scalar(sanitizeText(game.sourceUpdatedAt))}` : null,
     typeof game.isConfirmed3A === 'boolean' ? `isConfirmed3A: ${game.isConfirmed3A}` : null,
@@ -66,8 +71,10 @@ export function renderArticle({ game, images, body, slug }) {
         { label: '源站页面', href: game.url },
       ].filter((l) => l.href),
     )}`,
-    game.pcMinimum?.length ? `pcMinimum: ${list(game.pcMinimum)}` : null,
-    game.pcRecommended?.length ? `pcRecommended: ${list(game.pcRecommended)}` : null,
+    game.pcMinimum && (Array.isArray(game.pcMinimum) ? game.pcMinimum.length : Object.values(game.pcMinimum).some(Boolean))
+      ? `pcMinimum: ${Array.isArray(game.pcMinimum) ? list(game.pcMinimum) : JSON.stringify(game.pcMinimum)}` : null,
+    game.pcRecommended && (Array.isArray(game.pcRecommended) ? game.pcRecommended.length : Object.values(game.pcRecommended).some(Boolean))
+      ? `pcRecommended: ${Array.isArray(game.pcRecommended) ? list(game.pcRecommended) : JSON.stringify(game.pcRecommended)}` : null,
     `sourceUrl: ${scalar(game.sourceUrl ?? game.url ?? game.storeUrl ?? '')}`,
     `tags: ${list([
       ...(game.tags ?? []),
