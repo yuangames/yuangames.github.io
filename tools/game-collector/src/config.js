@@ -60,6 +60,21 @@ export const config = {
   },
 };
 
+const requirementLines = (group) => {
+  if (!group) return [];
+  if (Array.isArray(group)) return group;
+  const labels = {
+    os: '操作系统', processor: '处理器', memory: '内存', graphics: '显卡',
+    storage: '存储空间', directx: 'DirectX', notes: '附注事项',
+  };
+  return Object.entries(labels).filter(([key]) => group[key]).map(([key, label]) => `${label}: ${group[key]}`);
+};
+
+const preferredRequirements = (game) => {
+  const recommended = requirementLines(game.pcRecommended);
+  return recommended.length ? recommended : requirementLines(game.pcMinimum);
+};
+
 /** 正文没有 LLM 时的兜底文案模板；有 LLM 时这段只作为校验失败的退路。 */
 export const fallbackBody = (g) =>
   [
@@ -77,6 +92,6 @@ export const fallbackBody = (g) =>
     '',
     `## 配置需求`,
     '',
-    (g.pcRecommended?.length ? g.pcRecommended : g.pcMinimum ?? []).map((l) => `- ${l}`).join('\n') ||
+    preferredRequirements(g).map((line) => `- ${line}`).join('\n') ||
       '- 官方尚未公布文本配置需求，请以商店页为准。',
   ].join('\n');

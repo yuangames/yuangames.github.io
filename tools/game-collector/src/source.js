@@ -2,6 +2,7 @@
 import * as cheerio from 'cheerio';
 import { config } from './config.js';
 import { fetchText } from './http.js';
+import { parseRequirements } from './requirements.js';
 
 const absolute = (href) => (href ? new URL(href, config.sourceBase).href : '');
 
@@ -10,6 +11,39 @@ export const sourceIdFromUrl = (url) => {
   const match = /\.html$/i.test(url) ? url.match(/\/(\d+)-[^/]*\.html$/i) : url.match(/\/(\d+)\/?$/);
   return match?.[1] ?? null;
 };
+
+const splitValues = (text) => [...new Set((text ?? '').split(/[,;、，；]|\s+\/\s+/).map((value) => value.trim()).filter(Boolean))];
+
+function parseLanguages($) {
+  const languageValue = (prefix) => {
+    const label = $('.ul-details__label').filter((_, el) => {
+      const text = $(el).text().toLowerCase();
+      return text.startsWith(prefix);
+    }).first();
+    // 只认详情字段表；版本说明、补丁名单中的俄语不是游戏全部语言支持。
+    return label.parent().clone().children('.ul-details__label').remove().end().text();
+  };
+  const languages = {
+    interface: splitValues(languageValue('язык интерфейса')),
+    audio: splitValues(languageValue('язык озвучки')),
+    subtitles: splitValues(languageValue('язык субтитров')),
+    source: 'byrutgame',
+  };
+  return Object.values(languages).some((value) => Array.isArray(value) && value.length) ? languages : undefined;
+}
+
+function parseRequirementsSections($) {
+  const result = {};
+  const section = (pattern) => {
+    const heading = $('.sistreq, .system-requirements, .sysreq, .requirements').find('h3, h4, h5')
+      .filter((_, el) => pattern.test($(el).text())).first();
+    const html = heading.nextUntil('h3, h4, h5').map((_, el) => $.html(el)).get().join('');
+    return parseRequirements(html, 'byrutgame');
+  };
+  result.pcMinimum = section(/минималь|minimum/i);
+  result.pcRecommended = section(/рекоменду|recommended/i);
+  return result;
+}
 
 const number = (text) => {
   const digits = (text ?? '').replace(/[^\d]/g, '');
@@ -110,6 +144,8 @@ export function parseDetailPage(html, pageUrl = '') {
     description,
     downloadSizes,
     releaseText,
+    languages: parseLanguages($),
+    ...parseRequirementsSections($),
     earlyAccess: /ранний доступ|early access/i.test(statusText),
     // “без эмулятора” 表示无模拟器，是原生移植的正面信号，不能当成排除理由。
     unofficialPort: /неофиц|unofficial|эмулятор|emulat/i.test(statusText.replace(/без\s+эмулятора/gi, '')),

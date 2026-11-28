@@ -182,6 +182,7 @@ const jsonLd = [
     <div class="article-body max-w-content min-w-0">
       <GameMeta item={item} />
       <Content />
+      <GameMeta item={item} details />
       {pages.length > 1 && <Pager pages={pages} current={article.data.page ?? 1} />}
       {
         /* 资料来源行：正文之后的固定一行灰色小字，纯文本、不含链接；没有填写的稿件不渲染。 */

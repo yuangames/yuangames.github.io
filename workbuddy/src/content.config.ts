@@ -58,12 +58,37 @@ const articles = defineCollection({
       subtitle: z.string().optional(), // the original English name, under the Chinese title
       developer: z.string().optional(),
       publisher: z.string().optional(),
+      criticRating: z.number().int().min(1).max(100).nullable().optional(),
+      steamRating: z.number().positive().max(100).optional(),
+      steamReviewCount: z.number().int().positive().optional(),
+      languages: z.object({
+        interface: z.array(z.string()).optional(),
+        audio: z.array(z.string()).optional(),
+        subtitles: z.array(z.string()).optional(),
+        interfaceSource: z.enum(['steam', 'byrutgame']).optional(),
+        audioSource: z.enum(['steam', 'byrutgame']).optional(),
+        subtitlesSource: z.enum(['steam', 'byrutgame']).optional(),
+      }).optional(),
       releaseDate: z.coerce.date().optional(),
       genres: z.array(z.string()).optional(),
       platforms: z.array(z.string()).optional(),
       storeLinks: z.array(z.object({ label: z.string(), href: z.url() })).optional(),
-      pcMinimum: z.array(z.string()).optional(),
-      pcRecommended: z.array(z.string()).optional(),
+      pcMinimum: z.union([
+        z.array(z.string()),
+        z.object({
+          os: z.string().optional(), processor: z.string().optional(), memory: z.string().optional(),
+          graphics: z.string().optional(), storage: z.string().optional(), directx: z.string().optional(),
+          notes: z.string().optional(), source: z.enum(['steam', 'byrutgame']).optional(),
+        }),
+      ]).optional(),
+      pcRecommended: z.union([
+        z.array(z.string()),
+        z.object({
+          os: z.string().optional(), processor: z.string().optional(), memory: z.string().optional(),
+          graphics: z.string().optional(), storage: z.string().optional(), directx: z.string().optional(),
+          notes: z.string().optional(), source: z.enum(['steam', 'byrutgame']).optional(),
+        }),
+      ]).optional(),
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
       version: z.string().optional(), // raw version string from the source page
