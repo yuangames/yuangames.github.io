@@ -24,6 +24,30 @@ export const getDesks = async () =>
 export const deskHref = (desk: string) => `/${desk}`;
 /** A desk id is the route segment and a filename is the slug, so the path needs no third field. */
 export const articleHref = (article: Article) => `/${article.data.desk.id}/${article.id}`;
+/**
+ * Page one of a series opens at /<desk>/<series> and its continuations hang a page number off
+ * it. Only page one may omit the number, or two routes would claim the same URL.
+ */
+export const seriesHref = (article: Article, page?: number) =>
+  `/${article.data.desk.id}/${article.data.series}${page && page > 1 ? `/${page}` : ''}`;
+
+/**
+ * Every page of the series an article belongs to, in reading order. The collection is read
+ * directly rather than through getArticles so the desk is matched explicitly: a series id is
+ * unique within its desk, not necessarily across the whole site.
+ */
+export const getSeriesPages = async (article: Article): Promise<Article[]> =>
+  (
+    article.data.series
+      ? await getCollection(
+          'articles',
+          (e) =>
+            !e.data.draft &&
+            e.data.desk.id === article.data.desk.id &&
+            e.data.series === article.data.series,
+        )
+      : []
+  ).sort((a, b) => (a.data.page ?? 1) - (b.data.page ?? 1));
 
 export const getAuthors = (article: Article) => getEntries(article.data.byline);
 
@@ -71,7 +95,8 @@ export const present = async (article: Article, locale: string = site.locale) =>
     id: article.id,
     data: article.data,
     desk,
-    href: articleHref(article),
+    // A series opens at its series route, so every card and byline points there first.
+    href: article.data.series ? seriesHref(article, article.data.page ?? 1) : articleHref(article),
     // An article without its own kicker is labelled by the desk that filed it.
     kicker: article.data.kicker ?? desk.data.name,
     byline: names(locale).format((await getAuthors(article)).map((a) => a.data.name)),
@@ -79,9 +104,60 @@ export const present = async (article: Article, locale: string = site.locale) =>
     minutes: readingTime(article),
   };
 };
-export type Item = Awaited<ReturnType<typeof present>>;
+/** `seriesPages` rides along once a list has folded a series into one card. */
+export type Item = Awaited<ReturnType<typeof present>> & { seriesPages?: number };
 export const presentAll = (articles: Article[], locale: string = site.locale) =>
   Promise.all(articles.map((article) => present(article, locale)));
+
+/**
+ * One series is one entry in any list, represented by its first page and carrying the page
+ * count for the folio. Single-page pieces keep their place untouched, so a desk with no
+ * series reads exactly as it did before the fold existed.
+ */
+export const collapseSeries = (items: Item[]): Item[] => {
+  // The key carries the desk: two desks may file a series of the same name.
+  const groups = new Map<string, Item[]>();
+  for (const item of items) {
+    if (!item.data.series) continue;
+    const key = `${item.desk.id}/${item.data.series}`;
+    groups.set(key, [...(groups.get(key) ?? []), item]);
+  }
+  const seen = new Set<string>();
+  return items.flatMap((item) => {
+    const series = item.data.series;
+    if (!series) return [item];
+    const key = `${item.desk.id}/${series}`;
+    if (seen.has(key)) return [];
+    seen.add(key);
+    const pages = groups.get(key)!;
+    const lead = pages.reduce((min, page) =>
+      (page.data.page ?? 1) < (min.data.page ?? 1) ? page : min,
+    );
+    return [{ ...lead, seriesPages: pages.length }];
+  });
+};
+
+/** The feed folds the same way, straight from the collection: one entry per series. */
+export const collapseArticles = (articles: Article[]): Article[] => {
+  const groups = new Map<string, Article[]>();
+  for (const article of articles) {
+    if (!article.data.series) continue;
+    const key = `${article.data.desk.id}/${article.data.series}`;
+    groups.set(key, [...(groups.get(key) ?? []), article]);
+  }
+  const seen = new Set<string>();
+  return articles.flatMap((article) => {
+    const series = article.data.series;
+    if (!series) return [article];
+    const key = `${article.data.desk.id}/${series}`;
+    if (seen.has(key)) return [];
+    seen.add(key);
+    const pages = groups.get(key)!;
+    return [
+      pages.reduce((min, page) => ((page.data.page ?? 1) < (min.data.page ?? 1) ? page : min)),
+    ];
+  });
+};
 
 /**
  * A folio: how much is filed here, over what stretch. Articles arrive newest first, so the

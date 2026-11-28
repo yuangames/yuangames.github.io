@@ -66,6 +66,14 @@ const articles = defineCollection({
       pcRecommended: z.array(z.string()).optional(),
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
+      // A guide series files one game's walkthrough across several pages, so a desk list would
+      // otherwise print N cards that all open the same story. Absent means single-page, which
+      // is every article written before the field existed.
+      series: z.string().optional(), // doubles as the route segment of the first page
+      page: z.coerce.number().int().positive().optional(), // its place in the series, from 1
+      // The grey line at the foot of the page: plain text, never a link, because it credits
+      // the source rather than sending readers off-site.
+      sourceLine: z.string().optional(),
     }),
 });
 

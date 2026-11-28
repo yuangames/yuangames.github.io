@@ -12,7 +12,15 @@ export default defineConfig({
   site: process.env.SITE_URL ?? site.url,
   integrations: [
     mdx(),
-    sitemap({ filter: (page) => !page.endsWith('/styleguide/') }),
+    sitemap({
+      filter: (page) => {
+        if (page.endsWith('/styleguide/')) return false;
+        // A continuation page sits at /<desk>/<series>/<n>/; the series is already listed by
+        // its first page, so the numbered routes stay out of the sitemap.
+        const segments = new URL(page).pathname.split('/').filter(Boolean);
+        return !(segments.length >= 3 && /^\d+$/.test(segments[segments.length - 1]));
+      },
+    }),
     icon(),
     {
       name: 'theme-styleguide',

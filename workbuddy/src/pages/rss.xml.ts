@@ -4,10 +4,11 @@
 import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
 import { site } from '../config';
-import { articleHref, getArticles } from '../lib/content';
+import { articleHref, collapseArticles, getArticles, seriesHref } from '../lib/content';
 
 export async function GET(context: APIContext) {
-  const articles = await getArticles();
+  // 一个系列只订阅一次：第 1 页代表全系列，续页同题同图，列进来只是重复条目。
+  const articles = collapseArticles(await getArticles());
 
   return rss({
     title: site.name,
@@ -16,7 +17,7 @@ export async function GET(context: APIContext) {
     items: articles.map((article) => ({
       title: article.data.title,
       description: article.data.standfirst ?? article.data.deck,
-      link: articleHref(article),
+      link: article.data.series ? seriesHref(article) : articleHref(article),
       pubDate: article.data.date,
       categories: [article.data.desk.id, ...(article.data.tags ?? [])],
     })),

@@ -12,14 +12,24 @@ import CoverLines from '../../components/common/CoverLines.astro';
 import Plate from '../../components/common/Plate.astro';
 import PlateHead from '../../components/common/PlateHead.astro';
 import { blog, site } from '../../config';
-import { deskHref, deskSpan, getArticles, getDesks, presentAll } from '../../lib/content';
+import {
+  collapseSeries,
+  deskHref,
+  deskSpan,
+  getArticles,
+  getDesks,
+  presentAll,
+} from '../../lib/content';
 import { t } from '../../i18n';
 
 export const getStaticPaths = (async ({ paginate }) => {
   const desks = await getDesks();
   const routes = await Promise.all(
     desks.map(async (desk) => {
-      const items = await presentAll(await getArticles((a) => a.data.desk.id === desk.id));
+      // 系列折叠后再分页，否则同一故事的续页会拆散栏目的版面并虚增页数。
+      const items = collapseSeries(
+        await presentAll(await getArticles((a) => a.data.desk.id === desk.id)),
+      );
       // The folio counts the whole desk, not the page, so it is settled here and passed down.
       return paginate(items, {
         params: { desk: desk.id },
@@ -87,6 +97,7 @@ const folio = `${span} · ${ui.pageOf(page.currentPage, page.lastPage)}`;
           kicker={lead.kicker === desk.data.name ? undefined : lead.kicker}
           title={lead.data.title}
           deck={lead.data.deck}
+          note={lead.seriesPages ? ui.totalPages(lead.seriesPages) : undefined}
           href={lead.href}
           as="h2"
         />

@@ -41,6 +41,13 @@ export default {
   older: '更早 →',
   pageOf: (n: number, total: number) => `第 ${n} 页，共 ${total} 页`,
 
+  // 攻略系列的页间导航：续页上下相衔，第 1 页给出全系列目录。
+  prevPage: '← 上一页',
+  nextPage: '下一页 →',
+  seriesToc: '本系列目录',
+  pageLabel: (n: number) => `第 ${n} 页`,
+  totalPages: (n: number) => `共 ${n} 页`,
+
   // 404
   notFound: '页面不存在',
   notFoundLine: '你访问的页面不在这里。',
