@@ -1,0 +1,168 @@
+name: Collect guides
+
+on:
+  schedule:
+    # 每日一次（UTC 17:03，北京时间次日 01:03）。错开游戏库的 UTC 16:17，也避开整点高峰。
+    - cron: '3 17 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '只演算不落盘'
+        type: boolean
+        default: false
+      force_slug:
+        description: '强制发布的系列 slug（逗号分隔），留空则按计划选品'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guide-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm
+        # 与 collect.yml / deploy.yml 保持一致：v6 + 10.34.5
+        uses: pnpm/action-setup@v6
+        with:
+          version: 10.34.5
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: |
+            workbuddy/pnpm-lock.yaml
+            tools/guide-collector/pnpm-lock.yaml
+
+      - name: Install collector dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: tools/guide-collector
+
+      - name: Install site dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: workbuddy
+
+      # 节奏回落：先统计 state.json 里已发布（有 publishedAt）的系列数，再决定本轮 limit。
+      # 库存 < 30（补库期）用默认 3；库存 >= 30（维持期）在采集步骤追加 --limit 1。
+      - name: Plan cadence
+        id: plan
+        env:
+          STATE_FILE: tools/guide-collector/state.json
+          BACKLOG_THRESHOLD: '30'
+        run: |
+          set -euo pipefail
+          PUBLISHED="$(node -e '
+            const fs = require("fs");
+            let count = 0;
+            try {
+              const state = JSON.parse(fs.readFileSync(process.env.STATE_FILE, "utf8"));
+              count = Object.values(state.series ?? {}).filter((record) => record && record.publishedAt).length;
+            } catch {
+              // state.json 缺失或损坏时按 0 计：补库期口径，安全且可重跑。
+            }
+            process.stdout.write(String(count));
+          ')"
+          THRESHOLD="${BACKLOG_THRESHOLD:-30}"
+          if [ "${PUBLISHED}" -lt "${THRESHOLD}" ]; then
+            PHASE='补库期'
+            LIMIT=3
+          else
+            PHASE='维持期'
+            LIMIT=1
+          fi
+          {
+            echo "published=${PUBLISHED}"
+            echo "phase=${PHASE}"
+            echo "limit=${LIMIT}"
+          } >> "${GITHUB_OUTPUT}"
+          echo "已发布系列 ${PUBLISHED}，阈值 ${THRESHOLD} → ${PHASE}，本轮 limit=${LIMIT}"
+
+      - name: Collect
+        id: collect
+        working-directory: tools/guide-collector
+        env:
+          DRY_RUN_INPUT: ${{ inputs.dry_run }}
+          FORCE_SLUG_INPUT: ${{ inputs.force_slug }}
+          PUBLISHED_COUNT: ${{ steps.plan.outputs.published }}
+          BACKLOG_THRESHOLD: '30'
+          # 正常/补库期上限；维持期由下方 --limit 1 覆盖。
+          GUIDES_LIMIT: '3'
+          COLLECTOR_LLM_BASE_URL: ${{ secrets.COLLECTOR_LLM_BASE_URL }}
+          COLLECTOR_LLM_API_KEY: ${{ secrets.COLLECTOR_LLM_API_KEY }}
+          COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
+        run: |
+          set -euo pipefail
+          FORCE_SLUG="$(printf '%s' "${FORCE_SLUG_INPUT}" | tr -d '[:space:]')"
+          ARGS=()
+          if [ -n "${FORCE_SLUG}" ]; then
+            ARGS+=(--force "${FORCE_SLUG}")
+          fi
+          if [ "${DRY_RUN_INPUT}" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ "${PUBLISHED_COUNT}" -ge "${BACKLOG_THRESHOLD}" ]; then
+            ARGS+=(--limit 1)
+          fi
+          echo "采集参数：${ARGS[*]:-（默认）}"
+          node src/index.js "${ARGS[@]}"
+
+      # 先验证再推送：frontmatter 有问题就在这一步失败，而不是等部署时才发现。
+      - name: Verify site build
+        if: ${{ !inputs.dry_run }}
+        run: pnpm build
+        working-directory: workbuddy
+        env:
+          SITE_URL: https://yuangames.github.io
+
+      - name: Commit and push
+        if: ${{ !inputs.dry_run }}
+        env:
+          # GITHUB_TOKEN 产生的 push 不会触发新的工作流运行，deploy.yml 就不会被唤起。
+          # 配了 PAT（COLLECTOR_PUSH_TOKEN，classic、repo 权限）才推得动部署。
+          PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
+          FORCE_SLUG_INPUT: ${{ inputs.force_slug }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add workbuddy/src/content/articles workbuddy/src/assets/guides tools/guide-collector/state.json tools/guide-collector/data/picks.json
+          if [ -z "$(git status --porcelain --untracked-files=no)" ]; then
+            echo '没有变更，跳过提交'
+            exit 0
+          fi
+          FORCE_SLUG="$(printf '%s' "${FORCE_SLUG_INPUT}" | tr -d '[:space:]')"
+          MESSAGE='collect(guides): 自动采集攻略'
+          if [ -n "${FORCE_SLUG}" ]; then
+            MESSAGE="${MESSAGE} (forced)"
+          fi
+          git commit -m "${MESSAGE}"
+
+          # 从网页复制 PAT 常带入尾部换行/空白，会使 git 报 URL malformed；这里统一剔除所有空白。
+          TOKEN="$(printf '%s' "${PUSH_TOKEN}" | tr -d '[:space:]')"
+          if [ -z "${TOKEN}" ]; then
+            echo '::warning::COLLECTOR_PUSH_TOKEN 为空：本次推送不会自动触发 deploy.yml，需手动推一次或点一次部署'
+            git push origin HEAD:main
+            exit 0
+          fi
+          # 只打印长度与前 4 位用于排查，绝不回显完整令牌
+          echo "PAT 校验：长度 ${#TOKEN}，前缀 ${TOKEN:0:4}"
+          if [[ ! "${TOKEN}" =~ ^[A-Za-z0-9_-]+$ ]]; then
+            echo '::warning::PAT 含非法字符，应为 ghp_ 或 github_pat_ 形式的字母数字串'
+          fi
+
+          # 用 Authorization 头而非把令牌拼进 URL：彻底绕开 URL 解析，且不落盘任何凭据文件。
+          AUTH="$(printf 'x-access-token:%s' "${TOKEN}" | base64 | tr -d '\n')"
+          if ! git -c http.extraHeader="Authorization: Basic ${AUTH}" push origin HEAD:main; then
+            echo '::warning::PAT 推送失败，回退用 GITHUB_TOKEN 推送：内容会入库，但本轮不会自动触发 deploy.yml'
+            git push origin HEAD:main
+          fi
