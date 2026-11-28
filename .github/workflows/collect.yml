@@ -76,7 +76,9 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add workbuddy/src/content/articles workbuddy/src/assets/games tools/game-collector/state.json
+          # 素材目录可能尚未创建（空库首跑），pathspec 会致命退出；先确保目录存在。
+          mkdir -p workbuddy/src/assets/games
+          git add -- workbuddy/src/content/articles workbuddy/src/assets/games tools/game-collector/state.json
           if [ -z "$(git status --porcelain --untracked-files=no)" ]; then
             echo '没有变更，跳过提交'
             exit 0
