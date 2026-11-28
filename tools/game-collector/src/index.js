@@ -12,7 +12,7 @@ import { writeBody } from './llm.js';
 import { renderArticle, slugify, writeArticle } from './article.js';
 import { hashGame, loadState, saveState } from './state.js';
 import { lookupWikiName } from './wiki.js';
-import { candidatesFromLlm, translateFromService } from './translate.js';
+import { candidatesFromLlm, translateDescriptionParagraphs, translateFromService } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
 import { hasRequirements } from './requirements.js';
 
@@ -110,6 +110,17 @@ export function clearRetry(state, game) {
   delete state.retry[gameKey(game)];
 }
 
+const publicationReady = (game) => game?.descriptionStatus === 'ready' && !game.needsReview;
+
+function resolutionFailureReason(game, fallback) {
+  if (!game) return fallback;
+  const reasons = [...(game.reviewReasons ?? [])];
+  if (game.descriptionStatus !== 'ready') {
+    reasons.push(`简介待审：${game.descriptionReviewReason || 'missing-description'}`);
+  }
+  return reasons.join(',') || fallback;
+}
+
 const normalizeKey = (text) =>
   (text ?? '').trim().toLowerCase().replace(/[\s:：\-–—]+/g, ' ');
 
@@ -160,8 +171,18 @@ async function chineseName(game, confirmedMap) {
   return null;
 }
 
+function isByrutgameUrl(value) {
+  try {
+    const host = new URL(value).hostname.toLowerCase();
+    return host === 'byrutgame.org' || host.endsWith('.byrutgame.org');
+  } catch {
+    return false;
+  }
+}
+
 export async function resolveGame(entry, confirmedMap, options = {}) {
   const resolve = options.resolveSteam ?? resolveSteam;
+  const translateDescription = options.translateDescription ?? translateDescriptionParagraphs;
   const raw = await resolve(entry);
   if (!raw) return null;
   // 免费游玩不在 3A 范围，不占用重试额度（属于明确的排除而非失败）。
@@ -182,6 +203,34 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
   const developer = raw.developer || detail.developer || '';
   const publisher = raw.publisher || detail.publisher || '';
   const platforms = ['PC', ...(raw.platforms ?? []).filter((platform) => platform !== 'Windows')];
+  const sourceUrl = detail.url || entry.url;
+  let descriptionStatus = 'pending-review';
+  let descriptionReviewReason = detail.descriptionError || 'missing-description';
+  let descriptionParagraphs;
+  if (!detail.descriptionError && Array.isArray(detail.descriptionParagraphs) && detail.descriptionParagraphs.length > 0) {
+    if (!isByrutgameUrl(sourceUrl)) {
+      descriptionReviewReason = 'invalid-description-source';
+    } else {
+      try {
+        const translated = await translateDescription(detail.descriptionParagraphs);
+        const paragraphs = translated?.paragraphs;
+        if (!Array.isArray(paragraphs) || paragraphs.length !== detail.descriptionParagraphs.length) {
+          throw Object.assign(new Error('翻译段落数量与原文不一致'), { code: 'paragraph-count-mismatch' });
+        }
+        if (paragraphs.some((paragraph) => typeof paragraph !== 'string')) {
+          throw Object.assign(new Error('翻译结果包含非文本段落'), { code: 'translation-format' });
+        }
+        if (paragraphs.some((paragraph) => !paragraph.trim())) {
+          throw Object.assign(new Error('翻译结果包含空段落'), { code: 'translation-empty-paragraph' });
+        }
+        descriptionParagraphs = paragraphs;
+        descriptionStatus = 'ready';
+        descriptionReviewReason = '';
+      } catch (error) {
+        descriptionReviewReason = error.code || 'translation-failed';
+      }
+    }
+  }
   const game = {
     ...entry,
     ...raw,
@@ -199,10 +248,14 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
     languages: mergeLanguages(raw.languages, detail.languages),
     pcMinimum: hasRequirements(raw.pcMinimum) ? raw.pcMinimum : detail.pcMinimum,
     pcRecommended: hasRequirements(raw.pcRecommended) ? raw.pcRecommended : detail.pcRecommended,
-    url: detail.url || entry.url,
-    sourceUrl: detail.url || entry.url,
+    url: sourceUrl,
+    sourceUrl,
     sourceVersion: detail.sourceVersion,
     sourceUpdatedAt: detail.sourceUpdatedAt,
+    descriptionStatus,
+    descriptionReviewReason,
+    descriptionParagraphs,
+    descriptionSourceUrl: descriptionStatus === 'ready' ? sourceUrl : undefined,
     tags: [...genres.slice(0, 3), '游戏库'],
     deckLine:
       `${raw.developer || '原开发团队'} 开发、${raw.publisher || '发行方'} 发行` +
@@ -224,11 +277,10 @@ async function seedPool(candidates, confirmedMap, state) {
   for (const entry of ranked) {
     // Steam 对请求频率敏感，串行加节流比并发碰运气稳。
     const game = await resolveGame(entry, confirmedMap);
-    if (game && !game.needsReview) {
-      clearRetry(state, game);
+    if (publicationReady(game)) {
       resolved.push(game);
     } else {
-      recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析失败');
+      recordFailure(state, game ?? entry, resolutionFailureReason(game, 'Steam 解析失败'));
     }
     await sleep(350);
   }
@@ -246,6 +298,12 @@ async function uniqueSlug(base, taken) {
 }
 
 export async function publish(game, state, taken, dryRun, nameTable, options = {}) {
+  if (!publicationReady(game)) {
+    const reason = resolutionFailureReason(game, 'missing-description');
+    recordFailure(state, game, reason);
+    console.warn(`[publish] ${game.nameCn} 资料待审，本轮不发布：${reason}`);
+    return false;
+  }
   const slug = await uniqueSlug(game.nameEn || game.title, taken);
   console.log(`[publish] ${game.nameCn} -> /games/${slug}`);
 
@@ -327,11 +385,11 @@ async function main() {
     console.log(`[retry] 待补采 ${retryEntries.length} 条`);
     for (const entry of retryEntries) {
       const game = await resolveGame(entry, nameTable.confirmed);
-      if (game && !game.needsReview) {
-        // 解析成功不等于发布成功；六图失败时保留原重试次数，成功后由 publish 销账。
+      if (publicationReady(game)) {
+        // 解析成功不等于发布成功；简介或六图失败时保留重试次数，发布成功后由 publish 销账。
         if (!state.pool.some((item) => gameKey(item) === gameKey(game))) state.pool.push(game);
       } else {
-        recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析仍未成功');
+        recordFailure(state, game ?? entry, resolutionFailureReason(game, 'Steam 解析仍未成功'));
       }
       await sleep(350);
     }
@@ -348,10 +406,10 @@ async function main() {
       .slice(0, config.scorePoolSize);
     for (const entry of fresh) {
       const game = await resolveGame(entry, nameTable.confirmed);
-      if (game && !game.needsReview) {
+      if (publicationReady(game)) {
         state.pool.push(game);
       } else {
-        recordFailure(state, entry, game?.reviewReasons?.join(',') || 'Steam 解析失败');
+        recordFailure(state, game ?? entry, resolutionFailureReason(game, 'Steam 解析失败'));
       }
       await sleep(350);
     }

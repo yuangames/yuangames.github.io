@@ -45,6 +45,8 @@ const ko: Strings = {
   sourceVersion: '출처 사이트 버전',
   sourceUpdatedAt: '버전 업데이트',
   sourceUrl: '출처 주소',
+  gameDescription: '게임 소개',
+  descriptionTranslationNotice: '소개는 byrutgame에서 번역되었으며, 중국어는 자동 번역입니다.',
   sourceSiteFallback: '출처 사이트 대체 정보',
   minimumSpecs: '최소 사양',
   recommendedSpecs: '권장 사양',

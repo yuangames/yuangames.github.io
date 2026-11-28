@@ -55,6 +55,9 @@ function galleryFields(game, images) {
 
 /** 组装 frontmatter 与正文，返回完整 Markdown 文本。 */
 export function renderArticle({ game, images, body, slug }) {
+  if (game.descriptionStatus === 'pending-review') {
+    throw new Error(`简介待审，禁止成稿：${game.descriptionReviewReason || 'unknown'}`);
+  }
   const gallery = galleryFields(game, images);
   const { cover, coverAlt, shots, logo, logoAlt, screenshotAlts } = gallery;
 
@@ -106,6 +109,10 @@ export function renderArticle({ game, images, body, slug }) {
     game.pcRecommended && (Array.isArray(game.pcRecommended) ? game.pcRecommended.length : Object.values(game.pcRecommended).some(Boolean))
       ? `pcRecommended: ${Array.isArray(game.pcRecommended) ? list(game.pcRecommended) : JSON.stringify(game.pcRecommended)}` : null,
     `sourceUrl: ${scalar(game.sourceUrl ?? game.url ?? game.storeUrl ?? '')}`,
+    game.descriptionParagraphs?.length
+      ? `descriptionParagraphs: ${JSON.stringify(game.descriptionParagraphs.map((paragraph) => sanitizeText(paragraph)))}`
+      : null,
+    game.descriptionSourceUrl ? `descriptionSourceUrl: ${scalar(game.descriptionSourceUrl)}` : null,
     `tags: ${list([
       ...(game.tags ?? []),
       ...(typeof game.isConfirmed3A === 'boolean' ? [game.isConfirmed3A ? '3A' : '3A 候选'] : []),

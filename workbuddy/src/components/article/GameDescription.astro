@@ -1,0 +1,33 @@
+---
+// The translated source description stays separate from editorial body copy so its paragraphs,
+// attribution and provenance cannot be lost in Markdown generation.
+import { site } from '../../config';
+import { t } from '../../i18n';
+import { gameDescriptionAttribution } from '../../lib/game-meta';
+import type { Item } from '../../lib/content';
+
+const { item } = Astro.props as { item: Item };
+const ui = t(Astro.currentLocale ?? site.locale);
+const paragraphs = item.data.descriptionParagraphs ?? [];
+const attribution = gameDescriptionAttribution(item.data);
+---
+
+{attribution && paragraphs.length > 0 && (
+  <section class="border-foreground mt-8 border-t-2 pt-5" aria-label={ui.gameDescription}>
+    <h2 class="font-mono text-xs font-semibold uppercase">{ui.gameDescription}</h2>
+    <div class="mt-4 space-y-4 text-base leading-relaxed">
+      {paragraphs.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
+    </div>
+    <p class="text-muted mt-5 font-mono text-xs leading-relaxed">
+      {ui.descriptionTranslationNotice}
+    </p>
+    <p class="text-muted mt-2 font-mono text-xs break-all">
+      {ui.sourceUrl}：
+      <a class="underline" href={attribution.sourceUrl} target="_blank" rel="noopener noreferrer">
+        {attribution.sourceUrl}
+      </a>
+    </p>
+  </section>
+)}

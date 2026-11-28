@@ -57,7 +57,6 @@ export async function writeBody(game) {
       `类型：${(game.genres ?? []).join(' / ') || '未知'}`,
       `平台：${(game.platforms ?? []).join(' / ') || 'PC'}`,
       game.pcRecommended?.length ? `推荐配置：${game.pcRecommended.join('；')}` : '',
-      game.shortDescription ? `官方简介摘要：${game.shortDescription}` : '',
     ]
       .filter(Boolean)
       .join('\n');

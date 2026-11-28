@@ -18,7 +18,7 @@ import { hashGame, stableStringify } from '../src/state.js';import { config } fr
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
 import { fallbackBody } from '../src/config.js';
 import { absorbName, nameKey } from '../src/namemap.js';
-import { translatorUrl } from '../src/translate.js';
+import { translatorUrl, translateDescriptionParagraphs } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
 import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, MAX_RETRIES } from '../src/index.js';
 import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
@@ -129,13 +129,50 @@ test('sourceIdFromUrl 认得详情页，拒绝栏目路径', () => {
   assert.equal(sourceIdFromUrl('https://byrutgame.org/open-world/'), null);
 });
 
-test('parseDetailPage 取截图与简介', () => {
-  const detail = parseDetailPage(
-    '<html><body><h1>Witcher</h1><div class="full-story"><img src="/a.jpg"><p>描述</p></div></body></html>',
+test('parseDetailPage 只取 game_desc，保留段落并清理广告与下载引导', () => {
+  const detail = parseDetailPage(`
+    <html><body>
+      <div class="full-story"><p>其他正文不得进入简介</p></div>
+      <div class="game_desc">
+        <p>第一段：游戏发生在开放世界。</p>
+        <div class="ad">Реклама</div>
+        <p>第二段：玩家可以探索遗迹。</p>
+        <p>Режим Download Manager входит в состав игры.</p>
+        <button type="button">Скачать</button>
+        <p>Скачать игру по ссылке</p>
+        <p><a href="/download.torrent">Скачать торрент</a></p>
+      </div>
+    </body></html>`,
   );
-  assert.equal(detail.title, 'Witcher');
-  assert.deepEqual(detail.images, ['https://byrutgame.org/a.jpg']);
-  assert.match(detail.description, /描述/);
+  assert.equal(detail.title, '');
+  assert.deepEqual(detail.descriptionParagraphs, [
+    '第一段：游戏发生在开放世界。',
+    '第二段：玩家可以探索遗迹。',
+    'Режим Download Manager входит в состав игры.',
+  ]);
+  assert.equal(detail.descriptionError, '');
+});
+
+test('parseDetailPage 的 game_desc 用 br 保留换行段落', () => {
+  const detail = parseDetailPage('<div class="game_desc"><p>第一行<br><br>第二行</p></div>');
+  assert.deepEqual(detail.descriptionParagraphs, ['第一行', '第二行']);
+  assert.equal(detail.descriptionError, '');
+});
+
+test('parseDetailPage 缺少 game_desc 时明确标记简介缺失', () => {
+  const detail = parseDetailPage('<div class="full-story"><p>其他正文</p></div>');
+  assert.deepEqual(detail.descriptionParagraphs, []);
+  assert.equal(detail.descriptionError, 'missing-game-desc');
+});
+
+test('parseDetailPage 拒绝简介中的磁力、破解与激活内容', () => {
+  const detail = parseDetailPage(`
+    <div class="game_desc">
+      <p>正常简介段落。</p>
+      <p>Инструкция: отключите антивирус и активируйте игру ключом.</p>
+    </div>`);
+  assert.deepEqual(detail.descriptionParagraphs, []);
+  assert.equal(detail.descriptionError, 'forbidden-content');
 });
 
 test('parseDetailPage 区分封面、四张以上原图截图与 Logo', () => {
@@ -500,6 +537,9 @@ test('基础资料页 frontmatter 写入来源字段且导语不重复英文名'
       isConfirmed3A: true, sourceVersion: 'v 5.02 [Новая версия]',
       sourceUpdatedAt: '27 ноября 2026, 15:12',
       sourceUrl: 'https://byrutgame.org/4483-current.html',
+      descriptionStatus: 'ready',
+      descriptionParagraphs: ['玩家探索开放世界。', '第二段讲述战斗。'],
+      descriptionSourceUrl: 'https://byrutgame.org/4483-current.html',
       storeUrl: 'https://store.steampowered.com/app/292030/', coverAlt: '封面',
     },
     images: galleryImages('x'),
@@ -510,6 +550,8 @@ test('基础资料页 frontmatter 写入来源字段且导语不重复英文名'
   assert.match(md, /^version: "v 5\.02 \[Новая версия\]"$/m);
   assert.match(md, /^sourceUpdatedAt: "27 ноября 2026, 15:12"$/m);
   assert.match(md, /^sourceUrl: "https:\/\/byrutgame\.org\/4483-current\.html"$/m);
+  assert.match(md, /^descriptionParagraphs: \["玩家探索开放世界。","第二段讲述战斗。"\]$/m);
+  assert.match(md, /^descriptionSourceUrl: "https:\/\/byrutgame\.org\/4483-current\.html"$/m);
   assert.match(md, /^isConfirmed3A: true$/m);
   assert.match(md, /^developerSource: "byrutgame"$/m);
   assert.match(md, /^publisherSource: "steam"$/m);
@@ -552,6 +594,17 @@ test('旧配置数组仍兼容写入，来源站 0.0 不写成评分', () => {
   });
   assert.doesNotMatch(md, /^criticRating:/m);
   assert.match(md, /^pcMinimum: \["OS: Windows 10"\]$/m);
+});
+
+test('待审简介禁止生成文章，避免发布残缺内容或覆盖存量简介', () => {
+  assert.throws(() => renderArticle({
+    game: {
+      nameCn: '某游戏', nameEn: 'Some Game', coverAlt: '封面',
+      descriptionStatus: 'pending-review', descriptionReviewReason: 'translation-request-failed',
+    },
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '正文', slug: 'game-x',
+  }), /简介待审/);
 });
 
 test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
@@ -687,6 +740,122 @@ test('词表回写按来源分流，机翻只进待核对区', () => {
   assert.equal(map.pending[nameKey('Some Game')], undefined);
   // literal 不入表。
   assert.equal(absorbName(map, 'X Game', 'X Game（暂无通行译名）', 'literal'), false);
+});
+
+test('game_desc 俄文段落完整翻译为中文且保持顺序', async () => {
+  const source = [
+    'Игрок исследует большой открытый мир и древние руины.',
+    'Второй абзац рассказывает о сражениях и развитии персонажа.',
+  ];
+  const requests = [];
+  const result = await translateDescriptionParagraphs(source, {
+    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+    fetchImpl: async (_url, init) => {
+      requests.push(JSON.parse(init.body));
+      return new Response(JSON.stringify({
+        choices: [{
+          finish_reason: 'stop',
+          message: { content: JSON.stringify(['玩家探索广阔的开放世界和古老遗迹。', '第二段讲述战斗和角色成长。']) },
+        }],
+      }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+    },
+  });
+  assert.deepEqual(result.paragraphs, ['玩家探索广阔的开放世界和古老遗迹。', '第二段讲述战斗和角色成长。']);
+  assert.deepEqual(result.sourceParagraphs, source);
+  assert.equal(requests.length, 1);
+  assert.match(requests[0].messages[0].content, /JSON 数组/);
+});
+
+test('超长简介按段落分块完整翻译，不静默截断', async () => {
+  const source = Array.from({ length: 5 }, (_, index) => `Абзац ${index + 1}: `.padEnd(20, 'ы'));
+  const batchSizes = [];
+  let call = 0;
+  const result = await translateDescriptionParagraphs(source, {
+    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+    maxChunkChars: 45,
+    fetchImpl: async (_url, init) => {
+      const batch = JSON.parse(JSON.parse(init.body).messages[1].content);
+      batchSizes.push(batch.length);
+      const content = batch.map((_, index) => `第${++call}段中文翻译。`);
+      return new Response(JSON.stringify({
+        choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(content) } }],
+      }), { status: 200 });
+    },
+  });
+  assert.deepEqual(batchSizes, [2, 2, 1]);
+  assert.equal(result.chunks, 3);
+  assert.deepEqual(result.paragraphs, Array.from({ length: 5 }, (_, index) => `第${index + 1}段中文翻译。`));
+});
+
+test('简介翻译缺段时拒绝发布', async () => {
+  await assert.rejects(
+    translateDescriptionParagraphs(['第一段俄文。', '第二段俄文。'], {
+      llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+      fetchImpl: async () => new Response(JSON.stringify({
+        choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(['只有第一段中文。']) } }],
+      }), { status: 200 }),
+    }),
+    (error) => error.code === 'paragraph-count-mismatch',
+  );
+});
+
+test('简介翻译请求失败时进入待审而不是回退俄文', async () => {
+  await assert.rejects(
+    translateDescriptionParagraphs(['俄文简介。'], {
+      llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+      fetchImpl: async () => { throw new Error('offline'); },
+    }),
+    (error) => error.code === 'translation-request-failed',
+  );
+});
+
+test('模型截断或单段异常超长的简介进入待审', async () => {
+  const options = {
+    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+    fetchImpl: async () => new Response(JSON.stringify({
+      choices: [{ finish_reason: 'length', message: { content: JSON.stringify(['中文半句']) } }],
+    }), { status: 200 }),
+  };
+  await assert.rejects(
+    translateDescriptionParagraphs(['俄文简介。'], options),
+    (error) => error.code === 'translation-truncated',
+  );
+  await assert.rejects(
+    translateDescriptionParagraphs(['ы'.repeat(100)], { ...options, maxChunkChars: 20 }),
+    (error) => error.code === 'paragraph-too-long',
+  );
+});
+
+test('简介翻译结果类型异常时拒绝发布', async () => {
+  await assert.rejects(
+    translateDescriptionParagraphs(['第一段俄文。', '第二段俄文。'], {
+      llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+      fetchImpl: async () => new Response(JSON.stringify({
+        choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(['第一段中文。', 123]) } }],
+      }), { status: 200 }),
+    }),
+    (error) => error.code === 'translation-format',
+  );
+});
+
+test('翻译结果残留俄文或下载破解内容时拒绝发布', async () => {
+  const options = {
+    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+  };
+  for (const [content, code] of [
+    [JSON.stringify(['Осталась русская строка.']), 'untranslated-content'],
+    [JSON.stringify(['请下载种子并激活游戏。']), 'forbidden-content'],
+  ]) {
+    await assert.rejects(
+      translateDescriptionParagraphs(['Исходный абзац.'], {
+        ...options,
+        fetchImpl: async () => new Response(JSON.stringify({
+          choices: [{ finish_reason: 'stop', message: { content } }],
+        }), { status: 200 }),
+      }),
+      (error) => error.code === code,
+    );
+  }
 });
 
 test('公共翻译通道未配置地址时明确关闭', () => {
@@ -846,6 +1015,7 @@ test('候选经报告与 Steam 解析后保留基础资料及来源口径', asyn
       sourceUpdatedAt: '27 ноября 2026, 15:12',
       developer: 'CD PROJEKT RED',
       publisher: 'CD PROJEKT RED',
+      descriptionParagraphs: ['Игрок исследует открытый мир.', 'Второй абзац о сражениях.'],
     }),
   });
   const candidate = publicationCandidates(report)[0];
@@ -858,6 +1028,10 @@ test('候选经报告与 Steam 解析后保留基础资料及来源口径', asyn
       publisher: '', releaseDate: '2015-05-18', releaseText: '2015年5月18日',
       genres: ['RPG', 'Open World'], platforms: ['Windows', 'macOS'],
       storeUrl: 'https://store.steampowered.com/app/292030/?l=schinese',
+    }),
+    translateDescription: async (source) => ({
+      paragraphs: ['玩家探索开放世界。', '第二段讲述战斗。'],
+      sourceParagraphs: source,
     }),
   });
   assert.equal(game.nameCn, '巫师3：狂猎 — 重制版');
@@ -874,6 +1048,81 @@ test('候选经报告与 Steam 解析后保留基础资料及来源口径', asyn
   assert.equal(game.sourceVersion, 'v 5.02 [Новая версия]');
   assert.equal(game.sourceUpdatedAt, '27 ноября 2026, 15:12');
   assert.equal(game.url, 'https://byrutgame.org/4483-current.html');
+  assert.equal(game.descriptionStatus, 'ready');
+  assert.deepEqual(game.descriptionParagraphs, ['玩家探索开放世界。', '第二段讲述战斗。']);
+  assert.equal(game.descriptionSourceUrl, 'https://byrutgame.org/4483-current.html');
+});
+
+test('简介翻译失败或缺块时保留待审状态且不写入俄文', async () => {
+  const entry = {
+    sourceId: '4483', appid: '292030', title: 'The Witcher 3', year: 2015,
+    url: 'https://byrutgame.org/4483-current.html',
+    detail: {
+      releaseText: '18 мая 2015', downloadSizes: ['50 ГБ'],
+      descriptionParagraphs: ['Игрок исследует открытый мир.'],
+    },
+  };
+  const options = {
+    currentDate: '2026-11-28',
+    resolveSteam: async () => ({
+      appid: '292030', nameCn: '巫师3：狂猎', nameEn: 'The Witcher 3',
+      developer: 'CD PROJEKT RED', publisher: 'CD PROJEKT RED',
+      releaseDate: '2015-05-18', releaseText: '2015年5月18日',
+      genres: ['角色扮演'], platforms: ['Windows'], storeUrl: 'https://store.steampowered.com/app/292030/',
+    }),
+  };
+  const failed = await resolveGame(entry, {}, {
+    ...options,
+    translateDescription: async () => { throw Object.assign(new Error('offline'), { code: 'translation-request-failed' }); },
+  });
+  assert.equal(failed.descriptionStatus, 'pending-review');
+  assert.equal(failed.descriptionReviewReason, 'translation-request-failed');
+  assert.equal(failed.descriptionParagraphs, undefined);
+  assert.equal(failed.descriptionSourceUrl, undefined);
+
+  const missing = await resolveGame({ ...entry, detail: { ...entry.detail, descriptionParagraphs: [] } }, {}, {
+    ...options,
+    translateDescription: async () => { throw new Error('不应调用翻译'); },
+  });
+  assert.equal(missing.descriptionStatus, 'pending-review');
+  assert.equal(missing.descriptionReviewReason, 'missing-description');
+  assert.equal(missing.descriptionParagraphs, undefined);
+
+  for (const [paragraphs, reason] of [
+    [['只有第一段中文。'], 'paragraph-count-mismatch'],
+    [['第一段中文。', '   '], 'translation-empty-paragraph'],
+  ]) {
+    const incomplete = await resolveGame({
+      ...entry,
+      detail: { ...entry.detail, descriptionParagraphs: ['第一段俄文。', '第二段俄文。'] },
+    }, {}, {
+      ...options,
+      translateDescription: async () => ({ paragraphs }),
+    });
+    assert.equal(incomplete.descriptionStatus, 'pending-review');
+    assert.equal(incomplete.descriptionReviewReason, reason);
+    assert.equal(incomplete.descriptionParagraphs, undefined);
+  }
+});
+
+test('简介来源不是 byrutgame 时进入待审且不调用翻译', async () => {
+  const game = await resolveGame({
+    sourceId: '4483', appid: '292030', title: 'The Witcher 3',
+    detail: {
+      url: 'https://example.com/description',
+      descriptionParagraphs: ['Игрок исследует открытый мир.'],
+    },
+  }, {}, {
+    resolveSteam: async () => ({
+      appid: '292030', nameCn: '巫师3：狂猎', nameEn: 'The Witcher 3',
+      releaseDate: '2015-05-18', releaseText: '2015年5月18日',
+      genres: ['角色扮演'], platforms: ['Windows'],
+    }),
+    translateDescription: async () => { throw new Error('不应调用翻译'); },
+  });
+  assert.equal(game.descriptionStatus, 'pending-review');
+  assert.equal(game.descriptionReviewReason, 'invalid-description-source');
+  assert.equal(game.descriptionParagraphs, undefined);
 });
 
 test('语言与配置以 Steam 为先，仅缺失类别用来源站并保留逐项来源', async () => {
@@ -946,6 +1195,19 @@ test('旧发布池对象同步本轮确认依据，未确认对象不得残留',
   assert.deepEqual(tags, ['动作', '3A']);
 });
 
+test('候选报告把缺少或含禁止内容的 game_desc 标记为待审', () => {
+  const report = buildCandidateReport([
+    { sourceId: '1', title: 'Missing', confirmed3A: true, detail: { releaseText: '1 января 2020', descriptionParagraphs: [] } },
+    { sourceId: '2', title: 'Forbidden', confirmed3A: true, detail: { releaseText: '1 января 2020', descriptionParagraphs: [], descriptionError: 'forbidden-content' } },
+    { sourceId: '3', title: 'Ready', confirmed3A: true, detail: { releaseText: '1 января 2020', descriptionParagraphs: ['俄文简介'] } },
+  ], [], { today: '2026-11-28' });
+  assert.equal(report.candidates[0].decision, 'pending-review');
+  assert.deepEqual(report.candidates[0].reasonCodes, ['manual-confirmation', 'description-missing']);
+  assert.equal(report.candidates[1].decision, 'pending-review');
+  assert.deepEqual(report.candidates[1].reasonCodes, ['manual-confirmation', 'description-invalid']);
+  assert.deepEqual(publicationCandidates(report).map((entry) => entry.sourceId), ['3']);
+});
+
 test('自动发布拒绝详情失败、发售日期未知或仍待审的确认项', () => {
   const report = buildCandidateReport([
     { sourceId: '1', title: 'Offline', confirmed3A: true, detailError: 'offline', detail: { releaseText: '1 января 2020' } },
@@ -996,21 +1258,32 @@ test('白名单文件缺失返回空表，格式损坏必须显式失败', async
 
 test('发布遇到六图失败进入待审且不写文章或发布状态', async () => {
   const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
-  const published = await publish({ appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam' }, state, new Set(), false, { confirmed: {}, pending: {} }, {
-    fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); },
-  });
+  const game = { appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam', descriptionStatus: 'ready' };
+  const options = { fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); } };
+  const published = await publish(game, state, new Set(), false, { confirmed: {}, pending: {} }, options);
   assert.equal(published, false);
   assert.deepEqual(state.games, {});
   assert.equal(state.retry['292030'].count, 1);
   assert.match(state.retry['292030'].reason, /logo\.webp/);
-  await publish({ appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam' }, state, new Set(), false, { confirmed: {}, pending: {} }, {
-    fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); },
-  });
-  await publish({ appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam' }, state, new Set(), false, { confirmed: {}, pending: {} }, {
-    fetchImages: async () => { throw new GalleryError('logo.webp 缺图'); },
-  });
+  await publish(game, state, new Set(), false, { confirmed: {}, pending: {} }, options);
+  await publish(game, state, new Set(), false, { confirmed: {}, pending: {} }, options);
   assert.equal(state.retry['292030'], undefined);
   assert.equal(state.abandoned['292030'].count, MAX_RETRIES);
+});
+
+test('简介待审时发布在采集图片前退出并保留旧文章', async () => {
+  const state = { games: { '292030': { slug: 'game-witcher', file: 'old.md' } }, retry: {}, abandoned: {}, aliases: {} };
+  let imageCalls = 0;
+  const published = await publish({
+    appid: '292030', sourceId: '4483', nameCn: '巫师3', nameEn: 'Witcher', nameSource: 'steam',
+    descriptionStatus: 'pending-review', descriptionReviewReason: 'translation-request-failed',
+  }, state, new Set(), false, { confirmed: {}, pending: {} }, {
+    fetchImages: async () => { imageCalls += 1; },
+  });
+  assert.equal(published, false);
+  assert.equal(imageCalls, 0);
+  assert.equal(state.games['292030'].file, 'old.md');
+  assert.match(state.retry['292030'].reason, /translation-request-failed/);
 });
 
 test('解析失败按次数入队，达到阈值转放弃', () => {

@@ -49,6 +49,9 @@ export default {
   sourceVersion: 'Source-site version',
   sourceUpdatedAt: 'Version updated',
   sourceUrl: 'Source address',
+  gameDescription: 'Description',
+  descriptionTranslationNotice:
+    'Description translated from byrutgame; Chinese is machine-translated.',
   sourceSiteFallback: 'Source-site fallback',
   minimumSpecs: 'Minimum specs',
   recommendedSpecs: 'Recommended specs',
