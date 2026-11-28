@@ -21,6 +21,20 @@ function detailsUrl(appid) {
   return url.href;
 }
 
+const cdn = (appid, file) =>
+  `https://cdn.cloudflare.steamstatic.com/steam/apps/${appid}/${file}`;
+
+/**
+ * 封面候选链：库横图（1920×620）最清晰，header（460×215）次之，胶囊大图再次，
+ * API 的 capsule_image（231×87）只作末位兜底——放大到头版会明显发虚。
+ */
+export function coverCandidatesFor(appid, capsule = '') {
+  const list = ['library_hero.jpg', 'header.jpg', 'capsule_616x353.jpg'].map((file) =>
+    cdn(appid, file),
+  );
+  return [...list, capsule].filter(Boolean);
+}
+
 /** pc_requirements 是 HTML 片段，拆成一行一条的纯文本。 */
 export function parseSpecLines(html = '') {
   if (!html) return [];
@@ -80,6 +94,13 @@ export function toIsoDate(text = '') {
   return '';
 }
 
+/** 资料片与 DLC 名不属于游戏本体，副标题统一还原为本体名。 */
+function stripExpansion(name) {
+  return String(name ?? '')
+    .replace(/\s*(?:Expansion\s*|—\s*|- |:\s*).+$/i, '')
+    .trim();
+}
+
 function normalize(data, fallbackName) {
   if (!data || data.success === false) return null;
   const release = data.release_date?.date ?? '';
@@ -88,8 +109,9 @@ function normalize(data, fallbackName) {
   return {
     appid: String(data.steam_appid ?? ''),
     // schinese 下的 name 即官方中文名；未本地化时退回英文，此时与副标题相同。
+    // 源站标题可能带 DLC/资料片后缀，作为副标题时要还原为本体名。
     nameCn: (data.name ?? fallbackName ?? '').trim(),
-    nameEn: (fallbackName ?? data.name ?? '').trim(),
+    nameEn: stripExpansion(fallbackName ?? data.name ?? ''),
     developer: firstOf(data.developers) ?? '',
     publisher: firstOf(data.publishers) ?? '',
     releaseText: release,
@@ -112,7 +134,7 @@ function normalize(data, fallbackName) {
     header: data.header_image ?? '',
     // 免费游玩通常不在「3A 大作」范围内，采集时直接排除。
     isFree: Boolean(data.is_free),
-    header: data.header_image ?? '',
+    coverCandidates: coverCandidatesFor(String(data.steam_appid ?? ''), data.capsule_image ?? ''),
     screenshots: (data.screenshots ?? [])
       .map((shot) => shot.path_full ?? '')
       .filter(Boolean)

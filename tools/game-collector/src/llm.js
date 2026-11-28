@@ -1,11 +1,14 @@
 // 正文撰写：OpenAI 兼容的 chat/completions。没配密钥或调用失败时退回模板，不中断整轮采集。
 import { config, fallbackBody } from './config.js';
+import { sanitizeText, hasForbidden } from './sanitize.js';
 
 const system = [
   '你是中文游戏资讯站的编辑。根据给定的结构化资料写一篇中文游戏条目正文。',
   '要求：全部使用简体中文；标题层级从 ## 开始；不要写下载链接、种子、破解或绕过 DRM 的内容；',
   '不要逐字翻译外文简介；不要编造未提供的评测结论；可以基于事实做客观介绍与购买建议。',
-  '长度控制在 300-600 个汉字，分 2-4 个小节。只输出正文 Markdown，不要 frontmatter。',
+  '只写一句话概览、这是什么游戏、配置需求三个小节，不要写获取方式或购买途径。',
+  '禁止出现 emoji 表情，禁止使用「」『』等书名号；标点只用中文顿号、逗号、句号、冒号与破折号。',
+  '长度控制在 300-600 个汉字。只输出正文 Markdown，不要 frontmatter。',
 ].join('');
 
 export function llmAvailable() {
@@ -58,7 +61,9 @@ export async function writeBody(game) {
     ]
       .filter(Boolean)
       .join('\n');
-    return await chat(`游戏资料如下：\n${facts}`);
+    const draft = await chat(`游戏资料如下：\n${facts}`);
+    // 提示词约束之外再机械清洗一次，双保险。
+    return hasForbidden(draft) ? sanitizeText(draft) : draft;
   } catch (error) {
     console.warn(`[llm] 正文生成失败，退回模板：${error.message}`);
     return fallbackBody(game);

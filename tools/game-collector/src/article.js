@@ -3,6 +3,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { config } from './config.js';
+import { sanitizeText, hasForbidden } from './sanitize.js';
 
 const scalar = (value) => JSON.stringify(String(value));
 
@@ -35,39 +36,47 @@ export function renderArticle({ game, images, body, slug }) {
 
   const lines = [
     '---',
-    `title: ${scalar(game.nameCn)}`,
-    // 英文原名放在 deck 首段，页面副标题位置一眼可见；deck 同时是导语。
-    `deck: ${scalar(`${game.nameEn}｜${game.deckLine}`)}`,
+    `title: ${scalar(sanitizeText(game.nameCn))}`,
+    // 英文原名固定在副标题位；deck 首段再出现一次，作为导语。
+    `subtitle: ${scalar(sanitizeText(game.nameEn))}`,
+    `deck: ${scalar(sanitizeText(`${game.nameEn}｜${game.deckLine}`))}`,
     `desk: 'games'`,
     `kicker: '游戏条目'`,
     `byline: ['yuangames-games']`,
     `date: ${today()}`,
     `hero: '${relativeToArticle(cover.file)}'`,
-    `heroAlt: ${scalar(game.coverAlt)}`,
+    `heroAlt: ${scalar(sanitizeText(game.coverAlt))}`,
     `heroCredit: '封面来源：Steam 官方商店素材'`,
     `heroFocus: 'center'`,
     `format: 'brief'`,
     `featured: false`,
-    game.subtitle ? `subtitle: ${scalar(game.nameEn)}` : null,
     game.developer ? `developer: ${scalar(game.developer)}` : null,
     game.publisher ? `publisher: ${scalar(game.publisher)}` : null,
     game.releaseDate ? `releaseDate: '${game.releaseDate}'` : null,
     `platforms: ${list(game.platforms)}`,
     `genres: ${list(game.genres)}`,
     `storeLinks: ${JSON.stringify(
-      [{ label: 'Steam 商店页', href: game.storeUrl }].filter((l) => l.href),
+      [
+        { label: 'Steam 商店页', href: game.storeUrl },
+        { label: '源站页面', href: game.url },
+      ].filter((l) => l.href),
     )}`,
     game.pcMinimum?.length ? `pcMinimum: ${list(game.pcMinimum)}` : null,
     game.pcRecommended?.length ? `pcRecommended: ${list(game.pcRecommended)}` : null,
-    `sourceName: ${scalar('Steam 商店（元数据）')}`,
-    `sourceUrl: ${scalar(game.storeUrl)}`,
+    `sourceName: ${scalar('byrutgame（原始条目）')}`,
+    `sourceUrl: ${scalar(game.url ?? game.storeUrl ?? '')}`,
     `tags: ${list(game.tags)}`,
     '---',
     '',
-    body.replace(/\n{3,}/g, '\n\n').trim(),
+    bodyIsClean(body) ? body.replace(/\n{3,}/g, '\n\n').trim() : sanitizeText(body),
     '',
   ];
   return lines.filter((line) => line !== null).join('\n');
+}
+
+/** 正文是否已符合符号规范；不合规则由调用方决定回退还是清洗。 */
+export function bodyIsClean(text) {
+  return !hasForbidden(text);
 }
 
 export async function writeArticle(slug, markdown) {

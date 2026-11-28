@@ -4,8 +4,12 @@ import assert from 'node:assert/strict';
 import { parseListPage, parseDetailPage, sourceIdFromUrl } from '../src/source.js';
 import { parseSpecLines, toIsoDate } from '../src/steam.js';
 import { renderArticle, slugify } from '../src/article.js';
-import { hashGame, stableStringify } from '../src/state.js';
-import { config } from '../src/config.js';
+import { hashGame, stableStringify } from '../src/state.js';import { config } from '../src/config.js';
+import { sanitizeText, hasForbidden } from '../src/sanitize.js';
+import { fallbackBody } from '../src/config.js';
+import { absorbName, nameKey } from '../src/namemap.js';
+import { translatorUrl } from '../src/translate.js';
+import { stripDisambiguationForTest } from '../src/wiki.js';
 
 const listHtml = `
 <html><body>
@@ -108,4 +112,124 @@ test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', 
 test('stableStringify 与 hashGame 对键序不敏感', () => {
   assert.equal(stableStringify({ a: 1, b: 2 }), stableStringify({ b: 2, a: 1 }));
   assert.equal(hashGame({ a: 1, b: [2, 3] }), hashGame({ b: [2, 3], a: 1 }));
+});
+
+test('sanitizeText 剥离 emoji 与书名号', () => {
+  assert.equal(sanitizeText('开放世界😀角色扮演'), '开放世界角色扮演');
+  assert.equal(sanitizeText('见「获取途径」一节'), '见获取途径一节');
+  assert.equal(sanitizeText('『来源』标注'), '来源标注');
+  assert.equal(sanitizeText('🎮 游戏 👾 (有 ZWJ👨‍👩‍👧)'), '游戏 (有 ZWJ)');
+  // 普通标点与英文符号不受影响。
+  assert.equal(sanitizeText('Windows 10 / 64-bit, i5-8400'), 'Windows 10 / 64-bit, i5-8400');
+});
+
+test('hasForbidden 判断文本是否含禁用字符', () => {
+  assert.equal(hasForbidden('有 emoji 🎮'), true);
+  assert.equal(hasForbidden('书名号「x」'), true);
+  assert.equal(hasForbidden('干净的中文与 English'), false);
+});
+
+test('renderArticle 清洗标题与导语中的禁用符号', () => {
+  const md = renderArticle({
+    game: {
+      nameCn: '某游戏😀',
+      nameEn: 'Some Game',
+      developer: 'Studio',
+      publisher: '',
+      releaseDate: '2020-01-01',
+      platforms: ['Windows'],
+      genres: ['动作'],
+      pcMinimum: [],
+      storeUrl: 'https://store.steampowered.com/app/1/',
+      tags: ['动作'],
+      deckLine: 'Studio 开发的「动作」作品。',
+      coverAlt: '封面😀',
+    },
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '## 概览\n\n正文😀。',
+    slug: 'game-some-game',
+  });
+  assert.doesNotMatch(md, /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}]/u);
+  assert.doesNotMatch(md, /[「」『』]/);
+  assert.match(md, /title: "某游戏"/);
+  assert.match(md, /heroAlt: "封面"/);
+});
+
+test('renderArticle 的获取途径同时给出 Steam 与源站入口', () => {
+  const md = renderArticle({
+    game: {
+      nameCn: '无人深空',
+      nameEn: "No Man's Sky",
+      developer: 'Hello Games',
+      publisher: '',
+      releaseDate: '2016-08-12',
+      platforms: ['Windows'],
+      genres: ['动作'],
+      pcMinimum: [],
+      storeUrl: 'https://store.steampowered.com/app/275850/',
+      url: 'https://byrutgame.org/997-no-mans-sky.html',
+      tags: ['动作'],
+      deckLine: 'Hello Games 开发、2016年8月12日 发售的动作作品。',
+      coverAlt: '封面',
+    },
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '## 一句话概览\n\n正文。',
+    slug: 'game-no-mans-sky',
+  });
+  // 顺序固定：Steam 在左，源站在右。
+  assert.match(
+    md,
+    /\{"label":"Steam 商店页","href":"https:\/\/store\.steampowered\.com\/app\/275850\/"\},\{"label":"源站页面","href":"https:\/\/byrutgame\.org\/997-no-mans-sky\.html"\}/,
+  );
+  assert.doesNotMatch(md, /获取方式/);
+});
+
+test('兜底正文不含获取方式小节', () => {
+  const body = fallbackBody({
+    nameCn: '无人深空',
+    nameEn: "No Man's Sky",
+    developer: 'Hello Games',
+    publisher: 'Hello Games',
+    releaseDate: '2016-08-12',
+    platforms: ['Windows'],
+    genres: ['动作'],
+    pcRecommended: ['OS: Windows 10'],
+    storeLinks: [{ label: 'Steam 商店页', href: 'https://example.invalid' }],
+  });
+  assert.doesNotMatch(body, /获取方式|获取途径/);
+  assert.match(body, /一句话概览/);
+  assert.match(body, /配置需求/);
+});
+
+test('词表回写按来源分流，机翻只进待核对区', () => {
+  const map = { confirmed: {}, pending: {} };
+  assert.equal(absorbName(map, 'Some Game', '某游戏', 'steam'), true);
+  assert.equal(map.confirmed[nameKey('Some Game')], '某游戏');
+  assert.equal(absorbName(map, 'Other Game', '另一款', 'llm'), true);
+  assert.equal(map.pending[nameKey('Other Game')], '另一款');
+  // 机翻结果不得进入正式区，可信来源也不得落入待核对区。
+  assert.equal(Object.keys(map.confirmed).length, 1);
+  assert.equal(Object.keys(map.pending).length, 1);
+  // 同一词条重复吸收不覆盖既有值；已有正式词条时不再写入待核对区。
+  assert.equal(absorbName(map, 'Some Game', '错译', 'translator'), false);
+  assert.equal(map.confirmed[nameKey('Some Game')], '某游戏');
+  assert.equal(map.pending[nameKey('Some Game')], undefined);
+  // literal 不入表。
+  assert.equal(absorbName(map, 'X Game', 'X Game（暂无通行译名）', 'literal'), false);
+});
+
+test('公共翻译通道未配置地址时明确关闭', () => {
+  const saved = process.env.COLLECTOR_TRANSLATOR_URL;
+  delete process.env.COLLECTOR_TRANSLATOR_URL;
+  assert.equal(translatorUrl(), '');
+  process.env.COLLECTOR_TRANSLATOR_URL = '  https://api.example/get  ';
+  assert.equal(translatorUrl(), 'https://api.example/get');
+  if (saved === undefined) delete process.env.COLLECTOR_TRANSLATOR_URL;
+  else process.env.COLLECTOR_TRANSLATOR_URL = saved;
+});
+
+test('维基条目名去掉消歧义后缀', () => {
+  assert.equal(stripDisambiguationForTest('某游戏 (游戏)'), '某游戏');
+  assert.equal(stripDisambiguationForTest('某游戏 (2015年游戏)'), '某游戏');
+  assert.equal(stripDisambiguationForTest('某游戏'), '某游戏');
 });

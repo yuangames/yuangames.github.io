@@ -48,13 +48,14 @@ export const config = {
   },
 
   image: {
-    maxWidth: 1600,
-    quality: 80,
-    maxBytes: 300 * 1024,
+    // 封面走 1920×620 库横图，故上限对齐其宽度；配图保持 1600 亦足够。
+    maxWidth: 1920,
+    quality: 90,
+    maxBytes: 500 * 1024,
     // 每篇最多保留几张图（1 封面 + 配图）。
     maxPerEntry: int(process.env.COLLECTOR_MAX_IMAGES, 5),
     // 整个图床目录的累计上限，超过就停止下载新图。
-    repoBudget: 300 * 1024 * 1024,
+    repoBudget: 500 * 1024 * 1024,
   },
 };
 
@@ -77,12 +78,4 @@ export const fallbackBody = (g) =>
     '',
     (g.pcRecommended?.length ? g.pcRecommended : g.pcMinimum ?? []).map((l) => `- ${l}`).join('\n') ||
       '- 官方尚未公布文本配置需求，请以商店页为准。',
-    '',
-    `## 获取方式`,
-    '',
-    '本条目只提供正版获取途径，不收录任何第三方下载入口：',
-    '',
-    ...(g.storeLinks?.length
-      ? g.storeLinks.map((l) => `- ${l.label}：${l.href}`)
-      : ['- Steam 商店页（见页首「获取途径」）']),
   ].join('\n');

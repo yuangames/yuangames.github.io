@@ -19,7 +19,7 @@ const specs = [
 const hasList = (list: string[] | undefined) => !!list && list.length > 0;
 const showSpecs = specs.length > 0;
 const showStore = hasList(d.storeLinks?.map((link) => link.href));
-const showSource = !!(d.sourceName || d.sourceUrl);
+// 资料出处由「获取途径」里的源站按钮承担，页面末尾不再单设来源行。
 const show = !!(
   d.subtitle ||
   d.developer ||
@@ -28,10 +28,8 @@ const show = !!(
   hasList(d.genres) ||
   hasList(d.platforms) ||
   showSpecs ||
-  showStore ||
-  showSource
+  showStore
 );
-const sourceLabel = `${ui.source}: `;
 ---
 {
   show && (
@@ -112,18 +110,6 @@ const sourceLabel = `${ui.source}: `;
         </div>
       )}
 
-      {d.sourceName && (
-        <p class="text-muted mt-6 font-mono text-xs uppercase">
-          {sourceLabel}
-          {d.sourceUrl ? (
-            <a class="hover:text-primary" href={d.sourceUrl} target="_blank" rel="noopener noreferrer">
-              {d.sourceName}
-            </a>
-          ) : (
-            d.sourceName
-          )}
-        </p>
-      )}
     </section>
   )
 }
