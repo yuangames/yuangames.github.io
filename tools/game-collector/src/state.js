@@ -45,11 +45,14 @@ export function migrateState(state, pool = state.pool ?? []) {
       Number(left !== appidFor(left, records[left])) - Number(right !== appidFor(right, records[right])));
     for (const [key, original] of ordered) {
       const appid = appidFor(key, original);
-      const sourceId = original.sourceId ?? (appid !== key ? key : sourceByAppid.get(appid));
-      const record = { ...original, ...(isGame ? { appid } : {}), ...(sourceId ? { sourceId } : {}) };
-      // 同时存在新旧键时只保留一条记录，避免重复发布或覆盖已保存进度。
-      if (migrated[appid]) continue;
-      migrated[appid] = record;
+      const legacySourceId = original.sourceId ?? (appid !== key ? key : undefined);
+      const sourceId = legacySourceId ?? (isGame ? sourceByAppid.get(appid) : undefined);
+      // canonical appid 记录先落位；碰撞只补缺失的 sourceId，绝不覆盖 slug/hash/file 等进度。
+      if (migrated[appid]) {
+        if (!migrated[appid].sourceId && sourceId) migrated[appid].sourceId = sourceId;
+      } else {
+        migrated[appid] = { ...original, ...(isGame ? { appid } : {}), ...(sourceId ? { sourceId } : {}) };
+      }
       if (appid !== key) state.aliases[key] = appid;
       if (sourceId) state.aliases[sourceId] = appid;
     }

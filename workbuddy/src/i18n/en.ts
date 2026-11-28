@@ -36,6 +36,7 @@ export default {
   languageSupport: 'Language support',
   interfaceLanguage: 'Interface',
   audioLanguage: 'Audio',
+  noAudio: 'No audio',
   subtitlesLanguage: 'Subtitles',
   sourceEditionLanguages: 'Source-site edition languages',
   sourceSiteSpecs: 'Source-site specs',

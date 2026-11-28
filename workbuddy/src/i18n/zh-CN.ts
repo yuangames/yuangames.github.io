@@ -28,6 +28,7 @@ export default {
   languageSupport: '语言支持',
   interfaceLanguage: '界面语言',
   audioLanguage: '配音语言',
+  noAudio: '无配音',
   subtitlesLanguage: '字幕语言',
   sourceEditionLanguages: '来源站发行版语言',
   sourceSiteSpecs: '来源站配置',

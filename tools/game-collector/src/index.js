@@ -404,8 +404,10 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
 }
 
 const artifactsComplete = async (record, options = {}) => {
-  if (!record?.file || !record.slug) return false;
-  const files = [record.file, ...['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']
+  if (!record?.slug) return false;
+  // state 可能来自其它 runner 或工作树；产物位置只按当前配置与稳定 slug 解析。
+  const article = path.join(options.articlesDir ?? config.paths.articles, `${record.slug}.md`);
+  const files = [article, ...['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']
     .map((role) => path.join(options.assetsDir ?? config.paths.assets, record.slug, `${role}.webp`))];
   try {
     for (const file of files) {

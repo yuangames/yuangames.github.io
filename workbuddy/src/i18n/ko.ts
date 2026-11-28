@@ -32,6 +32,7 @@ const ko: Strings = {
   languageSupport: '언어 지원',
   interfaceLanguage: '인터페이스',
   audioLanguage: '음성',
+  noAudio: '음성 없음',
   subtitlesLanguage: '자막',
   sourceEditionLanguages: '출처 사이트 에디션 언어',
   sourceSiteSpecs: '출처 사이트 사양',

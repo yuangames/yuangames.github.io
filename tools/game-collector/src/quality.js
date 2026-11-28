@@ -1,4 +1,5 @@
 import { hasRequirements, parseRequirements } from './requirements.js';
+import { hasForbiddenDescriptionContent } from './description.js';
 
 const CHINESE = /[一-鿿]/;
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -13,15 +14,24 @@ const isSourceUrl = (value) => {
 };
 
 const validLanguages = (values) => Array.isArray(values)
-  && values.every((value) => String(value).trim());
-const completeRequirements = (group) =>
-  hasRequirements(Array.isArray(group) ? parseRequirements(group.join('\n')) : group);
+  && values.every((value) => typeof value === 'string' && value.trim());
+const completeRequirements = (group) => {
+  try {
+    return hasRequirements(Array.isArray(group) ? parseRequirements(group.join('\n')) : group);
+  } catch { return false; }
+};
+const validIsoDate = (value) => {
+  const text = String(value ?? '');
+  return ISO_DATE.test(text) && !Number.isNaN(Date.parse(text))
+    && new Date(`${text}T00:00:00.000Z`).toISOString().slice(0, 10) === text;
+};
 
 /** Compatibility signal used while resolving structured facts. */
 export function gameReviewReasons(game) {
   if (!game || typeof game !== 'object') return ['game'];
   const reasons = [];
-  if (!(game.steamRating > 0 && game.steamRating <= 100)) reasons.push('steam-rating');
+  if (typeof game.steamRating !== 'number' || !Number.isFinite(game.steamRating)
+    || !(game.steamRating > 0 && game.steamRating <= 100)) reasons.push('steam-rating');
   if (!Number.isInteger(game.steamReviewCount) || game.steamReviewCount <= 0) reasons.push('steam-review-count');
   for (const kind of ['interface', 'subtitles']) {
     if (!validLanguages(game.languages?.[kind]) || !game.languages[kind].length
@@ -30,6 +40,10 @@ export function gameReviewReasons(game) {
   if (!validLanguages(game.languages?.audio) || !SOURCE_KINDS.includes(game.languages.audioSource)) reasons.push('language-audio');
   if (!completeRequirements(game.pcMinimum)) reasons.push('pc-minimum');
   if (!completeRequirements(game.pcRecommended)) reasons.push('pc-recommended');
+  for (const [group, code] of [['pcMinimum', 'pc-minimum-source'], ['pcRecommended', 'pc-recommended-source']]) {
+    // 旧文章数组没有来源元数据，继续兼容；新结构化配置必须明确来源。
+    if (game[group] && !Array.isArray(game[group]) && !SOURCE_KINDS.includes(game[group].source)) reasons.push(code);
+  }
   return reasons;
 }
 
@@ -37,24 +51,27 @@ export function gameReviewReasons(game) {
 export function requiredGameReasons(game) {
   if (!game || typeof game !== 'object') return ['game'];
   const reasons = gameReviewReasons(game);
-  if (!/^\d+$/.test(String(game.appid ?? ''))) reasons.push('appid');
-  if (!/^\d+$/.test(String(game.sourceId ?? ''))) reasons.push('source-id');
+  if (!/^[1-9]\d*$/.test(String(game.appid ?? ''))) reasons.push('appid');
+  if (!/^[1-9]\d*$/.test(String(game.sourceId ?? ''))) reasons.push('source-id');
   for (const [field, value] of Object.entries({
     nameCn: game.nameCn, nameEn: game.nameEn, deckLine: game.deckLine, coverAlt: game.coverAlt,
     developer: game.developer, publisher: game.publisher, releaseDate: game.releaseDate,
     sourceVersion: game.sourceVersion, sourceUpdatedAt: game.sourceUpdatedAt, sourceUrl: game.sourceUrl ?? game.url,
   })) {
-    if (!String(value ?? '').trim()) reasons.push(field);
+    if (typeof value !== 'string' || !value.trim()) reasons.push(field);
   }
   if (!CHINESE.test(game.nameCn ?? '')) reasons.push('name-cn');
   if (!CHINESE.test(game.coverAlt ?? '')) reasons.push('cover-alt');
-  if (!ISO_DATE.test(String(game.releaseDate ?? '')) || Number.isNaN(Date.parse(game.releaseDate))) reasons.push('release-date');
+  if (!validIsoDate(game.releaseDate)) reasons.push('release-date');
   if (!Array.isArray(game.genres) || !game.genres.length
-    || game.genres.some((genre) => !String(genre).trim() || !CHINESE.test(genre))) reasons.push('genres');
-  if (game.genres?.some((genre) => /抢先体验|early access/i.test(genre))) reasons.push('early-access');
-  if (!Array.isArray(game.platforms) || !game.platforms.includes('PC')) reasons.push('platforms');
-  if (game.descriptionStatus !== 'ready' || !Array.isArray(game.descriptionParagraphs) || !game.descriptionParagraphs.length
-    || game.descriptionParagraphs.some((paragraph) => !String(paragraph).trim() || !CHINESE.test(paragraph))
+    || game.genres.some((genre) => typeof genre !== 'string' || !genre.trim() || !CHINESE.test(genre))) reasons.push('genres');
+  if (Array.isArray(game.genres) && game.genres.some((genre) => /抢先体验|early access/i.test(genre))) reasons.push('early-access');
+  if (!Array.isArray(game.platforms) || !game.platforms.includes('PC')
+    || game.platforms.some((platform) => typeof platform !== 'string' || !platform.trim())) reasons.push('platforms');
+  const description = Array.isArray(game.descriptionParagraphs) ? game.descriptionParagraphs : [];
+  if (game.descriptionStatus !== 'ready' || !description.length
+    || description.some((paragraph) => typeof paragraph !== 'string' || !paragraph.trim() || !CHINESE.test(paragraph))
+    || description.some((paragraph) => /[А-Яа-яЁё]/u.test(paragraph) || hasForbiddenDescriptionContent(paragraph))
     || game.descriptionSourceUrl !== (game.sourceUrl ?? game.url)) reasons.push('description');
   if (!isSourceUrl(game.sourceUrl ?? game.url)) reasons.push('source-url');
   try {

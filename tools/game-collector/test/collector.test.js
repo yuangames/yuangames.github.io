@@ -4,9 +4,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import {
   collectTopCandidates,
+  collectCandidates,
   parseListPage,
   parseTopPage,
   parseDetailPage,
@@ -25,6 +27,13 @@ import { stripDisambiguationForTest } from '../src/wiki.js';
 import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, runDaily, MAX_RETRIES } from '../src/index.js';
 import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
 import { requiredGameReasons } from '../src/backfill.js';
+
+test('采集器所有模块均可离线导入且不启动采集', async () => {
+  const sourceDir = path.dirname(fileURLToPath(new URL('../src/index.js', import.meta.url)));
+  for (const name of (await fs.readdir(sourceDir)).filter((name) => name.endsWith('.js')).sort()) {
+    await import(new URL(`../src/${name}`, import.meta.url).href);
+  }
+});
 
 const listHtml = `
 <html><body>
@@ -94,13 +103,28 @@ test('collectTopCandidates 跟随 AJAX 分页并稳定补齐前 250 名', async 
     fetchPage: async (url) => {
       calls.push(url);
       if (url.endsWith('/top-torrent-games/')) return first;
-      return item(url.includes('page=2') ? 2 : 3);
+      const page = Number(new URL(url).searchParams.get('page'));
+      return page === 2 ? item(2) : page === 3 ? item(3) : '';
     },
   });
   assert.deepEqual(entries.map((entry) => [entry.sourceId, entry.topRank]), [['1', 1], ['2', 2], ['3', 3]]);
-  assert.equal(calls.length, 3);
+  assert.equal(calls.length, 4);
   assert.match(calls[1], /mod=taby_kategorij&cat=230&tab=3&v=123&page=2/);
   assert.match(calls[2], /page=3/);
+});
+
+test('TOP 250 不被首屏导航按钮截断且重复项不占排名', async () => {
+  const item = (id) => `<article class="short_item"><h3 class="short_title"><a href="/${id}-game.html">Game ${id}</a></h3></article>`;
+  const first = `<div class="cat-pane" data-tab-key="top">${item(1)}${item(1)}
+    <div class="cat-more" data-cat="230" data-tab="3" data-v="123"><button data-page="2"></button></div></div>`;
+  const entries = await collectTopCandidates({
+    fetchPage: async (url) => {
+      if (url.endsWith('/top-torrent-games/')) return first;
+      const page = Number(new URL(url).searchParams.get('page'));
+      return page === 2 ? `${item(2)}${item(3)}` : page === 3 ? item(4) : '';
+    },
+  });
+  assert.deepEqual(entries.map((entry) => [entry.sourceId, entry.topRank]), [['1', 1], ['2', 2], ['3', 3], ['4', 4]]);
 });
 
 test('collectTopCandidates 首屏加 AJAX 最多取前 250 条', async () => {
@@ -125,6 +149,32 @@ test('collectTopCandidates 首屏加 AJAX 最多取前 250 条', async () => {
   assert.equal(entries[249].topRank, 250);
   assert.equal(calls.length, 8);
   assert.equal(calls.some((url) => url.includes('page=9')), false);
+});
+
+test('每日列表扫描跟随全部分页且不设页数或条目数上限', async () => {
+  const item = (id) => `<article class="short_item"><h3 class="short_title"><a href="/${id}-game.html">Game ${id}</a></h3></article>`;
+  const calls = [];
+  const entries = await collectCandidates({
+    fetchPage: async (url) => {
+      calls.push(url);
+      const page = url.endsWith('/') && new URL(url).pathname === '/' ? 1 : Number(url.match(/\/page\/(\d+)\//)?.[1]);
+      const next = page < 12 ? `<nav class="pagination"><a href="/page/${page + 1}/">${page + 1}</a></nav>` : '';
+      return `${item(page)}${next}`;
+    },
+  });
+  assert.deepEqual(entries.map((entry) => entry.sourceId), Array.from({ length: 12 }, (_, index) => String(index + 1)));
+  assert.equal(calls.length, 12);
+  assert.equal(calls.at(-1), 'https://byrutgame.org/page/12/');
+});
+
+test('列表任一分页失败时明确失败，不把部分扫描当作全量结果', async () => {
+  const item = '<article class="short_item"><h3 class="short_title"><a href="/1-game.html">Game</a></h3></article>';
+  await assert.rejects(collectCandidates({
+    fetchPage: async (url) => {
+      if (url.endsWith('/page/2/')) throw new Error('offline page');
+      return `${item}<a class="page-next" href="/page/2/">2</a>`;
+    },
+  }), /offline page/);
 });
 
 test('sourceIdFromUrl 认得详情页，拒绝栏目路径', () => {
@@ -606,17 +656,40 @@ const completeGame = (overrides = {}) => ({
 test('统一发布硬门覆盖模板字段、官方空配音与 Metacritic 例外', async () => {
   const game = completeGame({ criticRating: null });
   assert.deepEqual(requiredGameReasons(game), []);
-  for (const [field, value, code] of [
-    ['sourceVersion', '', 'sourceVersion'], ['publisher', '', 'publisher'],
-    ['languages', { interface: ['简体中文'], audio: undefined, subtitles: ['简体中文'] }, 'language-audio'],
-    ['steamRating', undefined, 'steam-rating'], ['descriptionStatus', 'pending-review', 'description'],
+  const cases = [
+    ['appid', '', 'appid'], ['sourceId', '', 'source-id'],
+    ['appid', '0', 'appid'], ['sourceId', '0', 'source-id'],
+    ['nameCn', '', 'name-cn'], ['nameEn', '', 'nameEn'], ['deckLine', '', 'deckLine'], ['coverAlt', '', 'cover-alt'],
+    ['deckLine', 123, 'deckLine'],
+    ['developer', '', 'developer'], ['publisher', '', 'publisher'],
+    ['releaseDate', '', 'release-date'], ['releaseDate', '2026-02-31', 'release-date'],
+    ['sourceVersion', '', 'sourceVersion'], ['sourceUpdatedAt', '', 'sourceUpdatedAt'], ['sourceUrl', '', 'source-url'],
+    ['genres', [], 'genres'], ['platforms', ['Windows'], 'platforms'], ['platforms', ['PC', 123], 'platforms'],
+    ['steamRating', undefined, 'steam-rating'], ['steamRating', '90', 'steam-rating'],
+    ['steamReviewCount', undefined, 'steam-review-count'],
+    ['descriptionStatus', 'pending-review', 'description'],
+    ['descriptionParagraphs', [], 'description'],
+    ['descriptionParagraphs', ['Это русский текст.'], 'description'],
+    ['descriptionParagraphs', ['请下载种子并激活游戏。'], 'description'],
+    ['descriptionSourceUrl', 'https://byrutgame.org/1-other.html', 'description'],
     ['storeUrl', 'https://store.steampowered.com/app/1/', 'steam-store-appid'],
-  ]) {
-    assert.ok(requiredGameReasons({ ...game, [field]: value }).includes(code), field);
+    ['languages', { interface: ['简体中文'], audio: undefined, subtitles: ['简体中文'] }, 'language-audio'],
+    ['languages', { interface: ['简体中文'], interfaceSource: '', audio: [], audioSource: 'steam', subtitles: ['简体中文'], subtitlesSource: 'steam' }, 'language-interface'],
+    ['languages', { interface: [{}], interfaceSource: 'steam', audio: [], audioSource: 'steam', subtitles: ['简体中文'], subtitlesSource: 'steam' }, 'language-interface'],
+    ['languages', { interface: ['简体中文'], interfaceSource: 'steam', audio: [], subtitles: ['简体中文'], subtitlesSource: 'other' }, 'language-subtitles'],
+    ['pcMinimum', { os: 'Windows 10', source: 'steam' }, 'pc-minimum'],
+    ['pcRecommended', { os: 'Windows 10', source: 'steam' }, 'pc-recommended'],
+    ['pcMinimum', { os: 1, processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB', source: 'steam' }, 'pc-minimum'],
+    ['pcMinimum', { ...game.pcMinimum, source: undefined }, 'pc-minimum-source'],
+    ['pcRecommended', { ...game.pcRecommended, source: 'other' }, 'pc-recommended-source'],
+  ];
+  for (const [field, value, code] of cases) {
+    const invalid = { ...game, [field]: value };
+    assert.ok(requiredGameReasons(invalid).includes(code), field);
+    const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
+    assert.equal(await publish(invalid, state, new Set(), true, { confirmed: {}, pending: {} }), false, field);
+    assert.ok(state.retry[String(invalid.appid ?? invalid.sourceId)].reason.includes(code), `${field} 必须进入实际发布门`);
   }
-  const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
-  assert.equal(await publish({ ...game, sourceVersion: '' }, state, new Set(), true, { confirmed: {}, pending: {} }), false);
-  assert.match(state.retry['292030'].reason, /sourceVersion/);
 });
 
 async function publicationFixture(t) {
@@ -801,7 +874,7 @@ test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
   assert.deepEqual(tags(render(false)), ['动作', '3A 候选']);
 });
 
-test('旧 sourceId 状态按发布记录 appid 平滑迁移且保留 URL 进度', () => {
+test('旧 sourceId 状态按 canonical appid 记录迁移且保留其 URL 进度', () => {
   const state = migrateState({
     version: 1, seeded: true, pool: [],
     games: {
@@ -814,7 +887,7 @@ test('旧 sourceId 状态按发布记录 appid 平滑迁移且保留 URL 进度'
   assert.equal(state.version, 2);
   assert.deepEqual(state.games['4483'], undefined);
   assert.deepEqual(state.games['292030'], {
-    slug: 'game-witcher', hash: 'h1', postedAt: '2020-01-02', file: 'old.md', appid: '292030', sourceId: '4483',
+    slug: 'duplicate', hash: 'h2', file: 'duplicate.md', appid: '292030', sourceId: '4483',
   });
   assert.equal(state.aliases['4483'], '292030');
   assert.equal(state.retry['292030'].count, 1);
@@ -840,16 +913,35 @@ test('状态文件损坏时显式失败，不静默清空已发布记录', async
   await assert.rejects(loadState({ file }), SyntaxError);
 });
 
-test('状态迁移碰撞时规范 appid 记录优先于旧 sourceId 记录', () => {
+test('状态迁移碰撞时 canonical appid 记录优先并补来源别名与失败进度', () => {
   const state = emptyStateForTest();
   state.aliases = { '4483': '292030' };
   state.games = {
-    '4483': { slug: 'legacy', sourceId: '4483', hash: 'old' },
-    '292030': { slug: 'canonical', sourceId: '4483', hash: 'new' },
+    '4483': { slug: 'legacy', hash: 'old', file: '/home/runner/legacy.md', postedAt: '2020-01-02' },
+    '292030': { slug: 'canonical', hash: 'new', file: '/local/canonical.md', postedAt: '2021-02-03' },
   };
+  state.retry = {
+    '4483': { count: 2, reason: 'offline' },
+    '292030': { count: 1, reason: 'canonical-retry' },
+  };
+  state.abandoned = {
+    '4484': { count: 3, reason: 'missing' },
+    '4485': { count: 3, reason: 'legacy-abandoned' },
+  };
+  state.aliases['4484'] = '292040';
+  state.aliases['4485'] = '292050';
   migrateState(state);
-  assert.equal(state.games['292030'].slug, 'canonical');
+  assert.deepEqual(state.games['292030'], {
+    slug: 'canonical', hash: 'new', file: '/local/canonical.md', postedAt: '2021-02-03',
+    appid: '292030', sourceId: '4483',
+  });
+  assert.equal(state.games['4483'], undefined);
   assert.equal(state.aliases['4483'], '292030');
+  assert.deepEqual(state.retry, { '292030': { count: 1, reason: 'canonical-retry', sourceId: '4483' } });
+  assert.deepEqual(state.abandoned, {
+    '292040': { count: 3, reason: 'missing', sourceId: '4484' },
+    '292050': { count: 3, reason: 'legacy-abandoned', sourceId: '4485' },
+  });
 });
 
 const emptyStateForTest = () => ({ version: 2, seeded: false, pool: [], games: {}, aliases: {}, retry: {}, abandoned: {} });
@@ -877,6 +969,29 @@ test('state 写入经同目录临时文件原子替换且失败时清理', async
 test('stableStringify 与 hashGame 对键序不敏感', () => {
   assert.equal(stableStringify({ a: 1, b: 2 }), stableStringify({ b: 2, a: 1 }));
   assert.equal(hashGame({ a: 1, b: [2, 3] }), hashGame({ b: [2, 3], a: 1 }));
+});
+
+test('图片下载只允许官方 host 并逐跳校验重定向', async (t) => {
+  const fetchMock = t.mock.method(globalThis, 'fetch', async () => new Response('image', { status: 200 }));
+  await assert.rejects(downloadBuffer('https://evil.example/cover.jpg', {}, 0), /图片域名/);
+  assert.equal(fetchMock.mock.callCount(), 0);
+
+  fetchMock.mock.mockImplementation(async () => new Response(null, {
+    status: 302, headers: { Location: 'https://evil.example/redirect.jpg' },
+  }));
+  await assert.rejects(downloadBuffer('https://img.byrutgame.org/cover.jpg', {}, 0), /重定向.*域名/);
+  assert.equal(fetchMock.mock.callCount(), 1);
+
+  let calls = 0;
+  fetchMock.mock.mockImplementation(async () => {
+    calls += 1;
+    return calls === 1
+      ? new Response(null, { status: 302, headers: { Location: 'https://cdn.cloudflare.steamstatic.com/steam/apps/1/logo.png' } })
+      : new Response('allowed-image', { status: 200 });
+  });
+  const buffer = await downloadBuffer('https://byrutgame.org/logo.png', {}, 0);
+  assert.equal(buffer.toString(), 'allowed-image');
+  assert.equal(calls, 2);
 });
 
 test('sanitizeText 剥离 emoji 与书名号', () => {
@@ -1756,6 +1871,45 @@ test('哈希相同但文章或六图缺失时进入修复而非 unchanged', asyn
   assert.equal(result.updated, 1);
   assert.equal(result.unchanged, 0);
   assert.equal((await fs.readdir(imageDir)).length, 6);
+});
+
+test('跨平台绝对文章路径不影响当前环境中完整产物的 unchanged 判定', async (t) => {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'collector-portable-'));
+  const savedArticles = config.paths.articles;
+  const savedAssets = config.paths.assets;
+  config.paths.articles = path.join(root, 'articles');
+  config.paths.assets = path.join(root, 'assets');
+  t.after(async () => {
+    config.paths.articles = savedArticles;
+    config.paths.assets = savedAssets;
+    await fs.rm(root, { recursive: true, force: true });
+  });
+  const game = completeGame();
+  const slug = 'game-witcher';
+  await fs.mkdir(config.paths.articles, { recursive: true });
+  await fs.mkdir(path.join(config.paths.assets, slug), { recursive: true });
+  await fs.writeFile(path.join(config.paths.articles, `${slug}.md`), '完整文章');
+  for (const role of ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']) {
+    await fs.writeFile(path.join(config.paths.assets, slug, `${role}.webp`), role);
+  }
+  const report = buildCandidateReport([{ ...game, title: game.nameEn, confirmed3A: true }]);
+  for (const file of [
+    '/home/runner/work/yuangames/yuangames.github.io/workbuddy/src/content/articles/game-witcher.md',
+    'E:\\old-worktree\\workbuddy\\src\\content\\articles\\game-witcher.md',
+  ]) {
+    const state = {
+      games: { '292030': { slug, hash: hashGame(game), file } },
+      retry: {}, abandoned: {}, aliases: {},
+    };
+    const result = await runDaily(report, [game], state, { confirmed: {}, pending: {} }, {
+      resolveGame: async () => game,
+      writeArticle: async () => { throw new Error('完整产物不应重复发布'); },
+      fetchImages: async () => { throw new Error('完整产物不应重复下载'); },
+      sleep: async () => {},
+    });
+    assert.equal(result.unchanged, 1);
+    assert.equal(result.updated, 0);
+  }
 });
 
 test('每日运行更新已发布内容并保留原文件与首次发布日期', async () => {

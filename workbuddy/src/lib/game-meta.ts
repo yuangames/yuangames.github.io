@@ -25,7 +25,7 @@ interface GameRequirements {
 }
 
 type RatingLabels = { metacritic: string; steamRating: string; steamReviewCount: string; reviews: (count: number) => string; unavailable: string };
-type LanguageLabels = { interface: string; audio: string; subtitles: string };
+type LanguageLabels = { interface: string; audio: string; subtitles: string; noAudio: string };
 type SpecLabels = { os: string; processor: string; memory: string; graphics: string; storage: string; directx: string; notes: string };
 
 const SPEC_KEYS: (keyof Omit<GameRequirements, 'source'>)[] = [
@@ -55,10 +55,10 @@ export function gameSpecRows(group: GameRequirements | string[] | undefined, lab
 export function gameLanguageRows(languages: GameLanguageFields | undefined, labels: LanguageLabels) {
   if (!languages) return [];
   return (['interface', 'audio', 'subtitles'] as const)
-    .filter((kind) => languages[kind]?.length)
+    .filter((kind) => kind === 'audio' ? Array.isArray(languages[kind]) : languages[kind]?.length)
     .map((kind) => ({
       label: labels[kind],
-      value: languages[kind]!.join(' / '),
+      value: languages[kind]!.length ? languages[kind]!.join(' / ') : kind === 'audio' ? labels.noAudio : '',
       fallback: languages[`${kind}Source`] === 'byrutgame',
     }));
 }
