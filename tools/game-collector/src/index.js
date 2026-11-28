@@ -1,6 +1,7 @@
 // 采集主流程。分阶段、单条容错：任何一条失败都只是被跳过并记原因，不会拖垮整轮。
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { randomUUID } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { config } from './config.js';
 import { collectCandidates, collectTopCandidates, fetchDetail } from './source.js';
@@ -34,9 +35,10 @@ export function gameReviewReasons(game) {
   const reasons = [];
   if (!(game.steamRating > 0 && game.steamRating <= 100)) reasons.push('steam-rating');
   if (!Number.isInteger(game.steamReviewCount) || game.steamReviewCount <= 0) reasons.push('steam-review-count');
-  for (const kind of LANGUAGE_KINDS) {
+  for (const kind of ['interface', 'subtitles']) {
     if (!game.languages?.[kind]?.length) reasons.push(`language-${kind}`);
   }
+  if (!Array.isArray(game.languages?.audio)) reasons.push('language-audio');
   if (!hasRequirements(game.pcMinimum)) reasons.push('pc-minimum');
   if (!hasRequirements(game.pcRecommended)) reasons.push('pc-recommended');
   return reasons;
@@ -153,10 +155,13 @@ function pureChinese(name, nameEn) {
  * 中文译名解析：Steam 官方名优先，其次站内词表，再次维基检索，
  * 最后才交给机器翻译。返回 { nameCn, source }，source 用于落库与词表回写。
  */
-async function chineseName(game, confirmedMap) {
+async function chineseName(game, confirmedMap, existingNameCn) {
   const key = normalizeKey(game.nameEn);
   if (game.nameCn && game.nameCn !== game.nameEn) {
     return { nameCn: pureChinese(game.nameCn, game.nameEn), source: 'steam' };
+  }
+  if (existingNameCn && existingNameCn !== game.nameEn && /[一-鿿]/.test(existingNameCn)) {
+    return { nameCn: pureChinese(existingNameCn, game.nameEn), source: 'existing-article' };
   }
   if (confirmedMap[key]) return { nameCn: pureChinese(confirmedMap[key], game.nameEn), source: 'map' };
 
@@ -200,7 +205,7 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
   }
 
   const genres = await toChineseGenres(raw.genres);
-  const resolved = await chineseName(raw, confirmedMap);
+  const resolved = await chineseName(raw, confirmedMap, options.existingNameCn);
   if (!resolved) return null;
   const { nameCn, source: nameSource } = resolved;
   const detail = entry.detail ?? {};
@@ -289,13 +294,10 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
   }
   const key = String(game.appid ?? game.sourceId);
   const previous = state.games[key];
-  const slug = previous?.slug ?? await uniqueSlug(game.nameEn || game.title, taken);
+  const slug = previous?.slug ?? options.slug ?? await uniqueSlug(game.nameEn || game.title, taken);
   console.log(`[publish] ${game.nameCn} -> /games/${slug}${previous ? '（更新）' : ''}`);
 
-  // 译名一经使用即按来源落表：可信来源进 confirmed，机翻进 pending。
-  if (!dryRun && absorbName(nameTable, game.nameEn, game.nameCn, game.nameSource)) {
-    console.log(`[namemap] 已收录 ${game.nameEn} <- ${game.nameCn}（${game.nameSource}）`);
-  }
+  // Names enter the map only after the article and gallery transaction succeeds.
 
   // 图片先准备但延迟提交；六图不全时只记待审，绝不覆盖旧文章。
   let imagePublication;
@@ -319,9 +321,14 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
 
   let markdown;
   try {
-    const body = dryRun ? '（dry-run，不写正文）' : await (options.writeBody ?? writeBody)(game);
+    const body = dryRun ? '（dry-run，不写正文）' : options.body ?? await (options.writeBody ?? writeBody)(game);
     markdown = renderArticle({
-      game: { ...game, publishedAt: previous?.postedAt, contentUpdatedAt: (options.today ?? today)() }, images, body, slug,
+      game: {
+        ...game,
+        publishedAt: previous?.postedAt ?? options.postedAt,
+        contentUpdatedAt: (options.today ?? today)(),
+      },
+      images, body, slug,
       date: options.today ?? today,
     });
   } catch (error) {
@@ -343,6 +350,13 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
   }
 
   let file;
+  const articleFile = options.articleFile ?? path.join(config.paths.articles, `${slug}.md`);
+  const cleanupTargets = options.removeAfterWrite ?? [];
+  let previousArticle = null;
+  if (cleanupTargets.length) {
+    try { previousArticle = await fs.readFile(articleFile, 'utf8'); }
+    catch (error) { if (error.code !== 'ENOENT') throw error; }
+  }
   try {
     file = await (options.writeArticle ?? writeArticle)(slug, markdown);
   } catch (error) {
@@ -353,12 +367,48 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
     }
     throw error;
   }
+  const rename = options.rename ?? fs.rename;
+  const cleanupBackups = [];
+  try {
+    for (const target of cleanupTargets) {
+      if (path.resolve(target) === path.resolve(articleFile)) throw new Error('回填清理不得删除 canonical 文章');
+      try { await fs.access(target); }
+      catch (error) { if (error.code === 'ENOENT') continue; throw error; }
+      const backup = `${target}.${process.pid}.${randomUUID()}.backup`;
+      await rename(target, backup);
+      cleanupBackups.push({ target, backup });
+    }
+  } catch (error) {
+    const rollbackErrors = [error];
+    for (const { target, backup } of cleanupBackups.reverse()) {
+      try { await rename(backup, target); }
+      catch (restoreError) { rollbackErrors.push(restoreError); }
+    }
+    try {
+      if (previousArticle !== null) await (options.writeArticle ?? writeArticle)(slug, previousArticle);
+      else await fs.rm(file, { force: true });
+    } catch (restoreError) {
+      rollbackErrors.push(restoreError);
+    }
+    try { await imagePublication?.rollback(); }
+    catch (restoreError) { rollbackErrors.push(restoreError); }
+    if (rollbackErrors.length > 1) throw new AggregateError(rollbackErrors, '重复条目清理与回滚失败');
+    throw error;
+  }
   await imagePublication?.finish();
+  for (const { backup } of cleanupBackups) {
+    await fs.rm(backup, { recursive: true, force: true }).catch((error) => {
+      console.warn(`[publish] 重复条目备份清理失败，保留 ${backup}：${error.message}`);
+    });
+  }
+  if (absorbName(nameTable, game.nameEn, game.nameCn, game.nameSource)) {
+    console.log(`[namemap] 已收录 ${game.nameEn} <- ${game.nameCn}（${game.nameSource}）`);
+  }
   // appid 为主键：同一款游戏只占一条；资料变化时原地更新，发布日期不变。
   state.games[key] = {
     slug,
     hash: hashGame(game),
-    postedAt: previous?.postedAt ?? (options.today ?? today)(),
+    postedAt: previous?.postedAt ?? options.postedAt ?? (options.today ?? today)(),
     updatedAt: (options.today ?? today)(),
     file,
     sourceId: game.sourceId ?? null,

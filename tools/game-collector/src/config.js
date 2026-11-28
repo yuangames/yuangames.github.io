@@ -39,6 +39,11 @@ export const config = {
     genreMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'genre-map.json'),
     majorStudios: path.join(repoRoot, 'tools', 'game-collector', 'data', 'major-studios.json'),
     confirmed3A: path.join(repoRoot, 'tools', 'game-collector', 'data', 'confirmed-3a.json'),
+    backfillData: path.join(repoRoot, 'tools', 'game-collector', 'data', 'backfill'),
+    backfillInputArticles: path.join(repoRoot, 'tools', 'game-collector', 'data', 'backfill', 'articles'),
+    backfillTranslations: path.join(repoRoot, 'tools', 'game-collector', 'data', 'backfill', 'translations'),
+    backfillManifest: path.join(repoRoot, '.scratch', 'game-collector', 'backfill', 'manifest.json'),
+    backfillReview: path.join(repoRoot, '.scratch', 'game-collector', 'backfill', 'review.md'),
   },
 
   image: {

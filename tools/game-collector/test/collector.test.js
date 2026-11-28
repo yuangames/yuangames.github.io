@@ -13,6 +13,7 @@ import {
   sourceIdFromUrl,
 } from '../src/source.js';
 import { isReleasedPcGame, logoCandidatesFor, parseLanguages, parseSpecLines, resolve, toIsoDate } from '../src/steam.js';
+import { parseRequirements } from '../src/requirements.js';
 import { buildImageCandidates, fetchImages, GalleryError } from '../src/images.js';
 import { renderArticle, slugify, writeArticle } from '../src/article.js';
 import { hashGame, stableStringify, migrateState, loadState } from '../src/state.js';import { config } from '../src/config.js';
@@ -174,6 +175,26 @@ test('parseDetailPage 拒绝简介中的磁力、破解与激活内容', () => {
     </div>`);
   assert.deepEqual(detail.descriptionParagraphs, []);
   assert.equal(detail.descriptionError, 'forbidden-content');
+});
+
+test('parseDetailPage 不把 активно 误判为激活内容，但仍拒绝真实禁忌', () => {
+  const normal = parseDetailPage(`
+    <div class="game_desc">
+      <p>Игроки активно развивают поселение и исследуют новые территории.</p>
+    </div>`);
+  assert.deepEqual(normal.descriptionParagraphs, ['Игроки активно развивают поселение и исследуют новые территории.']);
+  assert.equal(normal.descriptionError, '');
+
+  for (const text of [
+    'Инструкция: активируйте игру ключом.',
+    'Активация обходится без лицензии.',
+    'Скачать торрент по ссылке.',
+    'Взломанная версия без активации.',
+  ]) {
+    const rejected = parseDetailPage(`<div class="game_desc"><p>${text}</p></div>`);
+    assert.deepEqual(rejected.descriptionParagraphs, []);
+    assert.ok(['forbidden-content', 'empty-game-desc'].includes(rejected.descriptionError));
+  }
 });
 
 test('parseDetailPage 区分封面、四张以上原图截图与 Logo', () => {
@@ -338,7 +359,7 @@ test('Steam 解析保留官方英文名中的冒号与重制版后缀', async (t
   t.after(() => { globalThis.fetch = originalFetch; });
   globalThis.fetch = async (url) => {
     if (String(url).includes('appreviews')) {
-      return new Response(JSON.stringify({ success: 1 }));
+      return new Response(JSON.stringify({ success: 1, query_summary: { total_positive: 90, total_negative: 10 } }));
     }
     assert.match(String(url), /appdetails\?appids=292030/);
     return new Response(JSON.stringify({
@@ -379,6 +400,26 @@ test('Steam Metacritic 仅保留有效分数，缺失或 0 分为空且不阻断
   assert.equal((await resolve({ appid: '1', title: '游戏' })).criticRating, 92);
 });
 
+test('Steam 配置解析接受操作系统标签后的星号脚注', () => {
+  const parsed = parseRequirements('<ul><li><strong>操作系统 *:</strong> Windows 10</li><li><strong>处理器:</strong> CPU</li><li><strong>内存:</strong> 8 GB</li><li><strong>显卡:</strong> GPU</li><li><strong>存储空间:</strong> 10 GB</li></ul>', 'steam');
+  assert.equal(parsed.os, 'Windows 10');
+});
+
+test('Steam 严格 appid 模式失败后不得改用名称搜索', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  const calls = [];
+  globalThis.fetch = async (input) => {
+    const url = String(input);
+    calls.push(url);
+    if (url.includes('/api/appdetails')) return new Response(JSON.stringify({ 123: { success: false } }));
+    if (url.includes('/api/storesearch')) return new Response(JSON.stringify({ items: [{ id: 999 }] }));
+    throw new Error(`unexpected request: ${url}`);
+  };
+  assert.equal(await resolve({ appid: '123', title: 'Example' }, { strictAppid: true }), null);
+  assert.equal(calls.some((url) => url.includes('/api/storesearch')), false);
+});
+
 test('Steam 好评率按评价汇总计算，缺失时保持待审信号且不借用 Metacritic', async (t) => {
   const originalFetch = globalThis.fetch;
   t.after(() => { globalThis.fetch = originalFetch; });
@@ -417,6 +458,49 @@ test('Steam 语言表按界面、配音、字幕分类并忽略不支持与仅�
   const game = await resolve({ appid: '1', title: '游戏' });
   assert.deepEqual(game.languages, {
     interface: ['简体中文', '英语', '俄语', '日语'], audio: ['简体中文'], subtitles: ['简体中文', '英语', '俄语', '日语'], source: 'steam',
+  });
+});
+
+test('Steam 当前 appdetails 的 supported_languages 字段仍解析为三类语言', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  globalThis.fetch = async (url) => {
+    if (String(url).includes('appreviews')) return new Response(JSON.stringify({ success: 1, query_summary: { total_positive: 90, total_negative: 10 } }));
+    return new Response(JSON.stringify({ 1: { success: true, data: {
+      steam_appid: 1, name: '游戏', release_date: { date: '2020-01-01' }, platforms: { windows: true },
+      supported_languages: '<table><tr><td>简体中文</td><td>✔</td><td>✔</td><td>✔</td></tr><tr><td>英语</td><td>✔</td><td>—</td><td>✔</td></tr></table>',
+    } } }));
+  };
+  const game = await resolve({ appid: '1', title: '游戏' });
+  assert.deepEqual(game.languages, {
+    interface: ['简体中文', '英语'], audio: ['简体中文'], subtitles: ['简体中文', '英语'], source: 'steam',
+  });
+});
+
+test('Steam 评价接口返回 HTML 时从官方商店页内嵌汇总补齐好评率与评价数', async (t) => {
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  globalThis.fetch = async (url) => {
+    if (String(url).includes('appreviews')) return new Response('<html>Welcome to Steam</html>', { headers: { 'Content-Type': 'text/html' } });
+    if (String(url).includes('/app/1/')) {
+      const props = JSON.stringify({ summary_num_positive_reviews: 90, summary_num_reviews: 100 });
+      return new Response(`<div data-featuretarget="appreviews" data-props="${props.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}"></div>`);
+    }
+    return new Response(JSON.stringify({ 1: { success: true, data: {
+      steam_appid: 1, name: '游戏', release_date: { date: '2020-01-01' }, platforms: { windows: true },
+    } } }));
+  };
+  const game = await resolve({ appid: '1', title: '游戏' });
+  assert.equal(game.steamRating, 90);
+  assert.equal(game.steamReviewCount, 100);
+});
+
+test('Steam 纯文本语言列表识别完整音频附注并保留无配音游戏', () => {
+  assert.deepEqual(parseLanguages('英语<strong>*</strong><br><strong>*</strong>具有完全音频支持的语言'), {
+    interface: ['英语'], audio: ['英语'], subtitles: ['英语'], source: 'steam',
+  });
+  assert.deepEqual(parseLanguages('简体中文<br>英语<br>俄语'), {
+    interface: ['简体中文', '英语', '俄语'], audio: [], subtitles: ['简体中文', '英语', '俄语'], source: 'steam',
   });
 });
 
@@ -734,6 +818,7 @@ test('sanitizeText 剥离 emoji 与书名号', () => {
   assert.equal(sanitizeText('开放世界😀角色扮演'), '开放世界角色扮演');
   assert.equal(sanitizeText('见「获取途径」一节'), '见获取途径一节');
   assert.equal(sanitizeText('『来源』标注'), '来源标注');
+  assert.equal(sanitizeText('《游戏》与〈资料〉'), '游戏与资料');
   assert.equal(sanitizeText('🎮 游戏 👾 (有 ZWJ👨‍👩‍👧)'), '游戏 (有 ZWJ)');
   // 普通标点与英文符号不受影响。
   assert.equal(sanitizeText('Windows 10 / 64-bit, i5-8400'), 'Windows 10 / 64-bit, i5-8400');

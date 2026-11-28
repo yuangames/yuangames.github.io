@@ -14,7 +14,7 @@ const REMOVED_SELECTOR = [
 
 const CTA = /(?:скачать|загрузить|торрент|magnet|download|buy\s+now|click\s+here|купить|читать\s+дальше|перейти\s+по\s+ссылке|оставить\s+комментарий|下载|网盘|百度网盘|夸克|磁力|购买)/iu;
 const CTA_PARAGRAPH = /^(?:(?:реклама|скачать|загрузить|торрент|magnet|download|buy\s+now|click\s+here|купить|читать\s+дальше|перейти\s+по\s+ссылке|оставить\s+комментарий)(?![\p{L}\p{N}_])|下载|网盘|百度网盘|夸克|磁力|购买)/iu;
-const FORBIDDEN = /(?:magnet:\?xt|\.torrent\b|торрент|магнитн\w*\s+ссылка|bitcoin|btc\s+wallet|актив\w*|взлом\w*|кряк\w*|repack|torrent|magnet|网盘|百度网盘|夸克|磁力|破解|激活|绕过|(?:скачать|загрузить|download)\s+(?:торрент|torrent|игру|game|ссылку|link)|(?:下载|点击下载)\s*(?:链接|地址|种子))/iu;
+const FORBIDDEN = /(?:magnet:\?xt|\.torrent\b|торрент|магнитн\w*\s+ссылка|bitcoin|btc\s+wallet|актив(?:ац|ир)\w*|взлом\w*|кряк\w*|repack|torrent|magnet|网盘|百度网盘|夸克|磁力|破解|激活|绕过|(?:скачать|загрузить|download)\s+(?:торрент|torrent|игру|game|ссылку|link)|(?:下载|点击下载)\s*(?:链接|地址|种子))/iu;
 
 export function hasForbiddenDescriptionContent(text) {
   return FORBIDDEN.test(String(text ?? ''));

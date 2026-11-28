@@ -65,7 +65,7 @@ async function toWebp(buffer, role, allowSmall = false) {
     throw new Error('Logo 缺少透明背景，无法作为透明标识');
   }
   let q = quality;
-  for (let attempt = 0; attempt < 4; attempt += 1) {
+  for (let attempt = 0; attempt < 5; attempt += 1) {
     // WebP 默认保留 alpha；Logo 不 resize、不 flatten、不 crop，保持原始比例与透明背景。
     const out = await sharp(oriented)
       .resize(role === 'logo' ? undefined : { width: maxWidth, withoutEnlargement: true })
