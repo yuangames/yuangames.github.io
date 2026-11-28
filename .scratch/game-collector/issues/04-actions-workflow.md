@@ -1,6 +1,6 @@
 # 04 GitHub Actions 定时工作流
 
-Status: open
+Status: resolved
 
 Type: task
 

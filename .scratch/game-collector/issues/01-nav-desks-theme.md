@@ -1,6 +1,6 @@
 # 01 导航、栏目与主题切换改造
 
-Status: open
+Status: resolved
 
 Type: task
 
