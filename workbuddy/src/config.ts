@@ -26,15 +26,8 @@ export const nav = {
   footer: [
     {
       title: '更多',
-      links: [
-        { label: '关于本站', href: '/colophon' },
-        { label: 'RSS 订阅', href: '/rss.xml' },
-      ],
+      links: [{ label: '关于本站', href: '/colophon' }],
     },
-  ],
-  social: [
-    { label: 'GitHub', href: 'https://github.com/yuangames', icon: 'lucide:github' },
-    { label: 'RSS', href: '/rss.xml', icon: 'lucide:rss' },
   ],
 } as const;
 
