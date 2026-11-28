@@ -1,0 +1,46 @@
+// 攻略采集任务的单一配置入口。路径全部相对仓库根解析，脚本从任何工作目录调用都指向同一处。
+// 环境变量沿用游戏库采集器的 COLLECTOR_* 前缀，Secrets 可直接复用。
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+export const repoRoot = path.resolve(here, '..', '..', '..');
+
+const int = (value, fallback) => {
+  const n = Number.parseInt(value ?? '', 10);
+  return Number.isFinite(n) && n > 0 ? n : fallback;
+};
+
+export const config = {
+  // 来源渠道（仅登记用；真实抓取在 03 接入）。
+  sources: ['gamersky', '3dmgame', 'ali213', '17173', 'tgbus', 'taptap'],
+
+  // 本轮最多发布几个系列，避免一次性刷屏。
+  perRunLimit: int(process.env.COLLECTOR_LIMIT, 3),
+  // 默认环境变量名是 GUIDES_LIMIT，语义与上面对齐（工单口径）。
+  guidesLimit: int(process.env.GUIDES_LIMIT, int(process.env.COLLECTOR_GUIDES_LIMIT, 3)),
+
+  // 补库期加速：系列库存低于该阈值时允许一轮多发（阈值回落由 04 的调度编排处理）。
+  backlogThreshold: int(process.env.COLLECTOR_BACKLOG_THRESHOLD, 30),
+
+  llm: {
+    baseUrl: process.env.COLLECTOR_LLM_BASE_URL ?? '',
+    apiKey: process.env.COLLECTOR_LLM_API_KEY ?? '',
+    model: process.env.COLLECTOR_LLM_MODEL ?? '',
+    timeoutMs: 90_000,
+  },
+
+  paths: {
+    articles: path.join(repoRoot, 'workbuddy', 'src', 'content', 'articles'),
+    assets: path.join(repoRoot, 'workbuddy', 'src', 'assets', 'guides'),
+    stateFile: path.join(repoRoot, 'tools', 'guide-collector', 'state.json'),
+    picksFile: path.join(repoRoot, 'tools', 'guide-collector', 'data', 'picks.json'),
+  },
+
+  image: {
+    maxWidth: 1600,
+    quality: 80,
+    maxBytes: 300 * 1024,
+    maxPerSeries: int(process.env.COLLECTOR_MAX_IMAGES, 12),
+  },
+};
