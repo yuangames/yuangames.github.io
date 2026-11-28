@@ -1,0 +1,66 @@
+name: Deploy to GitHub Pages
+
+on:
+  # 推送到 main 时触发
+  push:
+    branches: [main]
+  # 允许在 Actions 页面手动触发
+  workflow_dispatch:
+
+# 允许该任务创建仓库检出的页面部署
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 同一时间只保留一次部署，新的中断旧的
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm
+        run: |
+          COREPACK_ENABLE_STRICT=0 corepack enable || true
+          npm i -g "$(node -p "require('./workbuddy/package.json').packageManager.split('+')[0]")"
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: workbuddy/.nvmrc
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: workbuddy
+
+      - name: Build site
+        run: pnpm build
+        working-directory: workbuddy
+        env:
+          # 用户站点仓库：不设 base，构建产物直接落在根路径
+          SITE_URL: https://yuangames.github.io
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: workbuddy/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

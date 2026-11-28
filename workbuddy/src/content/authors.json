@@ -1,0 +1,32 @@
+[
+  {
+    "id": "yuangames-editor",
+    "name": "YuanGames 编辑部",
+    "role": "总编辑",
+    "bio": "YuanGames 的编辑与作者。文章均在实际游戏或赛事中采写，配图注明来源。",
+    "portrait": "../assets/sample/portrait-linnea-holm.avif",
+    "links": [
+      {
+        "label": "邮箱",
+        "href": "mailto:hi@yuangames.github.io"
+      }
+    ],
+    "order": 1
+  },
+  {
+    "id": "yuangames-reviews",
+    "name": "评测组",
+    "role": "评测编辑",
+    "bio": "负责评测栏目：跑帧、试手感、核对版本差异，结论以实机版本为依据。",
+    "portrait": "../assets/sample/portrait-mira-halvorsen.avif",
+    "order": 2
+  },
+  {
+    "id": "yuangames-esports",
+    "name": "电竞组",
+    "role": "赛事记者",
+    "bio": "跟踪赛程与战队动态，报道以官方赛果与可核实的转会信息为准。",
+    "portrait": "../assets/sample/portrait-rafael-viana.avif",
+    "order": 3
+  }
+]

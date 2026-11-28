@@ -1,0 +1,125 @@
+---
+// Screen D: the colophon. A masthead, how the magazine works, and where to reach it -- the
+// one page here that is all type, which is what keeps it from reading as a fifth desk. The
+// standing text is written in this file on purpose: it is yours to rewrite, not a collection.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Author from '../components/common/Author.astro';
+import PageHead from '../components/common/PageHead.astro';
+import { nav, site } from '../config';
+import { formatDate, getArticles, getDesks } from '../lib/content';
+
+const authors = (await getCollection('authors')).sort((a, b) => a.data.order - b.data.order);
+// A masthead groups by title and keeps the qualifier beside the name: `Editor, Technology`
+// files under Editor and prints `Technology`. An author with no role falls to Contributors.
+const masthead = new Map<string, { author: (typeof authors)[number]; qualifier?: string }[]>();
+for (const author of authors) {
+  const [title, qualifier] = (author.data.role ?? 'Contributors').split(',').map((s) => s.trim());
+  masthead.set(title, [...(masthead.get(title) ?? []), { author, qualifier }]);
+}
+
+// Contact runs off the masthead's first name plus whatever config lists socially, so there is
+// no second place to keep an address up to date.
+const editor = authors[0];
+const contacts = [...(editor?.data.links ?? []), ...nav.social];
+
+const articles = await getArticles();
+const desks = await getDesks();
+const since = formatDate(articles[articles.length - 1].data.date);
+---
+
+<Base
+  title="关于"
+  description={`YuanGames 是谁、如何采写，以及在哪里联系到我们。`}
+>
+  <div class="max-w-content mx-auto px-4 pt-10 sm:pt-16">
+    <PageHead
+      kicker="关于"
+      title="关于本站"
+      lede={`${site.name} 是一处游戏资讯站：新闻、评测与电竞报道。稿件均基于实际游玩或赛事观察写成，配图注明来源。`}
+      folio={`${articles.length} 篇报道 · ${desks.length} 个栏目 · 开站于 ${since}`}
+    />
+
+    <section class="mt-14 sm:mt-20" aria-labelledby="masthead">
+      <h2
+        id="masthead"
+        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
+      >
+        编辑部
+      </h2>
+      <dl>
+        {[...masthead].map(([title, members]) => (
+          <div class="border-border grid gap-x-8 gap-y-4 border-b py-7 sm:grid-cols-[8rem_1fr]">
+            <dt class="font-mono text-xs font-semibold uppercase">{title}</dt>
+            <dd class="space-y-6">
+              {members.map(({ author, qualifier }) => (
+                <Author author={author} role={qualifier} links={false} />
+              ))}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="mt-14 sm:mt-20" aria-labelledby="how">
+      <h2
+        id="how"
+        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
+      >
+        采写方式
+      </h2>
+      <div class="article-body mt-7">
+        <p>
+          一篇稿件立项的前提，是作者能亲自接触到它：游戏要实际通关或玩到足够深度，赛事要看到可核实的赛果与名单。我们不刊登只依据新闻稿写成的稿件，也不刊登没有配图的内容。
+        </p>
+        <p>
+          正文旁栏中的数据都注明来源。凡是数据来源本身对结果有利害关系，我们会在这行里写明；无法核实的数字不进旁栏。
+        </p>
+        <p>
+          更正直接改在原文页面上，注明日期并保留原措辞。若更正改变了文章的结论，会在其所属栏目的顶部同时标注。
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-14 sm:mt-20" aria-labelledby="pictures">
+      <h2
+        id="pictures"
+        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
+      >
+        配图说明
+      </h2>
+      <div class="article-body mt-7">
+        <p>
+          本站每张配图都在图片旁注明来源。图片不做合成处理，后期仅限曝光、对比度与裁切。
+        </p>
+        <p>
+          建站初期使用的示例图片为主题自带的程序生成占位图，仅用于验证版式；正式内容上线前会逐张替换为实际截图，并在图说中标注授权方式。
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-14 sm:mt-20" aria-labelledby="contact">
+      <h2
+        id="contact"
+        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
+      >
+        联系方式
+      </h2>
+      <div class="article-body mt-7">
+        <p>
+          投稿、更正与版权事宜请联系 {site.author}。来信请写明所指的稿件标题。
+        </p>
+        {/* Set small, so each row is padded out to a thumb-sized target of its own. */}
+        <ul class="font-mono text-xs uppercase">
+          {contacts.map((link) => (
+            <li>
+              <a class="inline-block py-1.5" href={link.href}>
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  </div>
+</Base>
