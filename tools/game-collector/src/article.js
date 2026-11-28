@@ -65,7 +65,10 @@ export function renderArticle({ game, images, body, slug }) {
     game.pcRecommended?.length ? `pcRecommended: ${list(game.pcRecommended)}` : null,
     `sourceName: ${scalar('byrutgame（原始条目）')}`,
     `sourceUrl: ${scalar(game.url ?? game.storeUrl ?? '')}`,
-    `tags: ${list(game.tags)}`,
+    `tags: ${list([
+      ...(game.tags ?? []),
+      ...(typeof game.isConfirmed3A === 'boolean' ? [game.isConfirmed3A ? '3A' : '3A 候选'] : []),
+    ])}`,
     '---',
     '',
     bodyIsClean(body) ? body.replace(/\n{3,}/g, '\n\n').trim() : sanitizeText(body),

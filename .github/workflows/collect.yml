@@ -53,7 +53,7 @@ jobs:
         run: node src/index.js ${{ inputs.dry_run && '--dry-run' || '' }}
         working-directory: tools/game-collector
         env:
-          COLLECTOR_LIMIT: '3'
+          COLLECTOR_LIMIT: '10'
           COLLECTOR_LLM_BASE_URL: ${{ secrets.COLLECTOR_LLM_BASE_URL }}
           COLLECTOR_LLM_API_KEY: ${{ secrets.COLLECTOR_LLM_API_KEY }}
           COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
