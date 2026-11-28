@@ -35,8 +35,8 @@ test('回填发布保留输入 slug 与首次日期，并让游戏页通用正�
     sourceVersion: 'v1', sourceUpdatedAt: '2026-11-29', storeUrl: 'https://store.steampowered.com/app/123/',
     steamRating: 90, steamReviewCount: 100,
     languages: { interface: ['简体中文'], audio: [], subtitles: ['简体中文'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
-    pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB' },
-    pcRecommended: { os: 'Windows 10', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB' },
+    pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB', source: 'steam' },
+    pcRecommended: { os: 'Windows 10', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB', source: 'steam' },
   };
   const images = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'].map((role) => ({
     role, source: 'byrutgame', url: `https://img.byrutgame.org/${role}.webp`,
@@ -167,8 +167,8 @@ test('官方语言表明确无配音时允许空配音数组，但缺少语言�
     steamRating: 90,
     steamReviewCount: 100,
     languages: { interface: ['英语'], audio: [], subtitles: ['英语'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
-    pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB' },
-    pcRecommended: { os: 'Windows 10', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB' },
+    pcMinimum: { os: 'Windows 10', processor: 'CPU', memory: '4 GB', graphics: 'GPU', storage: '1 GB', source: 'steam' },
+    pcRecommended: { os: 'Windows 10', processor: 'CPU', memory: '8 GB', graphics: 'GPU', storage: '2 GB', source: 'steam' },
   };
   assert.deepEqual(gameReviewReasons(game), []);
   assert.deepEqual(gameReviewReasons({ ...game, languages: { ...game.languages, audio: undefined } }), ['language-audio']);

@@ -46,6 +46,7 @@ heroAlt: "画廊测试封面"
 heroCredit: "封面来源：byrutgame"
 format: brief
 images: ${JSON.stringify(images)}
+languages: ${JSON.stringify({ interface: ['简体中文'], audio: [], subtitles: ['英语'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' })}
 ---
 测试正文。
 `, 'utf8');
@@ -65,6 +66,9 @@ images: ${JSON.stringify(images)}
   ].map((text) => articleHtml.indexOf(text));
   assert.ok(positions.every((position) => position >= 0));
   assert.deepEqual(positions, [...positions].sort((a, b) => a - b));
+  assert.match(html, /配音语言[\s\S]*?<dd>无配音<\/dd>/);
+  assert.match(html, /界面语言[\s\S]*?<dd>简体中文<\/dd>/);
+  assert.match(html, /字幕语言[\s\S]*?<dd>英语<\/dd>/);
 });
 
 test('画廊 schema 接受六图固定文件名与中文 alt', () => {

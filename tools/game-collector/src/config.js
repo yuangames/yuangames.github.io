@@ -12,8 +12,6 @@ const int = (value, fallback) => {
 
 export const config = {
   sourceBase: process.env.COLLECTOR_SOURCE_BASE ?? 'https://byrutgame.org',
-  // 列表页抓取深度；每日与 TOP 250 一起构成全量候选扫描范围。
-  listPages: int(process.env.COLLECTOR_LIST_PAGES, 8),
   // 单次运行最多新增或更新几篇，避免一次性刷屏。
   perRunLimit: int(process.env.COLLECTOR_LIMIT, 10),
 

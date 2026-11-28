@@ -24,7 +24,7 @@ const specs = [
 
 const ratings = gameRatingRows(d, ui);
 const languages = gameLanguageRows(d.languages, {
-  interface: ui.interfaceLanguage, audio: ui.audioLanguage, subtitles: ui.subtitlesLanguage,
+  interface: ui.interfaceLanguage, audio: ui.audioLanguage, subtitles: ui.subtitlesLanguage, noAudio: ui.noAudio,
 });
 const hasList = (list: string[] | undefined) => !!list && list.length > 0;
 const showSpecs = specs.length > 0;

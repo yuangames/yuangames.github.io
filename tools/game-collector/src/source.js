@@ -196,48 +196,68 @@ export async function collectTopCandidates({ fetchPage = fetchText } = {}) {
   const html = await fetchPage(pageUrl);
   const $ = cheerio.load(html);
   const nav = $('.cat-pane[data-tab-key="top"] .cat-more').first();
-  const pages = [...new Set(nav.find('button[data-page]').map((_, el) => Number($(el).attr('data-page'))).get())]
-    .filter((page) => Number.isInteger(page) && page > 1)
-    .sort((a, b) => a - b);
   const query = {
     mod: 'taby_kategorij',
     cat: nav.attr('data-cat') ?? '',
     tab: nav.attr('data-tab') ?? '',
     v: nav.attr('data-v') ?? '',
   };
-
   const seen = new Map();
-  let rank = 0;
   const add = (entry) => {
-    if (rank >= 250) return;
-    rank += 1;
-    if (!seen.has(entry.sourceId)) seen.set(entry.sourceId, { ...entry, topRank: rank });
+    if (seen.size >= 250 || seen.has(entry.sourceId)) return;
+    seen.set(entry.sourceId, { ...entry, topRank: seen.size + 1 });
   };
   parseTopPage(html).forEach(add);
 
-  for (const page of pages) {
-    if (rank >= 250) break;
-    const url = new URL('/engine/ajax/controller.php', config.sourceBase);
-    for (const [key, value] of Object.entries({ ...query, page })) url.searchParams.set(key, String(value));
-    const fragment = await fetchPage(url.href);
-    parseListPage(fragment).forEach(add);
+  // 首屏按钮可能只渲染少数页码；顺序请求到 250 或空页，避免导航显示造成隐性截断。
+  if (nav.length) {
+    for (let page = 2; seen.size < 250; page += 1) {
+      const url = new URL('/engine/ajax/controller.php', config.sourceBase);
+      for (const [key, value] of Object.entries({ ...query, page })) url.searchParams.set(key, String(value));
+      const fragment = await fetchPage(url.href);
+      const entries = parseListPage(fragment);
+      if (!entries.length) break;
+      const before = seen.size;
+      entries.forEach(add);
+      if (seen.size === before) break;
+    }
   }
   return [...seen.values()];
 }
 
-/** 抓前 N 页，按 sourceId 去重。 */
-export async function collectCandidates(pages = config.listPages) {
+/** 从来源站分页导航找下一页；只跟随本站 /page/N/，防止外链或回环。 */
+function nextListPage(html, currentUrl) {
+  const $ = cheerio.load(html);
+  const current = new URL(currentUrl);
+  const currentPage = current.pathname.match(/^\/page\/(\d+)\/?$/)?.[1];
+  const page = Number(currentPage ?? 1);
+  const pages = $('a[href]')
+    .map((_, el) => {
+      try {
+        const url = new URL($(el).attr('href'), current);
+        const match = url.pathname.match(/^\/page\/(\d+)\/?$/);
+        return url.origin === current.origin && match ? Number(match[1]) : 0;
+      } catch { return 0; }
+    })
+    .get()
+    .filter((candidate) => candidate > page);
+  const next = pages.includes(page + 1) ? page + 1 : Math.min(...pages);
+  return Number.isFinite(next) ? new URL(`/page/${next}/`, current.origin).href : null;
+}
+
+/** 每日全量扫描：跟随分页直到没有下一页，不设页数或条目数上限。 */
+export async function collectCandidates({ fetchPage = fetchText } = {}) {
   const seen = new Map();
-  for (let page = 1; page <= pages; page += 1) {
-    const url = page === 1 ? `${config.sourceBase}/` : `${config.sourceBase}/page/${page}/`;
-    try {
-      const html = await fetchText(url);
-      for (const entry of parseListPage(html)) {
-        if (!seen.has(entry.sourceId)) seen.set(entry.sourceId, entry);
-      }
-    } catch (error) {
-      console.warn(`[source] 第 ${page} 页抓取失败，跳过：${error.message}`);
+  const visited = new Set();
+  let url = `${config.sourceBase}/`;
+  while (url) {
+    if (visited.has(url)) throw new Error(`来源站列表分页回环：${url}`);
+    visited.add(url);
+    const html = await fetchPage(url);
+    for (const entry of parseListPage(html)) {
+      if (!seen.has(entry.sourceId)) seen.set(entry.sourceId, entry);
     }
+    url = nextListPage(html, url);
   }
   return [...seen.values()];
 }

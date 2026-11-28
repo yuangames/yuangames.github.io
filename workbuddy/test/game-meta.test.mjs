@@ -42,6 +42,21 @@ test('语言分类分别展示，来源站兜底只标注对应类别', () => {
   ]);
 });
 
+test('官方空配音数组显示无配音，旧文章缺少语言字段不新增行', () => {
+  const labels = { interface: '界面语言', audio: '配音语言', subtitles: '字幕语言', noAudio: '无配音' };
+  assert.deepEqual(gameLanguageRows({
+    interface: ['简体中文'], interfaceSource: 'steam',
+    audio: [], audioSource: 'steam', subtitles: ['英语'], subtitlesSource: 'steam',
+  }, labels), [
+    { label: '界面语言', value: '简体中文', fallback: false },
+    { label: '配音语言', value: '无配音', fallback: false },
+    { label: '字幕语言', value: '英语', fallback: false },
+  ]);
+  assert.deepEqual(gameLanguageRows({ interface: ['英语'] }, labels), [
+    { label: '界面语言', value: '英语', fallback: false },
+  ]);
+});
+
 test('中文简介必须同时有段落和来源 URL 才显示自动翻译标注', () => {
   assert.deepEqual(
     gameDescriptionAttribution({
