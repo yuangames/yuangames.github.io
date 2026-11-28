@@ -3,10 +3,11 @@
 // one page here that is all type, which is what keeps it from reading as a fifth desk. The
 // standing text is written in this file on purpose: it is yours to rewrite, not a collection.
 import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Author from '../components/common/Author.astro';
 import PageHead from '../components/common/PageHead.astro';
-import { site } from '../config';
+import { contact, site } from '../config';
 import { formatDate, getArticles, getDesks } from '../lib/content';
 
 const authors = (await getCollection('authors')).sort((a, b) => a.data.order - b.data.order);
@@ -18,8 +19,8 @@ for (const author of authors) {
   masthead.set(title, [...(masthead.get(title) ?? []), { author, qualifier }]);
 }
 
-// Contact runs off the masthead's first name, so there is no second place to keep an address
-// up to date.
+// Contact runs off the same two sources as the footer: the account to follow, and the address
+// that reaches it. There is no second place to keep either up to date.
 const editor = authors[0];
 const contacts = [...(editor?.data.links ?? [])];
 
@@ -110,16 +111,32 @@ const since = articles.length > 0 ? formatDate(articles[articles.length - 1].dat
         <p>
           投稿、更正与版权事宜请联系 {site.author}。来信请写明所指的稿件标题。
         </p>
-        {/* Set small, so each row is padded out to a thumb-sized target of its own. */}
-        <ul class="font-mono text-xs uppercase">
-          {contacts.map((link) => (
-            <li>
-              <a class="inline-block py-1.5" href={link.href}>
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+        {/* The code is set on white at a size that still scans, and stays png so the build does
+            not soften its modules. */}
+        <div class="flex items-start gap-5">
+          <Image
+            class="size-[84px] shrink-0 border-border bg-white p-1"
+            src={contact.qr}
+            alt={`${site.name}${contact.wechatLabel}二维码`}
+            width={84}
+            height={84}
+            format="png"
+            loading="lazy"
+          />
+          <div>
+            <p>{contact.wechatLabel}</p>
+            {/* Set small, so each row is padded out to a thumb-sized target of its own. */}
+            <ul class="font-mono text-xs uppercase">
+              {contacts.map((link) => (
+                <li>
+                  <a class="inline-block py-1.5" href={link.href}>
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
   </div>
