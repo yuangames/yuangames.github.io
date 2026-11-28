@@ -1,0 +1,26 @@
+---
+// The sticky bar's brand block: the wordmark and, where the cover does not already carry
+// it, the English brand beside it. Both spans sit on one baseline -- flex items-baseline
+// aligns them whatever the two sizes turn out to be. Pages other than the home cover pass
+// no `subtitle` and print the single wordmark they have always printed.
+import { site } from '../../config';
+
+interface Props {
+  // Print the English brand to the right of the wordmark. Home cover only.
+  subtitle?: boolean;
+  class?: string;
+}
+
+const { subtitle = false, class: className } = Astro.props;
+---
+
+<a
+  href="/"
+  class:list={[
+    'font-ui text-primary flex shrink-0 items-baseline gap-x-2 leading-none no-underline',
+    className,
+  ]}
+>
+  <span class="text-lg font-black tracking-[-0.035em]">{site.name}</span>
+  {subtitle && <span class="text-muted text-sm">{site.tagline}</span>}
+</a>

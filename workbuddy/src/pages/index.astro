@@ -37,7 +37,11 @@ const essay = items.find((i) => i.data.format === 'photoessay' && !printed.has(i
 const ui = t(Astro.currentLocale ?? site.locale);
 ---
 
-<Base nameplate={false} description={site.description} image={lead?.data.hero}>
+<Base brand="scroll" description={site.description} image={lead?.data.hero}>
+  {/* The sentinel the sticky bar watches. While this pixel is on screen the cover owns the
+      wordmark; once it leaves, the bar takes the brand back. */}
+  <span id="plate-top" aria-hidden="true" class="block h-px" />
+
   {lead && (
     <Plate
       class="flex min-h-[38rem] flex-col justify-between gap-12 px-4 py-8 sm:min-h-[85vh] sm:py-12"
