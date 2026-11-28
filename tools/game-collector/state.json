@@ -4210,6 +4210,1081 @@
       "deckLine": "AGEOD 开发、Slitherine Ltd. 发行，2024 年 6 月 4 日 发售的策略作品。",
       "coverAlt": "Field of Glory: Kingdoms（Field of Glory: Kingdoms）官方封面图",
       "major": false
+    },
+    {
+      "sourceId": "57890",
+      "url": "https://byrutgame.org/57890-police-chief-simulator.html",
+      "title": "Police Chief Simulator",
+      "year": 2026,
+      "downloads": 27675,
+      "appid": "2938460",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/64a11d9553_police-chief-simulator.webp",
+      "nameCn": "Police Chief Simulator",
+      "nameEn": "Police Chief Simulator",
+      "developer": "Perfect Circle Team S.A.",
+      "publisher": "Perfect Circle Team S.A.",
+      "releaseText": "2026 年 9 月 17 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "shortDescription": "Welcome to Winston Springs, Officer! The local police station is in urgent need of a Chief of Police, and you’ve been chosen for the job! Handle incoming reports, renovate and expand the station, solve cases, and fight crime!",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "操作系统: Windows (64-bit) 10",
+        "处理器: Intel Core i5-3550",
+        "显卡: GeForce GTX 1060",
+        "DirectX 版本: 11",
+        "存储空间: 需要 9 GB 可用空间",
+        "声卡: DirectX compatible"
+      ],
+      "pcRecommended": [],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938460/5947192138bcaff7adcfab01c8c673c930205c7c/capsule_231x87.jpg?t=1795802375",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938460/45aa9a10d94c81ebd3e5a3ad4b1a160409847f0e/header.jpg?t=1795802375",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938460/e194475636a2c6dfaa3d75c594ec0531681d6891/ss_e194475636a2c6dfaa3d75c594ec0531681d6891.1920x1080.jpg?t=1795802375",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938460/810cbb59cf6015a698057bbb17db032da068fe3a/ss_810cbb59cf6015a698057bbb17db032da068fe3a.1920x1080.jpg?t=1795802375",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938460/8d8ef28c403c80df2d91d833c927806fa1ce1d38/ss_8d8ef28c403c80df2d91d833c927806fa1ce1d38.1920x1080.jpg?t=1795802375",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938460/4acb32ef4e65861077fe9715e6bec9059a725dce/ss_4acb32ef4e65861077fe9715e6bec9059a725dce.1920x1080.jpg?t=1795802375",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2938460/454a068473d85fa11823409f271e8b158254ccd9/ss_454a068473d85fa11823409f271e8b158254ccd9.1920x1080.jpg?t=1795802375"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/2938460/?l=schinese",
+      "tags": [
+        "动作",
+        "休闲",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "Perfect Circle Team S.A. 开发、Perfect Circle Team S.A. 发行，2026 年 9 月 17 日 发售的动作作品。",
+      "coverAlt": "Police Chief Simulator（Police Chief Simulator）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "44392",
+      "url": "https://byrutgame.org/44392-cubic-odyssey.html",
+      "title": "Cubic Odyssey",
+      "year": 2025,
+      "downloads": 27011,
+      "appid": "3400000",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/d38fcf86ca_cubic-odyssey.webp",
+      "nameCn": "Cubic Odyssey",
+      "nameEn": "Cubic Odyssey",
+      "developer": "Atypical Games",
+      "publisher": "Gaijin Network Ltd",
+      "releaseText": "2025 年 5 月 14 日",
+      "releaseDate": "",
+      "releaseYear": 2025,
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "shortDescription": "《Cubic Odyssey》是一款开放世界冒险游戏，带你开启一场星际旅程，探索众多生机勃勃的行星，制作工具，建造飞艇，对抗红疫。揭晓古老谜团，为充满生机、危险和无限可能性的宇宙塑造新的未来！",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10",
+        "处理器: Intel Core i5 2500 or AMD FX-4350",
+        "内存: 8 GB RAM",
+        "显卡: nVidia GTX 1060 / AMD RX 580 with 6GB of VRAM",
+        "DirectX 版本: 11",
+        "网络: 宽带互联网连接",
+        "存储空间: 需要 6 GB 可用空间",
+        "附注事项: SSD strongly recommended"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10",
+        "处理器: Intel Core i5 6500 or AMD Ryzen 3 1200",
+        "内存: 16 GB RAM",
+        "显卡: nVidia RTX 3060 or AMD RX 6600-XT with 6GB+ of VRAM",
+        "DirectX 版本: 11",
+        "网络: 宽带互联网连接",
+        "存储空间: 需要 6 GB 可用空间",
+        "附注事项: SSD strongly recommended"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/2e441797841cc4e696cb8a45f9d390323c59b949/capsule_231x87.jpg?t=1783408157",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/header.jpg?t=1783408157",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/2b09f6346b32c2a8b6ffecd3e7e5dfd49608b191/ss_2b09f6346b32c2a8b6ffecd3e7e5dfd49608b191.1920x1080.jpg?t=1783408157",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/ss_42dfb80d95b5fe58171d4dde92ed663cb505db66.1920x1080.jpg?t=1783408157",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/7c0f479fc14dab3c582d5e54f0f80194a6a90987/ss_7c0f479fc14dab3c582d5e54f0f80194a6a90987.1920x1080.jpg?t=1783408157",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/ss_6ec6404e0695a325eca5472beb8ff30d9494dc3b.1920x1080.jpg?t=1783408157",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3400000/0e6755afae8125468e187e2f9464626d605c8bd4/ss_0e6755afae8125468e187e2f9464626d605c8bd4.1920x1080.jpg?t=1783408157"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3400000/?l=schinese",
+      "tags": [
+        "动作",
+        "冒险",
+        "游戏库"
+      ],
+      "deckLine": "Atypical Games 开发、Gaijin Network Ltd 发行，2025 年 5 月 14 日 发售的动作作品。",
+      "coverAlt": "Cubic Odyssey（Cubic Odyssey）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "32450",
+      "url": "https://byrutgame.org/32450-cornucopia.html",
+      "title": "Cornucopia",
+      "year": 2023,
+      "downloads": 26677,
+      "appid": "1681600",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/76083c433e_cornucopia.webp",
+      "nameCn": "Cornucopia®",
+      "nameEn": "Cornucopia",
+      "developer": "David Dolynny",
+      "publisher": "Subconscious Games",
+      "releaseText": "2023 年 7 月 31 日",
+      "releaseDate": "",
+      "releaseYear": 2023,
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟",
+        "抢先体验"
+      ],
+      "shortDescription": "一款温馨又耐玩的2.5D农场生活RPG。用活土壤种出传说级收成，与34+位村民谈情说爱，培育魔法动物，下厨、钓鱼，再潜入地牢寻宝。没有强制就寝，没有压力，按自己的节奏经营你的梦想农场。",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10 64 bit",
+        "处理器: Intel i3 Processor",
+        "内存: 6 GB RAM",
+        "显卡: ATI 7770, Nvidia GeForce GTX 660 2GB",
+        "DirectX 版本: 10",
+        "存储空间: 需要 5 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10 64-bit or Windows 11 64-bit",
+        "处理器: Intel i7 Processor",
+        "内存: 16 GB RAM",
+        "显卡: Nvidia GeForce GTX960+",
+        "DirectX 版本: 11",
+        "存储空间: 需要 10 GB 可用空间"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681600/986dd6ddfa2011392ce192b9a4b27cb05b16feb5/capsule_231x87_schinese.jpg?t=1793309626",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681600/d133f6d6b5500c0bd3eabc293971933fe0d38983/header_alt_assets_1_schinese.jpg?t=1793309626",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681600/81b7bf211b0ac5499801f2347635db2fa1db24e1/ss_81b7bf211b0ac5499801f2347635db2fa1db24e1.1920x1080.jpg?t=1793309626",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681600/3a162cac67ef968feac9dc0074c184dd42f3210e/ss_3a162cac67ef968feac9dc0074c184dd42f3210e.1920x1080.jpg?t=1793309626",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681600/31187e0cf67a2f33f5ed0c87a18b16eac7bd896c/ss_31187e0cf67a2f33f5ed0c87a18b16eac7bd896c.1920x1080.jpg?t=1793309626",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681600/c13eba7e3c1d895573f47842ecb7a56b3d227e8a/ss_c13eba7e3c1d895573f47842ecb7a56b3d227e8a.1920x1080.jpg?t=1793309626",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1681600/534cc215a106ceab89ef542ca0a9071e868652e8/ss_534cc215a106ceab89ef542ca0a9071e868652e8.1920x1080.jpg?t=1793309626"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1681600/?l=schinese",
+      "tags": [
+        "冒险",
+        "休闲",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "David Dolynny 开发、Subconscious Games 发行，2023 年 7 月 31 日 发售的冒险作品。",
+      "coverAlt": "Cornucopia®（Cornucopia）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "41154",
+      "url": "https://byrutgame.org/41154-wizordum.html",
+      "title": "Wizordum",
+      "year": 2025,
+      "downloads": 26495,
+      "appid": "1715590",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/25fe55f83c_wizordum.webp",
+      "nameCn": "Wizordum",
+      "nameEn": "Wizordum",
+      "developer": "Emberheart Games",
+      "publisher": "Apogee Entertainment",
+      "releaseText": "2025 年 4 月 29 日",
+      "releaseDate": "",
+      "releaseYear": 2025,
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "shortDescription": "Wizordum is a retro FPS that puts you in the role of a Mage on a quest to track down the source of Chaos. With a wide arsenal of spells and magic items, battle your way through the world of Terrabruma in this unique blend of classic 90s shooters and modern gaming elements.",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "pcMinimum": [
+        "操作系统: Windows 10",
+        "处理器: 2.4 GHz Dual-Core",
+        "内存: 2000 MB RAM",
+        "显卡: GeForce 9800GT Or Equivalent",
+        "存储空间: 需要 512 MB 可用空间"
+      ],
+      "pcRecommended": [
+        "操作系统: Windows 10",
+        "处理器: Quad Core 2.4 GHz 64-bit",
+        "内存: 8000 MB RAM",
+        "显卡: Geforce GTX 460 Or Equivalent",
+        "存储空间: 需要 512 MB 可用空间"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715590/capsule_231x87.jpg?t=1795600863",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715590/header.jpg?t=1795600863",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715590/797ff4282121561976930b865c61a65e39c289cf/ss_797ff4282121561976930b865c61a65e39c289cf.1920x1080.jpg?t=1795600863",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715590/1ce48c7a40782fd5f1b6715df589a96abe05d29d/ss_1ce48c7a40782fd5f1b6715df589a96abe05d29d.1920x1080.jpg?t=1795600863",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715590/24aa8d4c0622f7861a0b4f2af832abb2de46d8a3/ss_24aa8d4c0622f7861a0b4f2af832abb2de46d8a3.1920x1080.jpg?t=1795600863",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715590/95ef6980159797841227203cdfda009e8c1495ad/ss_95ef6980159797841227203cdfda009e8c1495ad.1920x1080.jpg?t=1795600863",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715590/6172d6c77ed83b8e2447f5e54717f213e9570d98/ss_6172d6c77ed83b8e2447f5e54717f213e9570d98.1920x1080.jpg?t=1795600863"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1715590/?l=schinese",
+      "tags": [
+        "动作",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "Emberheart Games 开发、Apogee Entertainment 发行，2025 年 4 月 29 日 发售的动作作品。",
+      "coverAlt": "Wizordum（Wizordum）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "54587",
+      "url": "https://byrutgame.org/54587-wall-world-strategy.html",
+      "title": "Wall World Strategy",
+      "year": 2026,
+      "downloads": 25609,
+      "appid": "4218360",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/e7f626f805_wall-world-strategy.webp",
+      "nameCn": "Wall World Strategy",
+      "nameEn": "Wall World Strategy",
+      "developer": "Alawar",
+      "publisher": "Alawar",
+      "releaseText": "2026 年 11 月 11 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "模拟",
+        "策略"
+      ],
+      "shortDescription": "在无尽之墙的表面建立并领导你的殖民地。管理资源与居民，研发全新科技，抵御无休止的泽雷克进攻，并派遣机械蜘蛛执行高风险探索任务。维持殖民地的运转——在墙世界中，一切都很容易分崩离析。",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "pcMinimum": [
+        "操作系统: Windows 10 64-bit",
+        "处理器: Intel® Core™ i5-6402p CPU / AMD Ryzen 5 1600 or higher",
+        "内存: 8 GB RAM",
+        "显卡: NVIDIA GeForce GTX 960 / AMD Radeon RX550",
+        "存储空间: 需要 6 GB 可用空间",
+        "附注事项: Stay Hydrated"
+      ],
+      "pcRecommended": [],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218360/3a2af915aeb74c973cb118adecb80290199881ea/capsule_231x87.jpg?t=1794993538",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218360/affb6b94d152a5a52e6c5a75bb246be70e07ae3a/header.jpg?t=1794993538",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218360/04190dedb8b91ca098ec9ce1f02e1a3b538c6a6d/ss_04190dedb8b91ca098ec9ce1f02e1a3b538c6a6d.1920x1080.jpg?t=1794993538",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218360/044f9d12927b30e21137085a1657990c8f521c55/ss_044f9d12927b30e21137085a1657990c8f521c55.1920x1080.jpg?t=1794993538",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218360/5a14b92f085d56d109e249969045f5ed6b2be88a/ss_5a14b92f085d56d109e249969045f5ed6b2be88a.1920x1080.jpg?t=1794993538",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218360/fdaeaa7d3107a270d5038cd62cad461adee45e40/ss_fdaeaa7d3107a270d5038cd62cad461adee45e40.1920x1080.jpg?t=1794993538",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4218360/ffa4d7bbcf2aa1ef8e7a9a3ef9f26d85c4645490/ss_ffa4d7bbcf2aa1ef8e7a9a3ef9f26d85c4645490.1920x1080.jpg?t=1794993538"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/4218360/?l=schinese",
+      "tags": [
+        "模拟",
+        "策略",
+        "游戏库"
+      ],
+      "deckLine": "Alawar 开发、Alawar 发行，2026 年 11 月 11 日 发售的模拟作品。",
+      "coverAlt": "Wall World Strategy（Wall World Strategy）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "58085",
+      "url": "https://byrutgame.org/58085-remothered-red-nuns-legacy.html",
+      "title": "Remothered: Red Nun's Legacy",
+      "year": 2026,
+      "downloads": 25594,
+      "appid": "3335310",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/76b10af242_remothered-red-nuns-legacy.webp",
+      "nameCn": "Remothered: Red Nun's Legacy",
+      "nameEn": "Remothered: Red Nun's Legacy",
+      "developer": "Stormind Games",
+      "publisher": "Stormind Games",
+      "releaseText": "2026 年 10 月 27 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "shortDescription": "你的女儿被绑架了。你将踏入一场噩梦，拯救她，在追捕你的威胁中求生，并通过“回溯记忆”、镜面能力以及操控飞蛾，揭开“红修女”的真相。本作以意大利新黄色电影风格为特色，将经典生存恐怖题材带入现代。",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 11 x64",
+        "处理器: Ryzen 5 3600X / Core i5 11600K",
+        "内存: 16 GB RAM",
+        "显卡: Nvidia 2070 Super / Amd 5700 XT - 1920x1080, 30fps, DLSS/FSR Balanced, Preset LOW",
+        "存储空间: 需要 50 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 11 x64",
+        "处理器: Ryzen 7 5800X / Core i5-12600K",
+        "内存: 24 GB RAM",
+        "显卡: Nvidia 3080ti / Amd RX 6900 XT - 3840x2160, 60fps, DLSS/FSR Performance, Preset HIGH, Hardware Ray Tracing OFF or 3840x2160, 30fps, DLSS/FSR Performance, Preset HIGH, Hardware Ray Tracing ON",
+        "存储空间: 需要 50 GB 可用空间"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335310/de4626326c1bfe3918f8fa50f73f5af7e1a53127/capsule_231x87.jpg?t=1795104894",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335310/36b0a83ca1f760fae7b0d063b89b2f5ad2e7115a/header.jpg?t=1795104894",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335310/4c3376980f51d3456c76c906b9fdeaf1fdd1e080/ss_4c3376980f51d3456c76c906b9fdeaf1fdd1e080.1920x1080.jpg?t=1795104894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335310/99c6e48491325c33c116039eb722c21ce9fb4ddb/ss_99c6e48491325c33c116039eb722c21ce9fb4ddb.1920x1080.jpg?t=1795104894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335310/41306849b57d4e9ef6f95eac86f6b2530747aa3a/ss_41306849b57d4e9ef6f95eac86f6b2530747aa3a.1920x1080.jpg?t=1795104894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335310/428a120a944d201efcecf73b464f88a8ff43d23b/ss_428a120a944d201efcecf73b464f88a8ff43d23b.1920x1080.jpg?t=1795104894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335310/d5d179bd4ac9be6dc47fe3f649514bae04e0ae01/ss_d5d179bd4ac9be6dc47fe3f649514bae04e0ae01.1920x1080.jpg?t=1795104894"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3335310/?l=schinese",
+      "tags": [
+        "动作",
+        "冒险",
+        "游戏库"
+      ],
+      "deckLine": "Stormind Games 开发、Stormind Games 发行，2026 年 10 月 27 日 发售的动作作品。",
+      "coverAlt": "Remothered: Red Nun's Legacy（Remothered: Red Nun's Legacy）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "45746",
+      "url": "https://byrutgame.org/45746-football-life-simulator.html",
+      "title": "Football Life Simulator",
+      "year": 2026,
+      "downloads": 25563,
+      "appid": "3917850",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/2251368a24_football-life-simulator.webp",
+      "nameCn": "Football Referee Life Simulator 26",
+      "nameEn": "Football Life Simulator",
+      "developer": "FIREFOL",
+      "publisher": "FIREFOL",
+      "releaseText": "2026 年 11 月 15 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "休闲",
+        "独立",
+        "竞速",
+        "模拟",
+        "体育",
+        "策略",
+        "抢先体验"
+      ],
+      "shortDescription": "一款写实的裁判模拟游戏！出示红黄牌、使用 VAR、掌控比赛，在裁判生涯中步步登顶！",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "操作系统: windows 10",
+        "处理器: i5 10300",
+        "内存: 8 GB RAM",
+        "显卡: GTX 1060",
+        "存储空间: 需要 5 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "操作系统: windows 11",
+        "处理器: i7 11250",
+        "内存: 16 GB RAM",
+        "显卡: GTX 3060",
+        "存储空间: 需要 5 GB 可用空间"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917850/fc8d200f90bd9f89033407dac0dc14a8260c547a/capsule_231x87.jpg?t=1794770243",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917850/9577e00a9d38400e0e6472ff04b31280817f7624/header.jpg?t=1794770243",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917850/78c02baf27705b2c82705f610e780fa6a1cb6c64/ss_78c02baf27705b2c82705f610e780fa6a1cb6c64.1920x1080.jpg?t=1794770243",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917850/75b5c1b875d9cd9fc8ed32f3e9d91b798563a456/ss_75b5c1b875d9cd9fc8ed32f3e9d91b798563a456.1920x1080.jpg?t=1794770243",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917850/d7ba7b16aba1c30809e3caaa28bdc0700fadab1c/ss_d7ba7b16aba1c30809e3caaa28bdc0700fadab1c.1920x1080.jpg?t=1794770243",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917850/0990aac5647cb7d55fffc4a587c92ce69a38439d/ss_0990aac5647cb7d55fffc4a587c92ce69a38439d.1920x1080.jpg?t=1794770243",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3917850/c38d6d4d0a8cb07c7bd18abfa0f293434e7d3025/ss_c38d6d4d0a8cb07c7bd18abfa0f293434e7d3025.1920x1080.jpg?t=1794770243"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3917850/?l=schinese",
+      "tags": [
+        "休闲",
+        "独立",
+        "竞速",
+        "游戏库"
+      ],
+      "deckLine": "FIREFOL 开发、FIREFOL 发行，2026 年 11 月 15 日 发售的休闲作品。",
+      "coverAlt": "Football Referee Life Simulator 26（Football Life Simulator）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "53878",
+      "url": "https://byrutgame.org/53878-grime-2.html",
+      "title": "GRIME 2",
+      "year": 2026,
+      "downloads": 24825,
+      "appid": "2529790",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/265f630515_grime-2.webp",
+      "nameCn": "尘埃异变2",
+      "nameEn": "GRIME 2",
+      "developer": "Clover Bite",
+      "publisher": "Kwalee",
+      "releaseText": "2026 年 3 月 31 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "shortDescription": "在超现实动作冒险银河恶魔城游戏 尘埃异变2 中，扮演形态窃取者，探索痴迷艺术的怪诞世界，使用双手幻化成的卷须吞噬敌人，并召唤与其形态相同的幻体共同战斗。",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10 64-bit",
+        "处理器: Intel Core i5-6600K / AMD Ryzen 3 1200",
+        "内存: 8 GB RAM",
+        "显卡: Nvidia GeForce GT 1030 / AMD Radeon RX 550",
+        "DirectX 版本: 11",
+        "存储空间: 需要 20 GB 可用空间",
+        "附注事项: Game runs on HDD, but an SSD is recommended"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10 64-bit",
+        "处理器: Intel Core i5-8400 / AMD Ryzen 5 1600X",
+        "内存: 8 GB RAM",
+        "显卡: Nvidia GeForce GTX 1050 / AMD Radeon R9 720X",
+        "DirectX 版本: 11",
+        "存储空间: 需要 20 GB 可用空间",
+        "附注事项: SSD recommended"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/aeeae883aabb1a2633194cbeff5a4b64f7a80340/capsule_231x87.jpg?t=1795773527",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/5bf707f80269c434755227da6c2a96df9e7c2d85/header.jpg?t=1795773527",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/ss_7b4db635e72a03bdec8b6f81983b2f9857c4435e.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/8b5fa76fef425568a790a469bff2ea01bcb63631/ss_8b5fa76fef425568a790a469bff2ea01bcb63631.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/1dbccf93a17bd1e5af9735f6d5f724849dc70476/ss_1dbccf93a17bd1e5af9735f6d5f724849dc70476.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/9f6c52aced829247e06cb36f874a72ffe6dc62fd/ss_9f6c52aced829247e06cb36f874a72ffe6dc62fd.1920x1080.jpg?t=1795773527",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2529790/1da895ec3d19c07860ef90c2933149d94081420a/ss_1da895ec3d19c07860ef90c2933149d94081420a.1920x1080.jpg?t=1795773527"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/2529790/?l=schinese",
+      "tags": [
+        "动作",
+        "独立",
+        "角色扮演",
+        "游戏库"
+      ],
+      "deckLine": "Clover Bite 开发、Kwalee 发行，2026 年 3 月 31 日 发售的动作作品。",
+      "coverAlt": "尘埃异变2（GRIME 2）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "24190",
+      "url": "https://byrutgame.org/24190-songs-of-glimmerwick.html",
+      "title": "Songs of Glimmerwick",
+      "year": 2026,
+      "downloads": 24318,
+      "appid": "1706510",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/2046f5a4e6_songs-of-glimmerwick.webp",
+      "nameCn": "Songs of Glimmerwick",
+      "nameEn": "Songs of Glimmerwick",
+      "developer": "Eastshade Studios",
+      "publisher": "Eastshade Studios",
+      "releaseText": "2026 年 9 月 30 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "冒险",
+        "角色扮演"
+      ],
+      "shortDescription": "沉浸在一个音乐与林地奇幻交织的世界中，施展法术就像演奏歌曲般轻松自如。在这款剧情导向的女巫学院RPG游戏中，你将上课学习、打理学校花园、与同学与镇民建立友谊，并探索岛上诸多奇闻异事与谜团。",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统 *: Windows 7 64bit",
+        "处理器: Dual-core processor (Intel Dual Core 2.0 GHz or AMD Athlon X2 5200+ 2.6 GHz)",
+        "内存: 6 GB RAM",
+        "显卡: Geforce 9600 GS, Radeon HD4000, Shader Model 3.0, 512 MB",
+        "DirectX 版本: 9.0c",
+        "存储空间: 需要 5 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/d5edd10931e55a5fd22a23d8b0d5ea2e5e8d3e2c/capsule_231x87.jpg?t=1794853038",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/2e6d0bc2ac7bac10bf9f90ca91d69a48ad76c255/header.jpg?t=1794853038",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/8f81aa9749570b1101434d289e65923e8d0ad3ed/ss_8f81aa9749570b1101434d289e65923e8d0ad3ed.1920x1080.jpg?t=1794853038",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/ss_694e8977429e866f98b221e02d313ac8c3e7ae78.1920x1080.jpg?t=1794853038",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/d1679309c946e407de8e9a7f0caef1cf9710f3d9/ss_d1679309c946e407de8e9a7f0caef1cf9710f3d9.1920x1080.jpg?t=1794853038",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/4b132873db451efda6964f55044bfe8966f27d89/ss_4b132873db451efda6964f55044bfe8966f27d89.1920x1080.jpg?t=1794853038",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1706510/ss_78cc9dec9f20385c6dcc8e789c37fb738f2c674a.1920x1080.jpg?t=1794853038"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1706510/?l=schinese",
+      "tags": [
+        "冒险",
+        "角色扮演",
+        "游戏库"
+      ],
+      "deckLine": "Eastshade Studios 开发、Eastshade Studios 发行，2026 年 9 月 30 日 发售的冒险作品。",
+      "coverAlt": "Songs of Glimmerwick（Songs of Glimmerwick）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "48652",
+      "url": "https://byrutgame.org/48652-keep-on-mining.html",
+      "title": "Keep on Mining!",
+      "year": 2025,
+      "downloads": 23808,
+      "appid": "3769130",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/a3473d2c5a_keep-on-mining.webp",
+      "nameCn": "Keep on Mining!",
+      "nameEn": "Keep on Mining!",
+      "developer": "EagleEye Games",
+      "publisher": "EagleEye Games",
+      "releaseText": "2025 年 7 月 30 日",
+      "releaseDate": "",
+      "releaseYear": 2025,
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "shortDescription": "Keep on Mining! 是一款简短的增量挖矿游戏。开采岩石、收集材料、发现遗物、制作镐子，并在庞大的技能树中使用材料解锁永久升级！",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "操作系统: Windows 10+",
+        "处理器: 2Ghz +",
+        "内存: 2048 MB RAM",
+        "显卡: Any Graphics Card",
+        "存储空间: 需要 400 MB 可用空间"
+      ],
+      "pcRecommended": [],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/c46dfa8827a8d86625e4c5cc5c1292844c75215a/capsule_231x87.jpg?t=1795521294",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/320ecc31730377d03c319b411fbf9ee95908d3c2/header.jpg?t=1795521294",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/87ef4c9be1390974eb59d2b239612a6ff1891cb5/ss_87ef4c9be1390974eb59d2b239612a6ff1891cb5.1920x1080.jpg?t=1795521294",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/c02dbc0ad92627f6f1b8e2df6b6302462f7b8aab/ss_c02dbc0ad92627f6f1b8e2df6b6302462f7b8aab.1920x1080.jpg?t=1795521294",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/81c160792fc863e9af6431d88b90a1a7b9a209a1/ss_81c160792fc863e9af6431d88b90a1a7b9a209a1.1920x1080.jpg?t=1795521294",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/200bf0ed4aecfed8f5029026589960f2a5f83773/ss_200bf0ed4aecfed8f5029026589960f2a5f83773.1920x1080.jpg?t=1795521294",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3769130/ff4bb834984fbe3b5b6af3e55995c2fa51426edf/ss_ff4bb834984fbe3b5b6af3e55995c2fa51426edf.1920x1080.jpg?t=1795521294"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3769130/?l=schinese",
+      "tags": [
+        "休闲",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "EagleEye Games 开发、EagleEye Games 发行，2025 年 7 月 30 日 发售的休闲作品。",
+      "coverAlt": "Keep on Mining!（Keep on Mining!）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "52803",
+      "url": "https://byrutgame.org/52803-creature-kitchen.html",
+      "title": "Creature Kitchen",
+      "year": 2026,
+      "downloads": 21316,
+      "appid": "3097300",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/75d5f904fd_creature-kitchen.webp",
+      "nameCn": "Creature Kitchen",
+      "nameEn": "Creature Kitchen",
+      "developer": "The Rat Zone",
+      "publisher": "The Rat Zone",
+      "releaseText": "2026 年 2 月 6 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "shortDescription": "在这款微恐又治愈的烹饪模拟游戏中，和林中生物打成一片，为它们准备最爱的零食，看可爱的小动物们大快朵颐吧！诡异宅邸等你搜刮，神秘森林任你探索，魔法时刻才刚刚拉开帷幕。",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10/11",
+        "处理器: Intel Core i7-4790",
+        "内存: 3 GB RAM",
+        "显卡: Nvidia GTX 960",
+        "存储空间: 需要 1 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10/11",
+        "处理器: Intel Core i7-7700",
+        "内存: 4 GB RAM",
+        "显卡: Nvidia GTX 1060",
+        "存储空间: 需要 1 GB 可用空间"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/3386418d1f2846730b7456c6cd4721df42597848/capsule_231x87.jpg?t=1795230365",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/6017a90ffb283f5ce167026d307420dc09b363ea/header.jpg?t=1795230365",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/239ccaf955fa9ba9e9ecb34dfe8d1a9168e5f5e7/ss_239ccaf955fa9ba9e9ecb34dfe8d1a9168e5f5e7.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/701002f3dce1c0eb4f4f9561172579f7ae6792ea/ss_701002f3dce1c0eb4f4f9561172579f7ae6792ea.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/192fee8f8bc74e00971fb2d148810a65783c6d23/ss_192fee8f8bc74e00971fb2d148810a65783c6d23.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/5a62a198dcd9d65edd149d2bffe899856f0ea506/ss_5a62a198dcd9d65edd149d2bffe899856f0ea506.1920x1080.jpg?t=1795230365",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/e6496563c1cc632f8956eda04e2408b4d2d79011/ss_e6496563c1cc632f8956eda04e2408b4d2d79011.1920x1080.jpg?t=1795230365"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3097300/?l=schinese",
+      "tags": [
+        "休闲",
+        "独立",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "The Rat Zone 开发、The Rat Zone 发行，2026 年 2 月 6 日 发售的休闲作品。",
+      "coverAlt": "Creature Kitchen（Creature Kitchen）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "28200",
+      "url": "https://byrutgame.org/28200-fountains.html",
+      "title": "FOUNTAINS",
+      "year": 2024,
+      "downloads": 20768,
+      "appid": "1841240",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/d4fb3c568c_fountains.webp",
+      "nameCn": "永泉传说 FOUNTAINS",
+      "nameEn": "FOUNTAINS",
+      "developer": "John Pywell",
+      "publisher": "Crunching Koalas",
+      "releaseText": "2024 年 12 月 20 日",
+      "releaseDate": "",
+      "releaseYear": 2024,
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "shortDescription": "在这片远古互联世界里，唯有精湛的战技方能揭开重重谜团。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统 *: Windows 7 +",
+        "处理器: 1.2 ghz, dual-core",
+        "内存: 4 GB RAM",
+        "显卡: OpenGL ES 2+",
+        "存储空间: 需要 1 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841240/b284ae012129652a730f6fbca71f417b00f6e0cf/capsule_231x87_schinese.jpg?t=1790253200",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841240/922fad15487f3c3c4c60e2743654c5619e386a55/header_schinese.jpg?t=1790253200",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841240/ss_bf631ecca5fc73a6a751ae258466f11fea54be03.1920x1080.jpg?t=1790253200",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841240/ss_5b191437e97ae9bd8e19fa512f3c78ec845cecda.1920x1080.jpg?t=1790253200",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841240/ss_8442e496758e8b2a8387412174d56d4fdf56183e.1920x1080.jpg?t=1790253200",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841240/ss_523eae2351e432bc350fd7d45f2adb2a297c61e3.1920x1080.jpg?t=1790253200",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1841240/ss_d227f7ea73f74aee0987a9a861bb42f484a8245f.1920x1080.jpg?t=1790253200"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1841240/?l=schinese",
+      "tags": [
+        "动作",
+        "冒险",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "John Pywell 开发、Crunching Koalas 发行，2024 年 12 月 20 日 发售的动作作品。",
+      "coverAlt": "永泉传说 FOUNTAINS（FOUNTAINS）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "54979",
+      "url": "https://byrutgame.org/54979-tabletop-tavern.html",
+      "title": "Tabletop Tavern",
+      "year": 2026,
+      "downloads": 18174,
+      "appid": "3337380",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/c55d17863c_tabletop-tavern.webp",
+      "nameCn": "桌上谈兵",
+      "nameEn": "Tabletop Tavern",
+      "developer": "TJ",
+      "publisher": "Frostbloom",
+      "releaseText": "2026 年 6 月 11 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "策略"
+      ],
+      "shortDescription": "招募一支狂野的雇佣兵团，在桌面风格的混乱战场上，指挥你的战士冲锋陷阵。无限的构筑可能、残酷的抉择考验、无穷的重玩价值——桌上谈兵，一款专为Roguelike爱好者而生的即时战略游戏。",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: 10",
+        "处理器: Intel Core i3",
+        "内存: 8 GB RAM",
+        "显卡: GTX 1050",
+        "DirectX 版本: 11",
+        "存储空间: 需要 10 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: 10",
+        "处理器: Intel Core i5",
+        "内存: 16 GB RAM",
+        "显卡: GTX 3060",
+        "DirectX 版本: 12",
+        "存储空间: 需要 10 GB 可用空间"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337380/1e5b8ce92c864ed475866388bbee8268979cf705/capsule_231x87_schinese.jpg?t=1795777642",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337380/4613b9bda4abea973b57c63914f265e34612dfbb/header_schinese.jpg?t=1795777642",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337380/d2bc852f5e5ee9d135d0d87d03b41d1dacb841fa/ss_d2bc852f5e5ee9d135d0d87d03b41d1dacb841fa.1920x1080.jpg?t=1795777642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337380/99e5aede8a4899c68cd1751c19e45af33131eef9/ss_99e5aede8a4899c68cd1751c19e45af33131eef9.1920x1080.jpg?t=1795777642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337380/e1cbb76093fe8918cdc3dbb0f293aaf36ec1d55a/ss_e1cbb76093fe8918cdc3dbb0f293aaf36ec1d55a.1920x1080.jpg?t=1795777642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337380/a7dcd586df4de2ac88fee8e68a76316e0f568384/ss_a7dcd586df4de2ac88fee8e68a76316e0f568384.1920x1080.jpg?t=1795777642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3337380/08c6ce25b3510d8d82da7ea1567537fcf42c0028/ss_08c6ce25b3510d8d82da7ea1567537fcf42c0028.1920x1080.jpg?t=1795777642"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3337380/?l=schinese",
+      "tags": [
+        "策略",
+        "游戏库"
+      ],
+      "deckLine": "TJ 开发、Frostbloom 发行，2026 年 6 月 11 日 发售的策略作品。",
+      "coverAlt": "桌上谈兵（Tabletop Tavern）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "51544",
+      "url": "https://byrutgame.org/51544-raiders-of-blackveil.html",
+      "title": "Raiders of Blackveil",
+      "year": 2025,
+      "downloads": 17773,
+      "appid": "3352240",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-11/93c527c8c0_raiders-of-blackveil.webp",
+      "nameCn": "黑纱掠袭",
+      "nameEn": "Raiders of Blackveil",
+      "developer": "Wombo Games",
+      "publisher": "Wombo Games",
+      "releaseText": "2025 年 12 月 15 日",
+      "releaseDate": "",
+      "releaseYear": 2025,
+      "genres": [
+        "动作",
+        "抢先体验"
+      ],
+      "shortDescription": "Join the rebellion against the evil corporation Blackveil in this action-packed roguelite for 1-3 players. Select your MOBA-like champion, collect RPG-style loot and infiltrate Blackveil’s massive factory. Wreak havoc, and smuggle out loot to get INSANELY powerful!",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统 *: Windows 7/8/10/11 (64-bit)",
+        "处理器: AMD Ryzen 5 1600, Core i5 6600K",
+        "内存: 8 GB RAM",
+        "显卡: GTX 1070",
+        "DirectX 版本: 10",
+        "存储空间: 需要 12 GB 可用空间",
+        "声卡: No recommendation"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 11 (64-bit)",
+        "处理器: AMD Ryzen 7 2700X, Intel Core i7 4790",
+        "内存: 16 GB RAM",
+        "显卡: GTX 2070",
+        "DirectX 版本: 12",
+        "网络: 宽带互联网连接",
+        "存储空间: 需要 12 GB 可用空间",
+        "声卡: No recommendation"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352240/07c8f0b72f5d57a3c49d2fec7f993cae144c009b/capsule_231x87.jpg?t=1794303609",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352240/abbf15706de7ffff78b301121ffff9de424d7535/header.jpg?t=1794303609",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352240/8e0ae6d98416fcd7762472b9f90b2873b09ba713/ss_8e0ae6d98416fcd7762472b9f90b2873b09ba713.1920x1080.jpg?t=1794303609",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352240/95f79c04f9f76e99c923891eb4e645b5dba66b56/ss_95f79c04f9f76e99c923891eb4e645b5dba66b56.1920x1080.jpg?t=1794303609",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352240/17c97d6e0279e54ef151afbc45a4a7ea14c90604/ss_17c97d6e0279e54ef151afbc45a4a7ea14c90604.1920x1080.jpg?t=1794303609",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352240/a231ff8e96994ddf9bda52e0059ee88832bad4a3/ss_a231ff8e96994ddf9bda52e0059ee88832bad4a3.1920x1080.jpg?t=1794303609",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3352240/86df829fd26e34162f92544b6bdb40f45ac70783/ss_86df829fd26e34162f92544b6bdb40f45ac70783.1920x1080.jpg?t=1794303609"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/3352240/?l=schinese",
+      "tags": [
+        "动作",
+        "抢先体验",
+        "游戏库"
+      ],
+      "deckLine": "Wombo Games 开发、Wombo Games 发行，2025 年 12 月 15 日 发售的动作作品。",
+      "coverAlt": "黑纱掠袭（Raiders of Blackveil）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "53193",
+      "url": "https://byrutgame.org/53193-lost-and-found-co.html",
+      "title": "Lost and Found Co",
+      "year": 2026,
+      "downloads": 17635,
+      "appid": "2101390",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/2bc6939d79_lost-and-found-co.webp",
+      "nameCn": "失物招领有限公司",
+      "nameEn": "Lost and Found Co",
+      "developer": "Bit Egg Inc.",
+      "publisher": "Bit Egg Inc.",
+      "releaseText": "2026 年 3 月 5 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "shortDescription": "《失物招领有限公司》是一款轻松愉快的点击寻物冒险游戏。快来加入这群古灵精怪的朋友，探访琳琅满目的魔法世界吧！在休闲舒适的世界里，寻找丢失的物品、解开重重的谜团、帮助这位小龙女拿回她的神秘力量吧！",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10 or later",
+        "处理器: Requires a 64-bit processor",
+        "内存: 8 GB RAM",
+        "显卡: Requires GPU with 1GB VRAM",
+        "存储空间: 需要 2 GB 可用空间"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows 10 or later",
+        "处理器: Requires a 64-bit processor",
+        "内存: 16 GB RAM",
+        "显卡: GeForce GTX 750 Ti / Radeon R7 250",
+        "存储空间: 需要 4 GB 可用空间"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/d1d49240e9ead5e2515088528287ad7f03915908/capsule_231x87_schinese.jpg?t=1795780160",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/d64001db577558673df28b44e4ef6b93bd58dd06/header_schinese.jpg?t=1795780160",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/400d9acb8c4e0a4399d5bded51da5c596c333663/ss_400d9acb8c4e0a4399d5bded51da5c596c333663.1920x1080.jpg?t=1795780160",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/3e6581db7be5e1b730c29f5139fe9355600a8098/ss_3e6581db7be5e1b730c29f5139fe9355600a8098.1920x1080.jpg?t=1795780160",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/ss_6bee5a772a4c48517709b835c143fd096ddb781e.1920x1080.jpg?t=1795780160",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/69e1b27f7e9f25408508033fbdc882a48b883a1f/ss_69e1b27f7e9f25408508033fbdc882a48b883a1f.1920x1080.jpg?t=1795780160",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/9b0bf9426ebc907ba237009076483bdf36c6281b/ss_9b0bf9426ebc907ba237009076483bdf36c6281b.1920x1080.jpg?t=1795780160"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/2101390/?l=schinese",
+      "tags": [
+        "休闲",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "Bit Egg Inc. 开发、Bit Egg Inc. 发行，2026 年 3 月 5 日 发售的休闲作品。",
+      "coverAlt": "失物招领有限公司（Lost and Found Co）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "2478",
+      "url": "https://byrutgame.org/2478-warlords-4-heroes-of-etheria.html",
+      "title": "Warlords 4: Heroes of Etheria",
+      "year": 2026,
+      "downloads": 17551,
+      "appid": "4834780",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/824546301d_warlords-4-heroes-of-etheria.webp",
+      "nameCn": "Warlords IV: Heroes of Etheria",
+      "nameEn": "Warlords 4: Heroes of Etheria",
+      "developer": "Infinite Interactive",
+      "publisher": "SNEG",
+      "releaseText": "2026 年 11 月 20 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "策略"
+      ],
+      "shortDescription": "Warlords IV: Heroes of Etheria is a turn-based fantasy strategy game of conquest and heroes. Capture cities, recruit armies from ten distinct factions, level up your units, and clash in fast one-on-one duels where the marching order you choose decides the battle.",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "操作系统: Windows 10/11",
+        "处理器: 1.8 GHz",
+        "内存: 2 GB RAM",
+        "显卡: DirectX 9.0c Compatible Graphics Card",
+        "DirectX 版本: 9.0c",
+        "存储空间: 需要 1 GB 可用空间",
+        "声卡: DirectX Compatible",
+        "附注事项: Multiplayer available via LAN only"
+      ],
+      "pcRecommended": [],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834780/f95a57d8342440ea9f120400f73843cfd8374fb7/capsule_231x87.jpg?t=1795182850",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834780/23946064c065eb1d3881740a5d0385501299c810/header.jpg?t=1795182850",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834780/653c62b7dab8204660d9864546fac87c6fc0887e/ss_653c62b7dab8204660d9864546fac87c6fc0887e.1920x1080.jpg?t=1795182850",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834780/024e676dc318df02f5fd2b8d68af87de523fa3ba/ss_024e676dc318df02f5fd2b8d68af87de523fa3ba.1920x1080.jpg?t=1795182850",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834780/f287e69bfe2f26b9b4ba399ba0ddfd4d3232866f/ss_f287e69bfe2f26b9b4ba399ba0ddfd4d3232866f.1920x1080.jpg?t=1795182850",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834780/b83aa63758609d68d29eeac5cfbdead2a6037fa5/ss_b83aa63758609d68d29eeac5cfbdead2a6037fa5.1920x1080.jpg?t=1795182850",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834780/f119515eb8219240da6edea8bac6df38cc43d341/ss_f119515eb8219240da6edea8bac6df38cc43d341.1920x1080.jpg?t=1795182850"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/4834780/?l=schinese",
+      "tags": [
+        "策略",
+        "游戏库"
+      ],
+      "deckLine": "Infinite Interactive 开发、SNEG 发行，2026 年 11 月 20 日 发售的策略作品。",
+      "coverAlt": "Warlords IV: Heroes of Etheria（Warlords 4: Heroes of Etheria）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "56224",
+      "url": "https://byrutgame.org/56224-sandustry.html",
+      "title": "Sandustry",
+      "year": 2026,
+      "downloads": 17033,
+      "appid": "2764460",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/7bb9ef5dfc_sandustry.webp",
+      "nameCn": "沙金工业 Sandustry",
+      "nameEn": "Sandustry",
+      "developer": "Lantto Games",
+      "publisher": "Hooded Horse",
+      "releaseText": "2026 年 8 月 13 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "模拟",
+        "策略",
+        "抢先体验"
+      ],
+      "shortDescription": "在这个可以任意重塑的无垠世界探索、开发，打造复杂自动化产业链。深入挖掘，揭开远古文明留下的奥秘。在这款工厂建造游戏中，每个像素都是待开采的宝藏。学会拥抱金沙，与之为伴吧。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": [
+        "操作系统: Windows® 10 (64-bit)",
+        "处理器: Intel® Core™ i5-4670K (quad-core) / AMD® FX-Series™ FX-8100 (quad-core)",
+        "内存: 4 GB RAM",
+        "显卡: NVIDIA® GeForce® GTX 550 Ti (1 GB) / AMD® Radeon™ HD 7750 (1 GB)",
+        "DirectX 版本: 11",
+        "存储空间: 需要 1 GB 可用空间",
+        "附注事项: 推荐配置固态硬盘（SSD）"
+      ],
+      "pcRecommended": [
+        "操作系统: Windows® 10 (64-bit)",
+        "处理器: Intel® Core™ i5-9600K (hexa-core) / AMD® Ryzen™ 5 1600 (hexa-core)",
+        "内存: 8 GB RAM",
+        "显卡: NVIDIA® GeForce® GTX 960 (4 GB) / AMD Radeon RX 570 (4 GB)",
+        "DirectX 版本: 12",
+        "存储空间: 需要 1 GB 可用空间",
+        "附注事项: 推荐配置固态硬盘（SSD）"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/fee46f78c0e116cafdd66816c4205134c8572d4a/capsule_231x87_schinese.jpg?t=1795529333",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/c246f877faf435bbc07730f83ceef69a5e936331/header_schinese.jpg?t=1795529333",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/787cbcb26158344c254a2f362085555934c3db29/ss_787cbcb26158344c254a2f362085555934c3db29.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/803eb69d876248ef032dc9b063a3b6bbe664e333/ss_803eb69d876248ef032dc9b063a3b6bbe664e333.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/9c0dbea0095a02663a62b127bddf82dc51bc923f/ss_9c0dbea0095a02663a62b127bddf82dc51bc923f.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/1fb4b61561ca0580ac7f815bf73198a9069b9f32/ss_1fb4b61561ca0580ac7f815bf73198a9069b9f32.1920x1080.jpg?t=1795529333",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2764460/3de96147e911d224647fbd499680ac9e58d0b823/ss_3de96147e911d224647fbd499680ac9e58d0b823.1920x1080.jpg?t=1795529333"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/2764460/?l=schinese",
+      "tags": [
+        "模拟",
+        "策略",
+        "抢先体验",
+        "游戏库"
+      ],
+      "deckLine": "Lantto Games 开发、Hooded Horse 发行，2026 年 8 月 13 日 发售的模拟作品。",
+      "coverAlt": "沙金工业 Sandustry（Sandustry）官方封面图",
+      "major": false
+    },
+    {
+      "sourceId": "32648",
+      "url": "https://byrutgame.org/32648-beyond-these-stars.html",
+      "title": "Beyond These Stars",
+      "year": 2026,
+      "downloads": 14558,
+      "appid": "2295060",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/006f72b911_beyond-these-stars.webp",
+      "nameCn": "繁星之海 Beyond These Stars",
+      "nameEn": "Beyond These Stars",
+      "developer": "Balancing Monkey Games",
+      "publisher": "Hooded Horse",
+      "releaseText": "2026 年 10 月 16 日",
+      "releaseDate": "",
+      "releaseYear": 2026,
+      "genres": [
+        "模拟",
+        "策略"
+      ],
+      "shortDescription": "在一只太空鲸鱼的背上建造一座城市，并在星际之旅中学会共存。管理复杂的供应链和人民的需求，建立前哨站，遇见外星生物，揭示宇宙的奥秘。",
+      "platforms": [
+        "Windows"
+      ],
+      "pcMinimum": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows® 10 (64-bit)",
+        "处理器: Intel® Core™ i5-6600 (quad-core) / AMD® Ryzen™ 3 3200G (quad-core)",
+        "内存: 8 GB RAM",
+        "显卡: NVIDIA® GeForce® GTX 960 (4 GB) / AMD® Radeon™ RX 570 (4 GB)",
+        "DirectX 版本: 11",
+        "存储空间: 需要 7 GB 可用空间",
+        "附注事项: 推荐配置固态硬盘（SSD）"
+      ],
+      "pcRecommended": [
+        "需要 64 位处理器和操作系统",
+        "操作系统: Windows® 10 (64-bit)",
+        "处理器: Intel® Core™ i5-9600 (hexa-core) / AMD® Ryzen™ 5 2600X (hexa-core)",
+        "内存: 16 GB RAM",
+        "显卡: NVIDIA® GeForce® RTX 2070 (8 GB) / AMD® Radeon™ RX 6600 XT (8 GB)",
+        "DirectX 版本: 12",
+        "存储空间: 需要 7 GB 可用空间",
+        "附注事项: 推荐配置固态硬盘（SSD）"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295060/886af3703e22a920cf8e4ff0406267e1aff1c949/capsule_231x87_schinese.jpg?t=1795529520",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295060/59838b46d0c6acef9988c33f21fa73581bea7faa/header_schinese.jpg?t=1795529520",
+      "isFree": false,
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295060/e0398fa4f5e0e28f15028b829350cfb292b98c74/ss_e0398fa4f5e0e28f15028b829350cfb292b98c74.1920x1080.jpg?t=1795529520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295060/d7c2f4b9278b2963d9c0058337f2f9b3737f6ab3/ss_d7c2f4b9278b2963d9c0058337f2f9b3737f6ab3.1920x1080.jpg?t=1795529520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295060/fee7a4ba81ff692e5320862ba5bd89ba6cd563bd/ss_fee7a4ba81ff692e5320862ba5bd89ba6cd563bd.1920x1080.jpg?t=1795529520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295060/3fcdad235e27a7abecddcf9f06a35f092ff0a834/ss_3fcdad235e27a7abecddcf9f06a35f092ff0a834.1920x1080.jpg?t=1795529520",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2295060/e0f84a5b90f1265e86e2c72d11a720259f8ab41a/ss_e0f84a5b90f1265e86e2c72d11a720259f8ab41a.1920x1080.jpg?t=1795529520"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/2295060/?l=schinese",
+      "tags": [
+        "模拟",
+        "策略",
+        "游戏库"
+      ],
+      "deckLine": "Balancing Monkey Games 开发、Hooded Horse 发行，2026 年 10 月 16 日 发售的模拟作品。",
+      "coverAlt": "繁星之海 Beyond These Stars（Beyond These Stars）官方封面图",
+      "major": false
     }
   ],
   "games": {
@@ -4234,6 +5309,13 @@
       "updatedAt": "2026-11-28",
       "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-grim-dawn.md"
     },
+    "1946": {
+      "slug": "game-factorio",
+      "hash": "0538272d6f6347d826883b229e7b33f3d9dbc78c0c5fedfc258fdd2f5b0193ec",
+      "postedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-factorio.md"
+    },
     "2474": {
       "slug": "game-pillars-of-eternity-2-deadfire",
       "hash": "b6804034c272284d5745a9cf31af2c3d80812057dad9a7f2a8f3d203fc364ffd",
@@ -4254,6 +5336,20 @@
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
       "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-rimworld.md"
+    },
+    "7425": {
+      "slug": "game-mindustry",
+      "hash": "7f3ce3b6ac4ef09325758657780a6934a1c76187bbb16dd58f1ce4ec92b6d9ba",
+      "postedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-mindustry.md"
+    },
+    "8059": {
+      "slug": "game-baldis-basics-plus",
+      "hash": "2391c60ca90668611cab20389c8dde26f1f51201e912684dffeb365d2bfc8de1",
+      "postedAt": "2026-11-28",
+      "updatedAt": "2026-11-28",
+      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-baldis-basics-plus.md"
     }
   }
 }
