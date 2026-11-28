@@ -71,7 +71,7 @@ const MONTHS = {
 
 /** "2015年5月18日" / "18 мая 2015" / "May 18, 2015" -> YYYY-MM-DD；解析不出返回空串。 */
 export function toIsoDate(text = '') {
-  const value = text.trim();
+  const value = text.trim().replace(/([A-Za-zА-Яа-я]+)\./g, '$1');
   let match = value.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
   if (match) return `${match[1]}-${match[2].padStart(2, '0')}-${match[3].padStart(2, '0')}`;
 
@@ -152,10 +152,13 @@ async function appDetails(appid) {
   return node.data;
 }
 
-/**
- * 先按 appid 直取，失败再按名字搜索。源站条目自带 data-appid 时最稳。
- * 返回 null 表示这款查不到，交给调用方跳过而不是中断整轮。
- */
+/** 正式发售且支持 PC 才允许进入发布流程；日期缺失不能视为已发售。 */
+export function isReleasedPcGame(game, currentDate = new Date().toISOString().slice(0, 10)) {
+  const releaseDate = game.releaseDate || toIsoDate(game.releaseText ?? '');
+  return game.platforms?.includes('Windows') === true && Boolean(releaseDate) && releaseDate <= currentDate;
+}
+
+/** 先按 appid 直取，失败再按名字搜索。源站条目自带 data-appid 时最稳。 */
 export async function resolve({ appid, title }) {
   try {
     if (appid) {

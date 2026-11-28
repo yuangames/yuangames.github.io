@@ -18,7 +18,7 @@ export const config = {
   seedPoolSize: int(process.env.COLLECTOR_SEED_POOL_SIZE, 50),
   maxPool: int(process.env.COLLECTOR_MAX_POOL, 200),
   // 单次运行最多发布几篇，避免一次性刷屏。
-  perRunLimit: int(process.env.COLLECTOR_LIMIT, 3),
+  perRunLimit: int(process.env.COLLECTOR_LIMIT, 10),
   // 早于该年份的条目不收录：再往前多是复刻、重制与老游戏，不在「3A」范围。
   minYear: int(process.env.COLLECTOR_MIN_YEAR, 2015),
   // 评分阶段最多考察多少条候选（按源站热度取前 N）。
@@ -45,6 +45,7 @@ export const config = {
     nameMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'name-map.json'),
     genreMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'genre-map.json'),
     majorStudios: path.join(repoRoot, 'tools', 'game-collector', 'data', 'major-studios.json'),
+    confirmed3A: path.join(repoRoot, 'tools', 'game-collector', 'data', 'confirmed-3a.json'),
   },
 
   image: {

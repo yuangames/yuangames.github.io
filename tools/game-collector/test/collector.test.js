@@ -1,8 +1,17 @@
 // 离线单元测试：只覆盖纯解析与拼装逻辑，不触网。真实抓取链路在 CI 里验证。
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseListPage, parseDetailPage, sourceIdFromUrl } from '../src/source.js';
-import { parseSpecLines, toIsoDate } from '../src/steam.js';
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import {
+  collectTopCandidates,
+  parseListPage,
+  parseTopPage,
+  parseDetailPage,
+  sourceIdFromUrl,
+} from '../src/source.js';
+import { isReleasedPcGame, parseSpecLines, toIsoDate } from '../src/steam.js';
 import { renderArticle, slugify } from '../src/article.js';
 import { hashGame, stableStringify } from '../src/state.js';import { config } from '../src/config.js';
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
@@ -10,7 +19,8 @@ import { fallbackBody } from '../src/config.js';
 import { absorbName, nameKey } from '../src/namemap.js';
 import { translatorUrl } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
-import { recordFailure, clearRetry, MAX_RETRIES } from '../src/index.js';
+import { prepareDailyCandidates, recordFailure, clearRetry, MAX_RETRIES } from '../src/index.js';
+import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
 
 const listHtml = `
 <html><body>
@@ -46,6 +56,73 @@ test('parseListPage 跳过置顶区并抽出事实字段', () => {
   assert.equal(witcher.year, 2015);
 });
 
+test('parseTopPage 只取全部时间榜并保留榜单序号与体积', () => {
+  const entries = parseTopPage(`
+    <div class="cat-panes">
+      <div class="cat-pane" data-tab-key="top"><div class="cat-list">
+        <article class="short_item"><div class="short_img"><span class="short_size">8 ГБ</span></div>
+          <h3 class="short_title"><a href="/1-top-game.html">Top Game</a></h3>
+          <span class="short_year">2020</span><span class="downloads">2 000</span></article>
+        <article class="short_item"><div class="short_img"><span class="short_size">900 МБ</span></div>
+          <h3 class="short_title"><a href="/2-small-game.html">Small Game</a></h3></article>
+      </div></div>
+      <div class="cat-pane" data-tab-key="rising"><div class="cat-list">
+        <article class="short_item"><h3 class="short_title"><a href="/3-rising.html">Rising</a></h3></article>
+      </div></div>
+    </div>`);
+  assert.deepEqual(
+    entries.map(({ sourceId, topRank, sizeText }) => ({ sourceId, topRank, sizeText })),
+    [
+      { sourceId: '1', topRank: 1, sizeText: '8 ГБ' },
+      { sourceId: '2', topRank: 2, sizeText: '900 МБ' },
+    ],
+  );
+});
+
+test('collectTopCandidates 跟随 AJAX 分页并稳定补齐前 250 名', async () => {
+  const item = (id) => `<article class="short_item"><h3 class="short_title"><a href="/${id}-game.html">Game ${id}</a></h3></article>`;
+  const first = `<div class="cat-pane" data-tab-key="top">${item(1)}
+    <div class="cat-more" data-cat="230" data-tab="3" data-v="123">
+      <button data-page="2"></button><button data-page="3"></button>
+    </div></div>`;
+  const calls = [];
+  const entries = await collectTopCandidates({
+    fetchPage: async (url) => {
+      calls.push(url);
+      if (url.endsWith('/top-torrent-games/')) return first;
+      return item(url.includes('page=2') ? 2 : 3);
+    },
+  });
+  assert.deepEqual(entries.map((entry) => [entry.sourceId, entry.topRank]), [['1', 1], ['2', 2], ['3', 3]]);
+  assert.equal(calls.length, 3);
+  assert.match(calls[1], /mod=taby_kategorij&cat=230&tab=3&v=123&page=2/);
+  assert.match(calls[2], /page=3/);
+});
+
+test('collectTopCandidates 首屏加 AJAX 最多取前 250 条', async () => {
+  const item = (id) => `<article class="short_item"><h3 class="short_title"><a href="/${id}-game.html">Game ${id}</a></h3></article>`;
+  const firstIds = Array.from({ length: 32 }, (_, index) => index + 1);
+  const first = `<div class="cat-pane" data-tab-key="top">${firstIds.map(item).join('')}
+    <div class="cat-more" data-cat="230" data-tab="3" data-v="123">
+      ${Array.from({ length: 8 }, (_, index) => `<button data-page="${index + 2}"></button>`).join('')}
+    </div></div>`;
+  const calls = [];
+  const entries = await collectTopCandidates({
+    fetchPage: async (url) => {
+      calls.push(url);
+      if (url.endsWith('/top-torrent-games/')) return first;
+      const page = Number(new URL(url).searchParams.get('page'));
+      const start = (page - 1) * 32 + 1;
+      return Array.from({ length: 32 }, (_, index) => item(start + index)).join('');
+    },
+  });
+  assert.equal(entries.length, 250);
+  assert.equal(entries[0].topRank, 1);
+  assert.equal(entries[249].topRank, 250);
+  assert.equal(calls.length, 8);
+  assert.equal(calls.some((url) => url.includes('page=9')), false);
+});
+
 test('sourceIdFromUrl 认得详情页，拒绝栏目路径', () => {
   assert.equal(sourceIdFromUrl('https://byrutgame.org/4483-the-witcher-3.html'), '4483');
   assert.equal(sourceIdFromUrl('https://byrutgame.org/open-world/'), null);
@@ -60,6 +137,23 @@ test('parseDetailPage 取截图与简介', () => {
   assert.match(detail.description, /描述/);
 });
 
+test('parseDetailPage 提取全部下载规格与发售排除信号', () => {
+  const detail = parseDetailPage(`
+    <h1>Example</h1><span class="dateym">19 нояб. 2026</span>
+    <span class="subver">Ранний доступ на русском языке</span>
+    <span class="hv-badge" data-info="Неофициальный порт с эмулятором">PORT</span>
+    <a class="itemdown_games">Скачать .torrent<span class="itemdown_size">7.99 ГБ</span></a>
+    <a class="itemdown_nottorent1" data-size="7.99 ГБ">Скачать БЕЗ торрента</a>
+    <fieldset id="other_repacks">
+      <span class="dist_size">8 ГБ</span><span class="dist_size">16 384 МБ</span>
+    </fieldset>
+    <div data-size="100 ГБ">与下载规格无关</div>`);
+  assert.deepEqual(detail.downloadSizes, ['7.99 ГБ', '8 ГБ', '16 384 МБ']);
+  assert.equal(detail.releaseText, '19 нояб. 2026');
+  assert.equal(detail.earlyAccess, true);
+  assert.equal(detail.unofficialPort, true);
+});
+
 test('parseSpecLines 把 HTML 拆成行', () => {
   const lines = parseSpecLines(
     '<ul><li><strong>OS:</strong> Windows 10</li><li><strong>Processor:</strong> i5</li></ul>',
@@ -71,8 +165,16 @@ test('parseSpecLines 把 HTML 拆成行', () => {
 test('toIsoDate 覆盖中/俄/英三种写法', () => {
   assert.equal(toIsoDate('2015年5月18日'), '2015-05-18');
   assert.equal(toIsoDate('18 мая 2015'), '2015-05-18');
+  assert.equal(toIsoDate('19 нояб. 2027'), '2027-11-19');
   assert.equal(toIsoDate('May 18, 2015'), '2015-05-18');
   assert.equal(toIsoDate(' soon'), '');
+});
+
+test('Steam 资料只允许已发售 PC，缺失日期或未来日期均不发布', () => {
+  assert.equal(isReleasedPcGame({ platforms: ['Windows'], releaseDate: '2020-01-01' }, '2026-11-28'), true);
+  assert.equal(isReleasedPcGame({ platforms: ['Windows'], releaseDate: '2027-01-01' }, '2026-11-28'), false);
+  assert.equal(isReleasedPcGame({ platforms: ['macOS'], releaseDate: '2020-01-01' }, '2026-11-28'), false);
+  assert.equal(isReleasedPcGame({ platforms: ['Windows'], releaseDate: '' }, '2026-11-28'), false);
 });
 
 test('slugify 归一为可用文件名', () => {
@@ -108,6 +210,22 @@ test('renderArticle 输出合法 YAML frontmatter 且图片相对引用正确', 
   assert.match(md, /## 概览/);
   // 发行商为空时不应写出空值行。
   assert.doesNotMatch(md, /publisher: ""/);
+});
+
+test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
+  const game = {
+    nameCn: '某游戏', nameEn: 'Some Game', developer: 'Studio',
+    releaseDate: '2020-01-01', genres: ['动作'], storeUrl: 'https://example.invalid',
+    tags: ['动作'], coverAlt: '封面',
+  };
+  const render = (isConfirmed3A) => renderArticle({
+    game: { ...game, isConfirmed3A },
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '正文', slug: 'game-x',
+  });
+  const tags = (markdown) => JSON.parse(markdown.match(/^tags: (.*)$/m)[1]);
+  assert.deepEqual(tags(render(true)), ['动作', '3A']);
+  assert.deepEqual(tags(render(false)), ['动作', '3A 候选']);
 });
 
 test('stableStringify 与 hashGame 对键序不敏感', () => {
@@ -233,6 +351,202 @@ test('维基条目名去掉消歧义后缀', () => {
   assert.equal(stripDisambiguationForTest('某游戏 (游戏)'), '某游戏');
   assert.equal(stripDisambiguationForTest('某游戏 (2015年游戏)'), '某游戏');
   assert.equal(stripDisambiguationForTest('某游戏'), '某游戏');
+});
+
+test('任一下载规格达到 8GB 只进入候选，不自动成为正式 3A', () => {
+  const report = buildCandidateReport([{
+    sourceId: '10', title: 'Large Indie', downloads: 500, developer: 'Ubisoft',
+    detail: { downloadSizes: ['7.99 ГБ', '8 ГБ'] },
+  }]);
+  assert.equal(report.candidates.length, 1);
+  assert.deepEqual(
+    report.candidates[0].reasonCodes,
+    ['download-size'],
+  );
+  assert.equal(report.candidates[0].decision, 'candidate');
+  assert.equal(report.candidates[0].isConfirmed3A, false);
+  assert.equal(report.candidates[0].priority, 3);
+  assert.match(report.candidates[0].reasons.join('；'), /8GB/);
+});
+
+test('TOP 250 进入高优先候选，白名单命中才确认正式 3A', () => {
+  const report = buildCandidateReport([
+    { sourceId: '1', title: 'Top Indie', topRank: 250, detail: { downloadSizes: ['500 МБ'] } },
+    { sourceId: '2', appid: '292030', title: 'The Witcher 3', detail: { downloadSizes: [] } },
+  ], [{ appid: '292030', sourceId: '', title: '', confirmedBy: '维护者' }]);
+  assert.equal(report.candidates.length, 2);
+  const [top, confirmed] = report.candidates;
+  assert.equal(top.decision, 'candidate');
+  assert.equal(top.priority, 1);
+  assert.deepEqual(top.reasonCodes, ['top-250']);
+  assert.equal(confirmed.decision, 'confirmed');
+  assert.equal(confirmed.isConfirmed3A, true);
+  assert.equal(confirmed.priority, 1);
+  assert.deepEqual(confirmed.reasonCodes, ['whitelist']);
+  assert.equal(confirmed.confirmation.confirmedBy, '维护者');
+});
+
+test('未发售、抢先体验和非官方移植即使命中 TOP 与白名单也排除', () => {
+  const entries = [
+    { sourceId: '1', title: 'Future', topRank: 1, detail: { downloadSizes: ['20 ГБ'], releaseText: '19 нояб. 2027' } },
+    { sourceId: '2', title: 'Early', topRank: 2, detail: { downloadSizes: ['20 ГБ'], earlyAccess: true } },
+    { sourceId: '3', title: 'Unofficial', topRank: 3, detail: { downloadSizes: ['20 ГБ'], unofficialPort: true } },
+  ];
+  const whitelist = entries.map((entry) => ({ sourceId: entry.sourceId, title: entry.title, confirmedBy: '维护者' }));
+  const report = buildCandidateReport(entries, whitelist, { today: '2026-11-28' });
+  assert.equal(report.candidates.length, 0);
+  assert.deepEqual(report.excluded.map((entry) => entry.reasonCodes), [
+    ['unreleased'], ['early-access'], ['unofficial-port'],
+  ]);
+  assert.equal(report.excluded.every((entry) => entry.decision === 'excluded'), true);
+});
+
+test('候选按优先级、下载量降序和稳定标识排序，人工确认位于第二级', () => {
+  const entries = [
+    { sourceId: '6', title: 'Size', downloads: 99999, detail: { downloadSizes: ['8 ГБ'] } },
+    { sourceId: '5', title: 'Top tie', downloads: 20, topRank: 2 },
+    { sourceId: '2', title: 'Manual', downloads: 1, confirmed3A: true, confirmedBy: '维护者' },
+    { sourceId: '4', title: 'Top tie', downloads: 20, topRank: 1 },
+    { sourceId: '3', title: 'Whitelist', downloads: 30 },
+    { sourceId: '1', title: 'Top low', downloads: 1, topRank: 3 },
+  ];
+  const whitelist = [{ sourceId: '3', title: 'Whitelist', confirmedBy: '白名单' }];
+  const report = buildCandidateReport(entries, whitelist, { today: '2026-11-28' });
+  assert.deepEqual(report.candidates.map((entry) => entry.sourceId), ['3', '4', '5', '1', '2', '6']);
+  assert.deepEqual(report.candidates.map((entry) => entry.priority), [1, 1, 1, 1, 2, 3]);
+  assert.equal(report.candidates[4].confirmation.confirmedBy, '维护者');
+  const reversed = buildCandidateReport([...entries].reverse(), whitelist, { today: '2026-11-28' });
+  assert.deepEqual(reversed.candidates, report.candidates);
+});
+
+test('parseWhitelist 只接受明确确认并保留人工确认依据', () => {
+  const entries = parseWhitelist(JSON.stringify({
+    games: [
+      { appid: 292030, sourceId: '4483', title: 'The Witcher 3', confirmed: true, confirmedBy: '维护者' },
+      { appid: '275850', title: 'No Man\'s Sky', status: 'confirmed' },
+      { appid: '123', title: 'Pending Game', confirmed: false },
+      { title: 'Unreviewed Game' },
+    ],
+  }));
+  assert.deepEqual(entries, [
+    { appid: '292030', sourceId: '4483', title: 'The Witcher 3', confirmedBy: '维护者' },
+    { appid: '275850', sourceId: '', title: 'No Man\'s Sky', confirmedBy: 'manual' },
+  ]);
+  assert.throws(() => parseWhitelist('{broken'), SyntaxError);
+});
+
+test('每日候选准备合并榜单与列表、按 appid 去重并逐项补详情', async () => {
+  const top = [
+    { sourceId: '1', url: 'https://byrutgame.org/1-top.html', title: 'Top one', topRank: 1, downloads: 10 },
+    { sourceId: '2', url: 'https://byrutgame.org/2-top.html', title: 'Top two', topRank: 2, downloads: 20 },
+  ];
+  const list = [
+    { sourceId: '1', url: 'https://byrutgame.org/1-top.html', title: 'Duplicate', topRank: undefined, downloads: 999 },
+    { sourceId: '3', url: 'https://byrutgame.org/3-known.html', appid: '30', title: 'Known', downloads: 30 },
+    { sourceId: '4', url: 'https://byrutgame.org/4-same.html', appid: '30', title: 'Same appid', downloads: 999, sizeText: '8 ГБ' },
+    { sourceId: '5', url: 'https://byrutgame.org/5-large.html', title: 'Large', downloads: 5, sizeText: '8 ГБ' },
+    { sourceId: '6', url: 'https://byrutgame.org/6-no-signal.html', title: 'No signal', downloads: 999, sizeText: '1 ГБ' },
+  ];
+  const calls = [];
+  const { report } = await prepareDailyCandidates(top, list, [
+    { sourceId: '3', title: 'Known', confirmedBy: '维护者' },
+  ], {
+    today: '2026-11-28',
+    fetchDetail: async (url) => {
+      calls.push(url);
+      if (url.endsWith('/1-top.html') || url.endsWith('/5-large.html')) throw new Error('offline');
+      return {
+        title: 'Detail',
+        downloadSizes: [url.endsWith('/6-no-signal.html') ? '1 ГБ' : '8 ГБ'],
+        releaseText: url.endsWith('/2-top.html') ? '' : '1 января 2020',
+      };
+    },
+  });
+  assert.deepEqual(calls, [
+    'https://byrutgame.org/1-top.html', 'https://byrutgame.org/2-top.html',
+    'https://byrutgame.org/3-known.html', 'https://byrutgame.org/5-large.html',
+    'https://byrutgame.org/6-no-signal.html',
+  ]);
+  assert.deepEqual(report.candidates.map((entry) => entry.sourceId), ['3', '2', '1', '5']);
+  assert.equal(report.candidates[0].confirmation.confirmedBy, '维护者');
+  assert.equal(report.candidates[1].decision, 'pending-review');
+  assert.deepEqual(report.candidates[1].reasonCodes, ['top-250', 'download-size', 'release-status-unknown']);
+  assert.equal(report.candidates[2].decision, 'pending-review');
+  assert.deepEqual(report.candidates[2].reasonCodes, ['top-250', 'detail-fetch-failed']);
+  assert.equal(report.candidates[3].maxDownloadGb, 8);
+  assert.deepEqual(report.candidates[3].reasonCodes, ['download-size', 'detail-fetch-failed']);
+  assert.deepEqual(report.excluded.map((entry) => entry.sourceId), ['6']);
+});
+
+test('旧发布池对象同步本轮确认依据，未确认对象不得残留', () => {
+  const pool = [
+    { sourceId: '1', appid: '10', nameCn: '旧对象', nameEn: 'Old Object', tags: ['动作'] },
+    { sourceId: '2', appid: '20', nameCn: '未确认', nameEn: 'Unconfirmed', tags: ['动作'] },
+  ];
+  const eligible = [{
+    sourceId: '1', appid: '10', isConfirmed3A: true,
+    confirmation: { source: 'whitelist', confirmedBy: '维护者' },
+  }];
+  const reconciled = reconcilePublicationPool(pool, eligible);
+  assert.equal(reconciled.length, 1);
+  assert.equal(reconciled[0].nameCn, '旧对象');
+  assert.equal(reconciled[0].isConfirmed3A, true);
+  assert.deepEqual(reconciled[0].confirmation, eligible[0].confirmation);
+  const markdown = renderArticle({
+    game: reconciled[0],
+    images: [{ role: 'cover', file: `${config.paths.assets}/game-x/cover.webp` }],
+    body: '正文', slug: 'game-x',
+  });
+  const tags = JSON.parse(markdown.match(/^tags: (.*)$/m)[1]);
+  assert.deepEqual(tags, ['动作', '3A']);
+});
+
+test('自动发布拒绝详情失败、发售日期未知或仍待审的确认项', () => {
+  const report = buildCandidateReport([
+    { sourceId: '1', title: 'Offline', confirmed3A: true, detailError: 'offline', detail: { releaseText: '1 января 2020' } },
+    { sourceId: '2', title: 'Unknown', confirmed3A: true, detail: { releaseText: '' } },
+    { sourceId: '3', title: 'Pending', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+    { sourceId: '4', title: 'Ready', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+  ], [], { today: '2026-11-28' });
+  const pending = report.candidates.find((entry) => entry.sourceId === '3');
+  pending.needsReview = true;
+  pending.decision = 'pending-review';
+  assert.deepEqual(publicationCandidates(report, 10).map((entry) => entry.sourceId), ['4']);
+});
+
+test('自动发布只取正式确认且详情完整的候选，严格保持报告顺序', () => {
+  const report = buildCandidateReport([
+    { sourceId: '1', title: 'Top only', topRank: 1, downloads: 999, detail: { releaseText: '1 января 2020' } },
+    { sourceId: '2', title: 'Confirmed', downloads: 2, detail: { releaseText: '1 января 2020' } },
+    { sourceId: '3', title: 'Manual', downloads: 1, confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+  ], [{ sourceId: '2', title: 'Confirmed', confirmedBy: '维护者' }]);
+  report.candidates.find((entry) => entry.sourceId === '2').needsReview = true;
+  assert.deepEqual(publicationCandidates(report, 10).map((entry) => entry.sourceId), ['3']);
+  assert.deepEqual(publicationCandidates(report, 0), []);
+});
+
+test('dry-run 文本逐项输出状态、稳定优先级和确认依据', () => {
+  const report = buildCandidateReport([
+    { sourceId: '2', title: 'Size', downloads: 50, detail: { downloadSizes: ['8 ГБ'] } },
+    { sourceId: '1', title: 'Top', downloads: 10, topRank: 1 },
+    { sourceId: '3', title: 'Future', topRank: 2, detail: { releaseText: '19 нояб. 2027' } },
+  ], [], { today: '2026-11-28' });
+  const output = renderCandidateReport(report);
+  assert.match(output, /每日候选报告 2026-11-28/);
+  assert.match(output, /\[待审\] Top.*优先级 1.*TOP 250/);
+  assert.match(output, /\[待审\] Size.*优先级 3.*8GB/);
+  assert.match(output, /\[排除\] Future.*尚未正式发售/);
+  assert.ok(output.indexOf('Top') < output.indexOf('Size'));
+  assert.equal(renderCandidateReport(buildCandidateReport([], [], { today: '2026-11-28' })), '每日候选报告 2026-11-28\n本轮无候选。');
+});
+
+test('白名单文件缺失返回空表，格式损坏必须显式失败', async (t) => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'collector-whitelist-'));
+  t.after(() => fs.rm(dir, { recursive: true, force: true }));
+  const file = path.join(dir, 'confirmed-3a.json');
+  assert.deepEqual(await loadWhitelist({ file }), []);
+  await fs.writeFile(file, '{broken', 'utf8');
+  await assert.rejects(loadWhitelist({ file }), SyntaxError);
 });
 
 test('解析失败按次数入队，达到阈值转放弃', () => {

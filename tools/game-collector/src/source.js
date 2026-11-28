@@ -46,12 +46,24 @@ export function parseListPage(html) {
         title: (link.text() ?? '').trim(),
         year: number($el.find('.short_year').first().text()),
         downloads: number($el.find('.downloads').first().text()),
+        sizeText: ($el.find('.short_size').first().text() ?? '').trim(),
         appid: appid && /^\d+$/.test(appid) ? appid : null,
         cover: cover.startsWith('data:') ? '' : absolute(cover),
       });
     });
 
   return entries;
+}
+
+/** TOP 250 页面有多个榜单，只认 data-tab-key=top 的「全部时间榜」。 */
+export function parseTopPage(html) {
+  const $ = cheerio.load(html);
+  const pane = $('.cat-pane[data-tab-key="top"]').first();
+  if (!pane.length) return [];
+  return parseListPage(pane.html() ?? '').map((entry, index) => ({
+    ...entry,
+    topRank: index + 1,
+  }));
 }
 
 /** 详情页：仅在 Steam 查不到时兜底用，取截图与简介文字。 */
@@ -65,7 +77,61 @@ export function parseDetailPage(html) {
       .filter((src) => src && !src.startsWith('data:')),
   )];
   const description = ($('.full-story, .news-text, #news-text').first().text() ?? '').trim();
-  return { title, images, description };
+  const downloadSizes = [...new Set(
+    $('.itemdown_size, .dist_size')
+      .map((_, el) => ($(el).text() ?? '').replace(/\s+/g, ' ').trim())
+      .get()
+      .filter(Boolean),
+  )];
+  const releaseText = ($('.dateym').first().text() ?? '').trim();
+  const statusText = $('.subver, .subver_info, .info-basictor__value, .hv-badge, .status-badge')
+    .map((_, el) => `${$(el).attr('data-info') ?? ''} ${$(el).text() ?? ''}`)
+    .get()
+    .join(' ');
+  return {
+    title,
+    images,
+    description,
+    downloadSizes,
+    releaseText,
+    earlyAccess: /ранний доступ|early access/i.test(statusText),
+    unofficialPort: /неофиц|unofficial|эмулятор|emulat/i.test(statusText),
+  };
+}
+
+/** 抓全 TOP 250：首屏来自页面，其余分片走页面自身的 AJAX 接口。 */
+export async function collectTopCandidates({ fetchPage = fetchText } = {}) {
+  const pageUrl = `${config.sourceBase}/top-torrent-games/`;
+  const html = await fetchPage(pageUrl);
+  const $ = cheerio.load(html);
+  const nav = $('.cat-pane[data-tab-key="top"] .cat-more').first();
+  const pages = [...new Set(nav.find('button[data-page]').map((_, el) => Number($(el).attr('data-page'))).get())]
+    .filter((page) => Number.isInteger(page) && page > 1)
+    .sort((a, b) => a - b);
+  const query = {
+    mod: 'taby_kategorij',
+    cat: nav.attr('data-cat') ?? '',
+    tab: nav.attr('data-tab') ?? '',
+    v: nav.attr('data-v') ?? '',
+  };
+
+  const seen = new Map();
+  let rank = 0;
+  const add = (entry) => {
+    if (rank >= 250) return;
+    rank += 1;
+    if (!seen.has(entry.sourceId)) seen.set(entry.sourceId, { ...entry, topRank: rank });
+  };
+  parseTopPage(html).forEach(add);
+
+  for (const page of pages) {
+    if (rank >= 250) break;
+    const url = new URL('/engine/ajax/controller.php', config.sourceBase);
+    for (const [key, value] of Object.entries({ ...query, page })) url.searchParams.set(key, String(value));
+    const fragment = await fetchPage(url.href);
+    parseListPage(fragment).forEach(add);
+  }
+  return [...seen.values()];
 }
 
 /** 抓前 N 页，按 sourceId 去重。 */

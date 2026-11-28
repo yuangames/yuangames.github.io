@@ -3,8 +3,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { config } from './config.js';
-import { collectCandidates } from './source.js';
-import { resolve as resolveSteam } from './steam.js';
+import { collectCandidates, collectTopCandidates, fetchDetail } from './source.js';
+import { buildCandidateReport, loadWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from './selection.js';
+import { isReleasedPcGame, resolve as resolveSteam } from './steam.js';
 import { toChineseGenres } from './genres.js';
 import { fetchImages } from './images.js';
 import { writeBody } from './llm.js';
@@ -17,20 +18,44 @@ import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const today = () => new Date().toISOString().slice(0, 10);
 
-async function readJson(file, fallback) {
-  try {
-    return JSON.parse(await fs.readFile(file, 'utf8'));
-  } catch {
-    return fallback;
+/** 全量扫描：榜单优先、sourceId/appid 去重，详情失败保留条目并标记待审。 */
+export async function prepareDailyCandidates(topEntries, listEntries, whitelist = [], options = {}) {
+  const fetch = options.fetchDetail ?? fetchDetail;
+  const bySource = new Map(listEntries.map((entry) => [entry.sourceId, entry]));
+  const topIds = new Set(topEntries.map((entry) => entry.sourceId));
+  for (const entry of topEntries) bySource.set(entry.sourceId, entry);
+  const ordered = [...topEntries, ...[...bySource.values()].filter((entry) => !topIds.has(entry.sourceId))];
+  const seenAppids = new Set();
+  const entries = [];
+  for (const entry of ordered) {
+    if (entry.appid && seenAppids.has(String(entry.appid))) continue;
+    if (entry.appid) seenAppids.add(String(entry.appid));
+    let detail = null;
+    let detailError = '';
+    try {
+      detail = await fetch(entry.url);
+    } catch (error) {
+      detailError = error.message;
+    }
+    entries.push({ ...entry, detail, detailError });
   }
-}
-
-/** 3A 倾向评分：源站热度为主，厂牌与配置完整度为辅。 */
-function score(game) {
-  let value = Math.log10((game.downloads ?? 0) + 1) * 2;
-  if (game.major) value += 4;
-  if (game.pcRecommended?.length) value += 1;
-  return value;
+  const report = buildCandidateReport(entries, whitelist, { today: options.today });
+  for (const entry of [...report.candidates, ...report.excluded]) {
+    let reviewReason = '';
+    if (entry.detailError) {
+      reviewReason = `detail-fetch-failed`;
+      entry.reasonCodes.push(reviewReason);
+      entry.reasons.push(`详情页抓取失败，待复核：${entry.detailError}`);
+    } else if (!entry.releaseDate) {
+      reviewReason = 'release-status-unknown';
+      entry.reasonCodes.push(reviewReason);
+      entry.reasons.push('未能确认正式发售日期，待复核');
+    }
+    if (!reviewReason) continue;
+    entry.needsReview = true;
+    if (entry.decision !== 'excluded') entry.decision = 'pending-review';
+  }
+  return { report, entries };
 }
 
 /** 采集进度主键：优先 Steam appid，缺失时退回源站 sourceId。 */
@@ -110,12 +135,16 @@ async function chineseName(game, confirmedMap) {
   return null;
 }
 
-async function resolveGame(entry, confirmedMap, majorStudios) {
+async function resolveGame(entry, confirmedMap) {
   const raw = await resolveSteam(entry);
   if (!raw) return null;
   // 免费游玩不在 3A 范围，不占用重试额度（属于明确的排除而非失败）。
   if (raw.isFree) {
     console.log(`[steam] ${entry.title} 是免费游玩，不在 3A 范围，跳过`);
+    return null;
+  }
+  if (!isReleasedPcGame(raw, today())) {
+    console.log(`[steam] ${entry.title} 不是已发售 PC 游戏，跳过`);
     return null;
   }
 
@@ -135,21 +164,19 @@ async function resolveGame(entry, confirmedMap, majorStudios) {
       `${raw.releaseText ? `，${raw.releaseText} 发售` : ''}的${genres[0] || '动作'}作品。`,
     coverAlt: `${nameCn}（${raw.nameEn}）官方封面图`,
   };
-  game.major = majorStudios.has(game.developer) || majorStudios.has(game.publisher);
   return game;
 }
 
-/** 种子池：按热度取一批候选，逐个查 Steam，再用 3A 评分收敛到 seedPoolSize 款。 */
-async function seedPool(candidates, confirmedMap, majorStudios, state) {
+/** 只解析已有正式确认依据的候选；顺序直接继承报告的稳定优先级。 */
+async function seedPool(candidates, confirmedMap, state) {
   const ranked = candidates
     .filter((entry) => (entry.year || 0) >= config.minYear)
-    .sort((a, b) => (b.downloads || 0) - (a.downloads || 0))
-    .slice(0, config.scorePoolSize);
+    .slice(0, config.seedPoolSize);
 
   const resolved = [];
   for (const entry of ranked) {
     // Steam 对请求频率敏感，串行加节流比并发碰运气稳。
-    const game = await resolveGame(entry, nameTable.confirmed, majorStudios);
+    const game = await resolveGame(entry, confirmedMap);
     if (game) {
       clearRetry(state, game);
       resolved.push(game);
@@ -159,11 +186,7 @@ async function seedPool(candidates, confirmedMap, majorStudios, state) {
     await sleep(350);
   }
 
-  return resolved
-    .map((game) => ({ game, score: score(game) }))
-    .sort((a, b) => b.score - a.score)
-    .slice(0, config.seedPoolSize)
-    .map(({ game }) => game);
+  return resolved;
 }
 
 async function uniqueSlug(base, taken) {
@@ -218,33 +241,39 @@ async function publish(game, state, taken, dryRun, nameTable) {
 
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
-  const [studioData, nameTable] = await Promise.all([
-    readJson(config.paths.majorStudios, { studios: [] }),
-    loadNameMap(),
-  ]);
-  const majorStudios = new Set((studioData.studios ?? []).map((name) => name.toLowerCase()));
+  const nameTable = await loadNameMap();
+  const whitelist = await loadWhitelist();
 
-  const candidates = await collectCandidates();
-  console.log(`[source] 候选条目 ${candidates.length} 条`);
+  let topEntries = [];
+  try {
+    topEntries = await collectTopCandidates();
+  } catch (error) {
+    console.warn(`[source] TOP 250 抓取失败：${error.message}`);
+  }
+  const listEntries = await collectCandidates();
+  console.log(`[source] TOP ${topEntries.length} 条，列表 ${listEntries.length} 条`);
 
+  const { report, entries } = await prepareDailyCandidates(topEntries, listEntries, whitelist);
+  console.log(`[report]\n${renderCandidateReport(report)}`);
+
+  // 报告里的候选不会直接发布；只有带正式确认依据且详情完整的条目才进入解析池。
+  const eligible = publicationCandidates(report, Number.MAX_SAFE_INTEGER).map((candidate) => ({
+    ...entries.find((entry) => entry.sourceId === candidate.sourceId),
+    ...candidate,
+  }));
   const state = await loadState();
 
   // 待重试的条目优先补采，避免因一次网络抖动永久漏掉一款游戏。
   const retryEntries = Object.entries(state.retry)
-    .map(([key, record]) => ({
-      sourceId: state.aliases?.[key] ?? key,
-      appid: key,
-      title: record.title,
-      url: candidates.find((entry) => String(entry.sourceId) === key)?.url ?? '',
-      year: 0,
-      downloads: Number.MAX_SAFE_INTEGER,
-      cover: '',
-    }))
-    .filter((entry) => entry.url);
+    .map(([key, record]) => {
+      const matched = eligible.find((entry) => entry.sourceId === key || String(entry.appid) === key);
+      return matched ? { ...matched, appid: matched.appid || key } : null;
+    })
+    .filter(Boolean);
   if (retryEntries.length) {
     console.log(`[retry] 待补采 ${retryEntries.length} 条`);
     for (const entry of retryEntries) {
-      const game = await resolveGame(entry, nameTable.confirmed, majorStudios);
+      const game = await resolveGame(entry, nameTable.confirmed);
       if (game) {
         clearRetry(state, game);
         if (!state.pool.some((item) => gameKey(item) === gameKey(game))) state.pool.push(game);
@@ -255,14 +284,17 @@ async function main() {
     }
   }
 
+  // 旧评分池可能含未经确认的条目；每轮按当前白名单收敛，并同步正式确认依据。
+  state.pool = reconcilePublicationPool(state.pool, eligible);
   if (state.seeded) {
     const known = new Set(state.pool.map((entry) => entry.sourceId));
-    const fresh = candidates
-      .filter((entry) => !known.has(entry.sourceId) && (entry.year || 0) >= config.minYear)
-      .sort((a, b) => (b.downloads || 0) - (a.downloads || 0))
-      .slice(0, 20);
+    const knownAppids = new Set(state.pool.map((entry) => String(entry.appid)).filter(Boolean));
+    const fresh = eligible
+      .filter((entry) => !known.has(entry.sourceId) && !knownAppids.has(String(entry.appid)))
+      .filter((entry) => (entry.year || 0) >= config.minYear)
+      .slice(0, config.scorePoolSize);
     for (const entry of fresh) {
-      const game = await resolveGame(entry, nameTable.confirmed, majorStudios);
+      const game = await resolveGame(entry, nameTable.confirmed);
       if (game) {
         clearRetry(state, game);
         state.pool.push(game);
@@ -274,16 +306,16 @@ async function main() {
     if (state.pool.length > config.maxPool) state.pool = state.pool.slice(0, config.maxPool);
     console.log(`[pool] 增量后 ${state.pool.length} 款`);
   } else {
-    state.pool = await seedPool(candidates, nameTable.confirmed, majorStudios, state);
+    state.pool = await seedPool(eligible, nameTable.confirmed, state);
     state.seeded = true;
-    console.log(`[pool] 种子池 ${state.pool.length} 款`);
+    console.log(`[pool] 已确认种子池 ${state.pool.length} 款`);
   }
 
-  const byOldestFirst = (a, b) =>
-    (a.releaseYear ?? 9999) - (b.releaseYear ?? 9999) || (b.downloads || 0) - (a.downloads || 0);
-
+  const order = new Map(eligible.map((entry, index) => [entry.sourceId, index]));
+  state.pool.sort((a, b) => (order.get(a.sourceId) ?? Number.MAX_SAFE_INTEGER)
+    - (order.get(b.sourceId) ?? Number.MAX_SAFE_INTEGER));
   const published = new Set(Object.keys(state.games));
-  const queue = state.pool.filter((game) => !published.has(gameKey(game))).sort(byOldestFirst);
+  const queue = state.pool.filter((game) => !published.has(gameKey(game)));
   const todo = queue.slice(0, config.perRunLimit);
 
   console.log(`[run] 待发布 ${todo.length} 篇${dryRun ? '（dry-run）' : ''}`);
