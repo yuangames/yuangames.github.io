@@ -69,6 +69,30 @@ interface GameClassificationFields {
   isConfirmed3A?: boolean;
 }
 
+interface GameDescriptionFields {
+  descriptionParagraphs?: string[];
+  descriptionSourceUrl?: string;
+  sourceUrl?: string;
+}
+
+/** A translated description is only attributable when its paragraphs and source are present. */
+export function gameDescriptionAttribution({
+  descriptionParagraphs,
+  descriptionSourceUrl,
+  sourceUrl,
+}: GameDescriptionFields): { sourceUrl: string } | null {
+  if (!descriptionParagraphs?.length) return null;
+  const href = descriptionSourceUrl || sourceUrl;
+  if (!href) return null;
+  try {
+    const host = new URL(href).hostname.toLowerCase();
+    if (host !== 'byrutgame.org' && !host.endsWith('.byrutgame.org')) return null;
+  } catch {
+    return null;
+  }
+  return { sourceUrl: href };
+}
+
 /** Keep the explicit classification authoritative, while older articles only have tags. */
 export function gameClassification({
   platforms,

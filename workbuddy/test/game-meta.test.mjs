@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { gameClassification, gameRatingRows, gameSpecRows, gameLanguageRows } from '../src/lib/game-meta.ts';
+import { gameClassification, gameRatingRows, gameSpecRows, gameLanguageRows, gameDescriptionAttribution } from '../src/lib/game-meta.ts';
+import zhCN from '../src/i18n/zh-CN.ts';
 
 test('基础资料页区分正式 3A 与 3A 候选', () => {
   assert.equal(gameClassification({ platforms: ['PC'], isConfirmed3A: true }), 'PC · 3A');
@@ -39,6 +40,40 @@ test('语言分类分别展示，来源站兜底只标注对应类别', () => {
     { label: '配音语言', value: '俄语', fallback: true },
     { label: '字幕语言', value: '英语', fallback: false },
   ]);
+});
+
+test('中文简介必须同时有段落和来源 URL 才显示自动翻译标注', () => {
+  assert.deepEqual(
+    gameDescriptionAttribution({
+      descriptionParagraphs: ['第一段。', '第二段。'],
+      descriptionSourceUrl: 'https://byrutgame.org/1-game.html',
+      sourceUrl: 'https://example.com/other',
+    }),
+    { sourceUrl: 'https://byrutgame.org/1-game.html' },
+  );
+  assert.deepEqual(
+    gameDescriptionAttribution({
+      descriptionParagraphs: ['第一段。'],
+      sourceUrl: 'https://byrutgame.org/1-game.html',
+    }),
+    { sourceUrl: 'https://byrutgame.org/1-game.html' },
+  );
+  assert.equal(
+    gameDescriptionAttribution({ sourceUrl: 'https://byrutgame.org/1-game.html' }),
+    null,
+  );
+  assert.equal(gameDescriptionAttribution({ descriptionParagraphs: [] }), null);
+  assert.equal(
+    gameDescriptionAttribution({
+      descriptionParagraphs: ['第一段。'],
+      sourceUrl: 'https://store.steampowered.com/app/1/',
+    }),
+    null,
+  );
+});
+
+test('中文简介透明标注使用规格要求的原文', () => {
+  assert.equal(zhCN.descriptionTranslationNotice, '简介译自 byrutgame，中文为自动翻译');
 });
 
 test('旧文章缺少确认字段时沿用标签，且不补出空分类', () => {

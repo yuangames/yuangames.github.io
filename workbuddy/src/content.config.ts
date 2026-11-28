@@ -91,6 +91,18 @@ const articles = defineCollection({
       ]).optional(),
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
+      descriptionParagraphs: z.array(z.string().trim().min(1)).min(1).optional(),
+      descriptionSourceUrl: z
+        .url()
+        .refine((value) => {
+          try {
+            const host = new URL(value).hostname.toLowerCase();
+            return host === 'byrutgame.org' || host.endsWith('.byrutgame.org');
+          } catch {
+            return false;
+          }
+        }, 'descriptionSourceUrl 必须来自 byrutgame')
+        .optional(),
       version: z.string().optional(), // raw version string from the source page
       sourceUpdatedAt: z.string().optional(), // source page's game-version update time
       isConfirmed3A: z.boolean().optional(), // absent on articles collected before classification

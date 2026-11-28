@@ -40,6 +40,8 @@ export default {
   sourceVersion: '来源站版本',
   sourceUpdatedAt: '版本更新时间',
   sourceUrl: '来源地址',
+  gameDescription: '游戏简介',
+  descriptionTranslationNotice: '简介译自 byrutgame，中文为自动翻译',
   sourceSiteFallback: '来源站兜底',
   minimumSpecs: '最低配置',
   recommendedSpecs: '推荐配置',
