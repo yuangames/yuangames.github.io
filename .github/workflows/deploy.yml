@@ -25,15 +25,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Setup pnpm
-        run: |
-          COREPACK_ENABLE_STRICT=0 corepack enable || true
-          npm i -g "$(node -p "require('./workbuddy/package.json').packageManager.split('+')[0]")"
-
+      # 包管理器必须由 setup-node 安装：它会读取 packageManager 字段并缓存 pnpm。
+      # 不要在此之前 `corepack enable`——它已在同一个 bin 目录写入 pnpm/pnpm.cmd shim，
+      # 会让随后任何 `npm i -g pnpm` 以 EEXIST 失败。
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
           node-version-file: workbuddy/.nvmrc
+          cache: pnpm
+          cache-dependency-path: workbuddy/pnpm-lock.yaml
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
