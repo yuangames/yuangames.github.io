@@ -1,9 +1,9 @@
 [
   {
     "id": "yuangames-editor",
-    "name": "YuanGames 编辑部",
+    "name": "游戏源生编辑部",
     "role": "总编辑",
-    "bio": "YuanGames 的编辑与作者。文章均在实际游戏或赛事中采写，配图注明来源。",
+    "bio": "游戏源生的编辑与作者。文章均在实际游戏或赛事中采写，配图注明来源。",
     "portrait": "../assets/sample/portrait-linnea-holm.avif",
     "links": [
       {

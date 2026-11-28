@@ -2,12 +2,14 @@
 import defaultOgImage from './assets/sample/the-cranes-at-kieldrecht.avif';
 
 export const site = {
-  name: 'YuanGames',
+  name: '游戏源生',
+  // 英文副题：站点的主品牌名，印在刊头下方与页脚署名处。
+  tagline: 'YuanGames',
   description:
     '游戏资讯站：新闻、评测与电竞报道，用封面版式把最重要的那条放在最前面。',
   url: 'https://yuangames.github.io',
   locale: 'zh-CN', // BCP 47, e.g. 'en', 'ko'
-  author: 'YuanGames 编辑部',
+  author: '游戏源生编辑部',
   // The share card for pages that carry no photograph of their own (colophon, 404). Swap the
   // import above for your own picture; it is cropped to 1200x630 at build.
   defaultOgImage,
@@ -36,7 +38,7 @@ export const nav = {
 } as const;
 
 export const seo = {
-  titleTemplate: '%s · YuanGames',
+  titleTemplate: '%s · 游戏源生',
   twitterHandle: '',
   jsonLd: { type: 'Organization' as 'Person' | 'Organization', name: site.name },
 };

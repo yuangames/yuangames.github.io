@@ -1,4 +1,4 @@
-# yuangames.github.io
+# 游戏源生（YuanGames）
 
 游戏资讯站，基于 [Astro](https://astro.build) 与 [Halftone](https://github.com/ondelva/astro-theme-halftone)（MIT）主题构建，部署到 <https://yuangames.github.io>。
 
