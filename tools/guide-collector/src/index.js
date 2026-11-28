@@ -1,4 +1,5 @@
-// 攻略采集主入口。本票（02）只做骨架、调度与选品：抓取模块在 03 接入，缺失时优雅降级退出 0。
+// 攻略采集主入口：选品演算 → 逐系列抓取/切分（03）。03 只负责把 block 材料取回来并打印，
+// 清洗、配图、组装与质量门在 04 接入；任一系列抓取失败只 markSkipped，不拖垮整轮。
 import { config } from './config.js';
 import { parseArgs, HELP_TEXT } from './cli.js';
 import { readPicks, validatePicks } from './picks.js';
@@ -74,6 +75,25 @@ async function main() {
   }
 
   for (const item of skipped) markSkipped(state, item.series, item.reason);
+
+  for (const item of queue) {
+    try {
+      const result = await fetcher.fetchSeries(item, { channel: options.channel ?? null });
+      console.log(
+        `[run] ${item.series} 抓取成功：${result.pages} 页（${result.splitMode}，${result.channel}），hash=${result.contentHash.slice(0, 12)}…`,
+      );
+      for (const block of result.blocks) {
+        console.log(`  - p${block.page} ${block.title}｜${block.textLength} 字｜${block.sourceUrl}`);
+      }
+    } catch (error) {
+      const reason = `抓取失败：${error.code ?? error.name}：${error.message}`;
+      console.error(`[run] ${item.series} ${reason}`);
+      markSkipped(state, item.series, reason, {
+        sourceUrl: item.sourceUrl ?? item.seriesUrl ?? item.entryUrl ?? '',
+      });
+    }
+  }
+
   await saveState(state);
   console.log('[run] 完成');
 }

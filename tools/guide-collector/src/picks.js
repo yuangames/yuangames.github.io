@@ -41,6 +41,16 @@ export function pickIssues(pick, index = 0) {
   if (pick.status !== undefined && !PICK_STATUSES.includes(pick.status)) {
     issues.push(`第 ${index + 1} 条 status 只能是 ${PICK_STATUSES.join(' | ')}`);
   }
+  // 03 起为真实抓取预留的可选字段：写了就必须是已登记渠道；不写则按 sourceUrl 域名推断。
+  if (pick.channel !== undefined && !config.sources.includes(pick.channel)) {
+    issues.push(`第 ${index + 1} 条 channel 只能是 ${config.sources.join(' | ')}`);
+  }
+  if (
+    pick.sourceUrl !== undefined &&
+    (typeof pick.sourceUrl !== 'string' || !/^https?:\/\//i.test(pick.sourceUrl.trim()))
+  ) {
+    issues.push(`第 ${index + 1} 条 sourceUrl 必须是 http(s) URL`);
+  }
   return issues;
 }
 

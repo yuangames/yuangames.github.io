@@ -23,6 +23,14 @@ export const config = {
   // 补库期加速：系列库存低于该阈值时允许一轮多发（阈值回落由 04 的调度编排处理）。
   backlogThreshold: int(process.env.COLLECTOR_BACKLOG_THRESHOLD, 30),
 
+  // 抓取节奏：单页串行、页间 sleep，避免把源站打出限流。
+  fetch: {
+    timeoutMs: int(process.env.COLLECTOR_FETCH_TIMEOUT_MS, 30_000),
+    retries: int(process.env.COLLECTOR_FETCH_RETRIES, 2),
+    intervalMs: int(process.env.COLLECTOR_FETCH_INTERVAL_MS, 800),
+    maxPages: int(process.env.COLLECTOR_MAX_PAGES, 120),
+  },
+
   llm: {
     baseUrl: process.env.COLLECTOR_LLM_BASE_URL ?? '',
     apiKey: process.env.COLLECTOR_LLM_API_KEY ?? '',
