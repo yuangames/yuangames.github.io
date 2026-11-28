@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Author from '../components/common/Author.astro';
 import PageHead from '../components/common/PageHead.astro';
-import { nav, site } from '../config';
+import { site } from '../config';
 import { formatDate, getArticles, getDesks } from '../lib/content';
 
 const authors = (await getCollection('authors')).sort((a, b) => a.data.order - b.data.order);
@@ -18,10 +18,10 @@ for (const author of authors) {
   masthead.set(title, [...(masthead.get(title) ?? []), { author, qualifier }]);
 }
 
-// Contact runs off the masthead's first name plus whatever config lists socially, so there is
-// no second place to keep an address up to date.
+// Contact runs off the masthead's first name, so there is no second place to keep an address
+// up to date.
 const editor = authors[0];
-const contacts = [...(editor?.data.links ?? []), ...nav.social];
+const contacts = [...(editor?.data.links ?? [])];
 
 const articles = await getArticles();
 const desks = await getDesks();

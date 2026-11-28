@@ -1,7 +1,6 @@
 ---
 import type { ComponentProps } from 'astro/types';
 import { Font } from 'astro:assets';
-import { Icon } from 'astro-icon/components';
 import '../styles/global.css';
 import SEO from '../components/common/SEO.astro';
 import Analytics from '../components/common/Analytics.astro';
@@ -121,17 +120,6 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
             </ul>
           </nav>
         ))}
-        {nav.social.length > 0 && (
-          <ul class="flex items-start gap-4">
-            {nav.social.map((link) => (
-              <li>
-                <a class="hover:text-primary block" href={link.href} aria-label={link.label}>
-                  <Icon name={link.icon} class="size-5" />
-                </a>
-              </li>
-            ))}
-          </ul>
-        )}
       </div>
       {/* The one line crediting the theme. Deleting it is a line of work and no licence
           trouble; leaving it is how the next person finds the theme. */}
