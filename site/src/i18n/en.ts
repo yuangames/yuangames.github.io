@@ -91,6 +91,7 @@ export default {
   moreFrom: (desk: string) => `More from ${desk}`,
   filedTo: 'Filed to',
   relatedReading: 'Related reading',
+  backToTop: 'Back to top',
 
   // Fronts and paging
   photoEssay: 'Photo essay',

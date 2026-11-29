@@ -78,7 +78,8 @@ const reading = related(
 const shell = beside ? 'max-w-article' : 'max-w-content';
 const standfirst = item.data.standfirst ?? item.data.deck;
 const href = deskHref(item.desk.id);
-// 详情页的获取途径 / 下载地址锚点：存在其中任一个时，右下角给出悬浮直达按钮。
+// 详情页的获取途径 / 下载地址锚点：存在其中任一个时，右下角给出悬浮直达按钮；返回顶部
+// 固定在悬浮按钮组的最后一位。
 const acquireLabel = gameEntry
   ? item.data.storeLinks?.length
     ? ui.whereToBuy
@@ -259,15 +260,37 @@ const jsonLd = [
       </div>
     </div>
   </div>
-  {acquireLabel && (
-    <a
-      href="#acquire"
-      class="bg-primary text-on-primary hover:bg-primary-hover font-ui fixed right-4 bottom-4 z-40 flex items-center gap-2 px-4 py-3 text-sm font-bold no-underline sm:right-6 sm:bottom-6"
+  <div class="fixed right-4 bottom-4 z-40 flex flex-col gap-2 sm:right-6 sm:bottom-6">
+    {acquireLabel && (
+      <a
+        href="#acquire"
+        class="bg-primary text-on-primary hover:bg-primary-hover font-ui flex items-center gap-2 px-4 py-3 text-sm font-bold no-underline"
+      >
+        <Icon name="lucide:download" class="size-4" />
+        {acquireLabel}
+      </a>
+    )}
+    <button
+      type="button"
+      data-back-to-top
+      aria-label={ui.backToTop}
+      title={ui.backToTop}
+      class="bg-background text-foreground border-border hover:text-primary hover:border-primary font-ui flex items-center gap-2 border px-4 py-3 text-sm font-bold"
     >
-      <Icon name="lucide:download" class="size-4" />
-      {acquireLabel}
-    </a>
-  )}
+      <Icon name="lucide:arrow-up" class="size-4" />
+      {ui.backToTop}
+    </button>
+  </div>
+  <script is:inline>
+    (function () {
+      const button = document.querySelector('[data-back-to-top]');
+      if (!button) return;
+      button.addEventListener('click', () => {
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      });
+    })();
+  </script>
   {reading.length > 0 && (
     <section class="max-w-content mx-auto mt-16 px-4 sm:mt-20" aria-labelledby="reading">
       <h2

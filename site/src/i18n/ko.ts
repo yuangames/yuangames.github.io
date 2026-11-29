@@ -83,6 +83,7 @@ const ko: Strings = {
   moreFrom: (desk) => `${desk} 더 보기`,
   filedTo: '분류',
   relatedReading: '함께 읽기',
+  backToTop: '맨 위로',
 
   photoEssay: '포토 에세이',
   pagination: '쪽 이동',
