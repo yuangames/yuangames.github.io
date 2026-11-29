@@ -943,7 +943,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "《最终幻想VII》系列的音乐",
+      "nameCn": "淘金模拟器",
       "nameEn": "Gold Mining Simulator",
       "developer": "Code Horizon",
       "publisher": "Code Horizon",
@@ -1032,7 +1032,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/451340/ss_2ff9e7124d500d12d99937c699a8257af300624e.1920x1080.jpg?t=1795858210"
       ],
       "storeUrl": "https://store.steampowered.com/app/451340/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/518-gold-mining-simulator.html",
@@ -1046,7 +1046,7 @@
         "游戏库"
       ],
       "deckLine": "Code Horizon 开发、Code Horizon 发行，2017 年 10 月 13 日 发售的独立作品。",
-      "coverAlt": "《最终幻想VII》系列的音乐（Gold Mining Simulator）官方封面图",
+      "coverAlt": "淘金模拟器（Gold Mining Simulator）官方封面图",
       "reviewReasons": []
     },
     {
@@ -1323,7 +1323,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "《荒野大镖客：救赎 2》(Red Dead Redemption 2)",
+      "nameCn": "Rockstar Games",
       "nameEn": "Red Dead Redemption 2",
       "developer": "Rockstar Games",
       "publisher": "Rockstar Games",
@@ -1426,7 +1426,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
       ],
       "storeUrl": "https://store.steampowered.com/app/1174180/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "wiki",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
@@ -1440,7 +1440,7 @@
         "游戏库"
       ],
       "deckLine": "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。",
-      "coverAlt": "《荒野大镖客：救赎 2》(Red Dead Redemption 2)（Red Dead Redemption 2）官方封面图",
+      "coverAlt": "Rockstar Games（Red Dead Redemption 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -2865,81 +2865,84 @@
     "28079": "28079"
   },
   "retry": {
-    "14450": {
-      "count": 2,
-      "title": "ГТА 6",
-      "reason": "Steam 解析失败"
-    },
-    "28079": {
-      "count": 2,
-      "title": "PC Building Simulator 2",
-      "reason": "Steam 解析失败"
-    },
     "271590": {
-      "count": 1,
+      "count": 2,
       "title": "Grand Theft Auto 5",
       "reason": "description,简介待审：translation-unavailable"
     },
     "275850": {
-      "count": 1,
+      "count": 2,
       "title": "No Man's Sky",
       "reason": "pc-recommended,description,简介待审：translation-unavailable"
     },
     "292030": {
-      "count": 1,
+      "count": 2,
       "title": "The Witcher 3: Wild Hunt - Remastered",
       "reason": "description,简介待审：translation-unavailable"
     },
     "294100": {
-      "count": 1,
+      "count": 2,
       "title": "RimWorld",
       "reason": "pc-recommended,description,简介待审：translation-unavailable"
     },
     "427520": {
-      "count": 1,
+      "count": 2,
       "title": "Factorio",
       "reason": "description,简介待审：translation-unavailable"
     },
     "451340": {
-      "count": 1,
+      "count": 2,
       "title": "Gold Mining Simulator",
       "reason": "description,简介待审：translation-unavailable"
     },
     "534380": {
-      "count": 1,
+      "count": 2,
       "title": "Dying Light 2: Stay Human",
       "reason": "description,简介待审：translation-unavailable"
     },
     "1091500": {
-      "count": 1,
+      "count": 2,
       "title": "Cyberpunk 2077",
       "reason": "description,简介待审：translation-unavailable"
     },
     "1174180": {
-      "count": 1,
+      "count": 2,
       "title": "Red Dead Redemption 2",
-      "reason": "description,简介待审：translation-unavailable"
+      "reason": "name-cn,description,简介待审：translation-unavailable"
     },
     "1245620": {
-      "count": 1,
+      "count": 2,
       "title": "Elden Ring",
       "reason": "description,简介待审：translation-unavailable"
     },
     "1551360": {
-      "count": 1,
+      "count": 2,
       "title": "Forza Horizon 5",
       "reason": "description,简介待审：translation-unavailable"
     },
     "1593500": {
-      "count": 1,
+      "count": 2,
       "title": "God of War (2022)",
       "reason": "name-cn,description,简介待审：translation-unavailable"
     },
     "1817070": {
-      "count": 1,
+      "count": 2,
       "title": "Marvel's Spider-Man Remastered",
       "reason": "name-cn,description,简介待审：translation-unavailable"
     }
   },
-  "abandoned": {}
+  "abandoned": {
+    "14450": {
+      "count": 3,
+      "title": "ГТА 6",
+      "reason": "Steam 解析失败",
+      "abandonedAt": "2026-11-29"
+    },
+    "28079": {
+      "count": 3,
+      "title": "PC Building Simulator 2",
+      "reason": "Steam 解析失败",
+      "abandonedAt": "2026-11-29"
+    }
+  }
 }
