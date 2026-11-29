@@ -6,8 +6,8 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { buildModImageCandidates, directoryBytes, fetchModImages } from '../src/images.js';
 
-const png = (color) =>
-  sharp({ create: { width: 800, height: 600, channels: 3, background: color } }).png().toBuffer();
+const png = (color, width = 1280, height = 720) =>
+  sharp({ create: { width, height, channels: 3, background: color } }).png().toBuffer();
 
 const mod = (overrides = {}) => ({
   cover: 'https://mod.3dmgame.com/cover.png',
@@ -53,13 +53,40 @@ test('下载封面与截图并压缩成仓库内 WebP', async (t) => {
 test('封面缺失或处理失败时跳过该 mod，不落盘', async (t) => {
   const assetsDir = await temporaryDir(t);
   await assert.rejects(
-    fetchModImages(mod({ cover: '' }), 'mod-x', { assetsDir, download }),
+    fetchModImages(mod({ cover: '', screenshots: [] }), 'mod-x', { assetsDir, download }),
     /封面/,
   );
   assert.deepEqual(await fs.readdir(assetsDir), []);
   await assert.rejects(
     fetchModImages(mod(), 'mod-x', { assetsDir, download: async () => { throw new Error('network'); } }),
     /network/,
+  );
+  assert.deepEqual(await fs.readdir(assetsDir), []);
+});
+
+test('封面是小图时改用最大的截图当头图', async (t) => {
+  const assetsDir = await temporaryDir(t);
+  const images = await fetchModImages(mod({
+    cover: 'https://mod.3dmgame.com/small-logo.png',
+    screenshots: ['https://assets-mod.3dmgame.com/big.webp'],
+  }), 'mod-x', {
+    assetsDir,
+    download: async (url) => (url.includes('small-logo') ? png('#336699', 546, 307) : png('#993366', 1920, 1080)),
+  });
+  assert.equal(images[0].role, 'cover');
+  assert.match(images[0].url, /big\.webp$/);
+  const cover = await sharp(await fs.readFile(path.join(assetsDir, 'mod-x', 'cover.webp'))).metadata();
+  assert.equal(cover.width, 1920);
+});
+
+test('所有候选都低于宽度下限时跳过该 mod', async (t) => {
+  const assetsDir = await temporaryDir(t);
+  await assert.rejects(
+    fetchModImages(mod({ cover: '', screenshots: ['https://assets-mod.3dmgame.com/tiny.webp'] }), 'mod-x', {
+      assetsDir,
+      download: async () => png('#336699', 546, 307),
+    }),
+    /封面/,
   );
   assert.deepEqual(await fs.readdir(assetsDir), []);
 });

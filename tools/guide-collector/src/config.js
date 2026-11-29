@@ -65,7 +65,11 @@ export const config = {
   },
 
   image: {
-    maxWidth: 1600,
+    maxWidth: 1920,
+    // 宽度下限：封面 1920（Steam 库横图/截图），截图 1280。低于下限的候选直接淘汰，
+    // 不放大发布，避免头版发虚。
+    coverMinWidth: 1920,
+    shotMinWidth: 1280,
     quality: 80,
     maxBytes: 300 * 1024,
     maxPerSeries: int(process.env.COLLECTOR_MAX_IMAGES, 12),

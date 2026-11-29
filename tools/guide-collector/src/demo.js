@@ -28,8 +28,8 @@ export function makeFakeDownloader() {
     serial += 1;
     const buffer = await sharp({
       create: {
-        width: 1280,
-        height: 720,
+        width: 1920,
+        height: 1080,
         channels: 3,
         background: { r: (serial * 41) % 256, g: (serial * 83) % 256, b: (serial * 127) % 256 },
       },

@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "cheerio": "^1.1.2",
+    "jsqr": "^1.4.0",
     "sharp": "^0.34.5"
   },
   "pnpm": {

@@ -89,6 +89,19 @@ const ko: Strings = {
   pageLabel: (n) => `${n}쪽`,
   totalPages: (n) => `총 ${n}쪽`,
 
+  // 홈 하단 소개 영역
+  aboutKicker: '소개',
+  aboutTitle: '사이트 소개',
+  aboutLink: '더 보기',
+
+  // 사이트 검색
+  search: '검색',
+  searchPlaceholder: '사이트 검색…',
+  searchHint: 'Ctrl K',
+  searchOpen: '검색 열기',
+  searchResults: (n) => `${n}개 결과`,
+  searchEmpty: '결과가 없습니다.',
+
   notFound: '페이지를 찾을 수 없습니다',
   notFoundLine: '찾으시는 페이지가 여기에 없습니다.',
   backHome: '첫 화면으로',

@@ -15,18 +15,34 @@ interface Props {
   // The home cover is the largest thing above the fold; everything else waits.
   priority?: boolean;
   class?: string;
+  // 头版高度的上限。默认按图片宽高比自适应，避免把宽横幅拉高放大；
+  // 调用方传入视口单位（如 85vh）或长度单位（如 34rem）。
+  maxBlock?: string;
 }
-const { image, alt, credit, focus = 'center', priority = false, class: className } = Astro.props;
+const {
+  image,
+  alt,
+  credit,
+  focus = 'center',
+  priority = false,
+  class: className,
+  maxBlock = '85vh',
+} = Astro.props;
 ---
 
-<div class:list={['plate', className]}>
+<div
+  class:list={['plate', className]}
+  style={`inline-size: 100%; aspect-ratio: ${image.width} / ${image.height}; max-block-size: ${maxBlock};`}
+>
   {/* The sample photographs ship as AVIF; re-encoding them to Astro's default WebP
-      doubled the built payload (1.5MB against 804KB across the cover). */}
+      doubled the built payload (1.5MB against 804KB across the cover). 显式 quality：
+      sharp 的 AVIF 默认只有 50，大头版会发虚。 */}
   <Image
     src={image}
     alt={alt}
-    widths={[640, 960, 1400, 1800]}
+    widths={[640, 960, 1400, 1920, 2560]}
     format="avif"
+    quality={80}
     sizes="100vw"
     loading={priority ? 'eager' : 'lazy'}
     fetchpriority={priority ? 'high' : 'auto'}

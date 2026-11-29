@@ -99,6 +99,19 @@ export default {
   pageLabel: (n: number) => `Page ${n}`,
   totalPages: (n: number) => `${n === 1 ? '1 page' : `${n} pages`}`,
 
+  // 首页底部的关于栏
+  aboutKicker: 'About',
+  aboutTitle: '关于本站',
+  aboutLink: '了解更多',
+
+  // Site search
+  search: 'Search',
+  searchPlaceholder: 'Search the site…',
+  searchHint: 'Ctrl K',
+  searchOpen: 'Open search',
+  searchResults: (n: number) => `${n} ${n === 1 ? 'result' : 'results'}`,
+  searchEmpty: 'No results.',
+
   // 404
   notFound: 'Page not found',
   notFoundLine: 'The page you asked for is not here.',

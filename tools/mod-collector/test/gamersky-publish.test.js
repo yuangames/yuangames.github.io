@@ -14,7 +14,7 @@ const gameIndex = [
 ];
 
 const png = (color) =>
-  sharp({ create: { width: 800, height: 600, channels: 3, background: color } }).png().toBuffer();
+  sharp({ create: { width: 1280, height: 720, channels: 3, background: color } }).png().toBuffer();
 
 async function setup(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'mod-gamersky-'));

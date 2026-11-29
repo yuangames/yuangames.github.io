@@ -1,11 +1,21 @@
-// 模组图片入库：封面必填，截图 0–4 张；统一压缩 WebP，落盘 site/src/assets/mods/<slug>/。
-// 封面失败或处理失败才跳过该 mod；截图失败只丢那张，剩余的顺序重排。
+// 模组图片入库：头图 1 张 + 截图 0–4 张；统一压缩 WebP，落盘 site/src/assets/mods/<slug>/。
+// 来源站的「封面」常是裁剪小 logo，所以在封面与全部截图里挑最清晰的一张当头图；
+// 都低于宽度下限才跳过该 mod。截图失败只丢那张，剩余的顺序重排。
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import sharp from 'sharp';
+import jsQR from 'jsqr';
 import { config } from './config.js';
 import { downloadBuffer } from './http.js';
+
+/** 含第三方二维码的图一律淘汰：二维码会把读者带去站外，且常夹带广告与引流信息。 */
+async function hasQrCode(buffer) {
+  const { data, info } = await sharp(buffer).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const code = jsQR(new Uint8ClampedArray(data), info.width, info.height);
+  // 只认解出内容的二维码：解不出内容的“方形纹理”多是误判（游戏截图里很常见）。
+  return Boolean(code && code.data);
+}
 
 export class ModImageError extends Error {
   constructor(message) {
@@ -17,14 +27,21 @@ export class ModImageError extends Error {
 const uniqueUrls = (values) => [...new Set((values ?? []).filter((url) => /^https?:\/\//i.test(url ?? '')))];
 
 export function buildModImageCandidates(mod) {
+  const screenshots = uniqueUrls(mod?.screenshots);
   return {
     cover: uniqueUrls([mod?.cover]),
-    screenshots: uniqueUrls(mod?.screenshots).slice(0, config.image.screenshotCount),
+    screenshots: screenshots.slice(0, config.image.screenshotCount),
+    // 头图候选池：封面 + 全部截图（不限前 4 张），挑最清晰的一张。
+    pool: [...new Set([...uniqueUrls([mod?.cover]), ...screenshots])].slice(0, config.image.coverPoolLimit),
   };
 }
 
-async function toWebp(buffer) {
+async function toWebp(buffer, role) {
   const oriented = await sharp(buffer).rotate().toBuffer();
+  const { width } = await sharp(oriented).metadata();
+  const minWidth = role === 'cover' ? config.image.coverMinWidth : config.image.shotMinWidth;
+  if (width < minWidth) throw new ModImageError(`图片宽度 ${width}px 低于 ${minWidth}px`);
+  if (await hasQrCode(oriented)) throw new ModImageError('图片含第三方二维码，淘汰');
   let quality = config.image.quality;
   for (let attempt = 0; attempt < 6; attempt += 1) {
     const out = await sharp(oriented)
@@ -35,14 +52,6 @@ async function toWebp(buffer) {
     quality -= 10;
   }
   throw new ModImageError(`图片压缩后仍超过 ${config.image.maxBytes} 字节`);
-}
-
-async function saveCandidate(url, filePath, download) {
-  const buffer = await download(url);
-  const webp = await toWebp(buffer);
-  await fs.mkdir(path.dirname(filePath), { recursive: true });
-  await fs.writeFile(filePath, webp);
-  return { url, file: filePath };
 }
 
 /** 图床累计大小：递归统计目录下所有文件大小（含各 mod 子目录）。 */
@@ -79,37 +88,48 @@ export async function fetchModImages(mod, slug, options = {}) {
   const staging = path.join(assetsDir, `.${slug}-${process.pid}-${randomUUID()}`);
   const backup = `${staging}-old`;
   const candidates = buildModImageCandidates(mod);
-  const coverErrors = [];
-  let cover = null;
+  const errors = [];
   try {
     await fs.mkdir(staging, { recursive: true });
-    for (const url of candidates.cover) {
+    const buffers = new Map();
+    const load = async (url) => {
+      if (!buffers.has(url)) buffers.set(url, await download(url));
+      return buffers.get(url);
+    };
+
+    // 在封面与全部截图里挑最清晰的一张当头图；都低于宽度下限则跳过该 mod。
+    const pool = [];
+    for (const url of candidates.pool) {
       try {
-        cover = await saveCandidate(url, path.join(staging, 'cover.webp'), download);
-        break;
+        const webp = await toWebp(await load(url), 'shot');
+        const { width } = await sharp(webp).metadata();
+        pool.push({ url, webp, width });
       } catch (error) {
-        coverErrors.push(`${url}: ${error.message}`);
+        errors.push(`${url}: ${error.message}`);
       }
     }
-    if (!cover) throw new ModImageError(`封面缺图或处理失败，跳过该 mod（${coverErrors.join('；') || '无候选 URL'}）`);
+    pool.sort((a, b) => b.width - a.width);
+    const best = pool[0];
+    if (!best || best.width < config.image.coverMinWidth) {
+      throw new ModImageError(`封面缺图或处理失败，跳过该 mod（${errors.join('；') || '无候选 URL'}）`);
+    }
+    await fs.writeFile(path.join(staging, 'cover.webp'), best.webp);
 
     const shots = [];
-    for (const [index, url] of candidates.screenshots.entries()) {
+    const shotUrls = candidates.screenshots.filter((url) => url !== best.url);
+    for (const url of shotUrls) {
       try {
-        const saved = await saveCandidate(url, path.join(staging, `raw-${index}.webp`), download);
-        shots.push(saved);
+        const webp = await toWebp(await load(url), 'shot');
+        const index = shots.length + 1;
+        const file = path.join(staging, `shot-${index}.webp`);
+        await fs.writeFile(file, webp);
+        shots.push({ role: `shot-${index}`, url, file });
       } catch (error) {
-        console.warn(`[images] shot-${index + 1} 候选失败：${error.message}`);
+        console.warn(`[images] shot-${shots.length + 1} 候选失败：${error.message}`);
       }
     }
-    for (const [index, shot] of shots.entries()) {
-      const name = `shot-${index + 1}.webp`;
-      await rename(shot.file, path.join(staging, name));
-      shot.file = path.join(staging, name);
-      shot.role = `shot-${index + 1}`;
-    }
     const images = [
-      { role: 'cover', url: cover.url, file: path.join(dir, 'cover.webp') },
+      { role: 'cover', url: best.url, file: path.join(dir, 'cover.webp') },
       ...shots.map((shot) => ({ role: shot.role, url: shot.url, file: path.join(dir, path.basename(shot.file)) })),
     ];
     let backedUp = false;

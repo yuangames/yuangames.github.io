@@ -196,6 +196,15 @@
 
 @layer components {
   /*
+    The article page is the wide screen: its measure tracks the viewport, so a 4K monitor gets
+    a broader page than a laptop instead of the same narrow column floating in the middle.
+    Clamped at both ends -- narrow stays at the reading measure, very wide stops at 64rem.
+  */
+  .article-wide {
+    --content-width: clamp(42rem, 44vw, 64rem);
+    --article-width: calc(var(--content-width) + var(--rail-width) + 2.5rem);
+  }
+  /*
     The article body. Everything markdown can produce is set here and nowhere else, so the
     reading experience changes in one block rather than in utility classes scattered over a
     page. The measure is --content-width; this block only sets what goes inside it.
@@ -349,44 +358,5 @@
   }
   .article-body hr::before {
     content: '+';
-  }
-}
-
-@layer components {
-  /*
-    The brand block the sticky bar grows once the home cover has been crossed. Its slot is
-    reserved in the layout at every width -- opacity, visibility and the small rise carry
-    the state -- so the desks never jump when it appears, and the handover reads as a lift
-    from the cover wordmark rather than a pop. `visibility` (not display) keeps the hidden
-    block out of the accessibility tree and the tab order while holding its box.
-
-    It is visible by default and only `html.js` hides the un-scrolled state, so a page with
-    JavaScript off keeps the brand; the inline script in <head> adds that class pre-paint.
-  */
-  html.js .brand-scroll {
-    opacity: 0;
-    transform: translateY(0.35rem);
-    visibility: hidden;
-    transition:
-      opacity 180ms ease-out,
-      transform 180ms ease-out,
-      visibility 0s linear 180ms;
-  }
-  html.js header[data-scrolled] .brand-scroll {
-    opacity: 1;
-    transform: translateY(0);
-    visibility: visible;
-    transition:
-      opacity 180ms ease-out,
-      transform 180ms ease-out,
-      visibility 0s linear;
-  }
-  /* Reduced motion: the state change is binary, so it swaps instantly instead of travelling. */
-  @media (prefers-reduced-motion: reduce) {
-    html.js .brand-scroll,
-    html.js header[data-scrolled] .brand-scroll {
-      transform: none;
-      transition: none;
-    }
   }
 }

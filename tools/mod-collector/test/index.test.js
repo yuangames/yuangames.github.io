@@ -14,7 +14,7 @@ const gameIndex = [
 ];
 
 const png = (color) =>
-  sharp({ create: { width: 800, height: 600, channels: 3, background: color } }).png().toBuffer();
+  sharp({ create: { width: 1280, height: 720, channels: 3, background: color } }).png().toBuffer();
 
 const gameListPayload = {
   data: { count: 1, data: [{ id: 4, game_name: '巫师3：狂猎', game_ename: 'The Witcher 3: Wild Hunt', game_path: 'TheWitcher3' }] },

@@ -128,7 +128,7 @@ test('深度源中单个失败只记录，其他深度源继续', async (t) => {
 });
 
 const png = (color) =>
-  sharp({ create: { width: 800, height: 600, channels: 3, background: color } }).png().toBuffer();
+  sharp({ create: { width: 1280, height: 720, channels: 3, background: color } }).png().toBuffer();
 
 const aliFixture = (name) => fs.readFile(path.join(here, 'fixtures', 'ali213', name), 'utf8');
 const skyFixture = (name) => fs.readFile(path.join(here, 'fixtures', 'gamersky', name), 'utf8');

@@ -7,6 +7,7 @@ import { site } from '../../config';
 import { formatDate, type Item } from '../../lib/content';
 import { gameClassification, gameDescriptionAttribution, gameLanguageRows, gameRatingRows, gameSpecRows } from '../../lib/game-meta';
 import GameDescription from './GameDescription.astro';
+import AcquireLinks from './AcquireLinks.astro';
 import { t } from '../../i18n';
 
 const { item, details = false } = Astro.props as { item: Item; details?: boolean };
@@ -170,22 +171,9 @@ const show = item.desk.id === 'games' && (details ? showDetails : showFacts);
       )}
 
       {details && d.storeLinks && d.storeLinks.length > 0 && (
-        <div class="mt-6">
-          <h3 class="font-mono text-xs font-semibold uppercase">{ui.whereToBuy}</h3>
-          <ul class="mt-3 flex flex-wrap gap-2">
-            {d.storeLinks.map((link) => (
-              <li>
-                <a
-                  class="border-foreground hover:text-primary border px-3 py-1.5 font-ui text-sm no-underline"
-                  href={link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+        <div class="mt-6 scroll-mt-20" id="acquire">
+          <h3 class="text-primary font-mono text-xs font-semibold uppercase">{ui.whereToBuy}</h3>
+          <AcquireLinks links={d.storeLinks.map((link) => ({ label: link.label, href: link.href }))} />
         </div>
       )}
 

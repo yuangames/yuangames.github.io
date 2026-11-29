@@ -718,7 +718,7 @@ async function publicationFixture(t) {
     games: { '292030': { slug, hash: hashGame({ ...game, version: 'old' }), postedAt: '2020-01-02', file, sourceId: '4483' } },
     retry: {}, abandoned: {}, aliases: { '4483': '292030' },
   };
-  const opaque = await sharp({ create: { width: 1000, height: 500, channels: 3, background: '#456789' } }).jpeg().toBuffer();
+  const opaque = await sharp({ create: { width: 1920, height: 1080, channels: 3, background: '#456789' } }).jpeg().toBuffer();
   const logo = await sharp({ create: { width: 400, height: 180, channels: 4, background: { r: 12, g: 34, b: 56, alpha: 0.4 } } }).png().toBuffer();
   const imageOptions = {
     assetsDir: config.paths.assets,

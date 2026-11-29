@@ -4,8 +4,17 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
+import jsQR from 'jsqr';
 import { config } from './config.js';
 import { GuideImageError } from './errors.js';
+
+/** 含第三方二维码的图一律淘汰：二维码会把读者带去站外，且常夹带广告与引流信息。 */
+async function hasQrCode(buffer) {
+  const { data, info } = await sharp(buffer).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const code = jsQR(new Uint8ClampedArray(data), info.width, info.height);
+  // 只认解出内容的二维码：解不出内容的“方形纹理”多是误判（游戏截图里很常见）。
+  return Boolean(code && code.data);
+}
 
 // Steam 素材 CDN 白名单：store.steampowered.com 是商店页而不是图床，排除。
 const STEAM_ASSET_HOSTS = /^(?:[a-z0-9-]+\.)*(?:steampowered|steamstatic)\.com$/i;
@@ -21,13 +30,13 @@ export function isSteamAssetUrl(url) {
   }
 }
 
-/** 按 appid 拼出标准素材 URL（胶囊图优先，头图兜底）。截图 hash 只能来自 appdetails，需外部传入。 */
+/** 按 appid 拼出标准素材 URL（库横图优先，胶囊图兜底）。截图 hash 只能来自 appdetails，需外部传入。 */
 export function steamCandidates(appid, screenshots = []) {
   const base = `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appid}`;
   const shots = [...screenshots].filter(isSteamAssetUrl);
   return [
-    { role: 'cover', url: `${base}/capsule_616x353.jpg` },
-    { role: 'cover-fallback', url: `${base}/header.jpg` },
+    { role: 'cover', url: `${base}/library_hero.jpg` },
+    { role: 'cover-fallback', url: `${base}/capsule_616x353.jpg` },
     ...shots.map((url, index) => ({ role: `shot-${index + 1}`, url })),
   ];
 }
@@ -43,12 +52,16 @@ const bytesOfDir = async (dir) => {
 export const repoImageSize = (dir = config.paths.assets) => bytesOfDir(dir);
 
 /** 压缩到体积上限之内；逐步降质，仍超则返回 null（该图放弃）。 */
-async function toWebp(buffer) {
+async function toWebp(buffer, role) {
   const { maxWidth, quality, maxBytes } = config.image;
+  const minWidth = role === 'cover' ? config.image.coverMinWidth : config.image.shotMinWidth;
+  const oriented = await sharp(buffer).rotate().toBuffer();
+  const { width } = await sharp(oriented).metadata();
+  if (width < minWidth) throw new Error(`图片宽度 ${width}px 低于 ${minWidth}px`);
+  if (await hasQrCode(oriented)) throw new Error('图片含第三方二维码，淘汰');
   let q = quality;
   for (let attempt = 0; attempt < 4; attempt += 1) {
-    const out = await sharp(buffer)
-      .rotate()
+    const out = await sharp(oriented)
       .resize({ width: maxWidth, withoutEnlargement: true })
       .webp({ quality: q })
       .toBuffer();
@@ -58,9 +71,9 @@ async function toWebp(buffer) {
   return null;
 }
 
-async function saveImage(url, file, download, created) {
+async function saveImage(url, file, download, created, role) {
   const buffer = Buffer.from(await download(url));
-  const webp = await toWebp(buffer);
+  const webp = await toWebp(buffer, role);
   if (!webp) throw new Error(`压缩后仍超过 ${config.image.maxBytes} 字节：${url}`);
   await fs.mkdir(path.dirname(file), { recursive: true });
   // 只有「下载前不存在」的文件才算本轮新增：回滚时不能把上一轮的资产一起删掉。
@@ -77,7 +90,7 @@ async function saveImage(url, file, download, created) {
 export async function writePlaceholderImage({ series, dir = config.paths.assets, created = [] }) {
   const file = path.join(dir, series, 'placeholder.webp');
   const webp = await sharp({
-    create: { width: 1280, height: 720, channels: 3, background: { r: 28, g: 28, b: 30 } },
+    create: { width: 1920, height: 1080, channels: 3, background: { r: 28, g: 28, b: 30 } },
   })
     .webp({ quality: 80 })
     .toBuffer();
@@ -109,12 +122,13 @@ export async function fetchGuideImages({ appid, assets = {}, series, download, d
     throw new GuideImageError(`图床累计已达上限 ${config.image.repoBudget} 字节，本轮跳过全部下载`);
   }
 
-  // 封面候选按优先级：显式 capsule > 显式 header > 标准胶囊图 > 标准头图，逐个尝试直到成功。
+  // 封面候选按清晰度降序：库横图（1920×620）> 胶囊大图 > 头图 > appdetails 的小胶囊，
+  // 逐个尝试直到成功；宽度下限在 toWebp 里统一拦截。
   const coverCandidates = [
-    assets.capsule,
-    assets.header,
+    `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appid}/library_hero.jpg`,
     `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appid}/capsule_616x353.jpg`,
-    `https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${appid}/header.jpg`,
+    assets.header,
+    assets.capsule,
   ].filter((url) => isSteamAssetUrl(url));
   const shotUrls = [...new Set((assets.screenshots ?? []).filter(isSteamAssetUrl))].slice(
     0,
@@ -136,7 +150,7 @@ export async function fetchGuideImages({ appid, assets = {}, series, download, d
   let cover = null;
   for (const url of coverCandidates) {
     try {
-      const saved = await saveImage(url, path.join(target, 'cover.webp'), fetcher, created);
+      const saved = await saveImage(url, path.join(target, 'cover.webp'), fetcher, created, 'cover');
       cover = { role: 'cover', url, ...saved };
       break;
     } catch (error) {
@@ -154,7 +168,7 @@ export async function fetchGuideImages({ appid, assets = {}, series, download, d
   for (let index = 0; index < shotUrls.length; index += 1) {
     const url = shotUrls[index];
     try {
-      const saved = await saveImage(url, path.join(target, `shot-${index + 1}.webp`), fetcher, created);
+      const saved = await saveImage(url, path.join(target, `shot-${index + 1}.webp`), fetcher, created, `shot-${index + 1}`);
       images.push({ role: `shot-${index + 1}`, url, ...saved });
     } catch (error) {
       failures.push(`shot-${index + 1}：${error.message}`);

@@ -4,9 +4,18 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import sharp from 'sharp';
+import jsQR from 'jsqr';
 import { config } from './config.js';
 import { downloadBuffer } from './http.js';
 import { logoCandidatesFor } from './steam.js';
+
+/** 含第三方二维码的图一律淘汰：二维码会把读者带去站外，且常夹带广告与引流信息。 */
+async function hasQrCode(buffer) {
+  const { data, info } = await sharp(buffer).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const code = jsQR(new Uint8ClampedArray(data), info.width, info.height);
+  // 只认解出内容的二维码：解不出内容的“方形纹理”多是误判（游戏截图里很常见）。
+  return Boolean(code && code.data);
+}
 
 const bytes = async (dir) => {
   try {
@@ -50,17 +59,21 @@ export function buildImageCandidates(game) {
 }
 
 /** 压缩到满足体积上限；逐步降质，仍超则放弃这张图。 */
-async function toWebp(buffer, role, allowSmall = false) {
-  const { maxWidth, quality, maxBytes, minWidth } = config.image;
+async function toWebp(buffer, role) {
+  const { maxWidth, quality, maxBytes } = config.image;
+  const minWidth = role === 'cover' ? config.image.coverMinWidth : config.image.shotMinWidth;
   const { data: oriented, info } = await sharp(buffer).rotate().toBuffer({ resolveWithObject: true });
   const metadata = await sharp(oriented).metadata();
-  if (role !== 'logo' && !allowSmall && info.width < minWidth) {
+  if (role !== 'logo' && info.width < minWidth) {
     const error = new Error(`图片宽度 ${info.width}px 低于 ${minWidth}px`);
     error.code = 'IMAGE_TOO_SMALL';
     throw error;
   }
   if (role === 'logo' && !metadata.hasAlpha) {
     throw new Error('Logo 缺少透明背景，无法作为透明标识');
+  }
+  if (role !== 'logo' && (await hasQrCode(oriented))) {
+    throw new Error('图片含第三方二维码，淘汰');
   }
   let q = quality;
   for (let attempt = 0; attempt < 5; attempt += 1) {
@@ -77,20 +90,11 @@ async function toWebp(buffer, role, allowSmall = false) {
 
 async function saveCandidate(url, role, filePath, download) {
   const buffer = await download(url);
-  let small = false;
-  let webp;
-  try {
-    webp = await toWebp(buffer, role);
-  } catch (error) {
-    if (error.code !== 'IMAGE_TOO_SMALL') throw error;
-    // 先继续尝试 Steam 高清候选；若兜底也不可用，再使用这份不放大的来源图。
-    webp = await toWebp(buffer, role, true);
-    small = true;
-  }
+  const webp = await toWebp(buffer, role);
   if (!webp) throw new Error(`压缩后仍超过 ${config.image.maxBytes} 字节：${url}`);
   await fs.mkdir(path.dirname(filePath), { recursive: true });
   await fs.writeFile(filePath, webp);
-  return { file: filePath, small };
+  return { file: filePath };
 }
 
 /**
@@ -132,15 +136,10 @@ export async function fetchImages(game, slug, options = {}) {
     for (const { role, urls } of buildImageCandidates(game)) {
       const name = `${role}.webp`;
       const failures = [];
-      let smallFallback = null;
       for (const url of urls) {
         try {
           const candidate = await saveCandidate(url, role, path.join(staging, name), download);
           const image = { role, url, source: new URL(url).hostname.includes('byrutgame') ? 'byrutgame' : 'steam', file: candidate.file };
-          if (candidate.small) {
-            smallFallback ??= image;
-            continue;
-          }
           saved.push(image);
           break;
         } catch (error) {
@@ -149,8 +148,7 @@ export async function fetchImages(game, slug, options = {}) {
         }
       }
       if (!saved.some((image) => image.role === role)) {
-        if (smallFallback) saved.push(smallFallback);
-        else throw new GalleryError(`${name} 缺图或处理失败，画廊进入待审（${failures.join('；') || '无候选 URL'}）`);
+        throw new GalleryError(`${name} 缺图或处理失败，画廊进入待审（${failures.join('；') || '无候选 URL'}）`);
       }
     }
     if (saved.length !== GALLERY_ROLES.length) throw new GalleryError('画廊不足六张，进入待审');

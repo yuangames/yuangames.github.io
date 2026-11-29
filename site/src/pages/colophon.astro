@@ -1,7 +1,6 @@
 ---
-// Screen D: the colophon. A masthead, how the magazine works, and where to reach it -- the
-// one page here that is all type, which is what keeps it from reading as a fifth desk. The
-// standing text is written in this file on purpose: it is yours to rewrite, not a collection.
+// Screen D: the colophon. 一本杂志的“版权页”：定位、边界、编辑部与联系方式。全页以文字
+// 排版为主，配一条数据带与几道规则，不做卡片与圆角——这是全站唯一不靠照片开场的一页。
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Author from '../components/common/Author.astro';
@@ -22,35 +21,100 @@ for (const author of authors) {
   masthead.set(title, [...(masthead.get(title) ?? []), { author, qualifier }]);
 }
 
-// Contact runs the same two kinds of entry as the footer -- the account readers follow, and
-// the address that reaches it -- but the address lives in two places for now: the footer
-// reads `config.contact.email`, this list comes from the editor's links in authors.json.
 const editor = authors[0];
 const contacts = [...(editor?.data.links ?? [])];
 
 const articles = await getArticles();
 const desks = await getDesks();
-// 站点可能在还没有任何稿件时上线（文章由定时任务逐步采集），此时没有"开站于"可印。
+// 站点可能在还没有任何稿件时上线（文章由定时任务逐步采集），此时没有“开站于”可印。
 const since = articles.length > 0 ? formatDate(articles[articles.length - 1].data.date) : null;
+const latest = articles.length > 0 ? formatDate(articles[0].data.date) : null;
+const stats = [
+  { value: String(articles.length), label: '收录条目' },
+  { value: String(desks.length), label: '栏目' },
+  { value: since ?? '—', label: '开站于' },
+  { value: latest ?? '—', label: '最近更新' },
+];
+
+const principles = [
+  {
+    title: '资料，不是评测',
+    body: '游戏库条目是资料性整理：开发商、发行商、发售日、配置需求与正版获取途径逐项核对，元数据以官方页面为准，正文注明来源。无法核实的数字不写入正文。',
+  },
+  {
+    title: '只收正版途径',
+    body: '不收录 BT、磁力、网盘下载链接，也不提供破解或绕过 DRM 的安装步骤。模组条目只收有明确来源、可核实的免费改动，并附上来源与下载信息。',
+  },
+  {
+    title: '来源可追',
+    body: '每条内容都标注出处：游戏简介的译文只来自 byrutgame，MOD 简介可以来自任何来源站，图片在图说里写明来源站。来源站结构改版时相关条目进入待审，而不是静默减少内容。',
+  },
+  {
+    title: '图片不合成',
+    body: '每张配图都在图片旁注明来源。图片不做合成处理，后期仅限曝光、对比度与裁切。游戏与攻略配图取自 Steam 官方素材，模组配图取自来源站。',
+  },
+];
 ---
 
-<Base
-  title="关于"
-  description={`游戏源生（YuanGames）的定位、内容边界与联系方式。`}
->
+<Base title="关于" description={`${site.name}（${site.tagline}）的定位、内容边界、编辑部与联系方式。`}>
   <div class="max-w-content mx-auto px-4 pt-10 sm:pt-16">
     <PageHead
       kicker="关于"
       title="关于本站"
-      lede={`${site.name}（${site.tagline}）是一处游戏资料与实用信息站。游戏库条目以资料整理为主，核对开发商、发行商、发售日、配置需求与正版获取途径，数据均注明来源；攻略与 MOD 提供流程与改动指南，正在逐步填充。本站只提供正版获取途径，不收录任何下载、破解或绕过 DRM 的内容。`}
+      lede={`${site.name}（${site.tagline}）是一处游戏资料与实用信息站。我们把一款游戏从零到一需要核对的东西集中到一处：开发商与发行商、发售日与版本、配置需求、语言支持，以及正版获取的入口。攻略与 MOD 正在逐步填充，只收有明确来源、可核实的内容。`}
       folio={`${ui.stories(articles.length)} · ${desks.length} 个栏目${since ? ` · 开站于 ${since}` : ''}`}
     />
+  </div>
 
-    <section class="mt-14 sm:mt-20" aria-labelledby="masthead">
+  {/* 数据带：一条规则上下夹住，数字用展示字体，标签用等宽小字。 */}
+  <div class="max-w-content mx-auto px-4">
+    <dl class="border-foreground mt-10 grid grid-cols-2 border-y-2 sm:grid-cols-4">
+      {stats.map((stat) => (
+        <div class="px-4 py-6">
+          <dt class="text-muted font-mono text-xs uppercase">{stat.label}</dt>
+          <dd class="font-ui mt-3 text-2xl font-extrabold tracking-tight sm:text-3xl">{stat.value}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+
+  <div class="max-w-content mx-auto px-4">
+    {/* 定位：一句大字号陈述，是这一页的“封面标题”。 */}
+    <section class="mt-16 sm:mt-24" aria-labelledby="stance">
+      <p class="text-primary font-mono text-xs font-semibold uppercase">定位</p>
       <h2
-        id="masthead"
-        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
+        id="stance"
+        class="font-ui mt-4 text-[clamp(1.75rem,4.6vw,3rem)] leading-[1.02] font-extrabold tracking-[-0.03em]"
       >
+        把一款游戏从零到一需要核对的东西，集中到一处。
+      </h2>
+      <div class="article-body mt-6 grid max-w-[46rem] gap-6 sm:grid-cols-2">
+        <p>
+          游戏库的条目以资料整理为主：核对开发商、发行商、发售日、配置需求与正版获取途径，数据均注明来源。它不替代评测，也不替你下判断——它把判断需要的材料备齐。
+        </p>
+        <p>
+          攻略按流程与解谜整理，MOD 只收可核实的免费改动。两者都标注来源与版本，改动信息变化时原地更新，并保留首次发布日期。
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-16 sm:mt-24" aria-labelledby="principles">
+      <h2 class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase">
+        内容边界
+      </h2>
+      <dl class="mt-2">
+        {principles.map((principle, index) => (
+          <div class="border-border grid gap-x-8 gap-y-3 border-b py-7 sm:grid-cols-[3rem_10rem_1fr]">
+            <dt class="text-primary font-mono text-sm font-semibold">{String(index + 1).padStart(2, '0')}</dt>
+            <dd class="font-ui text-lg font-bold">{principle.title}</dd>
+            <dd class="text-muted leading-relaxed">{principle.body}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="mt-16 sm:mt-24" aria-labelledby="masthead">
+      <h2 class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase">
         编辑部
       </h2>
       <dl>
@@ -67,63 +131,24 @@ const since = articles.length > 0 ? formatDate(articles[articles.length - 1].dat
       </dl>
     </section>
 
-    <section class="mt-14 sm:mt-20" aria-labelledby="how">
-      <h2
-        id="how"
-        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
-      >
-        内容边界
-      </h2>
-      <div class="article-body mt-7">
-        <p>
-          游戏库的条目是资料性整理，不是评测。元数据与配置需求以官方页面为准，正文注明来源；无法核实的数字不写入正文。
-        </p>
-        <p>
-          本站只提供正版获取途径，不收录 BT、磁力、网盘下载链接，也不提供破解或绕过 DRM 的安装步骤（见 ADR-0001）。
-        </p>
-      </div>
-    </section>
-
-    <section class="mt-14 sm:mt-20" aria-labelledby="pictures">
-      <h2
-        id="pictures"
-        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
-      >
-        配图说明
-      </h2>
-      <div class="article-body mt-7">
-        <p>
-          本站每张配图都在图片旁注明来源。图片不做合成处理，后期仅限曝光、对比度与裁切。
-        </p>
-        <p>
-          游戏条目配图取自 Steam 官方素材；编辑头像与开站封面目前仍为主题自带的占位图，将在正式内容就绪后替换，并在图说中标注授权方式。
-        </p>
-      </div>
-    </section>
-
-    <section class="mt-14 sm:mt-20" aria-labelledby="contact">
-      <h2
-        id="contact"
-        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
-      >
+    <section class="mt-16 sm:mt-24" aria-labelledby="contact">
+      <h2 class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase">
         联系方式
       </h2>
-      <div class="article-body mt-7">
-        <p>
-          投稿、更正与版权事宜请联系 {site.author}。来信请写明所指的稿件标题。
-        </p>
-        <WechatQr>
-          {/* Set small, so each row is padded out to a thumb-sized target of its own. */}
+      <div class="mt-7 grid gap-10 sm:grid-cols-[1fr_auto]">
+        <div class="article-body max-w-[34rem]">
+          <p>
+            投稿、更正与版权事宜请联系 {site.author}。来信请写明所指的稿件标题；涉及来源站数据的更正，请附上可核实的官方页面。
+          </p>
           <ul class="font-mono text-xs uppercase">
             {contacts.map((link) => (
               <li>
-                <a class="inline-block py-1.5" href={link.href}>
-                  {link.label}
-                </a>
+                <a class="inline-block py-1.5" href={link.href}>{link.label}</a>
               </li>
             ))}
           </ul>
-        </WechatQr>
+        </div>
+        <WechatQr />
       </div>
     </section>
   </div>

@@ -90,6 +90,19 @@ export default {
   pageLabel: (n: number) => `第 ${n} 页`,
   totalPages: (n: number) => `共 ${n} 页`,
 
+  // 首页底部的关于栏
+  aboutKicker: '关于',
+  aboutTitle: '关于本站',
+  aboutLink: '了解更多',
+
+  // 全站搜索
+  search: '搜索',
+  searchPlaceholder: '搜索全站…',
+  searchHint: 'Ctrl K',
+  searchOpen: '打开搜索',
+  searchResults: (n: number) => `${n} 条结果`,
+  searchEmpty: '没有匹配的结果。',
+
   // 404
   notFound: '页面不存在',
   notFoundLine: '你访问的页面不在这里。',

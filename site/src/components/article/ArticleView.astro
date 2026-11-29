@@ -8,6 +8,7 @@
 // single-page article passes nothing and renders exactly as it did before series existed.
 import { Image } from 'astro:assets';
 import { render } from 'astro:content';
+import { Icon } from 'astro-icon/components';
 import Base from '../../layouts/Base.astro';
 import Author from '../common/Author.astro';
 import Plate from '../common/Plate.astro';
@@ -77,6 +78,14 @@ const reading = related(
 const shell = beside ? 'max-w-article' : 'max-w-content';
 const standfirst = item.data.standfirst ?? item.data.deck;
 const href = deskHref(item.desk.id);
+// 详情页的获取途径 / 下载地址锚点：存在其中任一个时，右下角给出悬浮直达按钮。
+const acquireLabel = gameEntry
+  ? item.data.storeLinks?.length
+    ? ui.whereToBuy
+    : ''
+  : modEntry && item.data.downloadLinks?.length
+    ? ui.modDownloads
+    : '';
 const url = (path: string) => new URL(path, Astro.site).href;
 
 const jsonLd = [
@@ -108,14 +117,16 @@ const jsonLd = [
   type="article"
   jsonLd={jsonLd}
 >
+  <div class="article-wide">
   {essay ? (
     <Plate
-      class="plate--bottom flex min-h-[30rem] items-end px-4 py-8 sm:min-h-[80vh] sm:py-12"
+      class="plate--bottom flex min-h-[30rem] items-end px-4 py-8 sm:py-12"
       image={item.data.hero}
       alt={item.data.heroAlt}
       credit={item.data.heroCredit}
       focus={item.data.heroFocus}
       priority
+      maxBlock="80vh"
     >
       {/* On the same axis as the standfirst and the body below it. The home cover sets its
             type against the full container because the wordmark is up there with it; an
@@ -143,7 +154,7 @@ const jsonLd = [
               alt={item.data.heroAlt}
               widths={[640, 960, 1400, 1920]}
               format="webp"
-              sizes="(min-width: 768px) 42rem, 100vw"
+              sizes="(min-width: 768px) 44vw, 100vw"
               loading="eager"
               fetchpriority="high"
               style={`object-position: ${item.data.heroFocus} center`}
@@ -184,7 +195,7 @@ const jsonLd = [
           alt={item.data.heroAlt}
           widths={[640, 960, 1400]}
           format="avif"
-          sizes={beside ? '(min-width: 1024px) 60rem, 100vw' : '(min-width: 768px) 42rem, 100vw'}
+          sizes={beside ? '(min-width: 1024px) 62vw, 100vw' : '(min-width: 768px) 44vw, 100vw'}
           loading="eager"
           fetchpriority="high"
           style={`object-position: ${item.data.heroFocus} center`}
@@ -246,6 +257,15 @@ const jsonLd = [
       </div>
     </div>
   </div>
+  {acquireLabel && (
+    <a
+      href="#acquire"
+      class="bg-primary text-on-primary hover:bg-primary-hover font-ui fixed right-4 bottom-4 z-40 flex items-center gap-2 px-4 py-3 text-sm font-bold no-underline sm:right-6 sm:bottom-6"
+    >
+      <Icon name="lucide:download" class="size-4" />
+      {acquireLabel}
+    </a>
+  )}
   {reading.length > 0 && (
     <section class="max-w-content mx-auto mt-16 px-4 sm:mt-20" aria-labelledby="reading">
       <h2
@@ -259,4 +279,5 @@ const jsonLd = [
       <Rundown items={reading} />
     </section>
   )}
+  </div>
 </Base>

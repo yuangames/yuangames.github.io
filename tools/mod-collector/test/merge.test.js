@@ -26,7 +26,7 @@ const gameIndex = [
 ];
 
 const png = (color) =>
-  sharp({ create: { width: 800, height: 600, channels: 3, background: color } }).png().toBuffer();
+  sharp({ create: { width: 1280, height: 720, channels: 3, background: color } }).png().toBuffer();
 
 test('归一化忽略装饰括号、游戏名前缀与标点', () => {
   const titles = ['巫师3：狂猎', 'The Witcher 3: Wild Hunt'];

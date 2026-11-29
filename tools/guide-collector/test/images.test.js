@@ -12,8 +12,8 @@ import { config } from '../src/config.js';
 const png = async (seed) =>
   sharp({
     create: {
-      width: 900 + (seed % 5) * 100,
-      height: 600,
+      width: 1920 + (seed % 3) * 100,
+      height: 1080,
       channels: 3,
       background: { r: (seed * 37) % 256, g: (seed * 71) % 256, b: (seed * 113) % 256 },
     },
@@ -34,10 +34,10 @@ test('素材域名白名单：只认 Steam CDN，拒绝源站图床', () => {
   assert.equal(isSteamAssetUrl('not a url'), false);
 });
 
-test('按 appid 生成标准封面候选（胶囊图优先）', () => {
+test('按 appid 生成标准封面候选（库横图优先）', () => {
   const list = steamCandidates(1245620);
   assert.equal(list[0].role, 'cover');
-  assert.match(list[0].url, /capsule_616x353\.jpg$/);
+  assert.match(list[0].url, /library_hero\.jpg$/);
   assert.ok(list.every((item) => isSteamAssetUrl(item.url)));
 });
 

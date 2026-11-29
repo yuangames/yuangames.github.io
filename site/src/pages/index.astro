@@ -22,11 +22,19 @@ import { t } from '../i18n';
 const items = collapseSeries(await presentAll(await getArticles()));
 
 // The plate wants a lead and coverLines.max teasers. Editors nominate them with `featured`;
-// where they have nominated too few, the newest pieces fill the rest of the column rather
-// than leaving it short.
-const plate = [...items.filter((i) => i.data.featured), ...items]
-  .filter((item, i, all) => all.findIndex((other) => other.href === item.href) === i)
-  .slice(0, 1 + coverLines.max);
+// where they have nominated too few, the newest pieces fill the rest of the column. 同一栏目
+// 在头版最多占一席，避免某个栏目被头版吃空、在自己的区块里消失。
+const ranked = [...items.filter((i) => i.data.featured), ...items];
+const plate = [];
+const onPlate = new Set();
+const desksOnPlate = new Set();
+for (const item of ranked) {
+  if (plate.length >= 1 + coverLines.max) break;
+  if (onPlate.has(item.href) || desksOnPlate.has(item.desk.id)) continue;
+  plate.push(item);
+  onPlate.add(item.href);
+  desksOnPlate.add(item.desk.id);
+}
 const [lead, ...lines] = plate;
 
 // Nothing prints twice on one page: once a piece is on the plate the desks skip it.
@@ -45,19 +53,17 @@ const essay = items.find((i) => i.data.format === 'photoessay' && !printed.has(i
 const ui = t(Astro.currentLocale ?? site.locale);
 ---
 
-<Base brand="scroll" description={site.description} image={lead?.data.hero}>
-  {/* The sentinel the sticky bar watches. While this pixel is on screen the cover owns the
-      wordmark; once it leaves, the bar takes the brand back. */}
-  <span id="plate-top" aria-hidden="true" class="block h-px" />
+<Base description={site.description} image={lead?.data.hero}>
 
   {lead && (
     <Plate
-      class="flex min-h-[38rem] flex-col justify-between gap-12 px-4 py-8 sm:min-h-[85vh] sm:py-12"
+      class="flex min-h-[38rem] flex-col justify-between gap-12 px-4 py-8 sm:py-12"
       image={lead.data.hero}
       alt={lead.data.heroAlt}
       credit={lead.data.heroCredit}
       focus={lead.data.heroFocus}
       priority
+      maxBlock="85vh"
     >
       {/* The masthead sits at the head of the plate and the cover lines at its foot, the
             way they do on a cover, which also leaves the picture a band of its own between. */}
@@ -120,14 +126,38 @@ const ui = t(Astro.currentLocale ?? site.locale);
     ))}
   </div>
 
+  <section class="mt-16 sm:mt-24" aria-labelledby="about-heading">
+    <div class="max-w-wide mx-auto px-4">
+      <div class="bg-primary text-on-primary px-5 py-8 sm:px-10 sm:py-12">
+        <p class="font-mono text-xs uppercase opacity-80">{ui.aboutKicker}</p>
+        <h2
+          id="about-heading"
+          class="font-ui mt-3 text-[clamp(1.75rem,4.6vw,3rem)] leading-[0.95] font-extrabold tracking-[-0.025em] uppercase"
+        >
+          {ui.aboutTitle}
+        </h2>
+        <p class="font-ui mt-4 max-w-[34rem] text-[0.9375rem] leading-relaxed">
+          {site.description}
+        </p>
+        <a
+          href="/colophon"
+          class="font-ui mt-6 inline-block border border-current px-4 py-2 text-sm font-bold no-underline"
+        >
+          {ui.aboutLink}
+        </a>
+      </div>
+    </div>
+  </section>
+
   {essay && (
     <section class="mt-16 sm:mt-24" aria-labelledby="essay-heading">
       <Plate
-        class="flex min-h-[26rem] items-end px-4 py-8 sm:min-h-[34rem] sm:py-12"
+        class="flex min-h-[26rem] items-end px-4 py-8 sm:py-12"
         image={essay.data.hero}
         alt={essay.data.heroAlt}
         credit={essay.data.heroCredit}
         focus={essay.data.heroFocus}
+        maxBlock="34rem"
       >
         <div class="max-w-wide mx-auto w-full">
           <PlateHead

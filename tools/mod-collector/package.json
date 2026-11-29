@@ -12,6 +12,7 @@
     "check": "node --test \"test/*.test.js\""
   },
   "dependencies": {
+    "jsqr": "^1.4.0",
     "sharp": "^0.34.5"
   }
 }
