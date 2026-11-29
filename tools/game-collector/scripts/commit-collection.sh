@@ -25,7 +25,19 @@ git commit -m 'collect(games): 自动采集游戏条目'
 
 # Keep credentials out of URLs and logs. A failed PAT push fails the workflow.
 AUTH="$(printf 'x-access-token:%s' "${TOKEN}" | base64 | tr -d '\n')"
-if ! git -c "http.extraHeader=Authorization: Basic ${AUTH}" push origin HEAD:main; then
-  echo '::error::PAT 推送失败，工作流失败；不会回退 GITHUB_TOKEN' >&2
-  exit 1
+push_with_pat() {
+  git -c "http.extraHeader=Authorization: Basic ${AUTH}" "$@"
+}
+
+if ! push_with_pat push origin HEAD:main; then
+  echo '远端 main 已前进，先同步再重推' >&2
+  if ! push_with_pat fetch --no-tags origin main; then
+    echo '::error::PAT 同步远端 main 失败，工作流失败；不会回退 GITHUB_TOKEN' >&2
+    exit 1
+  fi
+  git rebase origin/main
+  if ! push_with_pat push origin HEAD:main; then
+    echo '::error::PAT 同步后重推仍失败，工作流失败；不会回退 GITHUB_TOKEN' >&2
+    exit 1
+  fi
 fi

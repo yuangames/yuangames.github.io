@@ -34,12 +34,12 @@ async function runScript(cwd, pushToken, fakeGit = false) {
   const log = path.join(cwd, 'git-calls.log');
   if (fakeGit) {
     await fs.mkdir(bin, { recursive: true });
-    // Delegate every non-push command to real Git; push deterministically fails offline.
+    // Delegate every non-push command to real Git; push/fetch deterministically fails offline.
     const realGit = spawnSync('which', ['git'], { encoding: 'utf8' }).stdout.trim();
     await fs.writeFile(path.join(bin, 'git'), `#!/bin/sh
 for arg in "$@"; do
-  if [ "$arg" = "push" ]; then
-    printf 'push\\n' >> "$GIT_CALL_LOG"
+  if [ "$arg" = "push" ] || [ "$arg" = "fetch" ]; then
+    printf '%s\\n' "$arg" >> "$GIT_CALL_LOG"
     exit 42
   fi
 done
@@ -97,8 +97,9 @@ test('PAT push 失败明确退出且不回退 GITHUB_TOKEN', async (t) => {
   await fs.writeFile(path.join(cwd, 'tools/game-collector/data/name-map.json'), '{"Game":"游戏"}\n');
   const result = await runScript(cwd, token, true);
   assert.equal(result.status, 1);
-  assert.match(result.stderr, /PAT 推送失败/);
+  assert.match(result.stderr, /PAT 同步远端 main 失败/);
   assert.equal(result.calls.trim().split('\n').filter((line) => line === 'push').length, 1);
+  assert.equal(result.calls.trim().split('\n').filter((line) => line === 'fetch').length, 1);
   assert.equal(result.stdout.includes(token), false);
   assert.equal(result.stderr.includes(token), false);
   const committed = git(cwd, ['show', '--pretty=format:', '--name-only', 'HEAD']).stdout;
