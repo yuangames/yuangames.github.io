@@ -46,7 +46,8 @@ jobs:
             tools/trainer-collector/pnpm-lock.yaml
 
       - name: Install collector dependencies
-        run: pnpm install --frozen-lockfile
+        # sharp 的 install 脚本需要放行；strict-dep-builds=false 让「待审批」不使安装失败。
+        run: pnpm install --frozen-lockfile --config.strict-dep-builds=false
         working-directory: tools/trainer-collector
 
       - name: Install site dependencies
