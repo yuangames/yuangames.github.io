@@ -16,6 +16,7 @@ export const CHANNELS = [gamersky, d3dmgame, ali213, s17173, tgbus, taptap].map(
   pageSelectors: [...(channel.pageSelectors ?? [])],
   contentSelectors: [...(channel.contentSelectors ?? [])],
   titleSelectors: [...(channel.titleSelectors ?? [])],
+  headingSelectors: [...(channel.headingSelectors ?? [])],
 }));
 
 const byId = new Map(CHANNELS.map((channel) => [channel.id, channel]));

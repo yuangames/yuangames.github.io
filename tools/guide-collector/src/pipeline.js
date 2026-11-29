@@ -6,6 +6,7 @@ import { fetchGuideImages, writePlaceholderImage } from './images.js';
 import { generateMeta } from './llm.js';
 import { assembleSeries } from './article.js';
 import { evaluateGates } from './gates.js';
+import { getChannel } from './channels/index.js';
 
 const skip = (reasons) => ({ ok: false, reasons: Array.isArray(reasons) ? reasons : [reasons] });
 
@@ -32,10 +33,12 @@ export async function processSeries({ pick, fetched, meta = {}, assets = {}, dep
   }
 
   // 1) 清洗：保留原文措辞，去站名/外链/水印/源站图。
+  const headingSelectors = getChannel(fetched.channel)?.headingSelectors ?? [];
   const cleaned = fetched.blocks.map((block) => {
     const out = cleanHtmlToMarkdown(block.html ?? '', {
       ...(deps.clean ?? {}),
       title: block.title,
+      headingSelectors,
     });
     return {
       page: block.page,

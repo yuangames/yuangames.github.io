@@ -121,7 +121,9 @@ export async function fetchSeries(pick, options = {}) {
         html: bodyHtml,
         splitMode,
         textLength,
-        headingCount: cleaned.find('h2').length,
+        headingCount:
+          cleaned.find('h2').length
+          + (channel.headingSelectors?.length ? cleaned.find(channel.headingSelectors.join(',')).length : 0),
       });
     }
   } else {
@@ -132,7 +134,11 @@ export async function fetchSeries(pick, options = {}) {
     }
     const cleaned = cleanRoot($entry, root);
     const docTitle = extractTitle($entry, channel.titleSelectors) || baseTitle;
-    const parts = splitByH2($entry, cleaned, { docTitle, fallbackTitle: baseTitle });
+    const parts = splitByH2($entry, cleaned, {
+      docTitle,
+      fallbackTitle: baseTitle,
+      headingSelectors: channel.headingSelectors,
+    });
     blocks = parts.map((part, index) => ({
       page: index + 1,
       sourceUrl: entryUrl,

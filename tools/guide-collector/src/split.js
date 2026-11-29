@@ -4,21 +4,25 @@ import * as cheerio from 'cheerio';
 import { config } from './config.js';
 import { normalizeText } from './util.js';
 
-function headingTitle($, node) {
+function headingTitle($, node, headingSelectors = []) {
   const $node = $(node);
-  const $heading = $node.is('h2') ? $node : $node.find('h2').first();
+  const selector = headingSelectors.join(',');
+  const $heading =
+    $node.is('h2') || (selector && $node.is(selector)) ? $node : $node.find('h2').first();
   return normalizeText($heading.text());
 }
 
 /**
  * @returns Array<{ title, html, textLength, headingCount }> 一段即一页；无有效内容时返回空数组。
  */
-export function splitByH2($, root, { docTitle = '攻略', fallbackTitle } = {}) {
+export function splitByH2($, root, { docTitle = '攻略', fallbackTitle, headingSelectors = [] } = {}) {
   const rootNode = root.get(0);
   if (!rootNode) return [];
 
   const boundaries = new Set();
-  for (const heading of root.find('h2').get()) {
+  const headingNodes = [...root.find('h2').get()];
+  if (headingSelectors.length) headingNodes.push(...root.find(headingSelectors.join(',')).get());
+  for (const heading of headingNodes) {
     let node = heading;
     while (node.parent && node.parent !== rootNode) node = node.parent;
     boundaries.add(node);
@@ -29,7 +33,7 @@ export function splitByH2($, root, { docTitle = '攻略', fallbackTitle } = {}) 
   let current = null;
   for (const node of root.children().get()) {
     if (boundaries.has(node)) {
-      current = { title: headingTitle($, node), nodes: [node] };
+      current = { title: headingTitle($, node, headingSelectors), nodes: [node] };
       groups.push(current);
     } else if (current) {
       current.nodes.push(node);

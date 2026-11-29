@@ -185,6 +185,16 @@ export function cleanHtmlToMarkdown(html, options = {}) {
   // 源站图片/视频一律丢弃，配图由 Steam 官方素材重配。
   $('img, picture, source, video, iframe').remove();
 
+  // 渠道专属小节标题（如游民 GsWeTxt1/2/3）不是 h2/h3，统一提升为 h2，
+  // 否则质量门永远数不到分节。只改标签，不改文字。
+  const headingSelectors = Array.isArray(options.headingSelectors) ? options.headingSelectors : [];
+  if (headingSelectors.length) {
+    $(headingSelectors.join(',')).each((_, element) => {
+      const $el = $(element);
+      $el.replaceWith($('<h2>').html($el.html()));
+    });
+  }
+
   const markdown = renderBlocks($, $('body').get(0), filters)
     .replace(/\n{3,}/g, '\n\n')
     .trim();
