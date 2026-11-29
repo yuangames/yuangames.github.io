@@ -9,7 +9,7 @@
       "forced": false,
       "fetchedAt": null,
       "authorization": null,
-      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=elden-ring）"
+      "skippedReason": "duplicate"
     },
     "baldurs-gate-3": {
       "sourceUrl": "",
@@ -19,7 +19,7 @@
       "forced": false,
       "fetchedAt": null,
       "authorization": null,
-      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=baldurs-gate-3）"
+      "skippedReason": "duplicate"
     },
     "cyberpunk-2077": {
       "sourceUrl": "",
@@ -29,7 +29,37 @@
       "forced": false,
       "fetchedAt": null,
       "authorization": null,
-      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=cyberpunk-2077）"
+      "skippedReason": "duplicate"
+    },
+    "red-dead-redemption-2": {
+      "sourceUrl": "",
+      "contentHash": "",
+      "pages": 0,
+      "publishedAt": null,
+      "forced": false,
+      "fetchedAt": null,
+      "authorization": null,
+      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=red-dead-redemption-2）"
+    },
+    "god-of-war": {
+      "sourceUrl": "",
+      "contentHash": "",
+      "pages": 0,
+      "publishedAt": null,
+      "forced": false,
+      "fetchedAt": null,
+      "authorization": null,
+      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=god-of-war）"
+    },
+    "black-myth-wukong": {
+      "sourceUrl": "",
+      "contentHash": "",
+      "pages": 0,
+      "publishedAt": null,
+      "forced": false,
+      "fetchedAt": null,
+      "authorization": null,
+      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=black-myth-wukong）"
     }
   }
 }
