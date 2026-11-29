@@ -1,54 +1,287 @@
-// MOD 采集主入口。工单 02 只到候选管线：抓 3DM MOD 站列表与详情，输出候选报告，
-// 不写文章、不写 state、不下图片。发布、白名单过滤与图片入库留给工单 03。
+// MOD 采集主入口。默认正式发布：候选窗口（默认列表 + 按已收录游戏逐游戏扫描）→ 详情 →
+// 白名单下载信息 → 简介清洗 → 质量门 → 图片入库 → 文章与 state 原子同批发布。
+// --dry-run 只出报告，不落盘。
 import { pathToFileURL } from 'node:url';
+import fs from 'node:fs/promises';
+import path from 'node:path';
 import { config } from './config.js';
-import { fetchJson } from './http.js';
-import { collectCandidates, fetchModDetail } from './channels/3dmgame.js';
+import { fetchJson, downloadBuffer } from './http.js';
+import { collectCandidates, collectGameCandidates, fetchModDetail } from './channels/3dmgame.js';
 import { loadGameIndex, loadAliases } from './games.js';
 import { buildCandidateReport, renderCandidateReport } from './report.js';
 import { readSources, selectSource } from './sources.js';
+import { filterDownloadLinks } from './download.js';
+import { cleanDescription } from './description.js';
+import { modQualityReasons } from './quality.js';
+import { renderModArticle, writeArticle as writeArticleFile, slugify } from './article.js';
+import { fetchModImages } from './images.js';
+import { loadState as loadStateFile, saveState as saveStateFile, modKey, hashMod } from './state.js';
 
-const HELP_TEXT = `用法：node src/index.js [--dry-run] [--source <id>] [--window <n>] [--json]
+const HELP_TEXT = `用法：node src/index.js [--dry-run] [--source <id>] [--window <n>] [--limit <n>] [--json]
 
-  --dry-run   只输出候选报告（本工单默认行为，绝不落盘）
+  --dry-run   只输出候选报告，不写文章、图片与 state
   --source    指定来源 id（默认取源注册表里第一个启用的源）
-  --window    候选窗口大小，默认取配置（20）
+  --window    默认列表候选窗口大小，默认取配置（20）
+  --limit     单轮最多发布或更新几条，默认取配置（10）
   --json      以 JSON 输出候选报告`;
 
+const MAX_RETRIES = 3;
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
 const parseArgs = (argv) => {
-  const args = { dryRun: true, source: '', window: 0, json: false, help: false };
+  const args = { dryRun: false, source: '', window: 0, limit: 0, json: false, help: false };
   for (let index = 0; index < argv.length; index += 1) {
     const arg = argv[index];
     if (arg === '--dry-run') args.dryRun = true;
     else if (arg === '--json') args.json = true;
     else if (arg === '--help' || arg === '-h') args.help = true;
     else if (arg === '--source') args.source = argv[++index] ?? '';
-    else if (arg === '--window') {
+    else if (arg === '--window' || arg === '--limit') {
       const value = Number.parseInt(argv[++index] ?? '', 10);
-      if (!Number.isFinite(value) || value <= 0) throw new Error(`候选窗口无效：${argv[index]}`);
-      args.window = value;
+      if (!Number.isFinite(value) || value <= 0) throw new Error(`数值无效：${argv[index]}`);
+      if (arg === '--window') args.window = value;
+      else args.limit = value;
     } else throw new Error(`未知参数：${arg}`);
   }
   return args;
 };
 
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+/** 默认窗口与逐游戏窗口合并，按来源站 mod id 去重。 */
+const mergeEntries = (...lists) => {
+  const seen = new Set();
+  const entries = [];
+  for (const list of lists) {
+    for (const entry of list) {
+      if (seen.has(entry.sourceId)) continue;
+      seen.add(entry.sourceId);
+      entries.push(entry);
+    }
+  }
+  return entries;
+};
 
-/** 候选管线：列表窗口 -> 关联已收录游戏 -> 抓详情 -> 报告。任何一条详情失败只记录，不拖垮整轮。 */
+const buildMod = ({ detail, source, candidate, downloadLinks, descriptionParagraphs }) => ({
+  title: detail.title,
+  deck: detail.description || descriptionParagraphs[0] || detail.title,
+  game: candidate.game,
+  gameSlug: candidate.game,
+  gameTitle: candidate.gameTitle,
+  modAuthor: detail.modAuthor,
+  sourceName: source.name,
+  sourceUrl: detail.url,
+  modVersion: detail.modVersion,
+  sourceUpdatedAt: (detail.updatedAt || '').slice(0, 10),
+  downloadLinks,
+  descriptionParagraphs,
+  descriptionSourceUrl: detail.descriptionSourceUrl || detail.url,
+  cover: detail.cover,
+  screenshots: detail.screenshots,
+  publishedAt: (detail.publishedAt || '').slice(0, 10),
+});
+
+/** 哈希只覆盖内容字段：图片文件名变化不算内容变化。 */
+const canonicalMod = (mod) => ({
+  title: mod.title,
+  game: mod.game,
+  modAuthor: mod.modAuthor,
+  sourceName: mod.sourceName,
+  sourceUrl: mod.sourceUrl,
+  modVersion: mod.modVersion,
+  sourceUpdatedAt: mod.sourceUpdatedAt,
+  downloadLinks: mod.downloadLinks,
+  descriptionParagraphs: mod.descriptionParagraphs,
+  cover: mod.cover,
+  screenshots: mod.screenshots,
+});
+
+const uniqueSlug = (candidate, taken) => {
+  const base = slugify(
+    String(candidate.game || '').replace(/^game-/, '') || candidate.gameTitle || candidate.title,
+    'mod',
+  );
+  let slug = `mod-${base}-${candidate.sourceId}`;
+  let suffix = 2;
+  while (taken.has(slug)) slug = `mod-${base}-${candidate.sourceId}-${suffix++}`;
+  taken.add(slug);
+  return slug;
+};
+
+const artifactsComplete = async (record, { articlesDir, assetsDir }) => {
+  if (!record?.slug) return false;
+  try {
+    for (const file of [
+      path.join(articlesDir, `${record.slug}.md`),
+      path.join(assetsDir, record.slug, 'cover.webp'),
+    ]) {
+      const stat = await fs.stat(file);
+      if (!stat.isFile() || stat.size === 0) return false;
+    }
+    return true;
+  } catch (error) {
+    if (error.code === 'ENOENT') return false;
+    throw error;
+  }
+};
+
+/** 失败推进重试计数；已发布条目保留旧内容，连续 3 次转放弃。 */
+function recordFailure(state, key, previous, reason, today) {
+  if (previous?.slug) {
+    previous.retries = (previous.retries ?? 0) + 1;
+    if (previous.retries >= MAX_RETRIES) previous.abandonedReason = reason;
+    return Boolean(previous.abandonedReason);
+  }
+  state.retry ??= {};
+  state.abandoned ??= {};
+  const count = (state.retry[key]?.count ?? 0) + 1;
+  if (count >= MAX_RETRIES) {
+    state.abandoned[key] = { count, reason, abandonedAt: today };
+    delete state.retry[key];
+    return true;
+  }
+  state.retry[key] = { count, reason, title: key, updatedAt: today };
+  return false;
+}
+
+/**
+ * 单条发布：图片先延迟提交，文章写入后更新 state 并原子保存；
+ * 任一步失败都回滚图片与文章，旧内容原样保留。
+ */
+async function publishMod({ mod, detail, source, state, key, previous, slug, ctx }) {
+  const { articlesDir, assetsDir, download, fetchImages, writeArticle: write, saveState: save, today, stdout } = ctx;
+  // 首次发布日期取本站首次发布日，更新时保持不变。
+  const date = previous?.publishedAt ?? today;
+
+  let imagePublication = null;
+  let images = [];
+  try {
+    const prepared = await fetchImages(mod, slug, { assetsDir, download, deferCommit: true });
+    imagePublication = Array.isArray(prepared) ? null : prepared;
+    images = imagePublication?.images ?? prepared;
+  } catch (error) {
+    recordFailure(state, key, previous, `图片采集失败：${error.message}`, today);
+    stdout(`[publish] ${mod.title} 图片未齐，跳过：${error.message}`);
+    return 'failed';
+  }
+
+  const screenshotFiles = images.filter((image) => image.role !== 'cover').map((image) => path.basename(image.file));
+  const screenshotAlts = screenshotFiles.map((_, index) => `${mod.gameTitle}模组《${mod.title}》截图 ${index + 1}`);
+  let markdown;
+  try {
+    markdown = renderModArticle({
+      mod: { ...mod, screenshots: screenshotFiles, screenshotAlts },
+      slug,
+      date,
+    });
+  } catch (error) {
+    await imagePublication?.rollback();
+    recordFailure(state, key, previous, `成稿失败：${error.message}`, today);
+    stdout(`[publish] ${mod.title} 成稿失败，跳过：${error.message}`);
+    return 'failed';
+  }
+
+  const coverFile = images.find((image) => image.role === 'cover')?.file;
+  const reasons = modQualityReasons({ ...mod, coverFile }, { gameSlugs: ctx.gameSlugs });
+  if (reasons.length) {
+    await imagePublication?.rollback();
+    recordFailure(state, key, previous, `质量门未过：${reasons.join('、')}`, today);
+    stdout(`[publish] ${mod.title} 质量门未过，跳过：${reasons.join('、')}`);
+    return 'failed';
+  }
+
+  const articleFile = path.join(articlesDir, `${slug}.md`);
+  let previousArticle = null;
+  try {
+    previousArticle = await fs.readFile(articleFile, 'utf8');
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+
+  try {
+    await imagePublication?.commit();
+    await write(slug, markdown, { articlesDir });
+  } catch (error) {
+    try {
+      await imagePublication?.rollback();
+    } catch (restoreError) {
+      throw new Error(`文章或图片提交失败且回滚失败：${error.message}`, { cause: restoreError });
+    }
+    recordFailure(state, key, previous, `提交失败：${error.message}`, today);
+    stdout(`[publish] ${mod.title} 提交失败，保留旧内容：${error.message}`);
+    return 'failed';
+  }
+
+  state.mods[key] = {
+    slug,
+    sources: [{ name: source.name, url: detail.url }],
+    hash: hashMod(canonicalMod(mod)),
+    publishedAt: previous?.publishedAt ?? date,
+    retries: 0,
+    abandonedReason: null,
+  };
+  try {
+    await save(state, { file: ctx.stateFile });
+  } catch (error) {
+    if (previous) state.mods[key] = previous;
+    else delete state.mods[key];
+    if (previousArticle !== null) await write(slug, previousArticle, { articlesDir }).catch(() => {});
+    else await fs.rm(articleFile, { force: true }).catch(() => {});
+    try {
+      await imagePublication?.rollback();
+    } catch {
+      // 已记录提交失败，回滚失败保留备份由人工处理。
+    }
+    recordFailure(state, key, previous, `state 写入失败：${error.message}`, today);
+    stdout(`[publish] ${mod.title} state 写入失败，已回滚文章与图片：${error.message}`);
+    return 'failed';
+  }
+
+  await imagePublication?.finish();
+  delete state.retry[key];
+  stdout(`[publish] ${mod.title} -> /mods/${slug}${previous ? '（更新）' : ''}`);
+  return previous?.slug ? 'updated' : 'added';
+}
+
+/** 一轮采集：候选扫描 -> 详情 -> 质量门 -> 发布。 */
 export async function run({
   source,
   window: windowSize = config.window,
+  perGameWindow = config.perGameWindow,
+  limit = config.perRunLimit,
+  scanLimit = config.scanLimit,
+  dryRun = false,
   fetchJson: fetcher = fetchJson,
   sleep: wait = sleep,
   stdout = console.log,
   json = false,
   gameIndex,
   aliases,
+  state: incomingState,
+  stateFile = config.paths.stateFile,
+  articlesDir = config.paths.articles,
+  assetsDir = config.paths.assets,
+  download = downloadBuffer,
+  fetchImages = fetchModImages,
+  writeArticle = writeArticleFile,
+  saveState = saveStateFile,
+  today = new Date().toISOString().slice(0, 10),
 } = {}) {
-  const index = gameIndex ?? await loadGameIndex(config.paths.articles);
+  const index = gameIndex ?? await loadGameIndex(articlesDir);
   const aliasTable = aliases ?? await loadAliases(config.paths.aliasesFile);
-  const listEntries = await collectCandidates({ window: windowSize, fetchJson: fetcher });
-  stdout(`[source] ${source.name}：列表 ${listEntries.length} 条（窗口 ${windowSize}），开始抓详情`);
+  const state = incomingState ?? await loadStateFile({ file: stateFile });
+  state.mods ??= {};
+  state.retry ??= {};
+  state.abandoned ??= {};
+
+  const defaultEntries = await collectCandidates({ window: windowSize, fetchJson: fetcher, sleep: wait });
+  const { games: scannedGames, entries: gameEntries } = await collectGameCandidates({
+    gameIndex: index,
+    aliases: aliasTable,
+    window: perGameWindow,
+    fetchJson: fetcher,
+    sleep: wait,
+  });
+  const listEntries = mergeEntries(defaultEntries, gameEntries).slice(0, scanLimit);
+  stdout(`[source] ${source.name}：默认窗口 ${defaultEntries.length}，逐游戏 ${gameEntries.length}（${scannedGames.length} 款已收录游戏），合并 ${listEntries.length} 条`);
 
   const details = new Map();
   for (const entry of listEntries) {
@@ -62,8 +295,72 @@ export async function run({
   }
 
   const report = buildCandidateReport({ source, listEntries, details, gameIndex: index, aliases: aliasTable });
-  stdout(json ? JSON.stringify(report, null, 2) : renderCandidateReport(report));
-  return report;
+  report.perGameGames = scannedGames;
+  const result = { added: 0, updated: 0, unchanged: 0, failed: 0, skipped: 0 };
+  if (json) stdout(JSON.stringify(report, null, 2));
+  else stdout(renderCandidateReport(report));
+
+  if (dryRun) {
+    stdout(`[run] dry-run：未写文章、图片与 state（候选 ${report.candidateCount}，关联率 ${(report.associationRate * 100).toFixed(1)}%）`);
+    return { report, result: { ...result, dryRun: true }, state };
+  }
+
+  const gameSlugs = new Set(index.map((game) => game.slug));
+  const taken = new Set([
+    ...Object.values(state.mods).map((record) => record.slug).filter(Boolean),
+    ...(await fs.readdir(articlesDir).catch(() => [])).filter((name) => name.endsWith('.md')).map((name) => name.slice(0, -3)),
+  ]);
+  const ctx = {
+    articlesDir, assetsDir, download, fetchImages, writeArticle, saveState, stateFile, gameSlugs, today, stdout,
+  };
+
+  for (const candidate of report.candidates) {
+    if (result.added + result.updated >= limit) break;
+    if (candidate.ambiguous) {
+      result.skipped += 1;
+      continue;
+    }
+    const key = modKey({ game: candidate.game, sourceId: candidate.sourceId });
+    const previous = state.mods[key];
+    if (previous?.abandonedReason || state.abandoned[key]) {
+      result.skipped += 1;
+      continue;
+    }
+
+    const { links } = filterDownloadLinks(candidate);
+    const { paragraphs, error } = cleanDescription(candidate.content || candidate.description);
+    const mod = buildMod({
+      detail: candidate,
+      source,
+      candidate,
+      downloadLinks: links,
+      descriptionParagraphs: error ? [] : paragraphs,
+    });
+
+    const preReasons = modQualityReasons(mod, { gameSlugs });
+    if (preReasons.length) {
+      recordFailure(state, key, previous, `质量门未过：${preReasons.join('、')}`, today);
+      result.failed += 1;
+      continue;
+    }
+
+    const hash = hashMod(canonicalMod(mod));
+    if (previous?.hash === hash && previous.slug && await artifactsComplete(previous, { articlesDir, assetsDir })) {
+      result.unchanged += 1;
+      continue;
+    }
+
+    const slug = previous?.slug ?? uniqueSlug(candidate, taken);
+    const outcome = await publishMod({ mod, detail: candidate, source, state, key, previous, slug, ctx });
+    if (outcome === 'added') result.added += 1;
+    else if (outcome === 'updated') result.updated += 1;
+    else if (outcome === 'failed') result.failed += 1;
+    else result.skipped += 1;
+  }
+
+  await saveState(state, { file: stateFile });
+  stdout(`[run] ${JSON.stringify(result)}；关联率 ${(report.associationRate * 100).toFixed(1)}%`);
+  return { report, result, state };
 }
 
 async function main() {
@@ -90,8 +387,7 @@ async function main() {
   }
 
   const windowSize = args.window || source.window || config.window;
-  await run({ source, window: windowSize, json: args.json });
-  console.log('[run] 工单 02 仅候选管线：未写文章、未写 state、未下载图片');
+  await run({ source, window: windowSize, limit: args.limit || config.perRunLimit, dryRun: args.dryRun, json: args.json });
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

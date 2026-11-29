@@ -6,6 +6,7 @@
 //   详情页 /mod/<id>        -> GET  /api/mods/<id>
 import { config } from '../config.js';
 import { fetchJson } from '../http.js';
+import { matchGame } from '../games.js';
 
 const absolute = (value, base = config.sourceBase) => {
   if (!value) return '';
@@ -49,14 +50,19 @@ export function parseDownloadEntries(resources = []) {
     else if (NETDISK_HOSTS.has(host)) kind = 'netdisk';
     else if (/网盘|netdisk/i.test(format)) kind = 'netdisk';
     else if (/本地下载|local/i.test(format)) kind = 'direct';
+    const name = (resource?.mods_resource_name ?? '').trim();
+    const label = format || (kind === 'netdisk' && !/网盘/.test(name) ? '网盘' : name) || host || '下载入口';
     return {
       format,
-      label: format || host || '下载入口',
+      label,
       url,
       size: (resource?.mods_resource_size ?? '').trim(),
       version: (resource?.mods_resource_version ?? '').trim(),
       host,
       kind,
+      name: (resource?.mods_resource_name ?? '').trim(),
+      desc: (resource?.mods_resource_desc ?? '').trim(),
+      latest: resource?.mods_resource_latest_version !== false,
     };
   }).filter((entry) => entry.url);
 }
@@ -93,6 +99,7 @@ export function parseModDetail(payload, pageUrl = '') {
   const description = (mod.mods_desc ?? '').trim();
   return {
     sourceId,
+    description,
     title: (mod.mods_title ?? '').trim(),
     url,
     gameName: (mod.game_name ?? '').trim(),
@@ -107,14 +114,30 @@ export function parseModDetail(payload, pageUrl = '') {
       .filter(Boolean),
     downloadEntries: parseDownloadEntries(mod.mods_resource),
     originalUrl: (mod.mods_original_url ?? '').trim(),
+    // 原始正文（Markdown 或 HTML）与作者简介：简介清洗与爱发电入口提取都用它。
+    content: (mod.mods_content ?? '').trim(),
+    directions: (mod.mods_directions ?? '').trim(),
     descriptionParagraphs: description ? splitParagraphs(description) : splitParagraphs(mod.mods_content),
     descriptionSourceUrl: url,
   };
 }
 
-/** 扫描列表页窗口：按更新时间倒序取前 window 条，工单 02 只做候选，不碰详情。 */
+/** 游戏列表：拿到 3DM 内部 gameId，供 getModlist 按游戏过滤。 */
+export function parseGameList(payload) {
+  const games = payload?.data?.data;
+  if (!Array.isArray(games)) return [];
+  return games.map((game) => ({
+    gameId: String(game.id ?? ''),
+    name: (game.game_name ?? '').trim(),
+    ename: (game.game_ename ?? '').trim(),
+    path: (game.game_path ?? '').trim(),
+  })).filter((game) => game.gameId && game.name);
+}
+
+/** 扫描列表页窗口：按更新时间倒序取前 window 条；gameId 存在时按游戏过滤。 */
 export async function collectCandidates({
   window: windowSize = config.window,
+  gameId,
   fetchJson: fetcher = fetchJson,
   sleep = async () => {},
   pageSize = Math.min(windowSize, config.fetch.maxPageSize),
@@ -126,9 +149,11 @@ export async function collectCandidates({
   const url = `${config.sourceBase}/api/search/getModlist`;
   const seen = new Map();
   for (let page = 1; seen.size < windowSize && page <= 10; page += 1) {
+    const body = { page, pageSize: size, search: '', original: 0, time: 0, order: 0, gameType: 0 };
+    if (gameId !== undefined) body.gameId = [gameId];
     const payload = await fetcher(url, {
       method: 'POST',
-      body: { page, pageSize: size, search: '', original: 0, time: 0, order: 0, gameType: 0 },
+      body,
     });
     const entries = parseModList(payload);
     if (!entries.length) break;
@@ -140,6 +165,62 @@ export async function collectCandidates({
     if (seen.size < windowSize) await sleep(config.fetch.intervalMs);
   }
   return [...seen.values()].slice(0, windowSize);
+}
+
+/**
+ * 按已收录游戏逐游戏扫列表：getList 匹配本站游戏条目，再用 getModlist 的 gameId 过滤拉候选。
+ * 默认列表窗口关联率为 0 时，这条路径保证候选都落在已收录游戏上。
+ */
+export async function collectGameCandidates({
+  gameIndex = [],
+  aliases = {},
+  window: perGameWindow = config.perGameWindow,
+  fetchJson: fetcher = fetchJson,
+  sleep = async () => {},
+  pageSize = config.fetch.maxPageSize,
+  maxPages = 10,
+} = {}) {
+  if (!gameIndex.length) return { games: [], entries: [] };
+  const listUrl = `${config.sourceBase}/api/game/getList`;
+  const size = Math.min(pageSize, config.fetch.maxPageSize);
+  const matched = new Map();
+  let total = Infinity;
+  for (let page = 1; page <= maxPages && (page - 1) * size < total; page += 1) {
+    const payload = await fetcher(listUrl, { method: 'POST', body: { page, pageSize: size } });
+    const games = parseGameList(payload);
+    total = Number(payload?.data?.count ?? games.length);
+    if (!games.length) break;
+    for (const game of games) {
+      const match = matchGame({ gameName: game.name, gameEname: game.ename }, gameIndex, aliases);
+      if (!match || match.ambiguous || matched.has(match.slug)) continue;
+      matched.set(match.slug, {
+        gameId: game.gameId,
+        slug: match.slug,
+        title: match.title,
+        matchedBy: match.matchedBy,
+      });
+    }
+    if (page * size >= total) break;
+    await sleep(config.fetch.intervalMs);
+  }
+
+  const entries = [];
+  const seen = new Set();
+  for (const game of matched.values()) {
+    const gameEntries = await collectCandidates({
+      window: perGameWindow,
+      gameId: game.gameId,
+      fetchJson: fetcher,
+      sleep,
+    });
+    for (const entry of gameEntries) {
+      if (seen.has(entry.sourceId)) continue;
+      seen.add(entry.sourceId);
+      entries.push(entry);
+    }
+    await sleep(config.fetch.intervalMs);
+  }
+  return { games: [...matched.values()], entries };
 }
 
 /** 抓单个详情页。失败抛出，由调用方记入 detailFailed。 */

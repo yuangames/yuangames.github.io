@@ -10,5 +10,8 @@
   "scripts": {
     "collect": "node src/index.js",
     "check": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
   }
 }

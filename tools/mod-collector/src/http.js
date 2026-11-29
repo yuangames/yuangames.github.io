@@ -10,7 +10,7 @@ export class HttpError extends Error {
   }
 }
 
-async function rawFetch(url, { headers = {}, timeoutMs = 30_000, method, body } = {}) {
+async function rawFetch(url, { headers = {}, timeoutMs = 30_000, method, body, redirect = 'follow' } = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -23,6 +23,7 @@ async function rawFetch(url, { headers = {}, timeoutMs = 30_000, method, body } 
       },
       method,
       body,
+      redirect,
       signal: controller.signal,
     });
   } finally {
@@ -51,6 +52,46 @@ export async function fetchJson(url, options = {}, retries = 2) {
       if (attempt < retries) {
         await new Promise((resolve) => setTimeout(resolve, 800 * 2 ** attempt));
       }
+    }
+  }
+  throw lastError;
+}
+
+// 图床只认 3DM 自有域名：mod.3dmgame.com / assets-mod.3dmgame.com / dmod.3dmgame.com。
+const IMAGE_SUFFIX = '3dmgame.com';
+
+const allowedImageUrl = (value) => {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password
+      && (url.hostname === IMAGE_SUFFIX || url.hostname.endsWith(`.${IMAGE_SUFFIX}`));
+  } catch {
+    return false;
+  }
+};
+
+/** 图片二进制下载：初始 URL 与每一跳重定向都必须是 3DM 图床。 */
+export async function downloadBuffer(url, options = {}, retries = 2) {
+  let lastError;
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    try {
+      let current = url;
+      for (let redirects = 0; redirects <= 5; redirects += 1) {
+        if (!allowedImageUrl(current)) throw new HttpError(`图片域名不在允许列表：${current}`, 0);
+        const res = await rawFetch(current, { ...options, headers: {}, redirect: 'manual' });
+        if ([301, 302, 303, 307, 308].includes(res.status)) {
+          const location = res.headers.get('location');
+          if (!location) throw new HttpError(`图片重定向缺少 Location：${current}`, res.status);
+          current = new URL(location, current).href;
+          continue;
+        }
+        if (!res.ok) throw new HttpError(`HTTP ${res.status} for ${current}`, res.status);
+        return Buffer.from(await res.arrayBuffer());
+      }
+      throw new HttpError(`图片重定向次数过多：${url}`, 0);
+    } catch (error) {
+      lastError = error;
+      if (attempt < retries) await new Promise((resolve) => setTimeout(resolve, 600 * 2 ** attempt));
     }
   }
   throw lastError;

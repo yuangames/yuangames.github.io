@@ -7,10 +7,26 @@ import { config } from './config.js';
 
 export const STATE_VERSION = 1;
 
-export const emptyState = () => ({ version: STATE_VERSION, mods: {} });
+export const emptyState = () => ({ version: STATE_VERSION, mods: {}, retry: {}, abandoned: {} });
 
 /** 去重主键：游戏 slug + 来源站 mod id。 */
 export const modKey = ({ game, sourceId }) => `${game}|${sourceId}`;
+
+/** 稳定序列化：键排序后再拼接，保证同一份资料算出同一个哈希。 */
+export function stableStringify(value) {
+  if (Array.isArray(value)) return `[${value.map(stableStringify).join(',')}]`;
+  if (value && typeof value === 'object') {
+    return `{${Object.keys(value)
+      .sort()
+      .map((key) => `${JSON.stringify(key)}:${stableStringify(value[key])}`)
+      .join(',')}}`;
+  }
+  return JSON.stringify(value);
+}
+
+/** 内容哈希：决定已发布条目是否需要原地更新。 */
+export const hashMod = (mod) =>
+  crypto.createHash('sha256').update(stableStringify(mod)).digest('hex');
 
 export async function loadState({ file = config.paths.stateFile } = {}) {
   let text;

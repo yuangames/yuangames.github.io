@@ -16,14 +16,26 @@ export const config = {
   assetsBase: process.env.COLLECTOR_ASSETS_BASE ?? 'https://assets-mod.3dmgame.com',
   // 候选窗口：每轮从来源列表页取前 N 条 mod 扫描。
   window: int(process.env.COLLECTOR_MOD_WINDOW, 20),
-  // 单轮最多发布或更新几条；工单 02 只到候选管线，此限额留给工单 03。
+  // 按已收录游戏逐游戏扫列表时，每个游戏取前 N 条候选。
+  perGameWindow: int(process.env.COLLECTOR_PER_GAME_WINDOW, 5),
+  // 单轮最多发布或更新几条。
   perRunLimit: int(process.env.COLLECTOR_LIMIT, 10),
+  // 单轮最多抓多少条详情，避免逐游戏扫描把请求量放大到不可运行。
+  scanLimit: int(process.env.COLLECTOR_SCAN_LIMIT, 80),
 
   fetch: {
     timeoutMs: int(process.env.COLLECTOR_FETCH_TIMEOUT_MS, 30_000),
     retries: int(process.env.COLLECTOR_FETCH_RETRIES, 2),
     intervalMs: int(process.env.COLLECTOR_FETCH_INTERVAL_MS, 800),
     maxPageSize: 100,
+  },
+
+  image: {
+    maxWidth: 1920,
+    quality: 85,
+    maxBytes: 500 * 1024,
+    screenshotCount: 4,
+    repoBudget: 200 * 1024 * 1024,
   },
 
   paths: {

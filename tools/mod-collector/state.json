@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "mods": {
+    "game-the-witcher-3-wild-hunt-remastered|261926": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-261926",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261926"
+        }
+      ],
+      "hash": "fdb65dd654cf53eadba53d4b113738333bc9675ff098e977c95fd94002346eec",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|261909": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-261909",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261909"
+        }
+      ],
+      "hash": "31cb092142156b9498ec08440877e6fa576a9ce4b9764305807f59698e0dc598",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|261872": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-261872",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261872"
+        }
+      ],
+      "hash": "81397ff811a83f2989eda86f0fd9925c54bc89655ac74ad73db43b507deaae4c",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|261868": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-261868",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261868"
+        }
+      ],
+      "hash": "4caf877017f30b41f8228e9739b162746e17ea159e3679a872474d85bc252ec9",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|261866": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-261866",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261866"
+        }
+      ],
+      "hash": "0ed3741d5d695af9659b2a4e3528fa9ff8572c0f3d81bbb83219f1688efeb487",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-no-mans-sky|261742": {
+      "slug": "mod-no-mans-sky-261742",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261742"
+        }
+      ],
+      "hash": "a02e3c20308584c9c171270966906cdf9075e5a288944980751739938d5a0fc2",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-no-mans-sky|261557": {
+      "slug": "mod-no-mans-sky-261557",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261557"
+        }
+      ],
+      "hash": "6b135ee6c737c79c933001852526c2514b88040d4da95fb61e2ea999b9ba5d4c",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-no-mans-sky|260967": {
+      "slug": "mod-no-mans-sky-260967",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/260967"
+        }
+      ],
+      "hash": "8353547a3e15a83239c79d63f6b352009891d57d0de8abcd2d9adcc765ffe4e2",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-no-mans-sky|260963": {
+      "slug": "mod-no-mans-sky-260963",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/260963"
+        }
+      ],
+      "hash": "cd9b2f065b33b45b0a822d42c843c824c23c72e2d2b4cf3688df4717fbee4d43",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-no-mans-sky|260657": {
+      "slug": "mod-no-mans-sky-260657",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/260657"
+        }
+      ],
+      "hash": "793bebc3bded72bdc53a0c222a15be39d86043a22c9ff9f7179591748d2c8de6",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-grim-dawn|256670": {
+      "slug": "mod-grim-dawn-256670",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/256670"
+        }
+      ],
+      "hash": "ab6ac244c1288fcc124a8e2954b036ccf4718309fce490b1511416c06f6c0f47",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-grim-dawn|250303": {
+      "slug": "mod-grim-dawn-250303",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/250303"
+        }
+      ],
+      "hash": "1363f41a1ae409aa63fded44bb81b967ff93ecdc6372255bb2d948c7ca8b5a0a",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-grim-dawn|164864": {
+      "slug": "mod-grim-dawn-164864",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/164864"
+        }
+      ],
+      "hash": "cc2e4879d5159da6819cf1e5dc03e3f2d59e4b2385d744036342b7f97380cb0a",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-rimworld|221800": {
+      "slug": "mod-rimworld-221800",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/221800"
+        }
+      ],
+      "hash": "bee8ca39754deed4669007ba9eb0e69c59a0aee66f33914e4e058cae1858763d",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-rimworld|221240": {
+      "slug": "mod-rimworld-221240",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/221240"
+        }
+      ],
+      "hash": "f86029eb8c6e7d3fb8b7a022b7b20cfb8a3d25047e3f52b6f2c646caae42b08d",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-rimworld|221239": {
+      "slug": "mod-rimworld-221239",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/221239"
+        }
+      ],
+      "hash": "346887de09da9bf7daf93d019d6f66d5895b991704c463d0eb84ba2c62ab5a97",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-factorio|253171": {
+      "slug": "mod-factorio-253171",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/253171"
+        }
+      ],
+      "hash": "8cece7636bb01e63aaca3f2594788075ad3febee0ef708719b89eceff4c56220",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-factorio|217524": {
+      "slug": "mod-factorio-217524",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/217524"
+        }
+      ],
+      "hash": "4b09374ccdd85afef481279363c238e995ad6a9b3b54233c8e1df062806dc8e6",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-factorio|206602": {
+      "slug": "mod-factorio-206602",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/206602"
+        }
+      ],
+      "hash": "326c787dd014afec3179db039bd6841e1f2b6025f5c7973ec515c14bc4328399",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-factorio|216906": {
+      "slug": "mod-factorio-216906",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/216906"
+        }
+      ],
+      "hash": "24363e02c897b32ed3ee30d7a3d508715e11aec2c9aa0312ff854dab90300ca8",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-factorio|167362": {
+      "slug": "mod-factorio-167362",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/167362"
+        }
+      ],
+      "hash": "5330703c0f856f32a2f471103b435013b031ad2425c4d0b852a24ce4e8e915f6",
+      "publishedAt": "2026-11-29",
+      "retries": 0,
+      "abandonedReason": null
+    }
+  },
+  "retry": {
+    "game-grim-dawn|187808": {
+      "count": 2,
+      "reason": "质量门未过：cover-missing",
+      "title": "game-grim-dawn|187808",
+      "updatedAt": "2026-11-29"
+    },
+    "game-grim-dawn|204686": {
+      "count": 2,
+      "reason": "质量门未过：cover-missing",
+      "title": "game-grim-dawn|204686",
+      "updatedAt": "2026-11-29"
+    },
+    "game-rimworld|230775": {
+      "count": 2,
+      "reason": "质量门未过：cover-missing",
+      "title": "game-rimworld|230775",
+      "updatedAt": "2026-11-29"
+    },
+    "game-rimworld|222094": {
+      "count": 2,
+      "reason": "质量门未过：cover-missing",
+      "title": "game-rimworld|222094",
+      "updatedAt": "2026-11-29"
+    }
+  },
+  "abandoned": {}
+}
