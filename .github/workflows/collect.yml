@@ -24,6 +24,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # 推送只允许使用显式 PAT，避免 checkout 注入 GITHUB_TOKEN 认证头。
+          persist-credentials: false
 
       - name: Setup pnpm
         # 与 deploy.yml 保持一致（v6 是当前主线），版本号对齐 workbuddy/package.json 的 packageManager
@@ -48,12 +51,17 @@ jobs:
         run: pnpm install --frozen-lockfile
         working-directory: workbuddy
 
+      - name: Test collector
+        run: pnpm check
+        working-directory: tools/game-collector
+
       - name: Collect
         id: collect
         run: node src/index.js ${{ inputs.dry_run && '--dry-run' || '' }}
         working-directory: tools/game-collector
         env:
-          COLLECTOR_LIMIT: '3'
+          COLLECTOR_LIST_PAGES: ${{ vars.COLLECTOR_LIST_PAGES || '8' }}
+          COLLECTOR_LIMIT: ${{ vars.COLLECTOR_LIMIT || '10' }}
           COLLECTOR_LLM_BASE_URL: ${{ secrets.COLLECTOR_LLM_BASE_URL }}
           COLLECTOR_LLM_API_KEY: ${{ secrets.COLLECTOR_LLM_API_KEY }}
           COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
@@ -63,7 +71,7 @@ jobs:
       # 先验证再推送：frontmatter 有问题就在这一步失败，而不是等部署时才发现。
       - name: Verify site build
         if: ${{ !inputs.dry_run }}
-        run: pnpm build
+        run: pnpm check && pnpm build
         working-directory: workbuddy
         env:
           SITE_URL: https://yuangames.github.io
@@ -74,35 +82,4 @@ jobs:
           # GITHUB_TOKEN 产生的 push 不会触发新的工作流运行，deploy.yml 就不会被唤起。
           # 配了 PAT（COLLECTOR_PUSH_TOKEN，classic、repo 权限）才推得动部署。
           PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
-        run: |
-          set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          # 素材目录可能尚未创建（空库首跑），pathspec 会致命退出；先确保目录存在。
-          mkdir -p workbuddy/src/assets/games
-          git add -- workbuddy/src/content/articles workbuddy/src/assets/games tools/game-collector/state.json
-          if [ -z "$(git status --porcelain --untracked-files=no)" ]; then
-            echo '没有变更，跳过提交'
-            exit 0
-          fi
-          git commit -m 'collect(games): 自动采集游戏条目'
-
-          # 从网页复制 PAT 常带入尾部换行/空白，会使 git 报 URL malformed；这里统一剔除所有空白。
-          TOKEN="$(printf '%s' "${PUSH_TOKEN}" | tr -d '[:space:]')"
-          if [ -z "${TOKEN}" ]; then
-            echo '::warning::COLLECTOR_PUSH_TOKEN 为空：本次推送不会自动触发 deploy.yml，需手动推一次或点一次部署'
-            git push origin HEAD:main
-            exit 0
-          fi
-          # 只打印长度与前 4 位用于排查，绝不回显完整令牌
-          echo "PAT 校验：长度 ${#TOKEN}，前缀 ${TOKEN:0:4}"
-          if [[ ! "${TOKEN}" =~ ^[A-Za-z0-9_-]+$ ]]; then
-            echo '::warning::PAT 含非法字符，应为 ghp_ 或 github_pat_ 形式的字母数字串'
-          fi
-
-          # 用 Authorization 头而非把令牌拼进 URL：彻底绕开 URL 解析，且不落盘任何凭据文件。
-          AUTH="$(printf 'x-access-token:%s' "${TOKEN}" | base64 | tr -d '\n')"
-          if ! git -c http.extraHeader="Authorization: Basic ${AUTH}" push origin HEAD:main; then
-            echo '::warning::PAT 推送失败，回退用 GITHUB_TOKEN 推送：内容会入库，但本轮不会自动触发 deploy.yml'
-            git push origin HEAD:main
-          fi
+        run: bash tools/game-collector/scripts/commit-collection.sh

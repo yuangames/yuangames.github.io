@@ -1,6 +1,7 @@
 import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { gameGallerySchema } from './lib/game-gallery';
 
 // One row per desk. The id in desks.json IS the route segment (/world) and the value articles
 // put in `desk`, so there is no second slug field to fall out of sync with it.
@@ -32,6 +33,8 @@ const articles = defineCollection({
       heroCredit: z.string(), // a photograph that ships without its source is a liability
       // Where the plate crops when the cover lines sit over the picture.
       heroFocus: z.enum(['left', 'center', 'right']).default('center'),
+      // 新游戏必须六图齐全；旧文章不填则继续使用原有封面布局。
+      images: gameGallerySchema(image()).optional(),
       format: z.enum(['report', 'photoessay', 'brief']).default('report'),
       featured: z.boolean().default(false), // candidate for the home plate's cover lines
       // The article rail. `kind` is the discriminator: new rail blocks are added to this union
@@ -58,14 +61,57 @@ const articles = defineCollection({
       subtitle: z.string().optional(), // the original English name, under the Chinese title
       developer: z.string().optional(),
       publisher: z.string().optional(),
+      criticRating: z.number().int().min(1).max(100).nullable().optional(),
+      steamRating: z.number().positive().max(100).optional(),
+      steamReviewCount: z.number().int().positive().optional(),
+      languages: z.object({
+        interface: z.array(z.string()).optional(),
+        audio: z.array(z.string()).optional(),
+        subtitles: z.array(z.string()).optional(),
+        interfaceSource: z.enum(['steam', 'byrutgame']).optional(),
+        audioSource: z.enum(['steam', 'byrutgame']).optional(),
+        subtitlesSource: z.enum(['steam', 'byrutgame']).optional(),
+      }).optional(),
       releaseDate: z.coerce.date().optional(),
       genres: z.array(z.string()).optional(),
       platforms: z.array(z.string()).optional(),
       storeLinks: z.array(z.object({ label: z.string(), href: z.url() })).optional(),
-      pcMinimum: z.array(z.string()).optional(),
-      pcRecommended: z.array(z.string()).optional(),
+      pcMinimum: z.union([
+        z.array(z.string()),
+        z.object({
+          os: z.string().optional(), processor: z.string().optional(), memory: z.string().optional(),
+          graphics: z.string().optional(), storage: z.string().optional(), directx: z.string().optional(),
+          notes: z.string().optional(), source: z.enum(['steam', 'byrutgame']).optional(),
+        }),
+      ]).optional(),
+      pcRecommended: z.union([
+        z.array(z.string()),
+        z.object({
+          os: z.string().optional(), processor: z.string().optional(), memory: z.string().optional(),
+          graphics: z.string().optional(), storage: z.string().optional(), directx: z.string().optional(),
+          notes: z.string().optional(), source: z.enum(['steam', 'byrutgame']).optional(),
+        }),
+      ]).optional(),
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
+      descriptionParagraphs: z.array(z.string().trim().min(1)).min(1).optional(),
+      descriptionSourceUrl: z
+        .url()
+        .refine((value) => {
+          try {
+            const host = new URL(value).hostname.toLowerCase();
+            return host === 'byrutgame.org' || host.endsWith('.byrutgame.org');
+          } catch {
+            return false;
+          }
+        }, 'descriptionSourceUrl 必须来自 byrutgame')
+        .optional(),
+      version: z.string().optional(), // raw version string from the source page
+      sourceUpdatedAt: z.string().optional(), // source page's game-version update time
+      contentUpdatedAt: z.string().optional(), // collector's internal content refresh date
+      isConfirmed3A: z.boolean().optional(), // absent on articles collected before classification
+      developerSource: z.enum(['steam', 'byrutgame']).optional(),
+      publisherSource: z.enum(['steam', 'byrutgame']).optional(),
       // A guide series files one game's walkthrough across several pages, so a desk list would
       // otherwise print N cards that all open the same story. Absent means single-page, which
       // is every article written before the field existed.
@@ -83,6 +129,12 @@ const articles = defineCollection({
         .string()
         .refine((value) => !/https?:\/\//i.test(value), 'sourceLine 不能含链接')
         .optional(),
+    }).superRefine((article, context) => {
+      if (!article.images) return;
+      const src = typeof article.hero === 'string' ? article.hero : (article.hero as { src?: string })?.src;
+      if (!src?.endsWith('/cover.webp')) {
+        context.addIssue({ code: 'custom', path: ['hero'], message: '六图画廊的封面必须为仓库内 cover.webp' });
+      }
     }),
 });
 

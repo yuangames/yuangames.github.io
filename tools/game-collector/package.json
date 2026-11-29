@@ -9,6 +9,7 @@
   },
   "scripts": {
     "collect": "node src/index.js",
+    "backfill": "node src/backfill.js",
     "check": "node --test \"test/*.test.js\""
   },
   "dependencies": {

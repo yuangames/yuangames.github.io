@@ -1,6 +1,6 @@
 # 03 采集脚本
 
-Status: open
+Status: resolved
 
 Type: task
 

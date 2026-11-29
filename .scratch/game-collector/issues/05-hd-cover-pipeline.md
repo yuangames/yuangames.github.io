@@ -4,9 +4,13 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] 已发布条目的封面长边不低于 616px，且不再出现 231x87
 - [ ] 某一档素材返回 404 时自动降到下一档，不中断该篇发布
 - [ ] 配图按原始宽度保留，不被压缩上限截断
 - [ ] 单张体积与图床累计预算上限行为不变
+
+## Comments
+
+- 2026-11-28：管理性合并到 18「顶部六图本地化与展示」。本票不再单独跟踪；新规范改为 byrutgame 图片优先、Steam 兜底，并要求封面 1 张、截图 4 张、Logo 1 张。

@@ -2,57 +2,79 @@
 // The structured half of a collected game entry: who made it, when it shipped, what it needs
 // and where to get it legitimately. Nothing here prints on a news or review piece -- the whole
 // block is skipped unless at least one field is present, so the editorial articles are
-// untouched.
+// untouched. `details` places language, requirements and store facts after the description.
 import { site } from '../../config';
 import { formatDate, type Item } from '../../lib/content';
+import { gameClassification, gameDescriptionAttribution, gameLanguageRows, gameRatingRows, gameSpecRows } from '../../lib/game-meta';
+import GameDescription from './GameDescription.astro';
 import { t } from '../../i18n';
 
-const { item } = Astro.props as { item: Item };
+const { item, details = false } = Astro.props as { item: Item; details?: boolean };
 const ui = t(Astro.currentLocale ?? site.locale);
 const d = item.data;
 
 const specs = [
-  { label: ui.minimumSpecs, lines: d.pcMinimum },
-  { label: ui.recommendedSpecs, lines: d.pcRecommended },
-].filter((group): group is { label: string; lines: string[] } => !!group.lines && group.lines.length > 0);
+  { label: ui.minimumSpecs, group: d.pcMinimum, source: !Array.isArray(d.pcMinimum) ? d.pcMinimum?.source : undefined },
+  { label: ui.recommendedSpecs, group: d.pcRecommended, source: !Array.isArray(d.pcRecommended) ? d.pcRecommended?.source : undefined },
+].map((group) => ({ ...group, rows: gameSpecRows(group.group, {
+  os: ui.specOs, processor: ui.specProcessor, memory: ui.specMemory, graphics: ui.specGraphics,
+  storage: ui.specStorage, directx: ui.specDirectx, notes: ui.specNotes,
+}) }))
+  .filter((group) => group.rows.length > 0);
 
+const ratings = gameRatingRows(d, ui);
+const languages = gameLanguageRows(d.languages, {
+  interface: ui.interfaceLanguage, audio: ui.audioLanguage, subtitles: ui.subtitlesLanguage, noAudio: ui.noAudio,
+});
 const hasList = (list: string[] | undefined) => !!list && list.length > 0;
 const showSpecs = specs.length > 0;
 const showStore = hasList(d.storeLinks?.map((link) => link.href));
-// 资料出处由「获取途径」里的源站按钮承担，页面末尾不再单设来源行。
-const show = !!(
-  d.subtitle ||
+const classification = gameClassification(d);
+const showDescription = !!gameDescriptionAttribution(d);
+// The full source address is visible below the store links, not hidden behind a button label.
+const showFacts = !!(
   d.developer ||
   d.publisher ||
   d.releaseDate ||
   hasList(d.genres) ||
   hasList(d.platforms) ||
-  showSpecs ||
-  showStore
+  classification ||
+  d.version ||
+  d.sourceUpdatedAt ||
+  d.criticRating !== undefined ||
+  d.steamRating ||
+  d.steamReviewCount
 );
+const showDetails = languages.length > 0 || showDescription || showSpecs || showStore || !!d.sourceUrl;
+const show = details ? showDetails : showFacts;
 ---
+
 {
   show && (
     <section class="border-foreground mt-8 border-t-2 pt-5" aria-label={ui.gameInfo}>
       <h2 class="font-mono text-xs font-semibold uppercase">{ui.gameInfo}</h2>
 
-      <dl class="mt-4 grid gap-y-3 text-base">
-        {d.subtitle && (
-          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
-            <dt class="text-muted font-mono text-xs uppercase">{ui.originalName}</dt>
-            <dd class="font-ui">{d.subtitle}</dd>
-          </div>
-        )}
+      {!details && <dl class="mt-4 grid gap-y-3 text-base">
         {d.developer && (
           <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
             <dt class="text-muted font-mono text-xs uppercase">{ui.developer}</dt>
-            <dd>{d.developer}</dd>
+            <dd>
+              {d.developer}
+              {d.developerSource === 'byrutgame' && (
+                <span class="text-muted font-mono text-xs">（{ui.sourceSiteFallback}）</span>
+              )}
+            </dd>
           </div>
         )}
         {d.publisher && (
           <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
             <dt class="text-muted font-mono text-xs uppercase">{ui.publisher}</dt>
-            <dd>{d.publisher}</dd>
+            <dd>
+              {d.publisher}
+              {d.publisherSource === 'byrutgame' && (
+                <span class="text-muted font-mono text-xs">（{ui.sourceSiteFallback}）</span>
+              )}
+            </dd>
           </div>
         )}
         {d.releaseDate && (
@@ -73,24 +95,79 @@ const show = !!(
             <dd>{d.platforms.join(' / ')}</dd>
           </div>
         )}
-      </dl>
+        {ratings.map((row) => (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{row.label}</dt>
+            <dd>{row.value}</dd>
+          </div>
+        ))}
+        {classification && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.classification}</dt>
+            <dd class="font-ui font-semibold">{classification}</dd>
+          </div>
+        )}
+        {d.version && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.sourceVersion}</dt>
+            <dd>{d.version}</dd>
+          </div>
+        )}
+        {d.sourceUpdatedAt && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.sourceUpdatedAt}</dt>
+            <dd>{d.sourceUpdatedAt}</dd>
+          </div>
+        )}
+      </dl>}
 
-      {showSpecs && (
+      {details && <GameDescription item={item} />}
+
+      {details && languages.length > 0 && (
+        <div class="mt-6">
+          <h3 class="font-mono text-xs font-semibold uppercase">{ui.languageSupport}</h3>
+          <dl class="mt-3 grid gap-y-3 text-base">
+            {languages.map((language) => (
+              <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+                <dt class="text-muted font-mono text-xs uppercase">{language.label}</dt>
+                <dd>
+                  {language.value}
+                  {language.fallback && <span class="text-muted font-mono text-xs">（{ui.sourceEditionLanguages}）</span>}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      )}
+
+      {details && showSpecs && (
         <div class="mt-6 grid gap-6 sm:grid-cols-2">
           {specs.map((group) => (
             <div>
-              <h3 class="font-mono text-xs font-semibold uppercase">{group.label}</h3>
-              <ul class="text-muted mt-3 list-disc space-y-1 pl-4 text-sm">
-                {group.lines.map((line) => (
-                  <li>{line}</li>
-                ))}
-              </ul>
+              <h3 class="font-mono text-xs font-semibold uppercase">
+                {group.label}
+                {group.source === 'byrutgame' && <span class="text-muted font-normal">（{ui.sourceSiteSpecs}）</span>}
+              </h3>
+              {group.group && Array.isArray(group.group) ? (
+                <ul class="text-muted mt-3 list-disc space-y-1 pl-4 text-sm">
+                  {group.group.map((line) => <li>{line}</li>)}
+                </ul>
+              ) : (
+                <dl class="mt-3 grid gap-y-2 text-sm">
+                  {group.rows.map((row) => (
+                    <div class="grid grid-cols-[4.5rem_1fr] gap-3">
+                      {row.label && <dt class="text-muted font-mono text-xs uppercase">{row.label}</dt>}
+                      <dd>{row.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
             </div>
           ))}
         </div>
       )}
 
-      {d.storeLinks && d.storeLinks.length > 0 && (
+      {details && d.storeLinks && d.storeLinks.length > 0 && (
         <div class="mt-6">
           <h3 class="font-mono text-xs font-semibold uppercase">{ui.whereToBuy}</h3>
           <ul class="mt-3 flex flex-wrap gap-2">
@@ -110,6 +187,19 @@ const show = !!(
         </div>
       )}
 
+      {details && d.sourceUrl && (
+        <div class="mt-6">
+          <h3 class="font-mono text-xs font-semibold uppercase">{ui.sourceUrl}</h3>
+          <a
+            class="mt-3 block break-all font-mono text-sm underline"
+            href={d.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {d.sourceUrl}
+          </a>
+        </div>
+      )}
     </section>
   )
 }

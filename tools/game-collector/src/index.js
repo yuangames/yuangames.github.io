@@ -1,36 +1,79 @@
 // 采集主流程。分阶段、单条容错：任何一条失败都只是被跳过并记原因，不会拖垮整轮。
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { randomUUID } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
 import { config } from './config.js';
-import { collectCandidates } from './source.js';
-import { resolve as resolveSteam } from './steam.js';
+import { collectCandidates, collectTopCandidates, fetchDetail } from './source.js';
+import { buildCandidateReport, loadWhitelist, renderCandidateReport } from './selection.js';
+import { isReleasedPcGame, resolve as resolveSteam } from './steam.js';
 import { toChineseGenres } from './genres.js';
 import { fetchImages } from './images.js';
-import { writeBody } from './llm.js';
 import { renderArticle, slugify, writeArticle } from './article.js';
 import { hashGame, loadState, saveState } from './state.js';
 import { lookupWikiName } from './wiki.js';
-import { candidatesFromLlm, translateFromService } from './translate.js';
+import { candidatesFromLlm, translateDescriptionParagraphs, translateFromService } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
+import { gameReviewReasons, publicationReady, requiredGameReasons } from './quality.js';
+export { gameReviewReasons } from './quality.js';
+import { hasRequirements } from './requirements.js';
+
+const LANGUAGE_KINDS = ['interface', 'audio', 'subtitles'];
+
+/** 语言按类别取主来源；Steam 明确返回空数组时表示该类别无支持，不得被来源站覆盖。 */
+function mergeLanguages(steam, source) {
+  const result = {};
+  for (const kind of LANGUAGE_KINDS) {
+    const steamValues = Array.isArray(steam?.[kind]) ? steam[kind] : undefined;
+    const sourceValues = Array.isArray(source?.[kind]) ? source[kind] : undefined;
+    const values = steamValues ?? sourceValues ?? [];
+    result[kind] = [...new Set(values)];
+    result[`${kind}Source`] = steamValues ? 'steam' : sourceValues ? 'byrutgame' : undefined;
+  }
+  return result;
+}
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const today = () => new Date().toISOString().slice(0, 10);
 
-async function readJson(file, fallback) {
-  try {
-    return JSON.parse(await fs.readFile(file, 'utf8'));
-  } catch {
-    return fallback;
+/** 扫描窗口合并：榜单优先、sourceId/appid 去重，详情失败保留条目并标记待审。 */
+export async function prepareDailyCandidates(topEntries, listEntries, whitelist = [], options = {}) {
+  const fetch = options.fetchDetail ?? fetchDetail;
+  const bySource = new Map(listEntries.map((entry) => [entry.sourceId, entry]));
+  const topIds = new Set(topEntries.map((entry) => entry.sourceId));
+  for (const entry of topEntries) bySource.set(entry.sourceId, { ...bySource.get(entry.sourceId), ...entry });
+  const ordered = [...topEntries.map((entry) => bySource.get(entry.sourceId)), ...[...bySource.values()].filter((entry) => !topIds.has(entry.sourceId))];
+  const seenAppids = new Set();
+  const entries = [];
+  for (const entry of ordered) {
+    if (entry.appid && seenAppids.has(String(entry.appid))) continue;
+    if (entry.appid) seenAppids.add(String(entry.appid));
+    let detail = null;
+    let detailError = '';
+    try {
+      detail = await fetch(entry.url);
+    } catch (error) {
+      detailError = error.message;
+    }
+    entries.push({ ...entry, detail, detailError });
   }
-}
-
-/** 3A 倾向评分：源站热度为主，厂牌与配置完整度为辅。 */
-function score(game) {
-  let value = Math.log10((game.downloads ?? 0) + 1) * 2;
-  if (game.major) value += 4;
-  if (game.pcRecommended?.length) value += 1;
-  return value;
+  const report = buildCandidateReport(entries, whitelist, { today: options.today });
+  for (const entry of [...report.candidates, ...report.excluded]) {
+    let reviewReason = '';
+    if (entry.detailError) {
+      reviewReason = `detail-fetch-failed`;
+      entry.reasonCodes.push(reviewReason);
+      entry.reasons.push(`详情页抓取失败，待复核：${entry.detailError}`);
+    } else if (!entry.releaseDate) {
+      reviewReason = 'release-status-unknown';
+      entry.reasonCodes.push(reviewReason);
+      entry.reasons.push('未能确认正式发售日期，待复核');
+    }
+    if (!reviewReason) continue;
+    entry.needsReview = true;
+    if (entry.decision !== 'excluded') entry.decision = 'pending-review';
+  }
+  return { report, entries };
 }
 
 /** 采集进度主键：优先 Steam appid，缺失时退回源站 sourceId。 */
@@ -41,9 +84,13 @@ export const MAX_RETRIES = 3;
 
 /** 记录一次解析失败；返回 true 表示已放弃该条目。 */
 export function recordFailure(state, entry, reason) {
+  state.retry ??= {};
+  state.abandoned ??= {};
+  state.aliases ??= {};
   const key = gameKey(entry);
+  if (entry.sourceId) state.aliases[entry.sourceId] = key;
   const attempt = (state.retry[key]?.count ?? 0) + 1;
-  state.retry[key] = { count: attempt, title: entry.title, reason };
+  state.retry[key] = { count: attempt, title: entry.title ?? entry.nameCn ?? key, reason };
   if (attempt >= MAX_RETRIES) {
     state.abandoned[key] = { ...state.retry[key], abandonedAt: today() };
     delete state.retry[key];
@@ -56,6 +103,15 @@ export function recordFailure(state, entry, reason) {
 /** 清空某条目的待重试计数（成功即销账）。 */
 export function clearRetry(state, game) {
   delete state.retry[gameKey(game)];
+}
+
+function resolutionFailureReason(game, fallback) {
+  if (!game) return fallback;
+  const reasons = [...new Set([...(game.reviewReasons ?? []), ...requiredGameReasons(game)])];
+  if (game.descriptionStatus !== 'ready') {
+    reasons.push(`简介待审：${game.descriptionReviewReason || 'missing-description'}`);
+  }
+  return reasons.join(',') || fallback;
 }
 
 const normalizeKey = (text) =>
@@ -73,11 +129,9 @@ function pureChinese(name, nameEn) {
   if (en && out.toLowerCase().includes(en.toLowerCase())) {
     out = out.replace(new RegExp(en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig'), ' ');
   }
-  // Steam 偶有「名 (后缀)」的残渣，连同空括号一并清掉。
+  // 官方中文名里的重制版、资料片等后缀是标题的一部分，不做截断。
   out = out
     .replace(/[\s:：\-–—]*[（(]\s*[)）]/g, '')
-    // DLC、资料片一类的扩展名不属于游戏本体名，整体剔除。
-    .replace(/\s*(?:Expansion\s*|—\s*|- |-|:\s*).*$/i, '')
     .replace(/\s{2,}/g, ' ')
     .replace(/^[\s:：\-–—]+|[\s:：\-–—]+$/g, '')
     .trim();
@@ -88,10 +142,13 @@ function pureChinese(name, nameEn) {
  * 中文译名解析：Steam 官方名优先，其次站内词表，再次维基检索，
  * 最后才交给机器翻译。返回 { nameCn, source }，source 用于落库与词表回写。
  */
-async function chineseName(game, confirmedMap) {
+async function chineseName(game, confirmedMap, existingNameCn) {
   const key = normalizeKey(game.nameEn);
   if (game.nameCn && game.nameCn !== game.nameEn) {
     return { nameCn: pureChinese(game.nameCn, game.nameEn), source: 'steam' };
+  }
+  if (existingNameCn && existingNameCn !== game.nameEn && /[一-鿿]/.test(existingNameCn)) {
+    return { nameCn: pureChinese(existingNameCn, game.nameEn), source: 'existing-article' };
   }
   if (confirmedMap[key]) return { nameCn: pureChinese(confirmedMap[key], game.nameEn), source: 'map' };
 
@@ -110,60 +167,98 @@ async function chineseName(game, confirmedMap) {
   return null;
 }
 
-async function resolveGame(entry, confirmedMap, majorStudios) {
-  const raw = await resolveSteam(entry);
+function isByrutgameUrl(value) {
+  try {
+    const host = new URL(value).hostname.toLowerCase();
+    return host === 'byrutgame.org' || host.endsWith('.byrutgame.org');
+  } catch {
+    return false;
+  }
+}
+
+export async function resolveGame(entry, confirmedMap, options = {}) {
+  const resolve = options.resolveSteam ?? resolveSteam;
+  const translateDescription = options.translateDescription ?? translateDescriptionParagraphs;
+  const raw = await resolve(entry);
   if (!raw) return null;
-  // 免费游玩不在 3A 范围，不占用重试额度（属于明确的排除而非失败）。
-  if (raw.isFree) {
-    console.log(`[steam] ${entry.title} 是免费游玩，不在 3A 范围，跳过`);
+  // 候选范围只要求正式发售的 PC 游戏；免费不作为额外排除条件。
+  if (!isReleasedPcGame(raw, options.currentDate ?? today())) {
+    console.log(`[steam] ${entry.title} 不是已发售 PC 游戏，跳过`);
     return null;
   }
 
   const genres = await toChineseGenres(raw.genres);
-  const resolved = await chineseName(raw, confirmedMap);
+  const resolved = await chineseName(raw, confirmedMap, options.existingNameCn);
   if (!resolved) return null;
   const { nameCn, source: nameSource } = resolved;
+  const detail = entry.detail ?? {};
+  const developer = raw.developer || detail.developer || '';
+  const publisher = raw.publisher || detail.publisher || '';
+  const platforms = ['PC', ...(raw.platforms ?? []).filter((platform) => platform !== 'Windows')];
+  const sourceUrl = detail.url || entry.url;
+  let descriptionStatus = 'pending-review';
+  let descriptionReviewReason = detail.descriptionError || 'missing-description';
+  let descriptionParagraphs;
+  if (!detail.descriptionError && Array.isArray(detail.descriptionParagraphs) && detail.descriptionParagraphs.length > 0) {
+    if (!isByrutgameUrl(sourceUrl)) {
+      descriptionReviewReason = 'invalid-description-source';
+    } else {
+      try {
+        const translated = await translateDescription(detail.descriptionParagraphs);
+        const paragraphs = translated?.paragraphs;
+        if (!Array.isArray(paragraphs) || paragraphs.length !== detail.descriptionParagraphs.length) {
+          throw Object.assign(new Error('翻译段落数量与原文不一致'), { code: 'paragraph-count-mismatch' });
+        }
+        if (paragraphs.some((paragraph) => typeof paragraph !== 'string')) {
+          throw Object.assign(new Error('翻译结果包含非文本段落'), { code: 'translation-format' });
+        }
+        if (paragraphs.some((paragraph) => !paragraph.trim())) {
+          throw Object.assign(new Error('翻译结果包含空段落'), { code: 'translation-empty-paragraph' });
+        }
+        descriptionParagraphs = paragraphs;
+        descriptionStatus = 'ready';
+        descriptionReviewReason = '';
+      } catch (error) {
+        descriptionReviewReason = error.code || 'translation-failed';
+      }
+    }
+  }
   const game = {
     ...entry,
     ...raw,
     nameCn,
     nameSource,
+    // 新采集页面必须给出分类；没有确认依据时明确标为 3A 候选，不能省略成无分类。
+    isConfirmed3A: entry.isConfirmed3A === true,
+    criticRating: Number.isInteger(raw.criticRating) && raw.criticRating > 0 && raw.criticRating <= 100
+      ? raw.criticRating
+      : null,
     genres,
+    platforms,
+    developer,
+    developerSource: raw.developer ? 'steam' : detail.developer ? 'byrutgame' : undefined,
+    publisher,
+    publisherSource: raw.publisher ? 'steam' : detail.publisher ? 'byrutgame' : undefined,
+    languages: mergeLanguages(raw.languages, detail.languages),
+    pcMinimum: hasRequirements(raw.pcMinimum) ? raw.pcMinimum : detail.pcMinimum,
+    pcRecommended: hasRequirements(raw.pcRecommended) ? raw.pcRecommended : detail.pcRecommended,
+    url: sourceUrl,
+    sourceUrl,
+    sourceVersion: detail.sourceVersion,
+    sourceUpdatedAt: detail.sourceUpdatedAt,
+    descriptionStatus,
+    descriptionReviewReason,
+    descriptionParagraphs,
+    descriptionSourceUrl: descriptionStatus === 'ready' ? sourceUrl : undefined,
     tags: [...genres.slice(0, 3), '游戏库'],
     deckLine:
       `${raw.developer || '原开发团队'} 开发、${raw.publisher || '发行方'} 发行` +
       `${raw.releaseText ? `，${raw.releaseText} 发售` : ''}的${genres[0] || '动作'}作品。`,
     coverAlt: `${nameCn}（${raw.nameEn}）官方封面图`,
   };
-  game.major = majorStudios.has(game.developer) || majorStudios.has(game.publisher);
+  game.reviewReasons = gameReviewReasons(game);
+  game.needsReview = game.reviewReasons.length > 0;
   return game;
-}
-
-/** 种子池：按热度取一批候选，逐个查 Steam，再用 3A 评分收敛到 seedPoolSize 款。 */
-async function seedPool(candidates, confirmedMap, majorStudios, state) {
-  const ranked = candidates
-    .filter((entry) => (entry.year || 0) >= config.minYear)
-    .sort((a, b) => (b.downloads || 0) - (a.downloads || 0))
-    .slice(0, config.scorePoolSize);
-
-  const resolved = [];
-  for (const entry of ranked) {
-    // Steam 对请求频率敏感，串行加节流比并发碰运气稳。
-    const game = await resolveGame(entry, nameTable.confirmed, majorStudios);
-    if (game) {
-      clearRetry(state, game);
-      resolved.push(game);
-    } else {
-      recordFailure(state, entry, 'Steam 解析失败');
-    }
-    await sleep(350);
-  }
-
-  return resolved
-    .map((game) => ({ game, score: score(game) }))
-    .sort((a, b) => b.score - a.score)
-    .slice(0, config.seedPoolSize)
-    .map(({ game }) => game);
 }
 
 async function uniqueSlug(base, taken) {
@@ -175,133 +270,295 @@ async function uniqueSlug(base, taken) {
   return slug;
 }
 
-async function publish(game, state, taken, dryRun, nameTable) {
-  const slug = await uniqueSlug(game.nameEn || game.title, taken);
-  console.log(`[publish] ${game.nameCn} -> /games/${slug}`);
-
-  // 译名一经使用即按来源落表：可信来源进 confirmed，机翻进 pending。
-  if (!dryRun && absorbName(nameTable, game.nameEn, game.nameCn, game.nameSource)) {
-    console.log(`[namemap] 已收录 ${game.nameEn} <- ${game.nameCn}（${game.nameSource}）`);
+export async function publish(game, state, taken, dryRun, nameTable, options = {}) {
+  if (!publicationReady(game)) {
+    const reason = resolutionFailureReason(game, 'missing-description');
+    recordFailure(state, game, reason);
+    console.warn(`[publish] ${game.nameCn} 资料待审，本轮不发布：${reason}`);
+    return false;
   }
+  const key = String(game.appid ?? game.sourceId);
+  const previous = state.games[key];
+  const slug = previous?.slug ?? options.slug ?? await uniqueSlug(game.nameEn || game.title, taken);
+  console.log(`[publish] ${game.nameCn} -> /games/${slug}${previous ? '（更新）' : ''}`);
 
-  // dry-run 只演算不落盘，封面路径先占位，便于检视生成的 frontmatter。
-  const images = dryRun
-    ? [{ role: 'cover', url: '', file: path.join(config.paths.assets, slug, 'cover.webp') }]
-    : await fetchImages(game, slug);
-  if (images.length === 0) {
-    console.warn(`[publish] ${game.nameCn} 未取到封面，跳过本轮`);
+  // Names enter the map only after the article and gallery transaction succeeds.
+
+  // 图片先准备但延迟提交；六图不全时只记待审，绝不覆盖旧文章。
+  let imagePublication;
+  let images;
+  try {
+    if (dryRun) {
+      images = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'].map((role) => ({
+        role, url: '', source: 'byrutgame', file: path.join(config.paths.assets, slug, `${role}.webp`),
+      }));
+    } else {
+      const prepared = await (options.fetchImages ?? fetchImages)(game, slug, { deferCommit: true });
+      // 兼容既有测试边界直接返回图片数组；正式实现返回可提交、可回滚的发布句柄。
+      imagePublication = Array.isArray(prepared) ? null : prepared;
+      images = imagePublication?.images ?? prepared;
+    }
+  } catch (error) {
+    recordFailure(state, game, `图片采集失败：${error.message}`);
+    console.warn(`[publish] ${game.nameCn} 六图未齐，进入待审：${error.message}`);
     return false;
   }
 
-  const body = dryRun ? '（dry-run，不写正文）' : await writeBody(game);
-  const markdown = renderArticle({ game, images, body, slug });
+  let markdown;
+  try {
+    // Game pages render only the validated .game_desc translation, never generic body copy.
+    const body = '';
+    markdown = renderArticle({
+      game: {
+        ...game,
+        publishedAt: previous?.postedAt ?? options.postedAt,
+        contentUpdatedAt: (options.today ?? today)(),
+      },
+      images, slug,
+      date: (options.today ?? today)(),
+    });
+  } catch (error) {
+    await imagePublication?.rollback();
+    throw error;
+  }
 
   if (dryRun) {
     console.log(markdown.split('\n').slice(0, 22).join('\n'));
     return true;
   }
 
-  const file = await writeArticle(slug, markdown);
+  try {
+    await imagePublication?.commit();
+  } catch (error) {
+    recordFailure(state, game, `图片提交失败：${error.message}`);
+    console.warn(`[publish] ${game.nameCn} 图片提交失败：${error.message}`);
+    return false;
+  }
+
+  let file;
+  const articleFile = options.articleFile ?? path.join(config.paths.articles, `${slug}.md`);
+  const cleanupTargets = options.removeAfterWrite ?? [];
+  let previousArticle = null;
+  if (cleanupTargets.length) {
+    try { previousArticle = await fs.readFile(articleFile, 'utf8'); }
+    catch (error) { if (error.code !== 'ENOENT') throw error; }
+  }
+  try {
+    file = await (options.writeArticle ?? writeArticle)(slug, markdown);
+  } catch (error) {
+    try {
+      await imagePublication?.rollback();
+    } catch (restoreError) {
+      throw new Error(`文章写入失败且图片回滚失败：${error.message}`, { cause: restoreError });
+    }
+    throw error;
+  }
+  const rename = options.rename ?? fs.rename;
+  const cleanupBackups = [];
+  try {
+    for (const target of cleanupTargets) {
+      if (path.resolve(target) === path.resolve(articleFile)) throw new Error('回填清理不得删除 canonical 文章');
+      try { await fs.access(target); }
+      catch (error) { if (error.code === 'ENOENT') continue; throw error; }
+      const backup = `${target}.${process.pid}.${randomUUID()}.backup`;
+      await rename(target, backup);
+      cleanupBackups.push({ target, backup });
+    }
+  } catch (error) {
+    const rollbackErrors = [error];
+    for (const { target, backup } of cleanupBackups.reverse()) {
+      try { await rename(backup, target); }
+      catch (restoreError) { rollbackErrors.push(restoreError); }
+    }
+    try {
+      if (previousArticle !== null) await (options.writeArticle ?? writeArticle)(slug, previousArticle);
+      else await fs.rm(file, { force: true });
+    } catch (restoreError) {
+      rollbackErrors.push(restoreError);
+    }
+    try { await imagePublication?.rollback(); }
+    catch (restoreError) { rollbackErrors.push(restoreError); }
+    if (rollbackErrors.length > 1) throw new AggregateError(rollbackErrors, '重复条目清理与回滚失败');
+    throw error;
+  }
+  await imagePublication?.finish();
+  for (const { backup } of cleanupBackups) {
+    await fs.rm(backup, { recursive: true, force: true }).catch((error) => {
+      console.warn(`[publish] 重复条目备份清理失败，保留 ${backup}：${error.message}`);
+    });
+  }
+  if (absorbName(nameTable, game.nameEn, game.nameCn, game.nameSource)) {
+    console.log(`[namemap] 已收录 ${game.nameEn} <- ${game.nameCn}（${game.nameSource}）`);
+  }
   // appid 为主键：同一款游戏只占一条；资料变化时原地更新，发布日期不变。
-  const key = String(game.appid ?? game.sourceId);
   state.games[key] = {
     slug,
     hash: hashGame(game),
-    postedAt: state.games[key]?.postedAt ?? today(),
-    updatedAt: today(),
+    postedAt: previous?.postedAt ?? options.postedAt ?? (options.today ?? today)(),
+    updatedAt: (options.today ?? today)(),
     file,
     sourceId: game.sourceId ?? null,
   };
-  state.aliases[game.sourceId] = key;
+  clearRetry(state, game);
+  state.aliases ??= {};
+  if (game.sourceId) state.aliases[game.sourceId] = key;
   return true;
+}
+
+const artifactsComplete = async (record, options = {}) => {
+  if (!record?.slug) return false;
+  // state 可能来自其它 runner 或工作树；产物位置只按当前配置与稳定 slug 解析。
+  const article = path.join(options.articlesDir ?? config.paths.articles, `${record.slug}.md`);
+  const files = [article, ...['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']
+    .map((role) => path.join(options.assetsDir ?? config.paths.assets, record.slug, `${role}.webp`))];
+  try {
+    for (const file of files) {
+      const stat = await fs.stat(file);
+      if (!stat.isFile() || stat.size === 0) return false;
+    }
+    return true;
+  } catch (error) {
+    if (error.code === 'ENOENT') return false;
+    throw error;
+  }
+};
+
+const publishedRecord = (state, game) => {
+  const key = gameKey(game);
+  return state.games[key]
+    ?? (game.sourceId ? state.games[state.aliases?.[game.sourceId]] : undefined);
+};
+
+const hasRetry = (state, game) => {
+  const key = gameKey(game);
+  return Boolean(state.retry?.[key] || (game.sourceId && state.retry?.[state.aliases?.[game.sourceId]]));
+};
+
+/**
+ * 每日增量入口：重新解析全部已确认候选，重试优先；发布限额同时覆盖新增与更新。
+ * 写入前完成所有质量门，任何失败只推进重试计数，不触碰旧文章和发布记录。
+ */
+export async function runDaily(report, entries, state, nameTable, options = {}) {
+  const resolve = options.resolveGame ?? resolveGame;
+  const publishEntry = options.publish ?? publish;
+  const wait = options.sleep ?? sleep;
+  const limit = Number.isInteger(options.limit) && options.limit >= 0 ? options.limit : 10;
+  const candidates = report.candidates
+    .map((candidate) => {
+      const entry = entries.find((item) => item.sourceId === candidate.sourceId || item.appid === candidate.appid) ?? {};
+      return {
+        ...candidate, ...entry,
+        isConfirmed3A: candidate.isConfirmed3A,
+        confirmation: candidate.confirmation,
+      };
+    })
+    .filter((entry) => !state.abandoned?.[gameKey(entry)]
+      && !(entry.sourceId && state.abandoned?.[state.aliases?.[entry.sourceId]]));
+  candidates.sort((left, right) => Number(hasRetry(state, right)) - Number(hasRetry(state, left)));
+  const result = { added: 0, updated: 0, unchanged: 0, retried: 0, failed: 0, abandoned: 0 };
+  const todo = [];
+  const seenGames = new Set();
+  state.pool = [];
+
+  const processCandidate = async (entry) => {
+    const retried = hasRetry(state, entry);
+    if (retried) result.retried += 1;
+    let game;
+    try {
+      game = await resolve(entry, nameTable.confirmed ?? {});
+      if (game) {
+        state.pool.push(game);
+        if (!publicationReady(game)) {
+          recordFailure(state, game, resolutionFailureReason(game, '资料待审'));
+          result.failed += 1;
+          if (state.abandoned[gameKey(game)]) result.abandoned += 1;
+          await wait(350);
+          return;
+        }
+      } else {
+        recordFailure(state, entry, 'Steam 解析失败');
+        result.failed += 1;
+        if (state.abandoned[gameKey(entry)]) result.abandoned += 1;
+        await wait(350);
+        return;
+      }
+    } catch (error) {
+      recordFailure(state, game ?? entry, error.message);
+      result.failed += 1;
+      if (state.abandoned[gameKey(game ?? entry)]) result.abandoned += 1;
+      await wait(350);
+      return;
+    }
+    const key = gameKey(game);
+    if (seenGames.has(key)) {
+      state.aliases ??= {};
+      if (game.sourceId) state.aliases[game.sourceId] = key;
+      await wait(350);
+      return;
+    }
+    seenGames.add(key);
+    const previous = publishedRecord(state, game);
+    const complete = await (options.artifactsComplete ?? artifactsComplete)(previous, options);
+    if (previous?.hash === hashGame(game) && complete) {
+      result.unchanged += 1;
+    } else {
+      todo.push({ game, previous });
+    }
+    await wait(350);
+  };
+
+  // 已发布条目每天都刷新；未发布候选只在剩余发布额度内解析，避免把全榜单都跑一遍 Steam 与翻译。
+  const published = candidates.filter((entry) => publishedRecord(state, entry));
+  const unpublished = candidates.filter((entry) => !publishedRecord(state, entry));
+  for (const entry of published) await processCandidate(entry);
+  const remaining = Math.max(0, limit - todo.length);
+  for (const entry of unpublished.slice(0, remaining)) await processCandidate(entry);
+  const taken = new Set([
+    ...(options.taken ?? []),
+    ...Object.values(state.games).map((record) => record.slug),
+  ]);
+  const selected = todo.slice(0, limit);
+  for (const { game, previous } of selected) {
+    try {
+      const written = await publishEntry(game, state, taken, options.dryRun ?? false, nameTable, options);
+      if (written) {
+        if (previous) result.updated += 1;
+        else result.added += 1;
+      } else {
+        result.failed += 1;
+        if (state.abandoned[gameKey(game)]) result.abandoned += 1;
+      }
+    } catch (error) {
+      recordFailure(state, game, error.message);
+      result.failed += 1;
+      if (state.abandoned[gameKey(game)]) result.abandoned += 1;
+    }
+  }
+  return result;
 }
 
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
-  const [studioData, nameTable] = await Promise.all([
-    readJson(config.paths.majorStudios, { studios: [] }),
-    loadNameMap(),
-  ]);
-  const majorStudios = new Set((studioData.studios ?? []).map((name) => name.toLowerCase()));
+  const nameTable = await loadNameMap();
+  const whitelist = await loadWhitelist();
 
-  const candidates = await collectCandidates();
-  console.log(`[source] 候选条目 ${candidates.length} 条`);
+  // TOP 250 是硬性候选来源：抓取失败时整轮失败，不能静默用不完整候选继续发布。
+  const topEntries = await collectTopCandidates();
+  const listEntries = await collectCandidates();
+  console.log(`[source] TOP ${topEntries.length} 条，列表 ${listEntries.length} 条（${config.listPages} 页窗口）`);
+
+  const { report, entries } = await prepareDailyCandidates(topEntries, listEntries, whitelist);
+  console.log(`[report]\n${renderCandidateReport(report)}`);
 
   const state = await loadState();
-
-  // 待重试的条目优先补采，避免因一次网络抖动永久漏掉一款游戏。
-  const retryEntries = Object.entries(state.retry)
-    .map(([key, record]) => ({
-      sourceId: state.aliases?.[key] ?? key,
-      appid: key,
-      title: record.title,
-      url: candidates.find((entry) => String(entry.sourceId) === key)?.url ?? '',
-      year: 0,
-      downloads: Number.MAX_SAFE_INTEGER,
-      cover: '',
-    }))
-    .filter((entry) => entry.url);
-  if (retryEntries.length) {
-    console.log(`[retry] 待补采 ${retryEntries.length} 条`);
-    for (const entry of retryEntries) {
-      const game = await resolveGame(entry, nameTable.confirmed, majorStudios);
-      if (game) {
-        clearRetry(state, game);
-        if (!state.pool.some((item) => gameKey(item) === gameKey(game))) state.pool.push(game);
-      } else {
-        recordFailure(state, entry, 'Steam 解析仍未成功');
-      }
-      await sleep(350);
-    }
-  }
-
-  if (state.seeded) {
-    const known = new Set(state.pool.map((entry) => entry.sourceId));
-    const fresh = candidates
-      .filter((entry) => !known.has(entry.sourceId) && (entry.year || 0) >= config.minYear)
-      .sort((a, b) => (b.downloads || 0) - (a.downloads || 0))
-      .slice(0, 20);
-    for (const entry of fresh) {
-      const game = await resolveGame(entry, nameTable.confirmed, majorStudios);
-      if (game) {
-        clearRetry(state, game);
-        state.pool.push(game);
-      } else {
-        recordFailure(state, entry, 'Steam 解析失败');
-      }
-      await sleep(350);
-    }
-    if (state.pool.length > config.maxPool) state.pool = state.pool.slice(0, config.maxPool);
-    console.log(`[pool] 增量后 ${state.pool.length} 款`);
-  } else {
-    state.pool = await seedPool(candidates, nameTable.confirmed, majorStudios, state);
-    state.seeded = true;
-    console.log(`[pool] 种子池 ${state.pool.length} 款`);
-  }
-
-  const byOldestFirst = (a, b) =>
-    (a.releaseYear ?? 9999) - (b.releaseYear ?? 9999) || (b.downloads || 0) - (a.downloads || 0);
-
-  const published = new Set(Object.keys(state.games));
-  const queue = state.pool.filter((game) => !published.has(gameKey(game))).sort(byOldestFirst);
-  const todo = queue.slice(0, config.perRunLimit);
-
-  console.log(`[run] 待发布 ${todo.length} 篇${dryRun ? '（dry-run）' : ''}`);
-  // 幂等：已存在的文件名和已发布的 slug 都算占用，重复运行不会再造一条。
+  // 已存在的文件名也参与占用，迁移或手工补稿后仍不会另造重复 URL。
   const files = await fs.readdir(config.paths.articles).catch(() => []);
-  const taken = new Set(
-    files
-      .filter((name) => name.endsWith('.md'))
-      .map((name) => name.slice(0, -3))
-      .concat(Object.values(state.games).map((record) => record.slug)),
-  );
-  for (const game of todo) {
-    try {
-      await publish(game, state, taken, dryRun, nameTable);
-    } catch (error) {
-      console.error(`[run] ${game.nameCn} 失败：${error.message}`);
-    }
-  }
+  const taken = files.filter((name) => name.endsWith('.md')).map((name) => name.slice(0, -3));
+  const result = await runDaily(report, entries, state, nameTable, {
+    dryRun, limit: config.perRunLimit, taken,
+  });
+  state.seeded = true;
+  console.log(`[run] ${JSON.stringify(result)}${dryRun ? '（dry-run）' : ''}`);
 
   if (!dryRun) {
     await saveNameMap(nameTable);

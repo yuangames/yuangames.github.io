@@ -1,6 +1,6 @@
 # 02 内容模型扩展与游戏信息表
 
-Status: open
+Status: resolved
 
 Type: task
 

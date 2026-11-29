@@ -39,7 +39,7 @@ export function absorbName(map, nameEn, nameCn, source) {
   map.pending ??= {};
   // 已有正式词条时不再记录机翻结果，避免待核对区与正式结论互相矛盾。
   if (map.confirmed[key]) return false;
-  if (source === 'steam' || source === 'wiki') {
+  if (source === 'steam' || source === 'wiki' || source === 'existing-article') {
     map.confirmed[key] = nameCn;
     delete map.pending[key];
     return true;

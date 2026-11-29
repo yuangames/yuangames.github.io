@@ -11,30 +11,44 @@ pnpm collect          # 正式运行
 pnpm collect -- --dry-run   # 只演算，不写文件
 ```
 
-GitHub Actions 每日自动跑一次（见 `.github/workflows/collect.yml`），也支持手动触发。
+GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用 `COLLECTOR_LIST_PAGES` 调整）；默认最多**发布或更新 10 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam 与翻译解析。
+
+## 候选与分类
+
+- 进入 TOP 250，或详情页任一下载规格 ≥8GB，即进入候选队列。
+- 仅收录已在 PC 正式发售的游戏；未发售、抢先体验、非官方模拟器或移植内容排除。免费游戏不因价格额外排除。
+- 候选满足质量门即可发布，页面分类为“PC · 3A 候选”；只有白名单或人工确认才显示“PC · 3A”。
+- 排序以 TOP 250 / 已确认 3A 优先，其余为 8GB 候选；同优先级按来源站下载量降序。
 
 ## 流水线
 
-列表抓取 → 3A 评分选池 → Steam 取中文名与官方素材 → 压缩图片入库 → 撰写中文正文 → 生成 Markdown → 更新 `state.json` → 提交推送。
+扫描 TOP 250 与配置窗口 → 按 appid 去重、重试优先 → 校验正式发售 PC 资格与候选分类 → Steam 补充中文名、元数据与官方素材 → 完整翻译 `.game_desc` → 准备六图并转为本地 WebP → 质量门 → 原子发布文章与图片 → 原子写入 `state.json` → 站点构建验证 → 提交并用 PAT 推送 → 触发 Pages 部署。
 
-任一环节失败只跳过当前条目并记录原因，不影响整轮。
+除 Metacritic 可显示“暂无”外，必填字段、完整中文简介和六图齐全后才允许发布。Steam 好评率与评价数量均为硬必填。单款缺字段、翻译失败或图片失败时保留旧内容、记录待重试，连续三次失败后转入放弃清单；这类单款失败不阻断整轮，但构建或 PAT 推送失败必须让工作流显式失败。
 
 ## 配置
 
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIST_PAGES` | 8 | 抓前几页列表构成候选池 |
-| `COLLECTOR_SEED_POOL_SIZE` | 50 | 首期收录上限 |
-| `COLLECTOR_MAX_POOL` | 200 | 增量模式下池子上限 |
-| `COLLECTOR_LIMIT` | 3 | 单次最多发布篇数 |
-| `COLLECTOR_MIN_YEAR` | 2015 | 早于该年份不收录 |
-| `COLLECTOR_MAX_IMAGES` | 5 | 每篇图片上限（含封面） |
-| `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL` | 空 | OpenAI 兼容接口；留空则用模板正文 |
+| `COLLECTOR_LIST_PAGES` | 8 | 每轮扫描的列表页深度，与 TOP 250 合并；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_LIMIT` | 10 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` | 空 | OpenAI 兼容接口；三项齐备才可自动翻译 `.game_desc`，缺失时相关条目待审，不改用模板正文 |
+| `COLLECTOR_TRANSLATOR_URL` | 空 | 可选的公共译名服务；留空关闭该降级层，不影响其他译名来源 |
+
+GitHub Actions 的 Secret 名称、权限与失败语义见 [SECRETS.md](SECRETS.md)。Steam 公开商店接口与官方素材无需 API 密钥。
 
 ## 内容边界
 
-只采集事实性元数据与正版信息，写入 Steam 正版商店链接、官方配置需求与官方图。**不采集也不发布任何下载链接、种子、破解或绕过 DRM 的安装步骤**。详见 `docs/adr/0001-collection-content-boundary.md`。
+只采集事实性元数据与正版信息，写入 Steam 正版商店链接、官方配置需求与官方图。**仅翻译来源站详情页的 `.game_desc`**；不采集、翻译或发布下载链接、种子、磁力、网盘、破解、激活绕过、DRM 绕过步骤及其他来源站正文。详见 `docs/adr/0001-collection-content-boundary.md` 与 `docs/adr/0004-game-description-translation.md`。
 
-## 幂等
+## 六图与原子发布
 
-`state.json` 随仓库提交，记录每款的 slug、资料哈希与发布时间。重复运行不会重复发帖；资料变化时只刷新已有文章。文件名占用同样参与去重。
+每篇固定为 `cover.webp`、`shot-1.webp` 至 `shot-4.webp`、`logo.webp` 共 6 张本地 WebP，全部带中文 alt。图片优先 byrutgame、Steam 官方素材兜底，不外链图床；不足或处理失败即待审。规则见 `docs/game-content-template.md` 与 ADR-0005。
+
+文章与六图按同一版本提交：图片先暂存，文章原子替换；任一写入或切换失败都恢复旧文章与旧图，新文章失败则清理新图。`state.json` 在同目录临时文件写入后原子替换，并在文章、图片与状态一致后随同提交。内容变化只原地更新，URL 与首次发布日期不变。
+
+## 幂等与推送
+
+`state.json` 随仓库提交，以 Steam appid 为主键、sourceId 为别名，记录每款的 slug、资料哈希、首次发布时间与内容更新时间。重复运行不会重复发帖；临时失败进入待重试队列，连续三次失败后转入放弃清单并保留原因。
+
+推送必须使用 `COLLECTOR_PUSH_TOKEN`。该 PAT 为空或 PAT 推送失败时，`Commit and push` 必须显式失败；不得回退到 `GITHUB_TOKEN` 并把未触发部署的推送报告为成功。成功推送 `main` 后，`Deploy to GitHub Pages` 应针对同一提交运行；端到端验收必须同时核对 Collect 提交、Pages run 与线上 HTTP 页面。
