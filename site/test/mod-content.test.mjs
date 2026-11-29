@@ -108,7 +108,7 @@ test('mod 条目按所属游戏、作者、下载信息、版本、简介、来�
   };
   await fs.writeFile(articleFile, `---
 title: "测试模组"
-deck: "用于验证 MOD 条目渲染。"
+deck: "用于验证 MOD 渲染。"
 desk: mods
 byline: ["yuangames-games"]
 date: 2026-11-29
