@@ -1,0 +1,31 @@
+---
+// mod 条目的截图画廊：0–4 张，仓库内 WebP。与 GameGallery 同一套排版，只是没有 Logo，
+// 也不要求凑满四张——docs/mods-template.md 第 6 节。
+import { Image } from 'astro:assets';
+import type { Item } from '../../lib/content';
+import { t } from '../../i18n';
+import { site } from '../../config';
+
+const { item } = Astro.props as { item: Item };
+const ui = t(Astro.currentLocale ?? site.locale);
+const images = item.data.images && !('logo' in item.data.images) ? item.data.images : undefined;
+---
+{images && images.screenshots.length > 0 && (
+  <section class:list={['mx-auto mt-8 max-w-content px-4']} aria-label={ui.modScreenshots}>
+    <div class="grid gap-5 sm:grid-cols-2">
+      {images.screenshots.map((screenshot, index) => (
+        <figure>
+          <Image
+            class="aspect-video w-full object-cover"
+            src={screenshot}
+            alt={images.screenshotAlts[index]}
+            widths={[640, 960, 1400, 1920]}
+            format="webp"
+            loading="lazy"
+            sizes="(min-width: 640px) 42rem, 100vw"
+          />
+        </figure>
+      ))}
+    </div>
+  </section>
+)}

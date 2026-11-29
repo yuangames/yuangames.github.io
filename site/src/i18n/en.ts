@@ -21,6 +21,7 @@ export default {
   // The fact sheet on a collected game entry.
   gameInfo: 'Game details',
   gameScreenshots: 'Game screenshots',
+  modScreenshots: 'Mod screenshots',
   originalName: 'Original title',
   developer: 'Developer',
   publisher: 'Publisher',
@@ -58,6 +59,20 @@ export default {
   recommendedSpecs: 'Recommended specs',
   whereToBuy: 'Where to buy',
   source: 'Source',
+
+  // The fact sheet on a mod entry. Downloads are grouped by the kind of entry they are.
+  modInfo: 'Mod details',
+  modGame: 'Game',
+  modAuthor: 'Author',
+  modSource: 'Source site',
+  modVersion: 'Version',
+  modUpdatedAt: 'Updated',
+  modDownloads: 'Downloads',
+  modDownloadNetdisk: 'Netdisk',
+  modDownloadPage: 'Page',
+  modDownloadAfdian: 'Support',
+  modCode: 'Code',
+  modDescription: 'Description',
 
   // Counts and datelines. `stories` is what a folio counts.
   by: 'By',

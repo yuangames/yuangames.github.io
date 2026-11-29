@@ -1,11 +1,12 @@
 import { z } from 'astro/zod';
 
-const chinese = (value: string) => /[一-鿿]/.test(value);
-const localWebp = (value: unknown) => {
+/** 中文 alt、仓库内 WebP 与固定文件名三条规则由游戏六图与 mod 截图画廊共用。 */
+export const chinese = (value: string) => /[一-鿿]/.test(value);
+export const localWebp = (value: unknown) => {
   const src = typeof value === 'string' ? value : (value as { src?: unknown })?.src;
   return typeof src === 'string' && !/^https?:\/\//i.test(src) && /\.webp$/i.test(src);
 };
-const namedWebp = (name: string) => (value: unknown) => localWebp(value) && String(
+export const namedWebp = (name: string) => (value: unknown) => localWebp(value) && String(
   typeof value === 'string' ? value : (value as { src: string }).src,
 ).endsWith(`/${name}.webp`);
 

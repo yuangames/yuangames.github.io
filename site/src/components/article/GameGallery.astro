@@ -5,7 +5,8 @@ import { t } from '../../i18n';
 import { site } from '../../config';
 
 const { item } = Astro.props as { item: Item };
-const images = item.data.images;
+// `images` 是游戏六图与 mod 截图画廊的联合；这里只接游戏那一支。
+const images = item.data.images && 'logo' in item.data.images ? item.data.images : undefined;
 const ui = t(Astro.currentLocale ?? site.locale);
 ---
 {images && (

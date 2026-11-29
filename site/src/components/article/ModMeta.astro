@@ -1,0 +1,147 @@
+---
+// 模组条目的结构化一半：所属游戏、作者、来源、下载信息、版本与简介。页面顺序见
+// docs/mods-template.md 第 4 节。与 GameMeta 一样整块只在有内容时出现，
+// 所以旧稿件与其它栏目一个字都不多印。
+import { site } from '../../config';
+import { articleHref, type Article, type Item } from '../../lib/content';
+import { modDownloadGroups } from '../../lib/mod-meta';
+import { t } from '../../i18n';
+
+const { item, game } = Astro.props as { item: Item; game?: Article };
+const ui = t(Astro.currentLocale ?? site.locale);
+const d = item.data;
+const groups = modDownloadGroups(d.downloadLinks, {
+  netdisk: ui.modDownloadNetdisk,
+  page: ui.modDownloadPage,
+  afdian: ui.modDownloadAfdian,
+});
+const paragraphs = d.descriptionParagraphs ?? [];
+const showDescription = paragraphs.length > 0;
+const show = !!(
+  game ||
+  d.modAuthor ||
+  d.sourceName ||
+  d.modVersion ||
+  d.sourceUpdatedAt ||
+  groups.length > 0 ||
+  showDescription ||
+  d.sourceUrl
+);
+---
+
+{
+  show && (
+    <section class="border-foreground mt-8 border-t-2 pt-5" aria-label={ui.modInfo}>
+      <h2 class="font-mono text-xs font-semibold uppercase">{ui.modInfo}</h2>
+
+      <dl class="mt-4 grid gap-y-3 text-base">
+        {game && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.modGame}</dt>
+            <dd>
+              <a class="underline" href={articleHref(game)}>
+                {game.data.title}
+              </a>
+            </dd>
+          </div>
+        )}
+        {d.modAuthor && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.modAuthor}</dt>
+            <dd>{d.modAuthor}</dd>
+          </div>
+        )}
+        {d.sourceName && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.modSource}</dt>
+            <dd>{d.sourceName}</dd>
+          </div>
+        )}
+      </dl>
+
+      {groups.length > 0 && (
+        <div class="mt-6">
+          <h3 class="font-mono text-xs font-semibold uppercase">{ui.modDownloads}</h3>
+          <div class="mt-3 space-y-4">
+            {groups.map((group) => (
+              <div>
+                <h4 class="text-muted font-mono text-xs uppercase">{group.label}</h4>
+                <ul class="mt-2 flex flex-wrap gap-2">
+                  {group.links.map((link) => (
+                    <li class="flex items-baseline gap-2">
+                      <a
+                        class="border-foreground hover:text-primary border px-3 py-1.5 font-ui text-sm no-underline"
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {link.label}
+                      </a>
+                      {(link.code || link.size || link.version) && (
+                        <span class="text-muted font-mono text-xs">
+                          {link.code && `${ui.modCode}：${link.code}`}
+                          {link.size && ` · ${link.size}`}
+                          {link.version && ` · ${link.version}`}
+                        </span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {(d.modVersion || d.sourceUpdatedAt) && (
+        <dl class="mt-6 grid gap-y-3 text-base">
+          {d.modVersion && (
+            <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+              <dt class="text-muted font-mono text-xs uppercase">{ui.modVersion}</dt>
+              <dd>{d.modVersion}</dd>
+            </div>
+          )}
+          {d.sourceUpdatedAt && (
+            <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+              <dt class="text-muted font-mono text-xs uppercase">{ui.modUpdatedAt}</dt>
+              <dd>{d.sourceUpdatedAt}</dd>
+            </div>
+          )}
+        </dl>
+      )}
+
+      {showDescription && (
+        <div class="mt-6">
+          <h3 class="font-mono text-xs font-semibold uppercase">{ui.modDescription}</h3>
+          <div class="mt-3 space-y-4 text-base leading-relaxed">
+            {paragraphs.map((paragraph) => (
+              <p>{paragraph}</p>
+            ))}
+          </div>
+          {d.descriptionSourceUrl && (
+            <p class="text-muted mt-4 font-mono text-xs break-all">
+              {ui.sourceUrl}：
+              <a class="underline" href={d.descriptionSourceUrl} target="_blank" rel="noopener noreferrer">
+                {d.descriptionSourceUrl}
+              </a>
+            </p>
+          )}
+        </div>
+      )}
+
+      {d.sourceUrl && (
+        <div class="mt-6">
+          <h3 class="font-mono text-xs font-semibold uppercase">{ui.sourceUrl}</h3>
+          <a
+            class="mt-3 block break-all font-mono text-sm underline"
+            href={d.sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {d.sourceUrl}
+          </a>
+        </div>
+      )}
+    </section>
+  )
+}

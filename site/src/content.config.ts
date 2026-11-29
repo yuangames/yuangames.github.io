@@ -2,6 +2,8 @@ import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { gameGallerySchema } from './lib/game-gallery';
+import { modGallerySchema } from './lib/mod-gallery';
+import { modDownloadLinkSchema } from './lib/mod-meta';
 
 // One row per desk. The id in desks.json IS the route segment (/world) and the value articles
 // put in `desk`, so there is no second slug field to fall out of sync with it.
@@ -33,8 +35,9 @@ const articles = defineCollection({
       heroCredit: z.string(), // a photograph that ships without its source is a liability
       // Where the plate crops when the cover lines sit over the picture.
       heroFocus: z.enum(['left', 'center', 'right']).default('center'),
-      // 新游戏必须六图齐全；旧文章不填则继续使用原有封面布局。
-      images: gameGallerySchema(image()).optional(),
+      // 新游戏必须六图齐全；mod 条目用同一 images 字段装 0–4 张截图（见 docs/mods-template.md）。
+      // 旧文章不填则继续使用原有封面布局。
+      images: z.union([gameGallerySchema(image()), modGallerySchema(image())]).optional(),
       format: z.enum(['report', 'photoessay', 'brief']).default('report'),
       featured: z.boolean().default(false), // candidate for the home plate's cover lines
       // The article rail. `kind` is the discriminator: new rail blocks are added to this union
@@ -95,23 +98,22 @@ const articles = defineCollection({
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
       descriptionParagraphs: z.array(z.string().trim().min(1)).min(1).optional(),
-      descriptionSourceUrl: z
-        .url()
-        .refine((value) => {
-          try {
-            const host = new URL(value).hostname.toLowerCase();
-            return host === 'byrutgame.org' || host.endsWith('.byrutgame.org');
-          } catch {
-            return false;
-          }
-        }, 'descriptionSourceUrl 必须来自 byrutgame')
-        .optional(),
+      // 游戏简介的译文只来自 byrutgame；mods 栏目是 ADR-0006 的明示例外，来源可以是任何站点。
+      // 这条边界因此在文章级 superRefine 里按 desk 判断，而不是写死在字段上。
+      descriptionSourceUrl: z.url().optional(),
       version: z.string().optional(), // raw version string from the source page
       sourceUpdatedAt: z.string().optional(), // source page's game-version update time
       contentUpdatedAt: z.string().optional(), // collector's internal content refresh date
       isConfirmed3A: z.boolean().optional(), // absent on articles collected before classification
       developerSource: z.enum(['steam', 'byrutgame']).optional(),
       publisherSource: z.enum(['steam', 'byrutgame']).optional(),
+      // 模组条目的结构化一半，字段口径见 docs/mods-template.md。与游戏条目一样全部可选：
+      // 新闻、评测、攻略都没有这些字段，ModMeta 只渲染存在的内容。
+      // `game` 存游戏条目的 slug 文本，采集器负责校验它存在；渲染时按 slug 反查并链接。
+      game: z.string().optional(),
+      modAuthor: z.string().optional(),
+      modVersion: z.string().optional(), // 来源页的原始版本字符串
+      downloadLinks: z.array(modDownloadLinkSchema).optional(),
       // A guide series files one game's walkthrough across several pages, so a desk list would
       // otherwise print N cards that all open the same story. Absent means single-page, which
       // is every article written before the field existed.
@@ -130,6 +132,18 @@ const articles = defineCollection({
         .refine((value) => !/https?:\/\//i.test(value), 'sourceLine 不能含链接')
         .optional(),
     }).superRefine((article, context) => {
+      // ADR-0001 的边界不因 mods 例外放宽：游戏简介的中文译文仍然只能来自 byrutgame，
+      // 而模组条目的简介可以来自任何来源站（ADR-0006）。
+      if (article.desk.id !== 'mods' && article.descriptionSourceUrl) {
+        const host = new URL(article.descriptionSourceUrl).hostname.toLowerCase();
+        if (host !== 'byrutgame.org' && !host.endsWith('.byrutgame.org')) {
+          context.addIssue({
+            code: 'custom',
+            path: ['descriptionSourceUrl'],
+            message: 'descriptionSourceUrl 必须来自 byrutgame',
+          });
+        }
+      }
       if (!article.images) return;
       const src = typeof article.hero === 'string' ? article.hero : (article.hero as { src?: string })?.src;
       if (!src?.endsWith('/cover.webp')) {

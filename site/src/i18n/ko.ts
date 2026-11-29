@@ -17,6 +17,7 @@ const ko: Strings = {
 
   gameInfo: '게임 정보',
   gameScreenshots: '게임 스크린샷',
+  modScreenshots: '모드 스크린샷',
   originalName: '원제',
   developer: '개발사',
   publisher: '배급사',
@@ -53,6 +54,19 @@ const ko: Strings = {
   recommendedSpecs: '권장 사양',
   whereToBuy: '구매처',
   source: '출처',
+
+  modInfo: 'MOD 정보',
+  modGame: '해당 게임',
+  modAuthor: '제작자',
+  modSource: '출처 사이트',
+  modVersion: '버전',
+  modUpdatedAt: '업데이트',
+  modDownloads: '다운로드 정보',
+  modDownloadNetdisk: '넷디스크',
+  modDownloadPage: '페이지',
+  modDownloadAfdian: '후원',
+  modCode: '추출 코드',
+  modDescription: '모드 소개',
 
   by: '글',
   minutes: (n) => `${n}분`,

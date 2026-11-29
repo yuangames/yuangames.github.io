@@ -7,7 +7,7 @@
 // A series article carries its pages in `pages` and prints the series spine at its foot; a
 // single-page article passes nothing and renders exactly as it did before series existed.
 import { Image } from 'astro:assets';
-import { render } from 'astro:content';
+import { getEntry, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Author from '../common/Author.astro';
 import Plate from '../common/Plate.astro';
@@ -16,6 +16,8 @@ import Rail from './Rail.astro';
 import Rundown from './Rundown.astro';
 import GameMeta from './GameMeta.astro';
 import GameGallery from './GameGallery.astro';
+import ModMeta from './ModMeta.astro';
+import ModGallery from './ModGallery.astro';
 import Pager from './Pager.astro';
 import { blog, site } from '../../config';
 import {
@@ -44,7 +46,14 @@ const authors = await getAuthors(article);
 
 const essay = item.data.format === 'photoessay';
 const gameEntry = item.desk.id === 'games';
-const gameGallery = gameEntry && item.data.images;
+const modEntry = item.desk.id === 'mods';
+// `images` 是游戏六图与 mod 截图画廊的联合：游戏有 logo，mod 没有，靠它区分。
+const gallery = item.data.images;
+const gameGallery = gameEntry && gallery && 'logo' in gallery ? gallery : undefined;
+const modGallery = modEntry && gallery && !('logo' in gallery) ? gallery : undefined;
+// 所属游戏按 slug 反查；查不到或仍是草稿时不印链接，其余字段照常渲染。
+const game = modEntry && item.data.game ? await getEntry('articles', item.data.game) : undefined;
+const modGame = game && !game.data.draft ? game : undefined;
 const blocks = item.data.rail ?? [];
 // 系列的多页在推荐池里同样只占一席：否则同一故事的续页会互相成为「相关阅读」。
 const pool = collapseSeries(await presentAll(await getArticles((other) => other.id !== article.id)));
@@ -184,6 +193,7 @@ const jsonLd = [
       </figure>
     )
   }
+  {modGallery && <ModGallery item={item} />}
   {essay && item.data.heroCaption && (
     <p class:list={[shell, 'text-muted mx-auto px-4 pt-6 font-mono text-[0.6875rem]']}>
       {item.data.heroCaption}
@@ -201,6 +211,7 @@ const jsonLd = [
         scrolling inside its own box. */}
     <div class="article-body max-w-content min-w-0">
       <GameMeta item={item} />
+      {modEntry && <ModMeta item={item} game={modGame} />}
       <Content />
       {gameEntry && <GameMeta item={item} details />}
       {pages.length > 1 && <Pager pages={pages} current={article.data.page ?? 1} />}

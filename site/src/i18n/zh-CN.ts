@@ -13,6 +13,7 @@ export default {
 
   gameInfo: '游戏资料',
   gameScreenshots: '游戏截图',
+  modScreenshots: '模组截图',
   originalName: '原名',
   developer: '开发商',
   publisher: '发行商',
@@ -49,6 +50,20 @@ export default {
   recommendedSpecs: '推荐配置',
   whereToBuy: '获取途径',
   source: '资料来源',
+
+  // 模组条目的资料区：下载信息按入口类型分组。
+  modInfo: 'MOD 资料',
+  modGame: '所属游戏',
+  modAuthor: '作者',
+  modSource: '来源站',
+  modVersion: '版本',
+  modUpdatedAt: '更新时间',
+  modDownloads: '下载信息',
+  modDownloadNetdisk: '网盘',
+  modDownloadPage: '页面',
+  modDownloadAfdian: '赞助',
+  modCode: '提取码',
+  modDescription: '模组简介',
 
   // Counts and datelines. `stories` 是版次统计用的量词。
   by: '作者',
