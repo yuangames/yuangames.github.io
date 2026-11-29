@@ -18,10 +18,12 @@
 │   └── lighthouserc.cjs
 ├── tools/game-collector/  # 游戏库定时采集器（独立依赖与锁文件）
 ├── tools/guide-collector/ # 攻略定时采集器（独立依赖与锁文件，随工单 02 落地）
+├── tools/mod-collector/   # MOD 定时采集器（独立依赖与锁文件，随工单 01–09 落地）
 ├── .github/workflows/
 │   ├── deploy.yml          # 构建并部署到 GitHub Pages
 │   ├── collect.yml         # 每日采集游戏条目并提交
-│   └── collect-guides.yml  # 每日采集攻略系列并提交（随工单 05 落地）
+│   ├── collect-guides.yml  # 每日采集攻略系列并提交（随工单 05 落地）
+│   └── collect-mods.yml    # 每日采集模组条目并提交（随工单 07 落地）
 └── docs/                 # agent 约定与 ADR
 ```
 
@@ -51,7 +53,7 @@
 | 首页 | `/` | 是 | — |
 | 游戏库 | `games` | 是 | 可开始 |
 | 攻略 | `guides` | 是 | 已就绪，由 guide-collector 供给 |
-| MOD | `mods` | 是 | 规划中（mod-collector） |
+| MOD | `mods` | 是 | 已就绪，由 mod-collector 供给 |
 | 关于 | `/colophon` | 是 | — |
 | 新闻 | `news` | 否（仅 `footer`） | 待注册 |
 | 评测 | `reviews` | 否（仅 `footer`） | 待注册 |
@@ -61,7 +63,7 @@
 
 ### 当前内容状态
 
-示例与旧演示稿件已清空。**游戏库由 `tools/game-collector` 每日自动填充**，从零开始累积；**攻略由 `tools/guide-collector` 按多页系列供给**；**MOD 栏目已注册，采集器与规范设计中**，见 [`.scratch/mod-collector/spec.md`](.scratch/mod-collector/spec.md)；其它栏目需手动维护。
+示例与旧演示稿件已清空。**游戏库由 `tools/game-collector` 每日自动填充**，从零开始累积；**攻略由 `tools/guide-collector` 按多页系列供给**；**MOD 由 `tools/mod-collector` 供给，首批 21 条 3DM MOD 站条目已在库**（`/mods` 可见），工单与规格见 [`.scratch/mod-collector/spec.md`](.scratch/mod-collector/spec.md)；其它栏目需手动维护。
 
 站点在**零文章**状态下可正常构建与部署：`/colophon` 的「开站于」字段会自动省略，各栏目页存在但列表为空。因此采集器尚未产出首批条目时，线上站点依然可用、部署不会失败。
 
@@ -123,7 +125,7 @@ TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC
 
 可用环境变量：`COLLECTOR_SOURCE_BASE`、`COLLECTOR_LIST_PAGES`、`COLLECTOR_LIMIT`，以及 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` 和可选 `COLLECTOR_TRANSLATOR_URL`。简介翻译所需 LLM 三项缺失时相关条目待审，不使用模板正文替代。
 
-> 新闻 / 评测 / 电竞目前没有采集器，按下方方式二手动维护；MOD 的规划见下节。
+> 新闻 / 评测 / 电竞目前没有采集器，按下方方式二手动维护；MOD 的采集见下节。
 
 ### 方式一（续）：定时任务自动采集（攻略）
 
@@ -146,7 +148,48 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect-guides.yml`
 
 ### 方式一（续）：定时任务自动采集（MOD）
 
-MOD 采集器 `tools/mod-collector/` 与 `.github/workflows/collect-mods.yml` 正在按计划落地：从综合源（3DM MOD 站 / 游侠网 / 游民星空）采集免费 mod 的信息与获取入口，发布到 `/mods`。字段、下载信息白名单与质量门以 [docs/mods-template.md](docs/mods-template.md) 为唯一来源，内容边界见 [ADR-0006](docs/adr/0006-mod-content-boundary.md)，实施工单见 [`.scratch/mod-collector/spec.md`](.scratch/mod-collector/spec.md)。
+MOD 采集器独立于站点源码，位于 `tools/mod-collector/`，自带依赖与锁文件。产出是「一个 mod = 一篇模组条目」：`desk` 固定为 `mods`，图片落 `site/src/assets/mods/<slug>/`，文章由 `ModMeta.astro` 渲染所属游戏、作者、下载信息分组、版本与简介。字段、下载信息白名单、跨源合并与质量门以 [docs/mods-template.md](docs/mods-template.md) 为唯一来源，内容边界见 [ADR-0006](docs/adr/0006-mod-content-boundary.md)，实施工单见 [`.scratch/mod-collector/spec.md`](.scratch/mod-collector/spec.md)。
+
+```bash
+cd tools/mod-collector
+pnpm install
+pnpm collect                 # 正式运行，写入文章与图片并更新 state.json
+pnpm collect -- --dry-run    # 只演算，不落盘
+# 也可从仓库根调用：
+pnpm --dir tools/mod-collector collect -- --source 3dmgame --limit 5
+pnpm --dir tools/mod-collector check          # 采集器测试（node --test）
+```
+
+GitHub Actions 每日自动执行一次（`.github/workflows/collect-mods.yml`，UTC 18:17 / 北京次日 02:17，错开游戏库 16:17 与攻略 17:03），也支持手动触发（`dry_run` 布尔与可选 `limit`）。流水线为：
+
+```
+三级源候选扫描（列表窗口 + 3DM 逐游戏补候选）→ 关联已收录游戏 → 详情字段提取
+→ 下载信息白名单过滤 → 简介清洗 → 图片入库 → 质量门 → 原子发布文章与图片
+→ 原子写入 state.json → pnpm check && pnpm build 验证 → PAT 推送 → Pages 部署
+```
+
+关键约定：
+
+- **只写 MOD 栏目**：`desk` 固定 `mods`，`byline` 固定 `['yuangames-mods']`；`state.json` 主键为 `game + 来源站 mod id`，重复运行不重复发布。
+- **三级源分层与当前状态**：
+
+  | 层级 | 源 | 状态 |
+  | --- | --- | --- |
+  | 综合查资源 | 3DM MOD 站 / 游侠网 / 游民星空 | 启用 |
+  | 推荐给懒人玩家 | 魔岛游戏 | 禁用：域名已改版为 ThinkAI 资讯站，旧入口全部 307 跳首页，旧 API 不可达；适配器保留待恢复 |
+  | 推荐给懒人玩家 | 玩家动力 | 启用 |
+  | 找深度/原创 | 踩蘑菇 | 禁用：附件需「影响力」或打赏解锁，无匿名免费直链；按 ADR-0006 不绕过验证、不采付费内容 |
+  | 找深度/原创 | 骑砍中文站 | 启用，但游戏库尚未收录骑马与砍杀系列，候选暂时无法关联 |
+  | 找深度/原创 | 爱发电 | 启用，按作者白名单扫描公开动态 |
+
+- **下载信息白名单**：只收 `netdisk`（网盘 + 提取码）、`page`（来源 / 本地下载页）与 `afdian`（作者页）；磁力/BT、破解/激活、捆绑本体、付费内容与支付入口一律丢弃。网盘只记链接与提取码，不解析网盘页面、不绕过验证。
+- **跨源合并**：同一 mod 按「游戏 + 归一化名称 + 归一化作者」合并为一条，`sources` 与 `downloadLinks` 并存，主来源与首次发布日期不变；每轮输出人工复核清单 `data/merge-review.json`，误匹配可用 `node tools/mod-collector/src/index.js --rollback-merge <mergeId>` 回退。
+- **幂等与原子写入**：内容哈希变化才原地更新；图片先暂存、文章写入成功后提交，失败回滚旧图与旧文；`state.json` 临时文件原子替换，与文章、图片同批提交。
+- **先验证再推送**：非 dry-run 先跑 `pnpm check && pnpm build`，再由 `scripts/commit-collection.sh` 校验 PAT 格式（`ghp_` / `github_pat_`）、定点 `git add` 并推 `main`。`COLLECTOR_PUSH_TOKEN` 缺失或非法时显式失败，不回退 `GITHUB_TOKEN`——后者的推送不会触发 Pages 部署。并发组 `mod-collector`，`cancel-in-progress: false`。
+- **容错边界**：单条缺字段或图片失败只保留旧内容并重试，连续三次转放弃清单；单个源失败只记录并跳过，不阻断其他源，全部源失败才判整轮失败。
+- **图片预算**：封面必填，截图 0–4 张，最大宽度 1920px、单张 ≤500KB，图床累计上限 200MB；无封面即跳过该 mod。
+
+可用环境变量：`COLLECTOR_LIMIT`（每个启用源单轮上限，默认 10）、`COLLECTOR_MOD_WINDOW`（每源候选窗口，默认 20）、`COLLECTOR_PER_GAME_WINDOW`（3DM 逐游戏候选数，默认 5）、`COLLECTOR_SCAN_LIMIT`（单轮详情抓取上限，默认 80）、`COLLECTOR_FETCH_TIMEOUT_MS` / `_RETRIES` / `_INTERVAL_MS`，以及各源 base 覆盖（`COLLECTOR_SOURCE_BASE`、`COLLECTOR_ASSETS_BASE`、`COLLECTOR_ALI213_BASE`、`COLLECTOR_GAMERSKY_BASE` / `_JSONP_BASE`、`COLLECTOR_PLAYERPOWER_*`、`COLLECTOR_MOUNTBLADE_*`、`COLLECTOR_AFDIAN_*`；魔岛 `COLLECTOR_XMODO_BASE` 与踩蘑菇 `COLLECTOR_CAIMOGU_BASE` 仅在源恢复后有用）。工作流另传 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`，预留给后续外文源翻译；当前启用源均为中文站，采集器只做中文简介清洗。
 
 ### 方式二：手动放置
 
