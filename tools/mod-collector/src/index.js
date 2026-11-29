@@ -5,11 +5,11 @@ import { pathToFileURL } from 'node:url';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { config } from './config.js';
-import { fetchJson, downloadBuffer } from './http.js';
-import { collectCandidates, collectGameCandidates, fetchModDetail } from './channels/3dmgame.js';
+import { fetchJson, fetchText, downloadBuffer } from './http.js';
+import { resolveAdapter } from './channels/index.js';
 import { loadGameIndex, loadAliases } from './games.js';
 import { buildCandidateReport, renderCandidateReport } from './report.js';
-import { readSources, selectSource } from './sources.js';
+import { readSources, selectSources } from './sources.js';
 import { filterDownloadLinks } from './download.js';
 import { cleanDescription } from './description.js';
 import { modQualityReasons } from './quality.js';
@@ -20,7 +20,7 @@ import { loadState as loadStateFile, saveState as saveStateFile, modKey, hashMod
 const HELP_TEXT = `用法：node src/index.js [--dry-run] [--source <id>] [--window <n>] [--limit <n>] [--json]
 
   --dry-run   只输出候选报告，不写文章、图片与 state
-  --source    指定来源 id（默认取源注册表里第一个启用的源）
+  --source    指定来源 id（默认跑全部启用源；单源失败只记录并跳过）
   --window    默认列表候选窗口大小，默认取配置（20）
   --limit     单轮最多发布或更新几条，默认取配置（10）
   --json      以 JSON 输出候选报告`;
@@ -244,12 +244,14 @@ async function publishMod({ mod, detail, source, state, key, previous, slug, ctx
 /** 一轮采集：候选扫描 -> 详情 -> 质量门 -> 发布。 */
 export async function run({
   source,
+  adapter: adapterOverride,
   window: windowSize = config.window,
   perGameWindow = config.perGameWindow,
   limit = config.perRunLimit,
   scanLimit = config.scanLimit,
   dryRun = false,
   fetchJson: fetcher = fetchJson,
+  fetchText: textFetcher = fetchText,
   sleep: wait = sleep,
   stdout = console.log,
   json = false,
@@ -265,6 +267,7 @@ export async function run({
   saveState = saveStateFile,
   today = new Date().toISOString().slice(0, 10),
 } = {}) {
+  const adapter = adapterOverride ?? resolveAdapter(source.adapter ?? source.id);
   const index = gameIndex ?? await loadGameIndex(articlesDir);
   const aliasTable = aliases ?? await loadAliases(config.paths.aliasesFile);
   const state = incomingState ?? await loadStateFile({ file: stateFile });
@@ -272,21 +275,31 @@ export async function run({
   state.retry ??= {};
   state.abandoned ??= {};
 
-  const defaultEntries = await collectCandidates({ window: windowSize, fetchJson: fetcher, sleep: wait });
-  const { games: scannedGames, entries: gameEntries } = await collectGameCandidates({
-    gameIndex: index,
-    aliases: aliasTable,
-    window: perGameWindow,
+  const defaultEntries = await adapter.collectCandidates({
+    window: windowSize,
     fetchJson: fetcher,
+    fetchText: textFetcher,
     sleep: wait,
   });
+  // 逐游戏扫描是 3DM 特有的补候选路径；其他适配器没有该接口时跳过。
+  const gameScan = adapter.collectGameCandidates
+    ? await adapter.collectGameCandidates({
+      gameIndex: index,
+      aliases: aliasTable,
+      window: perGameWindow,
+      fetchJson: fetcher,
+      fetchText: textFetcher,
+      sleep: wait,
+    })
+    : { games: [], entries: [] };
+  const { games: scannedGames, entries: gameEntries } = gameScan;
   const listEntries = mergeEntries(defaultEntries, gameEntries).slice(0, scanLimit);
   stdout(`[source] ${source.name}：默认窗口 ${defaultEntries.length}，逐游戏 ${gameEntries.length}（${scannedGames.length} 款已收录游戏），合并 ${listEntries.length} 条`);
 
   const details = new Map();
   for (const entry of listEntries) {
     try {
-      const detail = await fetchModDetail(entry.sourceId, { fetchJson: fetcher });
+      const detail = await adapter.fetchModDetail(entry.sourceId, { fetchJson: fetcher, fetchText: textFetcher });
       details.set(entry.sourceId, { detail });
     } catch (error) {
       details.set(entry.sourceId, { error: error.message });
@@ -363,6 +376,40 @@ export async function run({
   return { report, result, state };
 }
 
+/**
+ * 整轮多源采集：默认逐个跑全部启用源；单个源抛错只记录并跳过，不阻断其他源。
+ * 返回每个源的结果与失败数，供 CLI 决定退出码。
+ */
+export async function runRound({
+  sources,
+  window: windowOverride = 0,
+  limit = config.perRunLimit,
+  dryRun = false,
+  json = false,
+  stdout = console.log,
+  ...rest
+} = {}) {
+  const outcomes = [];
+  for (const source of sources) {
+    try {
+      const result = await run({
+        source,
+        window: windowOverride || source.window || config.window,
+        limit,
+        dryRun,
+        json,
+        stdout,
+        ...rest,
+      });
+      outcomes.push({ source, ok: true, result });
+    } catch (error) {
+      outcomes.push({ source, ok: false, error: error.message });
+      stdout(`[source] ${source.name} 采集失败，已跳过：${error.message}`);
+    }
+  }
+  return { outcomes, failed: outcomes.filter((outcome) => !outcome.ok).length };
+}
+
 async function main() {
   let args;
   try {
@@ -379,15 +426,25 @@ async function main() {
   }
 
   const sources = await readSources();
-  const source = selectSource(sources, args.source);
-  if (!source) {
+  const selected = selectSources(sources, args.source);
+  if (!selected.length) {
     console.error(`[source] 未找到来源：${args.source || '(默认)'}`);
     process.exitCode = 1;
     return;
   }
 
-  const windowSize = args.window || source.window || config.window;
-  await run({ source, window: windowSize, limit: args.limit || config.perRunLimit, dryRun: args.dryRun, json: args.json });
+  const { failed, outcomes } = await runRound({
+    sources: selected,
+    window: args.window,
+    limit: args.limit || config.perRunLimit,
+    dryRun: args.dryRun,
+    json: args.json,
+  });
+  if (failed) {
+    console.error(`[round] ${failed}/${outcomes.length} 个源采集失败，已跳过`);
+  }
+  // 全部源失败才算整轮失败；部分成功不阻断其他源，也不把整轮判失败。
+  if (failed === outcomes.length) process.exitCode = 1;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

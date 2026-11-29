@@ -11,6 +11,17 @@
       "window": 20,
       "perRunLimit": 10,
       "enabled": true
+    },
+    {
+      "id": "ali213",
+      "name": "游侠网",
+      "adapter": "ali213",
+      "tier": "综合查资源",
+      "entryUrl": "https://patch.ali213.net/",
+      "listUrl": "https://patch.ali213.net/showclass/class16_1.html",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": true
     }
   ]
 }

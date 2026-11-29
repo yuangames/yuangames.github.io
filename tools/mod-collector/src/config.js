@@ -14,6 +14,8 @@ export const config = {
   // 3DM MOD 站。列表与详情走站点自身的 JSON 接口，见 src/channels/3dmgame.js。
   sourceBase: process.env.COLLECTOR_SOURCE_BASE ?? 'https://mod.3dmgame.com',
   assetsBase: process.env.COLLECTOR_ASSETS_BASE ?? 'https://assets-mod.3dmgame.com',
+  // 游侠网补丁/Mod 频道。列表 /showclass/class16_<n>.html，详情 /showpatch/<id>.html。
+  ali213Base: process.env.COLLECTOR_ALI213_BASE ?? 'https://patch.ali213.net',
   // 候选窗口：每轮从来源列表页取前 N 条 mod 扫描。
   window: int(process.env.COLLECTOR_MOD_WINDOW, 20),
   // 按已收录游戏逐游戏扫列表时，每个游戏取前 N 条候选。

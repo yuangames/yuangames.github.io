@@ -8,6 +8,8 @@ import { config } from '../config.js';
 import { fetchJson } from '../http.js';
 import { matchGame } from '../games.js';
 
+export const adapterId = '3dmgame';
+
 const absolute = (value, base = config.sourceBase) => {
   if (!value) return '';
   try {

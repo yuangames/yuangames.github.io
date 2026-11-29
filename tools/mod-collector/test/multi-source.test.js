@@ -1,0 +1,78 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { runRound } from '../src/index.js';
+
+const here = import.meta.dirname;
+const fixture = (name) => fs.readFile(path.join(here, 'fixtures', 'ali213', name), 'utf8');
+
+async function temporaryDirs(t) {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'mod-round-'));
+  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  return {
+    articlesDir: path.join(root, 'articles'),
+    assetsDir: path.join(root, 'assets'),
+    stateFile: path.join(root, 'state.json'),
+  };
+}
+
+test('单源失败只记录并跳过，不阻断整轮其他源', async (t) => {
+  const dirs = await temporaryDirs(t);
+  const listHtml = await fixture('list.html');
+  const detailHtml = await fixture('detail.html');
+  const logs = [];
+  const { outcomes, failed } = await runRound({
+    sources: [
+      { id: '3dmgame', name: '3DM MOD站', adapter: '3dmgame' },
+      { id: 'ali213', name: '游侠网', adapter: 'ali213' },
+    ],
+    window: 5,
+    limit: 10,
+    dryRun: true,
+    gameIndex: [],
+    aliases: {},
+    fetchJson: async () => { throw new Error('3DM 网络故障'); },
+    fetchText: async (url) => {
+      if (url.includes('class16_1.html')) return listHtml;
+      if (url.includes('/showpatch/')) return detailHtml;
+      return '';
+    },
+    sleep: async () => {},
+    stdout: (line) => logs.push(line),
+    today: '2026-11-29',
+    ...dirs,
+  });
+
+  assert.equal(failed, 1);
+  assert.equal(outcomes.length, 2);
+  assert.equal(outcomes[0].ok, false);
+  assert.equal(outcomes[0].source.id, '3dmgame');
+  assert.match(outcomes[0].error, /3DM 网络故障/);
+  assert.equal(outcomes[1].ok, true);
+  assert.equal(outcomes[1].source.id, 'ali213');
+  assert.match(logs.join('\n'), /3DM MOD站 采集失败，已跳过/);
+});
+
+test('全部源失败时 failed 等于源数量', async (t) => {
+  const dirs = await temporaryDirs(t);
+  const { outcomes, failed } = await runRound({
+    sources: [
+      { id: '3dmgame', name: '3DM MOD站', adapter: '3dmgame' },
+      { id: 'ali213', name: '游侠网', adapter: 'ali213' },
+    ],
+    window: 5,
+    dryRun: true,
+    gameIndex: [],
+    aliases: {},
+    fetchJson: async () => { throw new Error('3DM 网络故障'); },
+    fetchText: async () => { throw new Error('游侠网络故障'); },
+    sleep: async () => {},
+    stdout: () => {},
+    today: '2026-11-29',
+    ...dirs,
+  });
+  assert.equal(failed, 2);
+  assert.deepEqual(outcomes.map((outcome) => outcome.ok), [false, false]);
+});

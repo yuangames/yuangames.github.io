@@ -32,7 +32,7 @@ async function rawFetch(url, { headers = {}, timeoutMs = 30_000, method, body, r
 }
 
 /** 带指数退避的重试。429 与 5xx 重试，404/403 这类定性错误直接抛。 */
-export async function fetchJson(url, options = {}, retries = 2) {
+async function fetchWithRetry(url, options = {}, retries = 2) {
   let lastError;
   for (let attempt = 0; attempt <= retries; attempt += 1) {
     try {
@@ -44,7 +44,7 @@ export async function fetchJson(url, options = {}, retries = 2) {
         headers: body && typeof body === 'object' ? { 'Content-Type': 'application/json' } : {},
       });
       if (!res.ok) throw new HttpError(`HTTP ${res.status} for ${url}`, res.status);
-      return await res.json();
+      return res;
     } catch (error) {
       lastError = error;
       const retryable = !(error instanceof HttpError) || error.status === 429 || error.status >= 500;
@@ -57,14 +57,27 @@ export async function fetchJson(url, options = {}, retries = 2) {
   throw lastError;
 }
 
-// 图床只认 3DM 自有域名：mod.3dmgame.com / assets-mod.3dmgame.com / dmod.3dmgame.com。
-const IMAGE_SUFFIX = '3dmgame.com';
+export async function fetchJson(url, options = {}, retries = 2) {
+  return (await fetchWithRetry(url, options, retries)).json();
+}
+
+/** 详情页等 HTML 出口：与 JSON 共用 UA、超时与重试口径。 */
+export async function fetchText(url, options = {}, retries = 2) {
+  const htmlOptions = {
+    headers: { Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' },
+    ...options,
+  };
+  return (await fetchWithRetry(url, htmlOptions, retries)).text();
+}
+
+// 图床只认来源站自有域名：3DM（mod/assets-mod/dmod.3dmgame.com）与游侠（imgs/img1.ali213.net）。
+const IMAGE_HOST_SUFFIXES = ['3dmgame.com', 'ali213.net'];
 
 const allowedImageUrl = (value) => {
   try {
     const url = new URL(value);
     return url.protocol === 'https:' && !url.username && !url.password
-      && (url.hostname === IMAGE_SUFFIX || url.hostname.endsWith(`.${IMAGE_SUFFIX}`));
+      && IMAGE_HOST_SUFFIXES.some((suffix) => url.hostname === suffix || url.hostname.endsWith(`.${suffix}`));
   } catch {
     return false;
   }

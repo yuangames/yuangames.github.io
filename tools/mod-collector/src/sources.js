@@ -16,3 +16,15 @@ export function selectSource(sources, id = '') {
   if (id) return sources.find((source) => source.id === id) ?? null;
   return sources.find((source) => source.enabled) ?? sources[0] ?? null;
 }
+
+/**
+ * 整轮采集的源清单：默认取全部启用源（单源失败不阻断其他源）；
+ * 指定 id 时只取该源，供 --source 单独运行。
+ */
+export function selectSources(sources, id = '') {
+  if (id) {
+    const source = sources.find((item) => item.id === id);
+    return source ? [source] : [];
+  }
+  return sources.filter((source) => source.enabled);
+}
