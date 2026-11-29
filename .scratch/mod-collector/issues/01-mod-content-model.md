@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** resolved（970a779；`pnpm check && pnpm build` 0 错误、26 页，`pnpm test` 17 通过）
 
 - [ ] articles schema 新增可选字段：`game`（字符串）、`modAuthor`、`modVersion`、`sourceUpdatedAt`、`downloadLinks`（数组：`type`/`label`/`url`/`code?`/`size?`/`version?`）、`descriptionParagraphs`、`descriptionSourceUrl`、截图画廊字段
 - [ ] `downloadLinks.type` 限定为 `netdisk` / `page` / `afdian`
