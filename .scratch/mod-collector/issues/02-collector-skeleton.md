@@ -4,7 +4,7 @@
 
 **Blocked by:** 01
 
-**Status:** ready-for-agent
+**Status:** resolved（c6415a9；`pnpm check` 29/29，`--dry-run` 不落盘）
 
 - [ ] `package.json`（`collect` / `check`）、`src/config.js`（路径指向 `site/src/content/articles` 与 `site/src/assets/mods/`）
 - [ ] `data/sources.json` 源注册表（层级、入口 URL、窗口大小、启用开关）
