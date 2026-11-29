@@ -2,7 +2,7 @@
 title: "武器包"
 deck: "这个模组为不同的国家添加了很多武器，还重新设计了远程机制。玩得开心！"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-rimworld-221239/cover.webp'

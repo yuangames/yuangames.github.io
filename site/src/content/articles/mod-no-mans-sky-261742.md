@@ -2,7 +2,7 @@
 title: "【转载】无人深空 玩家聚落扩建与生产效率调整"
 deck: "全面调整玩家拥有的行星聚落：提高人口、幸福度与每日产量上限，缩短建筑阶段和居民决策的等待时间，并修复护卫警报卡在 1% 的问题。提供标准、即时和经典三种版本，玩家可按期望节奏发展聚落。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-no-mans-sky-261742/cover.webp'

@@ -15,8 +15,8 @@ interface Props {
   // The home cover is the largest thing above the fold; everything else waits.
   priority?: boolean;
   class?: string;
-  // 头版高度的上限。默认按图片宽高比自适应，避免把宽横幅拉高放大；
-  // 调用方传入视口单位（如 85vh）或长度单位（如 34rem）。
+  // 头版最小高度的上限。默认按图片宽高比给出最小高度，避免把宽横幅拉高放大；
+  // 内容更高时头版会自然长高，调用方传入视口单位（如 85vh）或长度单位（如 34rem）。
   maxBlock?: string;
 }
 const {
@@ -28,12 +28,12 @@ const {
   class: className,
   maxBlock = '85vh',
 } = Astro.props;
+// 用 min-block-size 而不是 aspect-ratio：后者会把高度钉死在图片比例上，内容一旦更高就溢出、
+// 盖住下一个版块。min-block-size 只是下限，内容更高时头版自然长高，图片也仍然不被放大。
+const minBlock = `min(${((image.height / image.width) * 100).toFixed(2)}vw, ${maxBlock})`;
 ---
 
-<div
-  class:list={['plate', className]}
-  style={`inline-size: 100%; aspect-ratio: ${image.width} / ${image.height}; max-block-size: ${maxBlock};`}
->
+<div class:list={['plate', className]} style={`min-block-size: ${minBlock};`}>
   {/* The sample photographs ship as AVIF; re-encoding them to Astro's default WebP
       doubled the built payload (1.5MB against 804KB across the cover). 显式 quality：
       sharp 的 AVIF 默认只有 50，大头版会发虚。 */}

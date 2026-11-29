@@ -2,7 +2,7 @@
 title: "Mount &#038; Blade II: Bannerlord"
 deck: "30 Mar 2020 Mount &#038; Blade II: Bannerlord Trainer FLiNG Trainer 932 33 Options · Game Version: v1.0-v1.4.x+ · Last Updated: 2026.08.10 Note: Single player mode only."
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-03-30'
 hero: '../../assets/trainers/trainer-mount-038-blade-ii-bannerlord-mount-038-blade-ii-bannerlord-/cover.webp'

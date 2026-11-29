@@ -2,7 +2,7 @@
 title: "重生基地"
 deck: "1.新雷达建筑区输电塔(传输电力并能够扩展机器人建筑区，还能够提供雷达功能)\n2.大型机器人指令平台(一个可以为许多机器人充电和存储的大型机器人港口)"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-factorio-253171/cover.webp'

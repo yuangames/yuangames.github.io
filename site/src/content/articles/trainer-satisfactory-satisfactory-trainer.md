@@ -2,7 +2,7 @@
 title: "Satisfactory"
 deck: "03 Jan 2020 Satisfactory Trainer FLiNG Trainer 247 10 Options · Game Version: Steam Epic Games Store v1.0-v1.2+ · Last Updated: 2026.06.07"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-01-03'
 hero: '../../assets/trainers/trainer-satisfactory-satisfactory-trainer/cover.webp'

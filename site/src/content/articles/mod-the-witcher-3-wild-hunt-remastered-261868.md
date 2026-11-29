@@ -2,7 +2,7 @@
 title: "【转载】巫师3：狂猎 强制显示指定手柄按键界面"
 deck: "无论实际使用哪种手柄，本模组都能强制《巫师3：狂猎》显示玩家指定的手柄按键 UI，适合需要固定特定手柄按键布局的玩家。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-the-witcher-3-wild-hunt-remastered-261868/cover.webp'

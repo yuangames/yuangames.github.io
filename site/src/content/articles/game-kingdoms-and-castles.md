@@ -3,7 +3,7 @@ title: "王国与城堡"
 subtitle: "Kingdoms and Castles"
 deck: "Lion Shield, LLC 开发、Lion Shield, LLC 发行，2017 年 7 月 20 日 发售的独立作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-11-28'

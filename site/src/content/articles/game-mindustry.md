@@ -2,7 +2,7 @@
 title: "Mindustry"
 deck: "Mindustry｜AnukenDev 开发、AnukenDev 发行，2019 年 9 月 26 日 发售的策略作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: 2026-11-28
 hero: '../../assets/games/game-mindustry/cover.webp'
@@ -37,6 +37,6 @@ Mindustry是一款策略题材的 PC 作品。本条为目的性资料整理：�
 
 ## 获取方式
 
-本条目只提供正版获取途径，不收录任何第三方下载入口：
+本篇只提供正版获取途径，不收录任何第三方下载入口：
 
 - Steam 商店页（见页首「获取途径」）

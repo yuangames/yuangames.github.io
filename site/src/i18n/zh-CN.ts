@@ -51,7 +51,7 @@ export default {
   whereToBuy: '获取途径',
   source: '资料来源',
 
-  // 模组条目的资料区：下载信息按入口类型分组。
+  // 模组资料区：下载信息按入口类型分组。
   modInfo: 'MOD 资料',
   modGame: '所属游戏',
   modAuthor: '作者',
@@ -82,6 +82,7 @@ export default {
   moreFrom: (desk: string) => `更多${desk}`,
   filedTo: '归档于',
   relatedReading: '相关阅读',
+  backToTop: '返回顶部',
 
   // Fronts and paging
   photoEssay: '图集',

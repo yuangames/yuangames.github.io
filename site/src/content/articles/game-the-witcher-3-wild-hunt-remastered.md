@@ -3,7 +3,7 @@ title: "巫师3：狂猎 — 重制版"
 subtitle: "The Witcher 3: Wild Hunt - Remastered"
 deck: "CD PROJEKT RED 开发、CD PROJEKT RED 发行，2015 年 5 月 18 日 发售的角色扮演作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-11-28'

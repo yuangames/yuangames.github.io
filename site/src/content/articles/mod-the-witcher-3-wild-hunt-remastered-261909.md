@@ -2,7 +2,7 @@
 title: "【转载】巫师3：狂猎 新增并调整储物箱位置"
 deck: "在诺维格瑞与威伦、史凯利格和陶森特新增多个储物箱，并调整乌鸦窝与凯尔卓港现有储物箱的位置。兼容 Murzinio 制作的 Fast Travel Points Pack。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-the-witcher-3-wild-hunt-remastered-261909/cover.webp'

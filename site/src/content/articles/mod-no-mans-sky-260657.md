@@ -2,7 +2,7 @@
 title: "【转载】无人深空 兼容修复补丁 Fast Refiners"
 deck: "《无人深空》兼容修复补丁 Fast Refiners，用于补充对应玩法、内容或兼容支持，适合需要该功能的玩家安装使用。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-no-mans-sky-260657/cover.webp'

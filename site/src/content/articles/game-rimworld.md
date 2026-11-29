@@ -2,7 +2,7 @@
 title: "边缘世界 RimWorld"
 deck: "RimWorld｜Ludeon Studios 开发、Ludeon Studios 发行，2018 年 10 月 17 日 发售的独立作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: 2026-11-28
 hero: '../../assets/games/game-rimworld/cover.webp'
@@ -40,6 +40,6 @@ tags: ["独立", "模拟", "策略", "游戏库"]
 
 ## 获取方式
 
-本条目只提供正版获取途径，不收录任何第三方下载入口：
+本篇只提供正版获取途径，不收录任何第三方下载入口：
 
 - Steam 商店页（见页首「获取途径」）

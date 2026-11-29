@@ -30,7 +30,7 @@ export function renderModArticle({ mod, slug, date }) {
     `title: ${scalar(mod.title)}`,
     `deck: ${scalar(deck)}`,
     `desk: 'mods'`,
-    `kicker: '模组条目'`,
+    `kicker: '模组'`,
     `byline: ['yuangames-mods']`,
     `date: '${date}'`,
     `hero: '${imagePath(slug, 'cover.webp')}'`,

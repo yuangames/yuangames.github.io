@@ -2,7 +2,7 @@
 title: "【转载】巫师3：狂猎 鼠李草、战利品与马具拾取音效修复"
 deck: "修复鼠李草、战利品和马具的拾取音效：鼠李草改用草药拾取音效，原本没有声音的战利品与马具改用通用拾取音效。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-the-witcher-3-wild-hunt-remastered-261872/cover.webp'

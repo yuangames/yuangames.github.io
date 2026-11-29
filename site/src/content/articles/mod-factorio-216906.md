@@ -2,7 +2,7 @@
 title: "启动自动除虫模式。"
 deck: "按钮位置（右上角），启动自动除虫模式。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-factorio-216906/cover.webp'

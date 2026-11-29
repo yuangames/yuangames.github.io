@@ -3,7 +3,7 @@ title: "永恒之柱2：亡焰"
 subtitle: "Pillars of Eternity II: Deadfire"
 deck: "Obsidian Entertainment 开发、Versus Evil 发行，2018 年 5 月 8 日 发售的角色扮演作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-11-28'

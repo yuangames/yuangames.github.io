@@ -2,7 +2,7 @@
 title: "Red Dead Redemption 2"
 deck: "06 Nov 2019 Red Dead Redemption 2 Trainer FLiNG Trainer 569 12 Options · Game Version: v1.0-v1491.50+ · Last Updated: 2024.03.20 Note: Offline/story mode only."
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2019-11-06'
 hero: '../../assets/trainers/trainer-red-dead-redemption-2-red-dead-redemption-2-trainer/cover.webp'

@@ -2,7 +2,7 @@
 title: "Crimson Desert Enhanced Trainer"
 deck: "Crimson Desert 修改器：26 项可选功能，免费下载。"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2026-11-26'
 hero: '../../assets/trainers/trainer-crimson-desert-enhanced/cover.webp'
@@ -18,7 +18,7 @@ sourceUrl: "https://flingtrainer.com/trainer/crimson-desert-enhanced-trainer/"
 modVersion: "Steam Xbox/Game Pass v1.0-v2.0x+"
 sourceUpdatedAt: "2026-11-26"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/crimson-desert-enhanced-trainer/"}]
-descriptionParagraphs: ["FLiNG Trainer 为 Crimson Desert 提供 26 项可选功能，覆盖 Steam、Xbox 与 Game Pass 版本。免费下载，无需激活；本条目只记录来源页入口，不镜像修改器文件。"]
+descriptionParagraphs: ["FLiNG Trainer 为 Crimson Desert 提供 26 项可选功能，覆盖 Steam、Xbox 与 Game Pass 版本。免费下载，无需激活；本篇只记录来源页入口，不镜像修改器文件。"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/crimson-desert-enhanced-trainer/"
 ---
 

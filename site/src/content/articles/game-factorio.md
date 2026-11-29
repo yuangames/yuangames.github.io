@@ -3,7 +3,7 @@ title: "异星工厂"
 subtitle: "Factorio"
 deck: "Wube Software LTD. 开发、Wube Software LTD. 发行，2020 年 8 月 14 日 发售的休闲作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-11-28'

@@ -3,7 +3,7 @@ title: "缺氧"
 subtitle: "Oxygen Not Included"
 deck: "Klei Entertainment 开发、Klei Entertainment 发行，2019 年 7 月 30 日 发售的独立作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-11-28'

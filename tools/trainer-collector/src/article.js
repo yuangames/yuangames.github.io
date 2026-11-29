@@ -25,7 +25,7 @@ export function renderTrainerArticle({ trainer, slug, date }) {
     `title: ${scalar(trainer.title)}`,
     `deck: ${scalar(deck)}`,
     `desk: 'trainers'`,
-    `kicker: '修改器条目'`,
+    `kicker: '修改器'`,
     `byline: ['yuangames-trainers']`,
     `date: '${date}'`,
     `hero: '${imagePath(slug, 'cover.webp')}'`,

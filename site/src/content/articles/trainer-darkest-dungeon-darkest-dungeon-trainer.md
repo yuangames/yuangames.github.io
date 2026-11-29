@@ -2,7 +2,7 @@
 title: "Darkest Dungeon"
 deck: "07 Jun 2020 Darkest Dungeon Trainer FLiNG Trainer 37 14 Options · Game Version: v13287-v27868+ · Last Updated: 2026.08.25"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-06-07'
 hero: '../../assets/trainers/trainer-darkest-dungeon-darkest-dungeon-trainer/cover.webp'

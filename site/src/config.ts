@@ -7,7 +7,7 @@ export const site = {
   // 英文副题：站点的主品牌名，印在刊头下方与页脚署名处。
   tagline: 'YuanGames',
   description:
-    '游戏资料与实用信息站：收录游戏条目、配置需求与正版获取途径，辅以攻略与 MOD 指南。',
+    '游戏资料与实用信息站：收录游戏、配置需求与正版获取途径，辅以攻略与 MOD 指南。',
   url: 'https://yuangames.github.io',
   locale: 'zh-CN', // BCP 47, e.g. 'en', 'ko'
   author: '游戏源生编辑部',

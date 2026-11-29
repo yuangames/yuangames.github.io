@@ -2,7 +2,7 @@
 title: "【转载】无人深空 工业建筑吸附点"
 deck: "为常用工业设备、建造设施及地板、预制房间、货船舱室和外部平台添加吸附点，使设备能够与自身、其他设备及多种建筑表面整齐吸附。支持不同尺寸设施的中心、四向或对角定位；缩放物件会破坏吸附。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-no-mans-sky-261557/cover.webp'

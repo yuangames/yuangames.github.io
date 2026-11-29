@@ -2,7 +2,7 @@
 title: "Romance of the Three Kingdoms XIV"
 deck: "16 Jan 2020 Romance of the Three Kingdoms XIV Trainer FLiNG Trainer 85 43 Options · Game Version: v1.0-v20260910+ · Last Updated: 2026.09.16"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-01-16'
 hero: '../../assets/trainers/trainer-romance-of-the-three-kingdoms-xiv-romance-of-the-three-kingd/cover.webp'

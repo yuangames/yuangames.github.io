@@ -2,7 +2,7 @@
 title: "Baldi's Basics Plus"
 deck: "Baldi's Basics Plus｜Basically Games 开发、Basically Games, LLC 发行，2020 年 6 月 11 日 发售的动作作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: 2026-11-28
 hero: '../../assets/games/game-baldis-basics-plus/cover.webp'
@@ -37,6 +37,6 @@ Baldi's Basics Plus是一款动作题材的 PC 作品。本条为目的性资料
 
 ## 获取方式
 
-本条目只提供正版获取途径，不收录任何第三方下载入口：
+本篇只提供正版获取途径，不收录任何第三方下载入口：
 
 - Steam 商店页（见页首「获取途径」）

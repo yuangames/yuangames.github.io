@@ -3,7 +3,7 @@ title: "邪恶黎明"
 subtitle: "Grim Dawn"
 deck: "Crate Entertainment 开发、Crate Entertainment 发行，2016 年 2 月 25 日 发售的动作作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-11-28'

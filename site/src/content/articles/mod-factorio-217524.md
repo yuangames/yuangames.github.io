@@ -2,7 +2,7 @@
 title: "LTN-加油站"
 deck: "LTN-加油站"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-factorio-217524/cover.webp'

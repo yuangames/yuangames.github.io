@@ -2,7 +2,7 @@
 title: "五雷正法和传送（Magician）"
 deck: "五雷正法和传送（Magician）"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-factorio-206602/cover.webp'

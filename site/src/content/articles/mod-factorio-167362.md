@@ -2,7 +2,7 @@
 title: "插件MKM-2.0.5"
 deck: "更多更强的插件"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-factorio-167362/cover.webp'

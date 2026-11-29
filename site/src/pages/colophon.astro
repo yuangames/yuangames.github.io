@@ -30,7 +30,7 @@ const desks = await getDesks();
 const since = articles.length > 0 ? formatDate(articles[articles.length - 1].data.date) : null;
 const latest = articles.length > 0 ? formatDate(articles[0].data.date) : null;
 const stats = [
-  { value: String(articles.length), label: '收录条目' },
+  { value: String(articles.length), label: '收录' },
   { value: String(desks.length), label: '栏目' },
   { value: since ?? '—', label: '开站于' },
   { value: latest ?? '—', label: '最近更新' },
@@ -39,15 +39,15 @@ const stats = [
 const principles = [
   {
     title: '资料，不是评测',
-    body: '游戏库条目是资料性整理：开发商、发行商、发售日、配置需求与正版获取途径逐项核对，元数据以官方页面为准，正文注明来源。无法核实的数字不写入正文。',
+    body: '游戏库是资料性整理：开发商、发行商、发售日、配置需求与正版获取途径逐项核对，元数据以官方页面为准，正文注明来源。无法核实的数字不写入正文。',
   },
   {
     title: '只收正版途径',
-    body: '不收录 BT、磁力、网盘下载链接，也不提供破解或绕过 DRM 的安装步骤。模组条目只收有明确来源、可核实的免费改动，并附上来源与下载信息。',
+    body: '不收录 BT、磁力、网盘下载链接，也不提供破解或绕过 DRM 的安装步骤。模组只收有明确来源、可核实的免费改动，并附上来源与下载信息。',
   },
   {
     title: '来源可追',
-    body: '每条内容都标注出处：游戏简介的译文只来自 byrutgame，MOD 简介可以来自任何来源站，图片在图说里写明来源站。来源站结构改版时相关条目进入待审，而不是静默减少内容。',
+    body: '每条内容都标注出处：游戏简介的译文只来自 byrutgame，MOD 简介可以来自任何来源站，图片在图说里写明来源站。来源站结构改版时相关内容进入待审，而不是静默减少内容。',
   },
   {
     title: '图片不合成',
@@ -90,7 +90,7 @@ const principles = [
       </h2>
       <div class="article-body mt-6 grid max-w-[46rem] gap-6 sm:grid-cols-2">
         <p>
-          游戏库的条目以资料整理为主：核对开发商、发行商、发售日、配置需求与正版获取途径，数据均注明来源。它不替代评测，也不替你下判断——它把判断需要的材料备齐。
+          游戏库以资料整理为主：核对开发商、发行商、发售日、配置需求与正版获取途径，数据均注明来源。它不替代评测，也不替你下判断——它把判断需要的材料备齐。
         </p>
         <p>
           攻略按流程与解谜整理，MOD 只收可核实的免费改动。两者都标注来源与版本，改动信息变化时原地更新，并保留首次发布日期。

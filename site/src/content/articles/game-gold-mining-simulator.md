@@ -3,7 +3,7 @@ title: "淘金模拟器"
 subtitle: "Gold Mining Simulator"
 deck: "Gold Mining Simulator｜Code Horizon 开发、Code Horizon 发行，2017 年 10 月 13 日 发售的独立作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: 2026-11-28
 hero: '../../assets/games/game-gold-mining-simulator/cover.webp'
@@ -19,7 +19,7 @@ genres: ["独立", "模拟"]
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/451340/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/518-gold-mining-simulator.html"}]
 pcMinimum: ["操作系统 *: Windows 7 (64-bit) or Newer. Doesn't support Mac OS.", "处理器: Intel Core i5", "内存: 8 GB RAM", "显卡: NVidia GeForce GTX 760", "DirectX 版本: 11", "存储空间: 需要 19 GB 可用空间", "声卡: DirectX compatible"]
 pcRecommended: ["操作系统 *: Windows 7 (64-bit) or Newer. Doesn't support Mac OS.", "处理器: Intel Core i7", "内存: 16 GB RAM", "显卡: NVidia GeForce GTX 970", "DirectX 版本: 11", "存储空间: 需要 19 GB 可用空间", "声卡: DirectX compatible"]
-sourceName: "byrutgame（原始条目）"
+sourceName: "byrutgame（原始来源）"
 sourceUrl: "https://byrutgame.org/518-gold-mining-simulator.html"
 tags: ["独立", "模拟", "游戏库"]
 ---

@@ -2,7 +2,7 @@
 title: "【转载】巫师3：狂猎 湖女之剑伤害自动随等级成长"
 deck: "让湖女之剑的伤害随角色升级自动成长，无需每次升级后反复积累永久伤害加成。模组只调整武器伤害以匹配角色等级，不会改变湖女之剑的实际物品等级，并提供 +5.00（Remastered）、4.04（Next-Gen）及 1.32 版本支持。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-the-witcher-3-wild-hunt-remastered-261866/cover.webp'

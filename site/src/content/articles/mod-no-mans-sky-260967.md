@@ -2,7 +2,7 @@
 title: "【转载】无人深空 玩法扩展 Faster Scanning v7.14"
 deck: "《无人深空》玩法扩展 Faster Scanning v7.14，用于补充对应玩法、内容或兼容支持，适合需要该功能的玩家安装使用。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-no-mans-sky-260967/cover.webp'

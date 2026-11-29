@@ -2,7 +2,7 @@
 title: "Dragon Ball Z: Kakarot"
 deck: "17 Jan 2020 Dragon Ball Z: Kakarot Trainer FLiNG Trainer 392 32 Options · Game Version: v1.03-v2.30+ · Last Updated: 2026.08.17"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-01-17'
 hero: '../../assets/trainers/trainer-dragon-ball-z-kakarot-dragon-ball-z-kakarot-trainer/cover.webp'

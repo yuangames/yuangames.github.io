@@ -2,7 +2,7 @@
 title: "GRIM DAWN 恐怖黎明mod【自定义MOD】复仇者联盟74专精"
 deck: "复联MOD，复仇者联盟MOD"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-grim-dawn-164864/cover.webp'

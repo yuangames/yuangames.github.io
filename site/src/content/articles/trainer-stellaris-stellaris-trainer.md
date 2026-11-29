@@ -2,7 +2,7 @@
 title: "Stellaris"
 deck: "23 Mar 2020 Stellaris Trainer FLiNG Trainer 178 25 Options · Game Version: 2.3.0-v4.4.4+ · Last Updated: 2026.06.26"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-03-23'
 hero: '../../assets/trainers/trainer-stellaris-stellaris-trainer/cover.webp'

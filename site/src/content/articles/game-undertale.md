@@ -3,7 +3,7 @@ title: "《传说之下》"
 subtitle: "Undertale"
 deck: "Undertale｜tobyfox 开发、tobyfox 发行，2015 年 9 月 15 日 发售的独立作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: 2026-11-28
 hero: '../../assets/games/game-undertale/cover.webp'
@@ -19,7 +19,7 @@ genres: ["独立", "角色扮演"]
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/391540/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3426-undertale.html"}]
 pcMinimum: ["操作系统 *: Windows XP, Vista, 7, 8, or 10", "内存: 2 GB RAM", "显卡: 128MB", "存储空间: 需要 200 MB 可用空间"]
 pcRecommended: ["操作系统 *: Windows XP, Vista, 7, or 10", "处理器: 2GHz+", "内存: 3 GB RAM", "显卡: 512MB", "存储空间: 需要 200 MB 可用空间"]
-sourceName: "byrutgame（原始条目）"
+sourceName: "byrutgame（原始来源）"
 sourceUrl: "https://byrutgame.org/3426-undertale.html"
 tags: ["独立", "角色扮演", "游戏库"]
 ---

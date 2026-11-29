@@ -2,7 +2,7 @@
 title: "World War Z/World War Z: Aftermath"
 deck: "05 Apr 2020 World War Z/World War Z: Aftermath Trainer FLiNG Trainer 214 8 Options · Game Version: 2.0-v20261005+ · Last Updated: 2026.10.10 Note: Offline mode only."
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-04-05'
 hero: '../../assets/trainers/trainer-world-war-z-world-war-z-aftermath-world-war-z-world-war-z-af/cover.webp'

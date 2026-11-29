@@ -2,7 +2,7 @@
 title: "Outland 系列"
 deck: "Outland 系列的 RimWorld 模组旨在为游戏添加中世纪和奇幻的一面，在一组高度模块化的模组中，而不是一次荒谬的大修，因此在大多数情况下，您可以通过选择您想要的模块来挑选您想要包含的内容你想要的模块。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-rimworld-221240/cover.webp'

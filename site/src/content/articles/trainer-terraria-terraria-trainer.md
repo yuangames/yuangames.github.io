@@ -2,7 +2,7 @@
 title: "Terraria"
 deck: "20 May 2020 Terraria Trainer FLiNG Trainer 75 12 Options · Game Version: v1.4-v1.4.5.x+ · Last Updated: 2026.09.16"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2020-05-21'
 hero: '../../assets/trainers/trainer-terraria-terraria-trainer/cover.webp'

@@ -2,7 +2,7 @@
 title: "凭虚御风——往来如风，来去自如，将闪避替换为移形"
 deck: "本 MOD 将 Grim Dawn 默认的闪避技能替换为勋章增幅技能\"移形\"。替换后玩家开局即拥有强力瞬移能力（Teleport），无需装备勋章，无需练级，按默认闪避键位即可触发。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-grim-dawn-256670/cover.webp'

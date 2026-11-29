@@ -2,7 +2,7 @@
 title: "No Man&#8217;s Sky"
 deck: "15 Aug 2019 No Man&#8217;s Sky Trainer FLiNG Trainer 867 27 Options · Game Version: v1.5-v7.x+ · Last Updated: 2026.09.13"
 desk: 'trainers'
-kicker: '修改器条目'
+kicker: '修改器'
 byline: ['yuangames-trainers']
 date: '2019-08-15'
 hero: '../../assets/trainers/trainer-no-man-8217-s-sky-no-man-8217-s-sky-trainer/cover.webp'

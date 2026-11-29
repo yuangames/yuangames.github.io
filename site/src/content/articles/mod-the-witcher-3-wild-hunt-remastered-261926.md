@@ -2,7 +2,7 @@
 title: "【转载】巫师3：狂猎 任务经验与金币奖励倍率"
 deck: "调整《巫师3：狂猎》重制版与次世代版的任务奖励，可分别提高所有任务给予的经验值和金币。当前版本加入游戏内模组设置，玩家可直接选择经验与金币奖励的百分比倍率。"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-the-witcher-3-wild-hunt-remastered-261926/cover.webp'

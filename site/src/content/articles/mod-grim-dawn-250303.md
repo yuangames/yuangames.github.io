@@ -2,7 +2,7 @@
 title: "轻魔改欢乐黎明~多倍精英怪+大仓库背包+全职业技能加强，技能点 、星座点 、卷轴掉落、稀有装备掉落、铁币掉落上调"
 deck: "轻度魔改，使用前请先备份原版gdx2文件夹，\n1先下载轻魔改MOD解压到游戏根目录覆盖，\n2再下载下载 templates 解压到你游戏根目录  database文件夹 覆盖\n3覆盖后使用多倍精英怪MOD再次进行覆盖，以下是多倍精英怪MOD使用教程：http://bbs.3dmgame.com/thread-5875935-1-1.html\n按顺序完成以上三步就能进游戏体验了"
 desk: 'mods'
-kicker: '模组条目'
+kicker: '模组'
 byline: ['yuangames-mods']
 date: '2026-11-29'
 hero: '../../assets/mods/mod-grim-dawn-250303/cover.webp'

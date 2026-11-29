@@ -2,7 +2,7 @@
 title: "No Man's Sky 无人深空"
 deck: "No Man's Sky｜Hello Games 开发、Hello Games 发行，2016 年 8 月 12 日 发售的动作作品。"
 desk: 'games'
-kicker: '游戏条目'
+kicker: '游戏'
 byline: ['yuangames-games']
 date: 2026-11-28
 hero: '../../assets/games/game-no-mans-sky/cover.webp'
@@ -37,6 +37,6 @@ No Man's Sky 无人深空是一款动作题材的 PC 作品。本条为目的性
 
 ## 获取方式
 
-本条目只提供正版获取途径，不收录任何第三方下载入口：
+本篇只提供正版获取途径，不收录任何第三方下载入口：
 
 - Steam 商店页（见页首「获取途径」）

@@ -69,7 +69,7 @@ export function renderArticle({ game, images, slug, date = today() }) {
     `subtitle: ${scalar(sanitizeText(game.nameEn))}`,
     `deck: ${scalar(sanitizeText(game.deckLine))}`,
     `desk: 'games'`,
-    `kicker: '游戏条目'`,
+    `kicker: '游戏'`,
     `byline: ['yuangames-games']`,
     `date: '${game.publishedAt ?? date}'`,
     game.contentUpdatedAt ? `contentUpdatedAt: '${game.contentUpdatedAt}'` : null,
