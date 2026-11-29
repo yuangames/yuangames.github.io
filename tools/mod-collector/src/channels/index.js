@@ -3,11 +3,15 @@
 import * as threemg from './3dmgame.js';
 import * as ali213 from './ali213.js';
 import * as gamersky from './gamersky.js';
+import * as xmodo from './xmodo.js';
+import * as playerpower from './playerpower.js';
 
 const registry = new Map([
   ['3dmgame', threemg],
   ['ali213', ali213],
   ['gamersky', gamersky],
+  ['xmodo', xmodo],
+  ['playerpower', playerpower],
 ]);
 
 export function registeredAdapterIds() {

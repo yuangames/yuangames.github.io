@@ -33,6 +33,29 @@
       "window": 20,
       "perRunLimit": 10,
       "enabled": true
+    },
+    {
+      "id": "xmodo",
+      "name": "魔岛游戏",
+      "adapter": "xmodo",
+      "tier": "推荐给懒人玩家",
+      "entryUrl": "https://www.xmodo.cn/",
+      "listUrl": "https://www.xmodo.cn/zh/games/1151",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": false,
+      "disabledReason": "2026-11-29 实测：域名已改版为 ThinkAI 资讯站，/zh/games/*、/game/*/mod/*、/mods/*-* 全部 307 跳首页，旧 API 主机 api.xmodo.cn 不可达；适配器 src/channels/xmodo.js 保留，待源站恢复或确认新域名后启用。"
+    },
+    {
+      "id": "playerpower",
+      "name": "玩家动力",
+      "adapter": "playerpower",
+      "tier": "推荐给懒人玩家",
+      "entryUrl": "https://www.wanjiadongli.com/",
+      "listUrl": "https://api.wanjiadongli.com/www/mods?current=1&size=20",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": true
     }
   ]
 }

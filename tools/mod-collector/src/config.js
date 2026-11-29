@@ -20,6 +20,12 @@ export const config = {
   gamerskyBase: process.env.COLLECTOR_GAMERSKY_BASE ?? 'https://down.gamersky.com',
   // 游民星空列表分页 JSONP 接口（第 2 页起）。
   gamerskyJsonpBase: process.env.COLLECTOR_GAMERSKY_JSONP_BASE ?? 'https://db2.gamersky.com/LabelJsonpAjax.aspx',
+  // 魔岛游戏。旧站已改版（见 channels/xmodo.js），入口保留供恢复后使用。
+  xmodoBase: process.env.COLLECTOR_XMODO_BASE ?? 'https://www.xmodo.cn',
+  // 玩家动力。官网是 Nuxt SPA，公开列表/详情走 api.wanjiadongli.com/www 的 JSON 接口；
+  // mod 文件需登录并在客户端入库，网页侧只提供详情页入口。
+  playerpowerBase: process.env.COLLECTOR_PLAYERPOWER_BASE ?? 'https://www.wanjiadongli.com',
+  playerpowerApiBase: process.env.COLLECTOR_PLAYERPOWER_API_BASE ?? 'https://api.wanjiadongli.com/www',
   // 候选窗口：每轮从来源列表页取前 N 条 mod 扫描。
   window: int(process.env.COLLECTOR_MOD_WINDOW, 20),
   // 按已收录游戏逐游戏扫列表时，每个游戏取前 N 条候选。
