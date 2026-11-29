@@ -10,8 +10,8 @@ on:
         description: '只演算不落盘'
         type: boolean
         default: false
-      force_slug:
-        description: '强制发布的系列 slug（逗号分隔），留空则按计划选品'
+      limit:
+        description: '单轮最多发布或更新几条，留空按库存节奏自动决定'
         required: false
         default: ''
 
@@ -92,7 +92,7 @@ jobs:
         working-directory: tools/guide-collector
         env:
           DRY_RUN_INPUT: ${{ inputs.dry_run }}
-          FORCE_SLUG_INPUT: ${{ inputs.force_slug }}
+          LIMIT_INPUT: ${{ inputs.limit }}
           PUBLISHED_COUNT: ${{ steps.plan.outputs.published }}
           BACKLOG_THRESHOLD: '30'
           # 正常/补库期上限；维持期由下方 --limit 1 覆盖。
@@ -102,15 +102,15 @@ jobs:
           COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
         run: |
           set -euo pipefail
-          FORCE_SLUG="$(printf '%s' "${FORCE_SLUG_INPUT}" | tr -d '[:space:]')"
+          LIMIT="$(printf '%s' "${LIMIT_INPUT}" | tr -d '[:space:]')"
           ARGS=()
-          if [ -n "${FORCE_SLUG}" ]; then
-            ARGS+=(--force "${FORCE_SLUG}")
-          fi
           if [ "${DRY_RUN_INPUT}" = "true" ]; then
             ARGS+=(--dry-run)
           fi
-          if [ "${PUBLISHED_COUNT}" -ge "${BACKLOG_THRESHOLD}" ]; then
+          # 手动 limit 优先；留空时按库存节奏：维持期收敛到 1，补库期用默认 3。
+          if [ -n "${LIMIT}" ]; then
+            ARGS+=(--limit "${LIMIT}")
+          elif [ "${PUBLISHED_COUNT}" -ge "${BACKLOG_THRESHOLD}" ]; then
             ARGS+=(--limit 1)
           fi
           echo "采集参数：${ARGS[*]:-（默认）}"
@@ -130,7 +130,6 @@ jobs:
           # GITHUB_TOKEN 产生的 push 不会触发新的工作流运行，deploy.yml 就不会被唤起。
           # 配了 PAT（COLLECTOR_PUSH_TOKEN，classic、repo 权限）才推得动部署。
           PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
-          FORCE_SLUG_INPUT: ${{ inputs.force_slug }}
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
@@ -143,12 +142,7 @@ jobs:
             echo '没有变更，跳过提交'
             exit 0
           fi
-          FORCE_SLUG="$(printf '%s' "${FORCE_SLUG_INPUT}" | tr -d '[:space:]')"
-          MESSAGE='collect(guides): 自动采集攻略'
-          if [ -n "${FORCE_SLUG}" ]; then
-            MESSAGE="${MESSAGE} (forced)"
-          fi
-          git commit -m "${MESSAGE}"
+          git commit -m 'collect(guides): 自动采集攻略'
 
           # 从网页复制 PAT 常带入尾部换行/空白，会使 git 报 URL malformed；这里统一剔除所有空白。
           TOKEN="$(printf '%s' "${PUSH_TOKEN}" | tr -d '[:space:]')"

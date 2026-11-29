@@ -66,7 +66,9 @@ test('采集工作流保留定时、dry-run、默认限额并在发布前运行�
   const text = await fs.readFile(workflow, 'utf8');
   assert.match(text, /cron: '17 16 \* \* \*'/);
   assert.match(text, /COLLECTOR_LIST_PAGES: \$\{\{ vars\.COLLECTOR_LIST_PAGES \|\| '8' \}\}/);
-  assert.match(text, /COLLECTOR_LIMIT: \$\{\{ vars\.COLLECTOR_LIMIT \|\| '10' \}\}/);
+  assert.match(text, /COLLECTOR_LIMIT: \$\{\{ inputs\.limit \|\| vars\.COLLECTOR_LIMIT \|\| '10' \}\}/);
+  // 四个采集工作流的手动触发参数统一为 dry_run + limit。
+  assert.match(text, /limit:\s*\n\s*description: '单轮最多发布或更新几条/);
   assert.match(text, /node src\/index\.js \$\{\{ inputs\.dry_run && '--dry-run' \|\| '' \}\}/);
   assert.match(text, /name: Test collector[\s\S]*?run: pnpm check[\s\S]*?working-directory: tools\/game-collector/);
   assert.match(text, /name: Verify site build[\s\S]*?run: pnpm check && pnpm build/);

@@ -10,6 +10,10 @@ on:
         description: '只演算不落盘'
         type: boolean
         default: false
+      limit:
+        description: '单轮最多发布或更新几条，留空用采集器默认（10）'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -61,7 +65,8 @@ jobs:
         working-directory: tools/game-collector
         env:
           COLLECTOR_LIST_PAGES: ${{ vars.COLLECTOR_LIST_PAGES || '8' }}
-          COLLECTOR_LIMIT: ${{ vars.COLLECTOR_LIMIT || '10' }}
+          # 手动触发的 limit 优先于仓库变量，最后回落到采集器默认。
+          COLLECTOR_LIMIT: ${{ inputs.limit || vars.COLLECTOR_LIMIT || '10' }}
           COLLECTOR_LLM_BASE_URL: ${{ secrets.COLLECTOR_LLM_BASE_URL }}
           COLLECTOR_LLM_API_KEY: ${{ secrets.COLLECTOR_LLM_API_KEY }}
           COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
