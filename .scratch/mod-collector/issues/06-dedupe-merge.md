@@ -4,7 +4,7 @@
 
 **Blocked by:** 05
 
-**Status:** ready-for-agent
+**Status:** resolved（8ed694e；103 测试全绿，构建 52 页；既有 21 条 slug/hash/首发日期零差异）
 
 - [ ] 主键 = `game + 来源站 mod id`
 - [ ] 跨源按「游戏 + mod 名 + 作者」匹配合并，新来源追加到 `sources`/`downloadLinks`
