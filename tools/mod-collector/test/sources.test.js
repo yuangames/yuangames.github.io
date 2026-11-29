@@ -32,11 +32,22 @@ test('注册表在 3DM 之后登记游侠网，层级为综合查资源', async 
   assert.equal(ali.listUrl, 'https://patch.ali213.net/showclass/class16_1.html');
 });
 
+test('注册表在游侠之后登记游民星空，层级为综合查资源', async () => {
+  const sources = await readSources();
+  assert.deepEqual(sources.map((source) => source.id), ['3dmgame', 'ali213', 'gamersky']);
+  const sky = sources.find((source) => source.id === 'gamersky');
+  assert.equal(sky.adapter, 'gamersky');
+  assert.equal(sky.tier, '综合查资源');
+  assert.equal(sky.enabled, true);
+  assert.equal(sky.entryUrl, 'https://down.gamersky.com/oth/mod/');
+  assert.equal(sky.listUrl, 'https://down.gamersky.com/oth/mod/');
+});
+
 test('整轮默认取全部启用源，--source 只取指定源', async () => {
   const sources = await readSources();
-  assert.deepEqual(selectSources(sources).map((source) => source.id), ['3dmgame', 'ali213']);
+  assert.deepEqual(selectSources(sources).map((source) => source.id), ['3dmgame', 'ali213', 'gamersky']);
   assert.deepEqual(selectSources(sources, 'ali213').map((source) => source.id), ['ali213']);
   assert.deepEqual(selectSources(sources, 'missing'), []);
-  const disabled = [...sources, { id: 'gamersky', name: '游民星空', enabled: false }];
+  const disabled = sources.map((source) => (source.id === 'gamersky' ? { ...source, enabled: false } : source));
   assert.deepEqual(selectSources(disabled).map((source) => source.id), ['3dmgame', 'ali213']);
 });

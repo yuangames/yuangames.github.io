@@ -70,8 +70,9 @@ export async function fetchText(url, options = {}, retries = 2) {
   return (await fetchWithRetry(url, htmlOptions, retries)).text();
 }
 
-// 图床只认来源站自有域名：3DM（mod/assets-mod/dmod.3dmgame.com）与游侠（imgs/img1.ali213.net）。
-const IMAGE_HOST_SUFFIXES = ['3dmgame.com', 'ali213.net'];
+// 图床只认来源站自有域名：3DM（mod/assets-mod/dmod.3dmgame.com）、游侠（imgs/img1.ali213.net）
+// 与游民星空（imgs/img1/imgf.gamersky.com）。
+const IMAGE_HOST_SUFFIXES = ['3dmgame.com', 'ali213.net', 'gamersky.com'];
 
 const allowedImageUrl = (value) => {
   try {

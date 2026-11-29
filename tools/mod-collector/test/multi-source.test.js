@@ -55,6 +55,44 @@ test('单源失败只记录并跳过，不阻断整轮其他源', async (t) => {
   assert.match(logs.join('\n'), /3DM MOD站 采集失败，已跳过/);
 });
 
+test('三级综合源整轮：游民星空失败只记录，3DM 与游侠继续', async (t) => {
+  const dirs = await temporaryDirs(t);
+  const listHtml = await fixture('list.html');
+  const detailHtml = await fixture('detail.html');
+  const logs = [];
+  const { outcomes, failed } = await runRound({
+    sources: [
+      { id: '3dmgame', name: '3DM MOD站', adapter: '3dmgame' },
+      { id: 'ali213', name: '游侠网', adapter: 'ali213' },
+      { id: 'gamersky', name: '游民星空', adapter: 'gamersky' },
+    ],
+    window: 5,
+    limit: 10,
+    dryRun: true,
+    gameIndex: [],
+    aliases: {},
+    fetchJson: async () => { throw new Error('3DM 网络故障'); },
+    fetchText: async (url) => {
+      if (url.includes('gamersky.com')) throw new Error('游民网络故障');
+      if (url.includes('class16_1.html')) return listHtml;
+      if (url.includes('/showpatch/')) return detailHtml;
+      return '';
+    },
+    sleep: async () => {},
+    stdout: (line) => logs.push(line),
+    today: '2026-11-29',
+    ...dirs,
+  });
+
+  assert.equal(failed, 2);
+  assert.equal(outcomes.length, 3);
+  assert.equal(outcomes[1].ok, true);
+  assert.equal(outcomes[2].ok, false);
+  assert.equal(outcomes[2].source.id, 'gamersky');
+  assert.match(outcomes[2].error, /游民网络故障/);
+  assert.match(logs.join('\n'), /游民星空 采集失败，已跳过/);
+});
+
 test('全部源失败时 failed 等于源数量', async (t) => {
   const dirs = await temporaryDirs(t);
   const { outcomes, failed } = await runRound({

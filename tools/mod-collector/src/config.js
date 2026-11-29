@@ -16,6 +16,10 @@ export const config = {
   assetsBase: process.env.COLLECTOR_ASSETS_BASE ?? 'https://assets-mod.3dmgame.com',
   // 游侠网补丁/Mod 频道。列表 /showclass/class16_<n>.html，详情 /showpatch/<id>.html。
   ali213Base: process.env.COLLECTOR_ALI213_BASE ?? 'https://patch.ali213.net',
+  // 游民星空下载中心「游戏MOD」频道。列表 /oth/mod/，详情 /pc/YYYYMM/<id>.shtml。
+  gamerskyBase: process.env.COLLECTOR_GAMERSKY_BASE ?? 'https://down.gamersky.com',
+  // 游民星空列表分页 JSONP 接口（第 2 页起）。
+  gamerskyJsonpBase: process.env.COLLECTOR_GAMERSKY_JSONP_BASE ?? 'https://db2.gamersky.com/LabelJsonpAjax.aspx',
   // 候选窗口：每轮从来源列表页取前 N 条 mod 扫描。
   window: int(process.env.COLLECTOR_MOD_WINDOW, 20),
   // 按已收录游戏逐游戏扫列表时，每个游戏取前 N 条候选。

@@ -22,6 +22,17 @@
       "window": 20,
       "perRunLimit": 10,
       "enabled": true
+    },
+    {
+      "id": "gamersky",
+      "name": "游民星空",
+      "adapter": "gamersky",
+      "tier": "综合查资源",
+      "entryUrl": "https://down.gamersky.com/oth/mod/",
+      "listUrl": "https://down.gamersky.com/oth/mod/",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": true
     }
   ]
 }

@@ -2,10 +2,12 @@
 // 新增源时在这里登记，并在 data/sources.json 增加对应条目。
 import * as threemg from './3dmgame.js';
 import * as ali213 from './ali213.js';
+import * as gamersky from './gamersky.js';
 
 const registry = new Map([
   ['3dmgame', threemg],
   ['ali213', ali213],
+  ['gamersky', gamersky],
 ]);
 
 export function registeredAdapterIds() {

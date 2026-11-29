@@ -299,7 +299,12 @@ export async function run({
   const details = new Map();
   for (const entry of listEntries) {
     try {
-      const detail = await adapter.fetchModDetail(entry.sourceId, { fetchJson: fetcher, fetchText: textFetcher });
+      const detail = await adapter.fetchModDetail(entry.sourceId, {
+        fetchJson: fetcher,
+        fetchText: textFetcher,
+        // 游民星空详情 URL 带发布月份目录，无法从 sourceId 还原，需要列表条目携带完整 URL。
+        url: entry.url,
+      });
       details.set(entry.sourceId, { detail });
     } catch (error) {
       details.set(entry.sourceId, { error: error.message });
