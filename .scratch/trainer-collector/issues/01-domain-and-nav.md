@@ -4,7 +4,7 @@
 
 **Blocked by:** None
 
-**Status:** open
+**Status:** resolved（21a3928）
 
 - [ ] `GLOSSARY.md` 新增「修改器条目」术语
 - [ ] 新增 `docs/adr/0007-trainer-content-boundary.md`

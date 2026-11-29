@@ -4,7 +4,7 @@
 
 **Blocked by:** 01
 
-**Status:** open
+**Status:** resolved（21a3928、f28e842）
 
 - [ ] `site/src/content.config.ts` 明确 trainers 的 `game` 语义与校验
 - [ ] `site/src/pages/[desk]/[slug].astro` 支持 trainers 无站内游戏

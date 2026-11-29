@@ -4,7 +4,7 @@
 
 **Blocked by:** 02, 03
 
-**Status:** open
+**Status:** resolved（21a3928、f28e842；cron 待人工验收后启用）
 
 - [ ] workflow：cron、workflow_dispatch、concurrency、pnpm、check、build、提交
 - [ ] `scripts/commit-collection.sh`

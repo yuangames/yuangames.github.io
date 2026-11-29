@@ -4,7 +4,7 @@
 
 **Blocked by:** 01
 
-**Status:** open
+**Status:** resolved（21a3928、f28e842）
 
 - [ ] `package.json` / `src/index.js` / `src/config.js` / `src/state.js`
 - [ ] `src/channels/flingtrainer.js` 列表与详情适配器

@@ -4,7 +4,7 @@
 
 **Blocked by:** 04
 
-**Status:** open
+**Status:** resolved（21a3928、f28e842；`pnpm check && pnpm build` 通过，`/trainers` 构建可见）
 
 - [ ] 模板字段矩阵与验收清单
 - [ ] README 增加 trainers 栏目与采集器说明
