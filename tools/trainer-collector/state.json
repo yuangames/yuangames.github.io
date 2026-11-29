@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "trainers": {
+    "no-mans-sky-trainer": {
+      "sourceId": "no-mans-sky-trainer",
+      "slug": "trainer-no-man-8217-s-sky-no-man-8217-s-sky-trainer",
+      "publishedAt": "2019-08-15",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "281f773c738e9983edd3ee67424ddc78b5d2f3142fa951dff976872d5cb6eee7"
+    },
+    "red-dead-redemption-2-trainer": {
+      "sourceId": "red-dead-redemption-2-trainer",
+      "slug": "trainer-red-dead-redemption-2-red-dead-redemption-2-trainer",
+      "publishedAt": "2019-11-06",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "ee985706d3b1fcf92a862591afae1402433a98b2f0c1d23b5ac04fd25f6cc7c5"
+    },
+    "satisfactory-trainer": {
+      "sourceId": "satisfactory-trainer",
+      "slug": "trainer-satisfactory-satisfactory-trainer",
+      "publishedAt": "2020-01-03",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "f132191cfcbdc2fad3013a8a2e2153ad5399acc7063d1eb31d79bc32861390bd"
+    },
+    "romance-of-the-three-kingdoms-xiv-trainer": {
+      "sourceId": "romance-of-the-three-kingdoms-xiv-trainer",
+      "slug": "trainer-romance-of-the-three-kingdoms-xiv-romance-of-the-three-kingd",
+      "publishedAt": "2020-01-16",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "51ae0370f7b443c0248cf6a20f36238be8ca609b399b55b06f6365cecdcec70c"
+    },
+    "dragon-ball-z-kakarot-trainer-1673817987": {
+      "sourceId": "dragon-ball-z-kakarot-trainer-1673817987",
+      "slug": "trainer-dragon-ball-z-kakarot-dragon-ball-z-kakarot-trainer",
+      "publishedAt": "2020-01-17",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "06acedf32a36ab0ba8c12809452a4f9086928ad361af5297fa1b76d66aa0fc5b"
+    },
+    "stellaris-trainer": {
+      "sourceId": "stellaris-trainer",
+      "slug": "trainer-stellaris-stellaris-trainer",
+      "publishedAt": "2020-03-23",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "7ed72695fbd67a8b2a3d8cd03054cbfe2befa3456c2103dd42b2aa460c36972b"
+    },
+    "mount-blade-ii-bannerlord-trainer": {
+      "sourceId": "mount-blade-ii-bannerlord-trainer",
+      "slug": "trainer-mount-038-blade-ii-bannerlord-mount-038-blade-ii-bannerlord-",
+      "publishedAt": "2020-03-30",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "e762b50d1d166a90acaee89abd70aac96f648e93fbcffdffba72e11f24e55b5f"
+    },
+    "world-war-z-trainer": {
+      "sourceId": "world-war-z-trainer",
+      "slug": "trainer-world-war-z-world-war-z-aftermath-world-war-z-world-war-z-af",
+      "publishedAt": "2020-04-05",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "0fd2f63124e2e6950ccaddea8b73f2c11296c4c15cd209df27db6db495c62829"
+    },
+    "terraria-trainer": {
+      "sourceId": "terraria-trainer",
+      "slug": "trainer-terraria-terraria-trainer",
+      "publishedAt": "2020-05-21",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "7746bc137d7f75f98aed1a443850b81cc47fb46dbd45bccfd5a9b6da5925cddf"
+    },
+    "darkest-dungeon-trainer": {
+      "sourceId": "darkest-dungeon-trainer",
+      "slug": "trainer-darkest-dungeon-darkest-dungeon-trainer",
+      "publishedAt": "2020-06-07",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "339321a6254ca072b55869eec964f547ac0bb266d7d24d1ff51774dd2f7f00bd"
+    }
+  },
+  "retry": {},
+  "abandoned": {
+    "anno-117-pax-romana-trainer": {
+      "reason": "forbidden-content",
+      "at": "2026-11-29"
+    },
+    "galactic-civilizations-iv-supernova-trainer": {
+      "reason": "forbidden-content",
+      "at": "2026-11-29"
+    }
+  }
+}
