@@ -3,91 +3,231 @@
   "mods": {
     "game-the-witcher-3-wild-hunt-remastered|261926": {
       "slug": "mod-the-witcher-3-wild-hunt-remastered-261926",
+      "title": "【转载】巫师3：狂猎 任务经验与金币奖励倍率",
+      "modAuthor": "A100N",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/261926"
         }
       ],
-      "hash": "fdb65dd654cf53eadba53d4b113738333bc9675ff098e977c95fd94002346eec",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "More XP and Gold from Quests.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_9b6c7ff44bdf5c1fdaefdac075b59232.zip",
+          "size": "0.03MB",
+          "version": "1.6"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7XNSK-3wja3_UjjC7y82OXA1",
+          "code": "83y6",
+          "size": "0.03MB",
+          "version": "1.6"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODc22f51e703311a55dc48b2a4cb10588a.png@webp",
+      "hash": "23e2ba2af52df303ef34ac22194e0c90d8962896f2a56bfdae74bfa79503ac9d",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
     },
     "game-the-witcher-3-wild-hunt-remastered|261909": {
       "slug": "mod-the-witcher-3-wild-hunt-remastered-261909",
+      "title": "【转载】巫师3：狂猎 新增并调整储物箱位置",
+      "modAuthor": "DJ_Kovrik",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/261909"
         }
       ],
-      "hash": "31cb092142156b9498ec08440877e6fa576a9ce4b9764305807f59698e0dc598",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Additional Stash Locations.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_1d7beb62455db9063b7efd0bb835f3c4.zip",
+          "size": "0.01MB",
+          "version": "1.54"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7WshF1CNE-Uiz1YoZ_zWEIA1",
+          "code": "hhab",
+          "size": "0.01MB",
+          "version": "1.54"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODf75dc9d61b3b9e60071bd4d05a242ed0.png@webp",
+      "hash": "e0ffba520961dc7967d95d7cda06326ce132281bdc1b43c66a0dc3948e5f2264",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
     },
     "game-the-witcher-3-wild-hunt-remastered|261872": {
       "slug": "mod-the-witcher-3-wild-hunt-remastered-261872",
+      "title": "【转载】巫师3：狂猎 鼠李草、战利品与马具拾取音效修复",
+      "modAuthor": "crthdr",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/261872"
         }
       ],
-      "hash": "81397ff811a83f2989eda86f0fd9925c54bc89655ac74ad73db43b507deaae4c",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Fix Loot Sound.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_4d874ea58583934c5c72af1674707204.zip",
+          "size": "0.04MB",
+          "version": "0.4"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7TCF4HVPD6TlL-tQgSesmCA1",
+          "code": "q9i8",
+          "size": "0.04MB",
+          "version": "0.4"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD355c700b2ed5c57ac9f4691b639f407f.png@webp",
+      "hash": "726e88ca9e8c1fbbd898af683dd57f5b58da90d63e3161497e0c5f79d97e0b01",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
     },
     "game-the-witcher-3-wild-hunt-remastered|261868": {
       "slug": "mod-the-witcher-3-wild-hunt-remastered-261868",
+      "title": "【转载】巫师3：狂猎 强制显示指定手柄按键界面",
+      "modAuthor": "Mugeterasu",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/261868"
         }
       ],
-      "hash": "4caf877017f30b41f8228e9739b162746e17ea159e3679a872474d85bc252ec9",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Force Specific Controller UI.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_e148dad2ac58855d2c356158d7b6e1c5.zip",
+          "size": "0.01MB",
+          "version": "5.02"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7T1G7ENFEyrdPCD4JaUUL3A1",
+          "code": "vghe",
+          "size": "0.01MB",
+          "version": "5.02"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD21d7434b3422e11dd98b97565a2d9605.png@webp",
+      "hash": "08ccc61181c162ecf15b36df68e60ce62d38a153848da2b6cfa84d24e90bf296",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
     },
     "game-the-witcher-3-wild-hunt-remastered|261866": {
       "slug": "mod-the-witcher-3-wild-hunt-remastered-261866",
+      "title": "【转载】巫师3：狂猎 湖女之剑伤害自动随等级成长",
+      "modAuthor": "Schytheron",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/261866"
         }
       ],
-      "hash": "0ed3741d5d695af9659b2a4e3528fa9ff8572c0f3d81bbb83219f1688efeb487",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Aerondight Auto Level - Remastered and Next-Gen.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_5fca2ce9974953757d82711265ff7444.zip",
+          "size": "0.00MB",
+          "version": "1.4"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7T-a5o9t6GBLvcqwK65mgCA1",
+          "code": "fuht",
+          "size": "0.00MB",
+          "version": "1.4"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD1221b22050b58924b0a977f261318e38.png@webp",
+      "hash": "6d28ad35a7108eef493630673d30da5465c88e779bea4d01f4cb11a0c051c7b0",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
     },
     "game-no-mans-sky|261742": {
       "slug": "mod-no-mans-sky-261742",
+      "title": "【转载】无人深空 玩家聚落扩建与生产效率调整",
+      "modAuthor": "cjg67",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/261742"
         }
       ],
-      "hash": "a02e3c20308584c9c171270966906cdf9075e5a288944980751739938d5a0fc2",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Settlement Expansion.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_d53f7111d1d5eef4213b828822959d5d.zip",
+          "size": "0.01MB",
+          "version": "7.0v1.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7Mggv9H2JQeh2zNcBd5R74A1",
+          "code": "u8kj",
+          "size": "0.01MB",
+          "version": "7.0v1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD5a83d238d6d0db610ff632e947a1c6a5.png@webp",
+      "hash": "b4e0001346f8e2217813532efcbb0ff11bc62ec2e782462110b0f8881f589425",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
     },
     "game-no-mans-sky|261557": {
       "slug": "mod-no-mans-sky-261557",
+      "title": "【转载】无人深空 工业建筑吸附点",
+      "modAuthor": "Ethreon and Babscoole and EMPTYd and KuroPeach",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/261557"
         }
       ],
-      "hash": "6b135ee6c737c79c933001852526c2514b88040d4da95fb61e2ea999b9ba5d4c",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Snappy Industry.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_a9fa19a1af32990da50f4abb9be27915.zip",
+          "size": "0.14MB",
+          "version": "7.13"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP79AopMeSadIDMFJkgXUnnfA1",
+          "code": "kacu",
+          "size": "0.14MB",
+          "version": "7.13"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODc3d84d5a7b0ec82832cdb0cdc0bf710b.png@webp",
+      "hash": "b1d9cec8a1b562fbdf464790273d509353abdbee3ce46ed3f837c2358cf8bf28",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
@@ -102,31 +242,71 @@
       ],
       "hash": "8353547a3e15a83239c79d63f6b352009891d57d0de8abcd2d9adcc765ffe4e2",
       "publishedAt": "2026-11-29",
-      "retries": 0,
+      "retries": 1,
       "abandonedReason": null
     },
     "game-no-mans-sky|260963": {
       "slug": "mod-no-mans-sky-260963",
+      "title": "【转载】无人深空 玩法扩展 Better Rewards",
+      "modAuthor": "MrTrack",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/260963"
         }
       ],
-      "hash": "cd9b2f065b33b45b0a822d42c843c824c23c72e2d2b4cf3688df4717fbee4d43",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Better Rewards 1460 7.14 FpHgXM7e6.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_3abf2abe88f6f328e2cacf68431d8ae7.zip",
+          "size": "0.02MB",
+          "version": "7.14"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP69tOOlfFQtdRXonC-xt6jRA1",
+          "code": "u5sj",
+          "size": "0.02MB",
+          "version": "7.14"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODf9b39948dbab12237d0a766e318ece63.png@webp",
+      "hash": "36a6c6f98254e71ce6d51d17791719f816418ef4f1d32777abc4a887ca147e87",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
     },
     "game-no-mans-sky|260657": {
       "slug": "mod-no-mans-sky-260657",
+      "title": "【转载】无人深空 兼容修复补丁 Fast Refiners",
+      "modAuthor": "wim95 - NooBzPoWaH - Backing vocals by Babscoole",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/260657"
         }
       ],
-      "hash": "793bebc3bded72bdc53a0c222a15be39d86043a22c9ff9f7179591748d2c8de6",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Fast Refiners 2016 7.11 UKXVZq4sz.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_15f39db60ebabafe9c5b56a232cdcd81.zip",
+          "size": "0.02MB",
+          "version": "7.11"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP5plHnw9EKhMndrvm37cve1A1",
+          "code": "3vbn",
+          "size": "0.02MB",
+          "version": "7.11"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODb53b698e438cef8e3c3d0c8b0cc8b6c8.png@webp",
+      "hash": "415c2170c98a5d5fc67c846fd7a3443ab636562befb3b1a101993d568724f400",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
@@ -146,13 +326,39 @@
     },
     "game-grim-dawn|250303": {
       "slug": "mod-grim-dawn-250303",
+      "title": "轻魔改欢乐黎明~多倍精英怪+大仓库背包+全职业技能加强，技能点 、星座点 、卷轴掉落、稀有装备掉落、铁币掉落上调",
+      "modAuthor": "3dm冥神的宠儿",
       "sources": [
         {
           "name": "3DM MOD站",
           "url": "https://mod.3dmgame.com/mod/250303"
         }
       ],
-      "hash": "1363f41a1ae409aa63fded44bb81b967ff93ecdc6372255bb2d948c7ca8b5a0a",
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202602/_20260227052205_66659.7z",
+          "size": "287.69MB",
+          "version": "1.2.1.6"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202602/_20260227051648_60693.zip",
+          "size": "482.77KB",
+          "version": "1.2.1.6"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202602/_20260227050642_87418.rar",
+          "size": "11.58MB",
+          "version": "1.2.1.6"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_699f6aae2ef1b.png",
+      "hash": "8517b8de99d7ef07c9227ee62b6e37a61592bbfda08c9a9fe4b53dd59be8e80c",
       "publishedAt": "2026-11-29",
       "retries": 0,
       "abandonedReason": null
