@@ -44,12 +44,12 @@ export function forbiddenReason(value) {
   return '';
 }
 
-/** 爱发电只收作者页（/a/<name> 或站点根），付费帖子与支付入口不收。 */
+/** 爱发电只收作者页（/a/<name>、旧站 /@<name> 或站点根），付费帖子与支付入口不收。 */
 function afdianAllowed(url) {
   try {
     const { hostname, pathname } = new URL(url);
     if (!AFDIAN_HOSTS.has(hostname)) return false;
-    return pathname === '/' || pathname === '' || pathname.startsWith('/a/');
+    return pathname === '/' || pathname === '' || pathname.startsWith('/a/') || pathname.startsWith('/@');
   } catch {
     return false;
   }

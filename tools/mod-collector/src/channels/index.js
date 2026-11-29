@@ -5,6 +5,9 @@ import * as ali213 from './ali213.js';
 import * as gamersky from './gamersky.js';
 import * as xmodo from './xmodo.js';
 import * as playerpower from './playerpower.js';
+import * as caimogu from './caimogu.js';
+import * as mountblade from './mountblade.js';
+import * as afdian from './afdian.js';
 
 const registry = new Map([
   ['3dmgame', threemg],
@@ -12,6 +15,9 @@ const registry = new Map([
   ['gamersky', gamersky],
   ['xmodo', xmodo],
   ['playerpower', playerpower],
+  ['caimogu', caimogu],
+  ['mountblade', mountblade],
+  ['afdian', afdian],
 ]);
 
 export function registeredAdapterIds() {

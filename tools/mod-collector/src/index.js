@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { config } from './config.js';
-import { fetchJson, fetchText, downloadBuffer } from './http.js';
+import { fetchJson, fetchText, downloadBuffer, resolveRedirect } from './http.js';
 import { resolveAdapter } from './channels/index.js';
 import { loadGameIndex, loadAliases } from './games.js';
 import { buildCandidateReport, renderCandidateReport } from './report.js';
@@ -301,6 +301,7 @@ export async function run({
     fetchJson: fetcher,
     fetchText: textFetcher,
     sleep: wait,
+    source,
   });
   // 逐游戏扫描是 3DM 特有的补候选路径；其他适配器没有该接口时跳过。
   const gameScan = adapter.collectGameCandidates
@@ -325,6 +326,11 @@ export async function run({
         fetchText: textFetcher,
         // 游民星空详情 URL 带发布月份目录，无法从 sourceId 还原，需要列表条目携带完整 URL。
         url: entry.url,
+        // 踩蘑菇/爱发电等源的详情字段直接来自列表项或需要完整 URL，一并透传。
+        entry,
+        source,
+        // 骑砍中文站的下载入口需要先解析 302 跳转，且不能下载响应体。
+        resolveUrl: resolveRedirect,
       });
       details.set(entry.sourceId, { detail });
     } catch (error) {

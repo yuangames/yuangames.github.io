@@ -26,6 +26,18 @@ export const config = {
   // mod 文件需登录并在客户端入库，网页侧只提供详情页入口。
   playerpowerBase: process.env.COLLECTOR_PLAYERPOWER_BASE ?? 'https://www.wanjiadongli.com',
   playerpowerApiBase: process.env.COLLECTOR_PLAYERPOWER_API_BASE ?? 'https://api.wanjiadongli.com/www',
+  // 踩蘑菇。主站 www.caimogu.cc 是旧站，MOD 列表/详情在 mod.caimogu.cc 的 Next.js App Router
+  // 页面里以内联 RSC flight 数据下发；附件需打赏/影响力解锁（见 channels/caimogu.js）。
+  caimoguBase: process.env.COLLECTOR_CAIMOGU_BASE ?? 'https://mod.caimogu.cc',
+  // 骑砍中文站。门户 www.mountblade.com.cn 只发资讯，下载中心在 Discuz 论坛
+  // bbs.mountblade.com.cn 的 xlwsq_down 插件：列表 download_list_0_0_0_xin.html，
+  // 详情 download_<id>.html，下载入口走 plugin.php?id=xlwsq_down。
+  mountbladeBase: process.env.COLLECTOR_MOUNTBLADE_BASE ?? 'https://www.mountblade.com.cn',
+  mountbladeBbsBase: process.env.COLLECTOR_MOUNTBLADE_BBS_BASE ?? 'https://bbs.mountblade.com.cn',
+  // 爱发电。Vue SPA，公开数据走 /api/post/get-list 与 /api/user/get-profile-by-slug；
+  // 作者页canonical 入口是 /a/<url_slug>（旧站写作 /@<url_slug>）。
+  afdianBase: process.env.COLLECTOR_AFDIAN_BASE ?? 'https://afdian.com',
+  afdianApiBase: process.env.COLLECTOR_AFDIAN_API_BASE ?? 'https://afdian.com/api',
   // 候选窗口：每轮从来源列表页取前 N 条 mod 扫描。
   window: int(process.env.COLLECTOR_MOD_WINDOW, 20),
   // 按已收录游戏逐游戏扫列表时，每个游戏取前 N 条候选。

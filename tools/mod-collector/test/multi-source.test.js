@@ -93,6 +93,38 @@ test('三级综合源整轮：游民星空失败只记录，3DM 与游侠继续'
   assert.match(logs.join('\n'), /游民星空 采集失败，已跳过/);
 });
 
+test('深度源中单个失败只记录，其他深度源继续', async (t) => {
+  const dirs = await temporaryDirs(t);
+  const logs = [];
+  const { outcomes, failed } = await runRound({
+    sources: [
+      { id: 'mountblade', name: '骑砍中文站', adapter: 'mountblade' },
+      { id: 'afdian', name: '爱发电', adapter: 'afdian', authors: ['someone'] },
+      { id: 'caimogu', name: '踩蘑菇', adapter: 'caimogu' },
+    ],
+    window: 5,
+    limit: 10,
+    dryRun: true,
+    gameIndex: [],
+    aliases: {},
+    fetchJson: async () => { throw new Error('爱发电网络故障'); },
+    fetchText: async () => '',
+    sleep: async () => {},
+    stdout: (line) => logs.push(line),
+    today: '2026-11-29',
+    ...dirs,
+  });
+
+  assert.equal(failed, 1);
+  assert.equal(outcomes.length, 3);
+  assert.equal(outcomes[0].ok, true);
+  assert.equal(outcomes[1].ok, false);
+  assert.equal(outcomes[1].source.id, 'afdian');
+  assert.match(outcomes[1].error, /爱发电网络故障/);
+  assert.equal(outcomes[2].ok, true);
+  assert.match(logs.join('\n'), /爱发电 采集失败，已跳过/);
+});
+
 test('全部源失败时 failed 等于源数量', async (t) => {
   const dirs = await temporaryDirs(t);
   const { outcomes, failed } = await runRound({

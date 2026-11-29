@@ -56,6 +56,43 @@
       "window": 20,
       "perRunLimit": 10,
       "enabled": true
+    },
+    {
+      "id": "caimogu",
+      "name": "踩蘑菇",
+      "adapter": "caimogu",
+      "tier": "找深度/原创",
+      "entryUrl": "https://mod.caimogu.cc/",
+      "listUrl": "https://mod.caimogu.cc/mods",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": false,
+      "disabledReason": "2026-11-29 实测：/mods 与详情页可匿名抓取公开字段，但附件全部标注「需 1 影响力」「打赏后可下载本帖全部附件」，没有匿名可得的免费直链。按 ADR-0006 与降级策略不绕过验证、不采集付费内容；适配器 src/channels/caimogu.js 保留，待站点提供合规免费入口后启用。"
+    },
+    {
+      "id": "mountblade",
+      "name": "骑砍中文站",
+      "adapter": "mountblade",
+      "tier": "找深度/原创",
+      "entryUrl": "https://bbs.mountblade.com.cn/download.html",
+      "listUrl": "https://bbs.mountblade.com.cn/download_list_0_0_0_xin.html",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": true,
+      "note": "只收分类含 MOD 的骑马与砍杀系列；下载入口含百度网盘（含提取码）与本地直链，迅雷入口按 ADR-0006 丢弃。当前游戏库未收录骑马与砍杀系列条目，候选暂时无法关联，待游戏库补充后生效。"
+    },
+    {
+      "id": "afdian",
+      "name": "爱发电",
+      "adapter": "afdian",
+      "tier": "找深度/原创",
+      "entryUrl": "https://afdian.com/",
+      "listUrl": "https://afdian.com/api/post/get-list",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": true,
+      "authors": ["shiqiluna", "paocai", "bloctheworker"],
+      "note": "按作者页扫描公开动态；只提取 is_public=1 且明确为 mod 发布/更新的帖子，纯聊天/预告/付费帖跳过；下载入口只记录作者页 /a/<slug>。"
     }
   ]
 }

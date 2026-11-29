@@ -19,7 +19,7 @@ export function isCompliantDownloadLink(link) {
   if (link.type === 'afdian') {
     try {
       const { pathname } = new URL(link.url);
-      if (!(pathname === '/' || pathname.startsWith('/a/'))) return false;
+      if (!(pathname === '/' || pathname.startsWith('/a/') || pathname.startsWith('/@'))) return false;
     } catch {
       return false;
     }

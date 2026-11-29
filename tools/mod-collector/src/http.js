@@ -70,9 +70,42 @@ export async function fetchText(url, options = {}, retries = 2) {
   return (await fetchWithRetry(url, htmlOptions, retries)).text();
 }
 
+/**
+ * 只解析跳转链，不下载响应体：用于骑砍中文站的 mod=down 入口
+ * （可能是网盘、直链或 thunder://，后者按 ADR-0006 直接丢弃）。
+ * 返回最终 URL；非 http(s) 协议（thunder/magnet）原样返回，交给调用方判定。
+ */
+export async function resolveRedirect(url, options = {}, maxHops = 5) {
+  let current = url;
+  for (let hop = 0; hop <= maxHops; hop += 1) {
+    const res = await rawFetch(current, { ...options, redirect: 'manual' });
+    if ([301, 302, 303, 307, 308].includes(res.status)) {
+      const location = res.headers.get('location');
+      if (!location) return current;
+      const next = new URL(location, current).href;
+      if (!/^https?:\/\//i.test(next)) return next;
+      current = next;
+      continue;
+    }
+    return current;
+  }
+  return current;
+}
+
 // 图床只认来源站自有域名：3DM（mod/assets-mod/dmod.3dmgame.com）、游侠（imgs/img1.ali213.net）、
-// 游民星空（imgs/img1/imgf.gamersky.com）与玩家动力（pic.wanjiadongli.com）。
-const IMAGE_HOST_SUFFIXES = ['3dmgame.com', 'ali213.net', 'gamersky.com', 'wanjiadongli.com'];
+// 游民星空（imgs/img1/imgf.gamersky.com）、玩家动力（pic.wanjiadongli.com）、
+// 踩蘑菇（img.caimogu.cc）、骑砍中文站（bbs/images.mountblade.com.cn、images.mountblade.top）、
+// 爱发电（pic1/static.afdiancdn.com）。
+const IMAGE_HOST_SUFFIXES = [
+  '3dmgame.com',
+  'ali213.net',
+  'gamersky.com',
+  'wanjiadongli.com',
+  'caimogu.cc',
+  'mountblade.com.cn',
+  'mountblade.top',
+  'afdiancdn.com',
+];
 
 const allowedImageUrl = (value) => {
   try {

@@ -36,7 +36,7 @@ test('注册表在游侠之后登记游民星空，层级为综合查资源', as
   const sources = await readSources();
   assert.deepEqual(
     sources.map((source) => source.id),
-    ['3dmgame', 'ali213', 'gamersky', 'xmodo', 'playerpower'],
+    ['3dmgame', 'ali213', 'gamersky', 'xmodo', 'playerpower', 'caimogu', 'mountblade', 'afdian'],
   );
   const sky = sources.find((source) => source.id === 'gamersky');
   assert.equal(sky.adapter, 'gamersky');
@@ -46,14 +46,38 @@ test('注册表在游侠之后登记游民星空，层级为综合查资源', as
   assert.equal(sky.listUrl, 'https://down.gamersky.com/oth/mod/');
 });
 
+test('深度层登记踩蘑菇（打赏降级停用）、骑砍中文站与爱发电', async () => {
+  const sources = await readSources();
+  const caimogu = sources.find((source) => source.id === 'caimogu');
+  assert.equal(caimogu.adapter, 'caimogu');
+  assert.equal(caimogu.tier, '找深度/原创');
+  assert.equal(caimogu.enabled, false);
+  assert.match(caimogu.disabledReason, /影响力|打赏/);
+
+  const mountblade = sources.find((source) => source.id === 'mountblade');
+  assert.equal(mountblade.adapter, 'mountblade');
+  assert.equal(mountblade.tier, '找深度/原创');
+  assert.equal(mountblade.enabled, true);
+  assert.equal(mountblade.entryUrl, 'https://bbs.mountblade.com.cn/download.html');
+
+  const afdian = sources.find((source) => source.id === 'afdian');
+  assert.equal(afdian.adapter, 'afdian');
+  assert.equal(afdian.tier, '找深度/原创');
+  assert.equal(afdian.enabled, true);
+  assert.ok(Array.isArray(afdian.authors) && afdian.authors.length > 0);
+});
+
 test('整轮默认取全部启用源，--source 只取指定源', async () => {
   const sources = await readSources();
   assert.deepEqual(
     selectSources(sources).map((source) => source.id),
-    ['3dmgame', 'ali213', 'gamersky', 'playerpower'],
+    ['3dmgame', 'ali213', 'gamersky', 'playerpower', 'mountblade', 'afdian'],
   );
   assert.deepEqual(selectSources(sources, 'ali213').map((source) => source.id), ['ali213']);
   assert.deepEqual(selectSources(sources, 'missing'), []);
   const disabled = sources.map((source) => (source.id === 'gamersky' ? { ...source, enabled: false } : source));
-  assert.deepEqual(selectSources(disabled).map((source) => source.id), ['3dmgame', 'ali213', 'playerpower']);
+  assert.deepEqual(
+    selectSources(disabled).map((source) => source.id),
+    ['3dmgame', 'ali213', 'playerpower', 'mountblade', 'afdian'],
+  );
 });
