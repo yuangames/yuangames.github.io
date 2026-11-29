@@ -1,5 +1,5 @@
 // 配图：只从 Steam 官方素材（胶囊图/头图/截图 CDN）取图，压缩成 WebP 入库
-// workbuddy/src/assets/guides/<series>/。源站图一律不用。
+// site/src/assets/guides/<series>/。源站图一律不用。
 // 下载与压缩都可注入：离线测试喂假 downloader，生产走真实 Steam CDN。
 import fs from 'node:fs/promises';
 import path from 'node:path';

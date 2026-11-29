@@ -4,11 +4,11 @@
 
 ## 结构
 
-站点源码位于 `workbuddy/`，与仓库根的 agent 文档分离：
+站点源码位于 `site/`，与仓库根的 agent 文档分离：
 
 ```
 .
-├── workbuddy/            # Astro 站点源码
+├── site/            # Astro 站点源码
 │   ├── src/
 │   │   ├── config.ts     # 站点身份、栏目导航、SEO（唯一配置入口）
 │   │   ├── content/      # desks.json / authors.json / articles/*.md
@@ -70,7 +70,7 @@
 需要 Node.js 22.12+ 与 pnpm（`package.json` 的 `packageManager` 锁定版本）。
 
 ```bash
-cd workbuddy
+cd site
 pnpm install
 pnpm dev        # http://localhost:4321，/styleguide 仅在开发环境可用
 ```
@@ -88,7 +88,7 @@ pnpm build          # 产物在 dist/
 
 ## 文章填充
 
-两条路径写入同一套文件、受同一套 schema 约束：**定时采集**用于持续供给，**手动放置**用于补录与例外。二者都只需面对 `workbuddy/src/content/articles/` 与 `src/assets/`。
+两条路径写入同一套文件、受同一套 schema 约束：**定时采集**用于持续供给，**手动放置**用于补录与例外。二者都只需面对 `site/src/content/articles/` 与 `src/assets/`。
 
 ### 方式一：定时任务自动采集（游戏库）
 
@@ -148,16 +148,16 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect-guides.yml`
 
 ```bash
 # 1) 放图
-cp cover.avif workbuddy/src/assets/news/
+cp cover.avif site/src/assets/news/
 
 # 2) 新建稿件（见下方模板）
-$EDITOR workbuddy/src/content/articles/<slug>.md
+$EDITOR site/src/content/articles/<slug>.md
 
 # 3) 校验
-cd workbuddy && pnpm check && pnpm build
+cd site && pnpm check && pnpm build
 
 # 4) 提交推送
-git add workbuddy/src/content/articles workbuddy/src/assets
+git add site/src/content/articles site/src/assets
 git commit -m "news: 新增 <标题>"
 git push
 ```
@@ -263,7 +263,7 @@ storeLinks:
 ### 发布前自检
 
 ```bash
-cd workbuddy
+cd site
 pnpm check     # 0 errors：字段缺失、desk/byline 引用错误都会在此暴露
 pnpm build     # 确认页面与产物正常
 ```
@@ -279,14 +279,14 @@ pnpm build     # 确认页面与产物正常
 1. 在仓库 `Settings → Pages → Build and deployment → Source` 选择 **GitHub Actions**。
 2. 推送到 `main` 触发 `.github/workflows/deploy.yml`。
 
-工作流步骤：`checkout` → `pnpm/action-setup@v6`（version 与 `packageManager` 一致）→ `setup-node@v7`（读 `.nvmrc` + pnpm 缓存）→ `pnpm install --frozen-lockfile` → `SITE_URL=... pnpm build` → `configure-pages` → `upload-pages-artifact`（`workbuddy/dist`）→ `deploy-pages`。
+工作流步骤：`checkout` → `pnpm/action-setup@v6`（version 与 `packageManager` 一致）→ `setup-node@v7`（读 `.nvmrc` + pnpm 缓存）→ `pnpm install --frozen-lockfile` → `SITE_URL=... pnpm build` → `configure-pages` → `upload-pages-artifact`（`site/dist`）→ `deploy-pages`。
 
 采集器由 `COLLECTOR_PUSH_TOKEN` 推送到 `main` 后，由 PAT 身份产生的推送才会触发上述 Pages 工作流；`GITHUB_TOKEN` 的推送不会触发新工作流。PAT 缺失或推送失败必须让 `Commit and push` 显式失败，不能回退后报告成功。端到端验收需核对 Collect 提交 HEAD、同 HEAD 的 Pages run 与线上 HTTP 响应，不能只凭采集 run 成功判定已部署。
 
 本地提交推送：
 
 ```bash
-git add workbuddy/src/content/articles workbuddy/src/assets
+git add site/src/content/articles site/src/assets
 git commit -m "news: 新增 <标题>"
 git push origin main
 ```
@@ -298,4 +298,4 @@ git push origin main
 - 评测栏目暂无评分字段。Halftone 原生不提供 score / pros / cons，如需结构化评分需在 `src/content.config.ts` 扩展 schema 并在组件中渲染。
 - `src/assets/sample/` 下为主题自带的程序生成占位图，正式内容上线前应替换为实际截图。
 - 空站可正常构建：无任何文章时 `/colophon` 不再因取「开站于」日期而报错，folio 会省略该段。但栏目页与首页为空属预期状态，采集开始后会自然填充。
-- 子目录 `workbuddy/.github/workflows/ci.yml` 不会被 GitHub Actions 执行（Actions 只读取仓库根 `.github/workflows/`）。若需 CI 生效，需将其迁移到仓库根；本地校验命令见上。
+- 子目录 `site/.github/workflows/ci.yml` 不会被 GitHub Actions 执行（Actions 只读取仓库根 `.github/workflows/`）。若需 CI 生效，需将其迁移到仓库根；本地校验命令见上。

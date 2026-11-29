@@ -40,8 +40,8 @@ export const config = {
   },
 
   paths: {
-    articles: path.join(repoRoot, 'workbuddy', 'src', 'content', 'articles'),
-    assets: path.join(repoRoot, 'workbuddy', 'src', 'assets', 'guides'),
+    articles: path.join(repoRoot, 'site', 'src', 'content', 'articles'),
+    assets: path.join(repoRoot, 'site', 'src', 'assets', 'guides'),
     stateFile: path.join(repoRoot, 'tools', 'guide-collector', 'state.json'),
     picksFile: path.join(repoRoot, 'tools', 'guide-collector', 'data', 'picks.json'),
   },

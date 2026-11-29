@@ -88,12 +88,12 @@ test('PAT 缺失或格式非法时在任何 Git 操作前明确失败', async (t
 
 test('PAT push 失败明确退出且不回退 GITHUB_TOKEN', async (t) => {
   const cwd = await repository(t);
-  for (const dir of ['workbuddy/src/content/articles', 'workbuddy/src/assets/games']) {
+  for (const dir of ['site/src/content/articles', 'site/src/assets/games']) {
     await fs.mkdir(path.join(cwd, dir), { recursive: true });
   }
-  await fs.writeFile(path.join(cwd, 'workbuddy/src/content/articles/game.md'), 'article');
-  await fs.mkdir(path.join(cwd, 'workbuddy/src/assets/games/game'), { recursive: true });
-  await fs.writeFile(path.join(cwd, 'workbuddy/src/assets/games/game/cover.webp'), 'image');
+  await fs.writeFile(path.join(cwd, 'site/src/content/articles/game.md'), 'article');
+  await fs.mkdir(path.join(cwd, 'site/src/assets/games/game'), { recursive: true });
+  await fs.writeFile(path.join(cwd, 'site/src/assets/games/game/cover.webp'), 'image');
   await fs.writeFile(path.join(cwd, 'tools/game-collector/data/name-map.json'), '{"Game":"游戏"}\n');
   const result = await runScript(cwd, token, true);
   assert.equal(result.status, 1);
@@ -103,8 +103,8 @@ test('PAT push 失败明确退出且不回退 GITHUB_TOKEN', async (t) => {
   assert.equal(result.stdout.includes(token), false);
   assert.equal(result.stderr.includes(token), false);
   const committed = git(cwd, ['show', '--pretty=format:', '--name-only', 'HEAD']).stdout;
-  assert.match(committed, /workbuddy\/src\/content\/articles\/game\.md/);
-  assert.match(committed, /workbuddy\/src\/assets\/games\/game\/cover\.webp/);
+  assert.match(committed, /site\/src\/content\/articles\/game\.md/);
+  assert.match(committed, /site\/src\/assets\/games\/game\/cover\.webp/);
   assert.match(committed, /tools\/game-collector\/data\/name-map\.json/);
 });
 
@@ -114,6 +114,6 @@ test('无暂存变更时跳过提交且仍先创建文章与素材目录', async
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /没有变更/);
   assert.equal(result.calls.includes('push'), false);
-  assert.equal((await fs.stat(path.join(cwd, 'workbuddy/src/content/articles'))).isDirectory(), true);
-  assert.equal((await fs.stat(path.join(cwd, 'workbuddy/src/assets/games'))).isDirectory(), true);
+  assert.equal((await fs.stat(path.join(cwd, 'site/src/content/articles'))).isDirectory(), true);
+  assert.equal((await fs.stat(path.join(cwd, 'site/src/assets/games'))).isDirectory(), true);
 });

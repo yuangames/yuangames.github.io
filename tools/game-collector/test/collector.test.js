@@ -1875,8 +1875,8 @@ test('跨平台绝对文章路径不影响当前环境中完整产物的 unchang
   }
   const report = buildCandidateReport([{ ...game, title: game.nameEn, confirmed3A: true }]);
   for (const file of [
-    '/home/runner/work/yuangames/yuangames.github.io/workbuddy/src/content/articles/game-witcher.md',
-    'E:\\old-worktree\\workbuddy\\src\\content\\articles\\game-witcher.md',
+    '/home/runner/work/yuangames/yuangames.github.io/site/src/content/articles/game-witcher.md',
+    'E:\\old-worktree\\site\\src\\content\\articles\\game-witcher.md',
   ]) {
     const state = {
       games: { '292030': { slug, hash: hashGame(game), file } },

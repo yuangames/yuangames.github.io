@@ -5,5 +5,5 @@
 .DS_Store
 Thumbs.db
 
-# 依赖目录：站点的在 workbuddy/，采集器的在 tools/game-collector/
+# 依赖目录：站点的在 site/，采集器的在 tools/game-collector/
 node_modules/

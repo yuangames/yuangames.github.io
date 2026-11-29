@@ -41,7 +41,7 @@ jobs:
           node-version: 22
           cache: pnpm
           cache-dependency-path: |
-            workbuddy/pnpm-lock.yaml
+            site/pnpm-lock.yaml
             tools/guide-collector/pnpm-lock.yaml
 
       - name: Install collector dependencies
@@ -50,7 +50,7 @@ jobs:
 
       - name: Install site dependencies
         run: pnpm install --frozen-lockfile
-        working-directory: workbuddy
+        working-directory: site
 
       # 节奏回落：先统计 state.json 里已发布（有 publishedAt）的系列数，再决定本轮 limit。
       # 库存 < 30（补库期）用默认 3；库存 >= 30（维持期）在采集步骤追加 --limit 1。
@@ -120,7 +120,7 @@ jobs:
       - name: Verify site build
         if: ${{ !inputs.dry_run }}
         run: pnpm build
-        working-directory: workbuddy
+        working-directory: site
         env:
           SITE_URL: https://yuangames.github.io
 
@@ -136,9 +136,9 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           # 首次运行时 guides 素材目录还不存在，pathspec 会致命退出；先确保目录存在。
-          mkdir -p workbuddy/src/assets/guides
+          mkdir -p site/src/assets/guides
           # -- 之后是路径而非选项，避免与分支名或未来 git 选项混淆。
-          git add -- workbuddy/src/content/articles workbuddy/src/assets/guides tools/guide-collector/state.json tools/guide-collector/data/picks.json
+          git add -- site/src/content/articles site/src/assets/guides tools/guide-collector/state.json tools/guide-collector/data/picks.json
           if [ -z "$(git status --porcelain --untracked-files=no)" ]; then
             echo '没有变更，跳过提交'
             exit 0

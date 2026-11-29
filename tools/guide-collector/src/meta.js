@@ -1,4 +1,4 @@
-// GameMeta 回填：优先读游戏库条目（workbuddy/src/content/articles/<gameSlug>.md）的 frontmatter，
+// GameMeta 回填：优先读游戏库条目（site/src/content/articles/<gameSlug>.md）的 frontmatter，
 // 缺字段再用 Steam appdetails 补齐。采集器只读站点内容，不写。
 import fs from 'node:fs/promises';
 import path from 'node:path';

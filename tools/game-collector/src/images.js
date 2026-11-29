@@ -1,4 +1,4 @@
-// 图片入库：统一压缩成 WebP，落盘到 workbuddy/src/assets/games/<slug>/。
+// 图片入库：统一压缩成 WebP，落盘到 site/src/assets/games/<slug>/。
 // Astro 的 image() 只认仓库内路径，所以图床就是仓库本身。
 import fs from 'node:fs/promises';
 import path from 'node:path';

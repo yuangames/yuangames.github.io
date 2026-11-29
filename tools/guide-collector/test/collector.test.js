@@ -294,8 +294,8 @@ test('picks.json 已配来源的种子渠道与入口可解析', async () => {
 });
 
 test('config 路径指向仓库内的 articles / assets / state / picks', () => {
-  assert.match(config.paths.articles, /workbuddy[\\/]src[\\/]content[\\/]articles$/);
-  assert.match(config.paths.assets, /workbuddy[\\/]src[\\/]assets[\\/]guides$/);
+  assert.match(config.paths.articles, /site[\\/]src[\\/]content[\\/]articles$/);
+  assert.match(config.paths.assets, /site[\\/]src[\\/]assets[\\/]guides$/);
   assert.match(config.paths.stateFile, /guide-collector[\\/]state\.json$/);
   assert.match(config.paths.picksFile, /guide-collector[\\/]data[\\/]picks\.json$/);
 });

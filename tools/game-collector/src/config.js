@@ -32,8 +32,8 @@ export const config = {
   },
 
   paths: {
-    articles: path.join(repoRoot, 'workbuddy', 'src', 'content', 'articles'),
-    assets: path.join(repoRoot, 'workbuddy', 'src', 'assets', 'games'),
+    articles: path.join(repoRoot, 'site', 'src', 'content', 'articles'),
+    assets: path.join(repoRoot, 'site', 'src', 'assets', 'games'),
     stateFile: path.join(repoRoot, 'tools', 'game-collector', 'state.json'),
     nameMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'name-map.json'),
     genreMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'genre-map.json'),

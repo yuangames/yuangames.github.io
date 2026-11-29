@@ -4,7 +4,7 @@
 
 内容来源口径见 [ADR-0003](adr/0003-guide-content-sourcing.md)：正文搬运源站图文、保留原文句子，仅做 HTML→Markdown 清洗；图片不使用源站图，统一改用 Steam 官方素材；文末固定一行灰色小字标注来源站名。
 
-> 字段名以 `workbuddy/src/content.config.ts` 的实际 schema 为准。`series` / `page` / `sourceLine` 三个增量字段由工单 01 落地，**当前该分支尚未合并**，本文按这三个字段名书写，待 01 合并后以 schema 为准。
+> 字段名以 `site/src/content.config.ts` 的实际 schema 为准。`series` / `page` / `sourceLine` 三个增量字段由工单 01 落地，**当前该分支尚未合并**，本文按这三个字段名书写，待 01 合并后以 schema 为准。
 
 ## 适用范围
 
@@ -93,7 +93,7 @@ BOSS 卡关、机制疑问、常见报错。
 | 项 | 口径 |
 | --- | --- |
 | 图片来源 | **仅限 Steam 官方素材**（capsule / header / library 与实机截图）；**不使用源站图** |
-| 入库路径 | `workbuddy/src/assets/guides/`，下载后压缩 |
+| 入库路径 | `site/src/assets/guides/`，下载后压缩 |
 | 数量 | 全系列 ≥ 8 张，且**第 1 页必须有封面** |
 | 图注 / `heroCredit` | 中性文案，不出现站名、外链或水印文字 |
 | 资料来源行 | **纯文本站名**，无可点击链接、不含导流；写入 `sourceLine`，由模板在文末渲染 |
