@@ -11,6 +11,7 @@ import { readGameEntry, metaFromGameEntry, mergeMeta } from './meta.js';
 import { fetchSteamDetails, normalizeSteamData } from './steam.js';
 import { getChannel } from './channels/index.js';
 import { runDemoPipeline } from './demo.js';
+import { runOutcome } from './run-outcome.js';
 
 /** 抓取模块接口（03 实现）：给定系列条目，返回多页正文材料或抛出错误。缺失时优雅降级。 */
 async function loadFetcher() {
@@ -49,7 +50,7 @@ async function publishSeries(state, item, fetcher) {
     const reason = `质量门未通过：${(result.reasons ?? []).join('；')}`;
     console.warn(`[run] ${item.series} ${reason}`);
     markSkipped(state, item.series, reason, { sourceUrl: fetched.sourceUrl });
-    return;
+    return false;
   }
 
   // 全部门禁通过后才落盘；写出失败由 writePages 回滚并转成 markSkipped。
@@ -60,7 +61,7 @@ async function publishSeries(state, item, fetcher) {
   } catch (error) {
     console.error(`[run] ${item.series} 写盘失败：${error.message}`);
     markSkipped(state, item.series, `写盘失败：${error.message}`, { sourceUrl: fetched.sourceUrl });
-    return;
+    return false;
   }
   markPublished(state, {
     series: item.series,
@@ -79,6 +80,7 @@ async function publishSeries(state, item, fetcher) {
     authorization: 'manual-review',
   });
   console.log(`[run] ${item.series} 已发布 ${files.length} 页，配图 ${result.images.length} 张`);
+  return true;
 }
 
 async function main() {
@@ -108,7 +110,14 @@ async function main() {
   const state = await loadState();
   const taken = await occupiedSlugs(config.paths.articles);
   const limit = options.limit ?? config.guidesLimit;
-  const { queue, skipped } = selectSeries({ picks, state, taken, limit, forced: options.force });
+  const { queue, skipped } = selectSeries({
+    picks,
+    state,
+    taken,
+    limit,
+    forced: options.force,
+    channel: options.channel ?? null,
+  });
 
   console.log(`[run] 选品池 ${picks.length} 款，已发布系列 ${Object.keys(state.series).length} 个`);
   console.log(`[run] 本轮计划 ${queue.length} 个系列${options.dryRun ? '（dry-run，不落盘）' : ''}`);
@@ -136,18 +145,25 @@ async function main() {
   if (!fetcher) {
     console.log('[run] 抓取尚未接入（src/source.js 未实现），本轮只做选品演算，正常退出。');
     for (const item of skipped) {
-      if (item.reason === 'duplicate') continue;
+      if (item.reason === 'duplicate' || item.config) continue;
       markSkipped(state, item.series, item.reason);
     }
     await saveState(state);
     return;
   }
 
-  for (const item of skipped) markSkipped(state, item.series, item.reason);
+  for (const item of skipped) {
+    // 配置缺失不写 state：否则一次未知渠道会把种子永久锁死，修好后也再不会被选中。
+    if (item.config) continue;
+    markSkipped(state, item.series, item.reason);
+  }
 
+  let published = 0;
   for (const item of queue) {
     try {
-      await publishSeries(state, { ...item, channelOverride: options.channel ?? null }, fetcher);
+      if (await publishSeries(state, { ...item, channelOverride: options.channel ?? null }, fetcher)) {
+        published += 1;
+      }
     } catch (error) {
       const reason = `${error.code ?? error.name}：${error.message}`;
       console.error(`[run] ${item.series} 处理失败：${reason}`);
@@ -158,7 +174,10 @@ async function main() {
   }
 
   await saveState(state);
-  console.log('[run] 完成');
+  const unseeded = skipped.filter((item) => item.config).length;
+  const outcome = runOutcome({ planned: queue.length, published, unseeded });
+  console.log(`[run] ${outcome.message}`);
+  if (!outcome.ok) process.exitCode = 1;
 }
 
 main().catch((error) => {

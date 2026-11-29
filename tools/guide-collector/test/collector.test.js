@@ -6,13 +6,14 @@ import { normalizeUrl, isDuplicate, markPublished, markSkipped, emptyState } fro
 import { parseArgs, HELP_TEXT } from '../src/cli.js';
 import { validatePicks, pickIssues, SERIES_PATTERN } from '../src/picks.js';
 import { readPicks } from '../src/picks.js';
+import { resolveChannel, pickEntryUrl } from '../src/channels/index.js';
 import { config } from '../src/config.js';
 
 const picks = [
-  { title: 'A', series: 'a-game', steamAppid: 1, gameSlug: '', priority: 10, status: 'pending' },
-  { title: 'B', series: 'b-game', steamAppid: 2, gameSlug: 'game-b', priority: 90, status: 'pending' },
-  { title: 'C', series: 'c-game', steamAppid: 3, gameSlug: '', priority: 50, status: 'published' },
-  { title: 'D', series: 'd-game', steamAppid: 4, gameSlug: '', priority: 95, status: 'skipped' },
+  { title: 'A', series: 'a-game', steamAppid: 1, gameSlug: '', priority: 10, status: 'pending', channel: 'gamersky', sourceUrl: 'https://www.gamersky.com/handbook/a-game.shtml' },
+  { title: 'B', series: 'b-game', steamAppid: 2, gameSlug: 'game-b', priority: 90, status: 'pending', channel: 'gamersky', sourceUrl: 'https://www.gamersky.com/handbook/b-game.shtml' },
+  { title: 'C', series: 'c-game', steamAppid: 3, gameSlug: '', priority: 50, status: 'published', channel: 'gamersky', sourceUrl: 'https://www.gamersky.com/handbook/c-game.shtml' },
+  { title: 'D', series: 'd-game', steamAppid: 4, gameSlug: '', priority: 95, status: 'skipped', channel: 'gamersky', sourceUrl: 'https://www.gamersky.com/handbook/d-game.shtml' },
 ];
 
 test('selectSeries 按 priority 降序取 pending 中最高者，且受 limit 约束', () => {
@@ -28,6 +29,8 @@ test('selectSeries 的 limit 默认取 GUIDES_LIMIT（默认 3）', () => {
     gameSlug: '',
     priority: 100 - i,
     status: 'pending',
+    channel: 'gamersky',
+    sourceUrl: `https://www.gamersky.com/handbook/s-${i}.shtml`,
   }));
   const { queue } = selectSeries({ picks: many, state: emptyState(), taken: new Set() });
   assert.equal(queue.length, 3);
@@ -71,6 +74,32 @@ test('--force 点名不存在的 slug：静默跳过，不影响其它条目', (
   });
   assert.deepEqual(queue.map((item) => item.series), ['a-game']);
   assert.deepEqual(skipped, []);
+});
+
+test('selectSeries 忽略未配来源的种子，且不让它们占用 limit', () => {
+  const mixed = [
+    { title: '未配来源', series: 'no-source', steamAppid: 9, gameSlug: '', priority: 100, status: 'pending' },
+    { title: '已配来源', series: 'has-source', steamAppid: 8, gameSlug: '', priority: 90, status: 'pending', channel: 'gamersky', sourceUrl: 'https://www.gamersky.com/handbook/has-source.shtml' },
+    { title: '另一个已配来源', series: 'has-source-2', steamAppid: 7, gameSlug: '', priority: 80, status: 'pending', channel: 'gamersky', sourceUrl: 'https://www.gamersky.com/handbook/has-source-2.shtml' },
+  ];
+  const { queue, skipped } = selectSeries({ picks: mixed, state: emptyState(), taken: new Set(), limit: 1 });
+  assert.deepEqual(queue.map((item) => item.series), ['has-source']);
+  const configSkip = skipped.find((item) => item.series === 'no-source');
+  assert.equal(configSkip?.config, true);
+  assert.equal(configSkip?.reason, 'no-channel');
+});
+
+test('isDuplicate 只拦已发布记录，跳过记录可被重试', () => {
+  const state = emptyState();
+  markSkipped(state, 'z-game', '质量门未通过');
+  assert.equal(isDuplicate({ series: 'z-game', sourceUrl: '' }, state, new Set()), false);
+  markPublished(state, {
+    series: 'p-game',
+    sourceUrl: 'https://www.gamersky.com/a/',
+    pages: 2,
+    publishedAt: '2026-11-29',
+  });
+  assert.equal(isDuplicate({ series: 'p-game', sourceUrl: '' }, state, new Set()), true);
 });
 
 test('幂等：state 里已有该系列时不重复发布', () => {
@@ -242,6 +271,16 @@ test('picks.json 种子：字段齐备、slug 合法、series 唯一', async () 
   // 必含作品点名。
   for (const name of ['艾尔登法环', '博德之门 3', '黑神话：悟空', '赛博朋克 2077', '荒野大镖客：救赎 2', '战神 (2018)', '只狼：影逝二度']) {
     assert.ok(seeded.some((pick) => pick.title === name), `缺少 ${name}`);
+  }
+});
+
+test('picks.json 已配来源的种子渠道与入口可解析', async () => {
+  const seeded = await readPicks();
+  const withSource = seeded.filter((pick) => pick.sourceUrl || pick.channel);
+  assert.ok(withSource.length >= 2, `只有 ${withSource.length} 个种子配了来源`);
+  for (const pick of withSource) {
+    assert.doesNotThrow(() => resolveChannel(pick), `${pick.series} 渠道无法解析`);
+    assert.ok(pickEntryUrl(pick), `${pick.series} 缺入口 URL`);
   }
 });
 

@@ -62,11 +62,11 @@ node test/fixtures-demo.js         # fixture 演示：多页映射 + h2 切分
 
 ## 抓取约定（03）
 
-- **渠道判定**：`--channel <id>` > `picks.channel` > 从 `sourceUrl` / `seriesUrl` / `entryUrl` / `url` 的域名推断。当前种子条目没有来源信息，需要补 `channel` 或 `sourceUrl` 才能真实抓取；缺失时抛 `UnknownChannelError` 并记 `markSkipped`，绝不猜渠道硬抓。
+- **渠道判定**：`--channel <id>` > `picks.channel` > 从 `sourceUrl` / `seriesUrl` / `entryUrl` / `url` 的域名推断。种子必须补 `channel` 或 `sourceUrl` 才能真实抓取；缺失的 pending 种子算配置跳过：不写 `state.json`、不占用本轮 limit，绝不猜渠道硬抓。若池里没有可采集种子，本轮非零退出。
 - **切分方式**：源站多页时 `source-page`（本站页码与源页一一对应）；源站单页长文时 `by-h2`（引言独占第 1 页，其后每个 `h2` 起一页）。每页记录自己的 `sourceUrl`。
 - **失败语义**：抓不到分页、分页缺号/超上限、正文为空、任一页断链都会抛出可识别错误（`errors.js` 中的 `code`），由上层 `markSkipped` 记录原因，不产出半成品。
 - 本票只负责把 `block` 材料取回来并打印；清洗、配图、组装与质量门在 04 接入。
 
 ## 状态流转
 
-`picks.json` 的 `status` 取值 `pending | published | skipped`，实际进度以 `state.json` 为准；`state.json` 会随仓库提交，重复运行不会重复发布同一系列。
+`picks.json` 的 `status` 取值 `pending | published | skipped`，实际进度以 `state.json` 为准；`state.json` 会随仓库提交。只有真正发布过的记录参与幂等去重；跳过的系列保留 `skippedReason` 供排查，下一轮会重试。

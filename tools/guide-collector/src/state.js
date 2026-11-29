@@ -1,4 +1,4 @@
-// 攻略进度落在仓库内的 state.json：可读、可手工修、与文章同库。去重靠 sourceUrl + series 双重判定。
+// 攻略进度落在仓库内的 state.json：可读、可手工修、与文章同库。去重靠 sourceUrl + 已发布系列判定。
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { config } from './config.js';
@@ -73,16 +73,18 @@ export function hasContinuationSlug(taken = new Set(), series) {
 }
 
 /**
- * 幂等去重：归一化 sourceUrl 命中、或 series 命中、或该系列的任一 slug 已被占用，三者任一成立都算重复。
+ * 幂等去重：归一化 sourceUrl 命中、或已发布系列命中、或该系列的任一 slug 已被占用，任一成立都算重复。
+ * 只有真正发布过（publishedAt 或页数 > 0）的记录才拦截；跳过记录保留原因供排查，
+ * 同时允许种子修好后下一轮重试，避免一次失败把整个选品池永久锁死。
  * 返回 true 表示应当跳过发布。旧记录缺字段不报错（pages/fetchedAt 等为可选）。
  */
 export function isDuplicate({ series, sourceUrl }, state, taken = new Set()) {
-  if (state.series?.[series]) return true;
   // 记录里的 pages 可能是数字（旧）或 [{page,...}]（新）；两种都要能枚举出已发布的续页 slug。
   const record = state.series?.[series];
   const count = Array.isArray(record?.pages)
     ? record.pages.length
     : Number.isInteger(record?.pages) ? record.pages : 0;
+  if (record && (Boolean(record.publishedAt) || count > 0)) return true;
   for (const slug of seriesSlugs(series, count)) {
     if (taken.has(slug)) return true;
   }
@@ -128,7 +130,7 @@ export function markPublished(state, {
   return state.series[series];
 }
 
-/** 跳过某个系列并记原因，避免下一轮又把它捞回来。 */
+/** 跳过某个系列并记原因，便于排查；是否允许重试由 isDuplicate 判定。 */
 export function markSkipped(state, series, reason, { sourceUrl = '' } = {}) {
   const existing = state.series[series] ?? {};
   const keptPages = Array.isArray(existing.pages)

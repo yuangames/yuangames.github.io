@@ -1,7 +1,7 @@
 [
   { "title": "艾尔登法环", "series": "elden-ring", "steamAppid": 1245620, "gameSlug": "", "priority": 98, "status": "pending" },
-  { "title": "博德之门 3", "series": "baldurs-gate-3", "steamAppid": 1086940, "gameSlug": "", "priority": 97, "status": "pending" },
-  { "title": "赛博朋克 2077", "series": "cyberpunk-2077", "steamAppid": 1091500, "gameSlug": "", "priority": 96, "status": "pending" },
+  { "title": "博德之门 3", "series": "baldurs-gate-3", "steamAppid": 1086940, "gameSlug": "", "priority": 97, "status": "pending", "channel": "gamersky", "sourceUrl": "https://www.gamersky.com/handbook/202601/2075332.shtml" },
+  { "title": "赛博朋克 2077", "series": "cyberpunk-2077", "steamAppid": 1091500, "gameSlug": "", "priority": 96, "status": "pending", "channel": "gamersky", "sourceUrl": "https://www.gamersky.com/handbook/202012/1344539.shtml" },
   { "title": "荒野大镖客：救赎 2", "series": "red-dead-redemption-2", "steamAppid": 1174180, "gameSlug": "", "priority": 95, "status": "pending" },
   { "title": "战神 (2018)", "series": "god-of-war", "steamAppid": 1593500, "gameSlug": "", "priority": 94, "status": "pending" },
   { "title": "黑神话：悟空", "series": "black-myth-wukong", "steamAppid": 2358720, "gameSlug": "", "priority": 93, "status": "pending" },
