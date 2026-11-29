@@ -35,8 +35,9 @@ const articles = defineCollection({
       heroCredit: z.string(), // a photograph that ships without its source is a liability
       // Where the plate crops when the cover lines sit over the picture.
       heroFocus: z.enum(['left', 'center', 'right']).default('center'),
-      // 新游戏必须六图齐全；mod 条目用同一 images 字段装 0–4 张截图（见 docs/mods-template.md）。
-      // 旧文章不填则继续使用原有封面布局。
+      // A new game must ship the full six-image set; a mod entry uses the same images field
+      // for 0-4 screenshots (see docs/mods-template.md). Older articles leave it absent and
+      // keep the original cover layout.
       images: z.union([gameGallerySchema(image()), modGallerySchema(image())]).optional(),
       format: z.enum(['report', 'photoessay', 'brief']).default('report'),
       featured: z.boolean().default(false), // candidate for the home plate's cover lines
@@ -97,11 +98,13 @@ const articles = defineCollection({
       ]).optional(),
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
-      // 跨源合并（工单 06）：同一 mod 的多个来源站；sourceName/sourceUrl 始终是主来源。
+      // Cross-source merge (ticket 06): the several source sites of one mod; sourceName and
+      // sourceUrl always stay the primary source.
       sources: z.array(z.object({ name: z.string(), url: z.url() })).optional(),
       descriptionParagraphs: z.array(z.string().trim().min(1)).min(1).optional(),
-      // 游戏简介的译文只来自 byrutgame；mods 栏目是 ADR-0006 的明示例外，来源可以是任何站点。
-      // 这条边界因此在文章级 superRefine 里按 desk 判断，而不是写死在字段上。
+      // A game description's translation only comes from byrutgame; the mods desk is the
+      // explicit exception in ADR-0006 and may source from any site. The boundary is therefore
+      // judged by desk in the article-level superRefine, not hard-coded on the field.
       descriptionSourceUrl: z.url().optional(),
       version: z.string().optional(), // raw version string from the source page
       sourceUpdatedAt: z.string().optional(), // source page's game-version update time
@@ -109,12 +112,13 @@ const articles = defineCollection({
       isConfirmed3A: z.boolean().optional(), // absent on articles collected before classification
       developerSource: z.enum(['steam', 'byrutgame']).optional(),
       publisherSource: z.enum(['steam', 'byrutgame']).optional(),
-      // 模组条目的结构化一半，字段口径见 docs/mods-template.md。与游戏条目一样全部可选：
-      // 新闻、评测、攻略都没有这些字段，ModMeta 只渲染存在的内容。
-      // `game` 存游戏条目的 slug 文本，采集器负责校验它存在；渲染时按 slug 反查并链接。
+      // The structured half of a mod entry; field semantics in docs/mods-template.md. All
+      // optional as on a game entry: news, reviews and guides carry none of it, and ModMeta
+      // prints only what is present. `game` holds the game entry's slug text; the collector
+      // validates that it exists, and rendering looks it up by slug to link it.
       game: z.string().optional(),
       modAuthor: z.string().optional(),
-      modVersion: z.string().optional(), // 来源页的原始版本字符串
+      modVersion: z.string().optional(), // raw version string from the source page
       downloadLinks: z.array(modDownloadLinkSchema).optional(),
       // A guide series files one game's walkthrough across several pages, so a desk list would
       // otherwise print N cards that all open the same story. Absent means single-page, which
@@ -134,8 +138,9 @@ const articles = defineCollection({
         .refine((value) => !/https?:\/\//i.test(value), 'sourceLine 不能含链接')
         .optional(),
     }).superRefine((article, context) => {
-      // ADR-0001 的边界不因 mods 例外放宽：游戏简介的中文译文仍然只能来自 byrutgame，
-      // 而模组条目的简介可以来自任何来源站（ADR-0006）。
+      // ADR-0001's boundary is not relaxed by the mods exception: a game description's Chinese
+      // translation still only comes from byrutgame, while a mod entry's description may come
+      // from any source site (ADR-0006).
       if (article.desk.id !== 'mods' && article.descriptionSourceUrl) {
         const host = new URL(article.descriptionSourceUrl).hostname.toLowerCase();
         if (host !== 'byrutgame.org' && !host.endsWith('.byrutgame.org')) {

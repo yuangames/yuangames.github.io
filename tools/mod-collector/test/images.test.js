@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import sharp from 'sharp';
-import { buildModImageCandidates, fetchModImages } from '../src/images.js';
+import { buildModImageCandidates, directoryBytes, fetchModImages } from '../src/images.js';
 
 const png = (color) =>
   sharp({ create: { width: 800, height: 600, channels: 3, background: color } }).png().toBuffer();
@@ -74,6 +74,33 @@ test('截图失败被跳过，其余截图顺序重排', async (t) => {
   assert.deepEqual(images.map((image) => image.role), ['cover', 'shot-1']);
   const buffer = await fs.readFile(path.join(assetsDir, 'mod-x', 'shot-1.webp'));
   assert.equal((await sharp(buffer).metadata()).format, 'webp');
+});
+
+test('图床预算按目录递归累计嵌套文件大小', async (t) => {
+  const assetsDir = await temporaryDir(t);
+  await fs.mkdir(path.join(assetsDir, 'mod-a'), { recursive: true });
+  await fs.mkdir(path.join(assetsDir, 'mod-b'), { recursive: true });
+  await fs.writeFile(path.join(assetsDir, 'mod-a', 'cover.webp'), 'x'.repeat(100));
+  await fs.writeFile(path.join(assetsDir, 'mod-b', 'shot-1.webp'), 'y'.repeat(250));
+  assert.equal(await directoryBytes(assetsDir), 350);
+  assert.equal(await directoryBytes(path.join(assetsDir, 'missing')), 0);
+});
+
+test('图床累计超过预算时不再下载新图', async (t) => {
+  const assetsDir = await temporaryDir(t);
+  await fs.mkdir(path.join(assetsDir, 'mod-old'), { recursive: true });
+  await fs.writeFile(path.join(assetsDir, 'mod-old', 'cover.webp'), 'x'.repeat(500));
+  let downloaded = 0;
+  await assert.rejects(
+    fetchModImages(mod(), 'mod-new', {
+      assetsDir,
+      repoBudget: 400,
+      download: async () => { downloaded += 1; return png('#336699'); },
+    }),
+    /预算|上限/,
+  );
+  assert.equal(downloaded, 0);
+  assert.deepEqual(await fs.readdir(assetsDir), ['mod-old']);
 });
 
 test('延迟提交时可回滚到旧图，成功后清理备份', async (t) => {

@@ -45,17 +45,22 @@ async function saveCandidate(url, filePath, download) {
   return { url, file: filePath };
 }
 
-const bytes = async (dir) => {
+/** 图床累计大小：递归统计目录下所有文件大小（含各 mod 子目录）。 */
+export async function directoryBytes(dir) {
+  let total = 0;
+  let entries;
   try {
-    let total = 0;
-    for (const name of await fs.readdir(dir)) {
-      total += (await fs.stat(path.join(dir, name))).size;
-    }
-    return total;
+    entries = await fs.readdir(dir, { withFileTypes: true });
   } catch {
     return 0;
   }
-};
+  for (const entry of entries) {
+    const file = path.join(dir, entry.name);
+    if (entry.isDirectory()) total += await directoryBytes(file);
+    else if (entry.isFile()) total += (await fs.stat(file)).size;
+  }
+  return total;
+}
 
 /**
  * 下载并压缩封面与截图。deferCommit 时返回 { images, commit, rollback, finish }，
@@ -66,7 +71,8 @@ export async function fetchModImages(mod, slug, options = {}) {
   const download = options.download ?? downloadBuffer;
   const rename = options.rename ?? fs.rename;
   const dir = path.join(assetsDir, slug);
-  if ((await bytes(assetsDir)) >= config.image.repoBudget) {
+  const repoBudget = options.repoBudget ?? config.image.repoBudget;
+  if ((await directoryBytes(assetsDir)) >= repoBudget) {
     throw new ModImageError('图床已达累计上限，无法入库');
   }
 

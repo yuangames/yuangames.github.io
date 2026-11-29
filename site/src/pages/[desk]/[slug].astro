@@ -2,6 +2,7 @@
 // Screen B, page one: a single-page article under /<desk>/<slug>, or the first page of a
 // series under /<desk>/<series>. Continuations live in [page].astro, so the two never claim
 // the same URL.
+import { getEntry } from 'astro:content';
 import ArticleView from '../../components/article/ArticleView.astro';
 import { getArticles, getSeriesPages, type Article } from '../../lib/content';
 
@@ -20,6 +21,12 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props as { article: Article };
 const pages = await getSeriesPages(article);
+// The page gathers content and passes it down: a mod's game entry is looked up here,
+// by slug, and drafts are dropped so no link prints for an unpublished game.
+const gameEntry = article.data.desk.id === 'mods' && article.data.game
+  ? await getEntry('articles', article.data.game)
+  : undefined;
+const modGame = gameEntry && !gameEntry.data.draft ? gameEntry : undefined;
 ---
 
-<ArticleView article={article} pages={pages} />
+<ArticleView article={article} pages={pages} game={modGame} />

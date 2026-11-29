@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
+import sharp from 'sharp';
 import { runRound } from '../src/index.js';
+import { emptyState } from '../src/state.js';
 
 const here = import.meta.dirname;
 const fixture = (name) => fs.readFile(path.join(here, 'fixtures', 'ali213', name), 'utf8');
@@ -123,6 +125,78 @@ test('深度源中单个失败只记录，其他深度源继续', async (t) => {
   assert.match(outcomes[1].error, /爱发电网络故障/);
   assert.equal(outcomes[2].ok, true);
   assert.match(logs.join('\n'), /爱发电 采集失败，已跳过/);
+});
+
+const png = (color) =>
+  sharp({ create: { width: 800, height: 600, channels: 3, background: color } }).png().toBuffer();
+
+const aliFixture = (name) => fs.readFile(path.join(here, 'fixtures', 'ali213', name), 'utf8');
+const skyFixture = (name) => fs.readFile(path.join(here, 'fixtures', 'gamersky', name), 'utf8');
+
+const roundGameIndex = [
+  { slug: 'game-sekiro-shadows-die-twice', title: '只狼：影逝二度', subtitle: 'Sekiro: Shadows Die Twice' },
+  { slug: 'game-crimson-desert', title: '红色沙漠', subtitle: 'Crimson Desert' },
+];
+
+async function roundSetup(t) {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'mod-round-publish-'));
+  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  const aliList = await aliFixture('list.html');
+  const aliDetail = await aliFixture('detail.html');
+  const skyList = await skyFixture('list.html');
+  const skyDetail = await skyFixture('detail.html');
+  const deps = {
+    window: 3,
+    gameIndex: roundGameIndex,
+    aliases: {},
+    fetchText: async (url) => {
+      if (url.includes('class16_1.html')) return aliList;
+      if (url.includes('/showpatch/')) return aliDetail;
+      if (url.includes('LabelJsonpAjax.aspx')) return '';
+      if (url.includes('/oth/mod/')) return skyList;
+      if (url.includes('2130010.shtml')) return skyDetail;
+      return '';
+    },
+    download: async (url) => png(url.includes('origin_b_') || url.includes('logo') ? '#336699' : '#993366'),
+    sleep: async () => {},
+    stdout: () => {},
+    today: '2026-11-29',
+    state: emptyState(),
+    articlesDir: path.join(root, 'articles'),
+    assetsDir: path.join(root, 'assets'),
+    stateFile: path.join(root, 'state.json'),
+  };
+  return deps;
+}
+
+test('整轮限额是整轮总量：达到 --limit 后不再运行后续源', async (t) => {
+  const deps = await roundSetup(t);
+  const { outcomes } = await runRound({
+    ...deps,
+    sources: [
+      { id: 'ali213', name: '游侠网', adapter: 'ali213' },
+      { id: 'gamersky', name: '游民星空', adapter: 'gamersky' },
+    ],
+    limit: 1,
+  });
+  assert.equal(outcomes.length, 1);
+  assert.equal(outcomes[0].ok, true);
+  assert.equal(outcomes[0].result.result.added, 1);
+});
+
+test('前一个源没吃满额度时，剩余额度传给后续源', async (t) => {
+  const deps = await roundSetup(t);
+  const { outcomes } = await runRound({
+    ...deps,
+    sources: [
+      { id: 'ali213', name: '游侠网', adapter: 'ali213' },
+      { id: 'gamersky', name: '游民星空', adapter: 'gamersky' },
+    ],
+    limit: 2,
+  });
+  assert.equal(outcomes.length, 2);
+  assert.equal(outcomes[1].ok, true, outcomes[1].error);
+  assert.deepEqual(outcomes.map((outcome) => outcome.result.result.added), [1, 1]);
 });
 
 test('全部源失败时 failed 等于源数量', async (t) => {

@@ -7,6 +7,7 @@
 import { config } from '../config.js';
 import { fetchJson } from '../http.js';
 import { matchGame } from '../games.js';
+import { ARCHIVE, DIRECT_HOSTS, NETDISK_HOSTS, hostOf } from '../links.js';
 
 export const adapterId = '3dmgame';
 
@@ -19,28 +20,6 @@ const absolute = (value, base = config.sourceBase) => {
   }
 };
 
-const hostOf = (value) => {
-  try {
-    return new URL(value).hostname.toLowerCase();
-  } catch {
-    return '';
-  }
-};
-
-// 网盘域名只用于识别入口性质；工单 03 才做白名单过滤，本阶段只带原始字段。
-const NETDISK_HOSTS = new Set([
-  'pan.baidu.com',
-  'pan.xunlei.com',
-  'pan.quark.cn',
-  'www.aliyundrive.com',
-  'www.alipan.com',
-  'cloud.189.cn',
-  'www.123pan.com',
-  'pan.woozooo.com',
-]);
-
-const DIRECT_HOSTS = new Set(['dmod.3dmgame.com']);
-
 /** 原始下载入口：保留来源站给出的格式名与 URL，并标注识别出的入口性质。 */
 export function parseDownloadEntries(resources = []) {
   return resources.map((resource) => {
@@ -48,7 +27,7 @@ export function parseDownloadEntries(resources = []) {
     const format = (resource?.mods_resource_formart ?? '').trim();
     const host = hostOf(url);
     let kind = 'unknown';
-    if (DIRECT_HOSTS.has(host) || /\.(?:zip|rar|7z|tar|gz)(?:[?#]|$)/i.test(url)) kind = 'direct';
+    if (DIRECT_HOSTS.has(host) || ARCHIVE.test(url)) kind = 'direct';
     else if (NETDISK_HOSTS.has(host)) kind = 'netdisk';
     else if (/网盘|netdisk/i.test(format)) kind = 'netdisk';
     else if (/本地下载|local/i.test(format)) kind = 'direct';

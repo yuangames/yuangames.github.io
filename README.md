@@ -189,7 +189,7 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect-mods.yml`�
 - **容错边界**：单条缺字段或图片失败只保留旧内容并重试，连续三次转放弃清单；单个源失败只记录并跳过，不阻断其他源，全部源失败才判整轮失败。
 - **图片预算**：封面必填，截图 0–4 张，最大宽度 1920px、单张 ≤500KB，图床累计上限 200MB；无封面即跳过该 mod。
 
-可用环境变量：`COLLECTOR_LIMIT`（每个启用源单轮上限，默认 10）、`COLLECTOR_MOD_WINDOW`（每源候选窗口，默认 20）、`COLLECTOR_PER_GAME_WINDOW`（3DM 逐游戏候选数，默认 5）、`COLLECTOR_SCAN_LIMIT`（单轮详情抓取上限，默认 80）、`COLLECTOR_FETCH_TIMEOUT_MS` / `_RETRIES` / `_INTERVAL_MS`，以及各源 base 覆盖（`COLLECTOR_SOURCE_BASE`、`COLLECTOR_ASSETS_BASE`、`COLLECTOR_ALI213_BASE`、`COLLECTOR_GAMERSKY_BASE` / `_JSONP_BASE`、`COLLECTOR_PLAYERPOWER_*`、`COLLECTOR_MOUNTBLADE_*`、`COLLECTOR_AFDIAN_*`；魔岛 `COLLECTOR_XMODO_BASE` 与踩蘑菇 `COLLECTOR_CAIMOGU_BASE` 仅在源恢复后有用）。工作流另传 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`，预留给后续外文源翻译；当前启用源均为中文站，采集器只做中文简介清洗。
+可用环境变量：`COLLECTOR_LIMIT`（整轮发布/更新总量上限，默认 10，跨全部启用源累计，达到即停止后续源）、`COLLECTOR_MOD_WINDOW`（每源候选窗口，默认 20）、`COLLECTOR_PER_GAME_WINDOW`（3DM 逐游戏候选数，默认 5）、`COLLECTOR_SCAN_LIMIT`（单轮详情抓取上限，默认 80）、`COLLECTOR_FETCH_TIMEOUT_MS` / `_RETRIES` / `_INTERVAL_MS`，以及各源 base 覆盖（`COLLECTOR_SOURCE_BASE`、`COLLECTOR_ASSETS_BASE`、`COLLECTOR_ALI213_BASE`、`COLLECTOR_GAMERSKY_BASE` / `_JSONP_BASE`、`COLLECTOR_PLAYERPOWER_*`、`COLLECTOR_MOUNTBLADE_*`、`COLLECTOR_AFDIAN_*`；魔岛 `COLLECTOR_XMODO_BASE` 与踩蘑菇 `COLLECTOR_CAIMOGU_BASE` 仅在源恢复后有用）。工作流另传 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`，预留给后续外文源翻译；当前启用源均为中文站，采集器只做中文简介清洗。
 
 ### 方式二：手动放置
 

@@ -8,6 +8,7 @@
 // 游戏下载/游戏工具/其他一律不进候选（工单 09 的垂直范围）。
 import { config } from '../config.js';
 import { fetchText, resolveRedirect } from '../http.js';
+import { NETDISK_HOSTS, hostOf } from '../links.js';
 
 export const adapterId = 'mountblade';
 
@@ -15,14 +16,6 @@ const absolute = (value, base = config.mountbladeBbsBase) => {
   if (!value) return '';
   try {
     return new URL(String(value).trim(), base).href;
-  } catch {
-    return '';
-  }
-};
-
-const hostOf = (value) => {
-  try {
-    return new URL(value).hostname.toLowerCase();
   } catch {
     return '';
   }
@@ -122,17 +115,6 @@ const extractMimaCode = (html) =>
   decodeEntities((/<th>提取码<\/th>\s*<td>([\s\S]*?)<\/td>/.exec(String(html)) ?? [])[1]).trim();
 
 const isForbiddenProtocol = (url) => /^(?:thunder|magnet|ed2k):/i.test(url);
-
-const NETDISK_HOSTS = new Set([
-  'pan.baidu.com',
-  'pan.xunlei.com',
-  'pan.quark.cn',
-  'www.aliyundrive.com',
-  'www.alipan.com',
-  'cloud.189.cn',
-  'www.123pan.com',
-  'pan.woozooo.com',
-]);
 
 /** 详情页：字段、正文、截图与原始下载入口（未解析跳转）。 */
 export function parseModDetail(html = '', pageUrl = '') {

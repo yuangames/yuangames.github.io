@@ -4,9 +4,24 @@ import { filterDownloadLinks } from '../src/download.js';
 
 const detail = (overrides = {}) => ({
   downloadEntries: [],
+  url: '',
   originalUrl: '',
   content: '',
   directions: '',
+  ...overrides,
+});
+
+const entry = (overrides = {}) => ({
+  format: '',
+  label: '',
+  url: '',
+  size: '',
+  version: '',
+  host: '',
+  kind: 'unknown',
+  name: '',
+  desc: '',
+  latest: true,
   ...overrides,
 });
 
@@ -34,28 +49,42 @@ test('网盘入口转 netdisk，并从资源描述中提取提取码', () => {
   assert.equal(links[0].version, '1.6');
 });
 
-test('本地下载直链转 page，来源页也转 page', () => {
+test('本地下载直链与来源站页面入口都转 page', () => {
   const { links } = filterDownloadLinks(detail({
-    downloadEntries: [{
-      format: '本地下载',
-      label: '本地下载',
-      url: 'https://dmod.3dmgame.com/static/upload/resource2/202611/w3-reward.zip',
-      size: '1.2MB',
-      version: '1.6',
-      host: 'dmod.3dmgame.com',
-      kind: 'direct',
-      name: 'w3-reward.zip',
-      desc: '',
-      latest: true,
-    }],
-    originalUrl: 'https://www.nexusmods.com/witcher3/mods/7268',
+    url: 'https://mod.3dmgame.com/mod/261926',
+    downloadEntries: [
+      entry({
+        format: '本地下载',
+        label: '本地下载',
+        url: 'https://dmod.3dmgame.com/static/upload/resource2/202611/w3-reward.zip',
+        size: '1.2MB',
+        version: '1.6',
+        host: 'dmod.3dmgame.com',
+        kind: 'direct',
+        name: 'w3-reward.zip',
+      }),
+      entry({ label: '来源页', url: 'https://mod.3dmgame.com/mod/261926', host: 'mod.3dmgame.com' }),
+    ],
   }));
   assert.equal(links.length, 2);
   assert.equal(links[0].type, 'page');
   assert.equal(links[0].url, 'https://dmod.3dmgame.com/static/upload/resource2/202611/w3-reward.zip');
   assert.equal(links[1].type, 'page');
-  assert.equal(links[1].label, '来源页');
-  assert.equal(links[1].url, 'https://www.nexusmods.com/witcher3/mods/7268');
+  assert.equal(links[1].url, 'https://mod.3dmgame.com/mod/261926');
+});
+
+test('来源站自身域名的页面保留为 page，外部 URL 一律丢弃', () => {
+  const { links, reasons } = filterDownloadLinks(detail({
+    url: 'https://patch.ali213.net/showpatch/31789.html',
+    downloadEntries: [
+      entry({ label: '游侠下载页', url: 'https://patch.ali213.net/showpatch/31789.html', host: 'patch.ali213.net' }),
+      entry({ label: '外部下载', url: 'https://example.com/mod.zip', host: 'example.com' }),
+      entry({ label: '外部页面', url: 'https://forum.example.org/thread/1', host: 'forum.example.org' }),
+    ],
+  }));
+  assert.deepEqual(links.map((link) => link.type), ['page']);
+  assert.equal(links[0].url, 'https://patch.ali213.net/showpatch/31789.html');
+  assert.ok(reasons.filter((reason) => /external/.test(reason)).length >= 2);
 });
 
 test('爱发电作者页从简介中提取为 afdian', () => {

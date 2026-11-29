@@ -1,7 +1,9 @@
 // 候选报告：只统计与演算，不写任何仓库文件。
 import { matchGame } from './games.js';
+import { REQUIRED_MOD_FIELDS } from './quality.js';
 
-export const REQUIRED_FIELDS = ['title', 'game', 'modAuthor', 'sourceName', 'sourceUrl', 'downloadLinks'];
+// 与质量门同一份必填字段清单，避免两处各自维护。
+export const REQUIRED_FIELDS = REQUIRED_MOD_FIELDS;
 
 const percent = (part, total) => (total ? `${((part / total) * 100).toFixed(1)}%` : '0.0%');
 

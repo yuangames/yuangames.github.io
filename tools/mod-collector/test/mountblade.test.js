@@ -72,10 +72,11 @@ test('解析下载跳转：网盘带提取码，直链保留，迅雷丢弃', as
   assert.equal(direct.url, 'https://resource.aimod.tech/taom.zip');
 
   const { links, reasons } = filterDownloadLinks({ downloadEntries: resolved });
-  assert.deepEqual(links.map((link) => link.type), ['netdisk', 'page']);
+  assert.deepEqual(links.map((link) => link.type), ['netdisk']);
   assert.equal(links[0].code, '7575');
+  // 解析后的外部直链（resource.aimod.tech）不在来源域名内，按白名单丢弃。
+  assert.ok(reasons.some((reason) => /external/.test(reason)));
   assert.ok(!resolved.some((entry) => /^(?:thunder|magnet|ed2k):/i.test(entry.url)));
-  assert.deepEqual(reasons, []);
 });
 
 test('单个入口解析失败只跳过该入口', async () => {

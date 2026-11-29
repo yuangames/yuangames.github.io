@@ -46,7 +46,8 @@ const showFacts = !!(
   d.steamReviewCount
 );
 const showDetails = languages.length > 0 || showDescription || showSpecs || showStore || !!d.sourceUrl;
-// 游戏条目的资料区不借给 mod 条目：`sourceUpdatedAt` 等字段两栏共用，但含义不同。
+// A game entry's fact sheet is not lent to a mod entry: fields like `sourceUpdatedAt` are
+// shared by both desks but mean different things there.
 const show = item.desk.id === 'games' && (details ? showDetails : showFacts);
 ---
 

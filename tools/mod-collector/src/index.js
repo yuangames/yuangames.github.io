@@ -7,7 +7,7 @@ import path from 'node:path';
 import { config } from './config.js';
 import { fetchJson, fetchText, downloadBuffer, resolveRedirect } from './http.js';
 import { resolveAdapter } from './channels/index.js';
-import { loadGameIndex, loadAliases } from './games.js';
+import { loadGameIndex, loadAliases, matchGame } from './games.js';
 import { buildCandidateReport, renderCandidateReport } from './report.js';
 import { readSources, selectSources } from './sources.js';
 import { filterDownloadLinks } from './download.js';
@@ -78,7 +78,6 @@ const buildMod = ({ detail, source, candidate, downloadLinks, descriptionParagra
   title: detail.title,
   deck: detail.description || descriptionParagraphs[0] || detail.title,
   game: candidate.game,
-  gameSlug: candidate.game,
   gameTitle: candidate.gameTitle,
   modAuthor: detail.modAuthor,
   sourceName: source.name,
@@ -90,7 +89,6 @@ const buildMod = ({ detail, source, candidate, downloadLinks, descriptionParagra
   descriptionSourceUrl: detail.descriptionSourceUrl || detail.url,
   cover: detail.cover,
   screenshots: detail.screenshots,
-  publishedAt: (detail.publishedAt || '').slice(0, 10),
 });
 
 /** 哈希只覆盖内容字段：图片文件名变化不算内容变化。 */
@@ -334,6 +332,11 @@ export async function run({
       });
       details.set(entry.sourceId, { detail });
     } catch (error) {
+      // 详情抓取失败同样计入重试/放弃，避免下一轮无限重试：键为 game+sourceId，
+      // 关联不到游戏时用 unknown，与候选主键口径一致。
+      const match = matchGame({ gameName: entry.gameName, gameEname: entry.gameEname }, index, aliasTable);
+      const failureKey = modKey({ game: match?.slug ?? 'unknown', sourceId: entry.sourceId });
+      recordFailure(state, failureKey, state.mods[failureKey], `详情抓取失败：${error.message}`, today);
       details.set(entry.sourceId, { error: error.message });
     }
     await wait(config.fetch.intervalMs);
@@ -526,17 +529,22 @@ export async function runRound({
   ...rest
 } = {}) {
   const outcomes = [];
+  // 限额是整轮总量，不是每源：把剩余额度传给每个源，累计达到即停止后续源。
+  let published = 0;
   for (const source of sources) {
+    const remaining = limit - published;
+    if (remaining <= 0) break;
     try {
       const result = await run({
         source,
         window: windowOverride || source.window || config.window,
-        limit,
+        limit: remaining,
         dryRun,
         json,
         stdout,
         ...rest,
       });
+      published += result.result.added + result.result.updated;
       outcomes.push({ source, ok: true, result });
     } catch (error) {
       outcomes.push({ source, ok: false, error: error.message });

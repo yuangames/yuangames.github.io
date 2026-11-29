@@ -31,7 +31,7 @@ const listMod = {
   mods_image_url: '/static/upload/logo/croppedImg_w3.png',
 };
 
-async function setup(t, { detail } = {}) {
+async function setup(t, { detail, detailError } = {}) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'mod-run-'));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   const dirs = {
@@ -52,6 +52,7 @@ async function setup(t, { detail } = {}) {
     }
     if (url.includes('/api/mods/')) {
       calls.details += 1;
+      if (detailError) throw new Error(detailError);
       return detailPayload;
     }
     throw new Error(`未预期的请求：${url}`);
@@ -168,6 +169,46 @@ test('缺少作者的 mod 被跳过，保留旧内容并重试', async (t) => {
   const state = JSON.parse(await fs.readFile(dirs.stateFile, 'utf8'));
   const key = 'game-witcher-3-wild-hunt-remastered|261926';
   assert.equal(state.mods[key].retries, 1);
+});
+
+test('详情抓取失败计入重试，连续三次转放弃', async (t) => {
+  const { dirs, deps } = await setup(t, { detailError: '详情 500' });
+  const key = 'game-witcher-3-wild-hunt-remastered|261926';
+  for (let round = 0; round < 3; round += 1) {
+    const { result } = await run(deps);
+    assert.equal(result.added, 0);
+  }
+  const state = JSON.parse(await fs.readFile(dirs.stateFile, 'utf8'));
+  assert.equal(state.retry[key], undefined);
+  assert.equal(state.abandoned[key].count, 3);
+  assert.match(state.abandoned[key].reason, /详情/);
+});
+
+test('详情抓取失败且无法关联游戏时用 unknown 键记录', async (t) => {
+  const root = await fs.mkdtemp(path.join(os.tmpdir(), 'mod-detail-'));
+  t.after(() => fs.rm(root, { recursive: true, force: true }));
+  const adapter = {
+    collectCandidates: async () => [{ sourceId: 'x1', title: '未关联 mod', url: 'https://source/mod/x1', gameName: '未收录游戏', gameEname: '' }],
+    fetchModDetail: async () => { throw new Error('详情 500'); },
+  };
+  const { state } = await run({
+    source: { id: 'custom', name: '自定义源' },
+    adapter,
+    gameIndex: [],
+    aliases: {},
+    window: 1,
+    fetchJson: async () => { throw new Error('unused'); },
+    fetchText: async () => '',
+    download: async () => png('#336699'),
+    sleep: async () => {},
+    stdout: () => {},
+    today: '2026-11-29',
+    articlesDir: path.join(root, 'articles'),
+    assetsDir: path.join(root, 'assets'),
+    stateFile: path.join(root, 'state.json'),
+  });
+  assert.equal(state.retry['unknown|x1'].count, 1);
+  assert.match(state.retry['unknown|x1'].reason, /详情/);
 });
 
 test('dry-run 只出报告，不写文章、图片与 state', async (t) => {

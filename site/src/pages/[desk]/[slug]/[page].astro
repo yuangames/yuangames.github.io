@@ -1,6 +1,7 @@
 ---
 // Screen B, continuations: /<desk>/<series>/<n>. Only series pages past the first land here;
 // page one is claimed by the parent route, and an article without a series never is filed.
+import { getEntry } from 'astro:content';
 import ArticleView from '../../../components/article/ArticleView.astro';
 import { getArticles, getSeriesPages, type Article } from '../../../lib/content';
 
@@ -19,6 +20,11 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props as { article: Article };
 const pages = await getSeriesPages(article);
+// Same rule as page one: the page resolves the mod's game entry, the component renders it.
+const gameEntry = article.data.desk.id === 'mods' && article.data.game
+  ? await getEntry('articles', article.data.game)
+  : undefined;
+const modGame = gameEntry && !gameEntry.data.draft ? gameEntry : undefined;
 ---
 
-<ArticleView article={article} pages={pages} />
+<ArticleView article={article} pages={pages} game={modGame} />

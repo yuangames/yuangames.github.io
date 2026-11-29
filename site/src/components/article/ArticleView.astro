@@ -7,7 +7,7 @@
 // A series article carries its pages in `pages` and prints the series spine at its foot; a
 // single-page article passes nothing and renders exactly as it did before series existed.
 import { Image } from 'astro:assets';
-import { getEntry, render } from 'astro:content';
+import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Author from '../common/Author.astro';
 import Plate from '../common/Plate.astro';
@@ -20,6 +20,7 @@ import ModMeta from './ModMeta.astro';
 import ModGallery from './ModGallery.astro';
 import Pager from './Pager.astro';
 import { blog, site } from '../../config';
+import { isGameGallery, isModGallery } from '../../lib/gallery';
 import {
   collapseSeries,
   deskHref,
@@ -36,8 +37,11 @@ import { t } from '../../i18n';
 interface Props {
   article: Article;
   pages?: Article[];
+  // The collected game entry a mod belongs to, resolved by the page (components do
+  // not fetch content). Absent for non-mod pieces and for drafts.
+  game?: Article;
 }
-const { article, pages = [] } = Astro.props;
+const { article, pages = [], game: modGame } = Astro.props;
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const item = await present(article, locale);
@@ -47,15 +51,14 @@ const authors = await getAuthors(article);
 const essay = item.data.format === 'photoessay';
 const gameEntry = item.desk.id === 'games';
 const modEntry = item.desk.id === 'mods';
-// `images` 是游戏六图与 mod 截图画廊的联合：游戏有 logo，mod 没有，靠它区分。
+// `images` is the union of the game six-pack and the mod screenshot gallery: a game has a
+// logo, a mod does not, and that is what tells them apart.
 const gallery = item.data.images;
-const gameGallery = gameEntry && gallery && 'logo' in gallery ? gallery : undefined;
-const modGallery = modEntry && gallery && !('logo' in gallery) ? gallery : undefined;
-// 所属游戏按 slug 反查；查不到或仍是草稿时不印链接，其余字段照常渲染。
-const game = modEntry && item.data.game ? await getEntry('articles', item.data.game) : undefined;
-const modGame = game && !game.data.draft ? game : undefined;
+const gameGallery = gameEntry && isGameGallery(gallery) ? gallery : undefined;
+const modGallery = modEntry && isModGallery(gallery) ? gallery : undefined;
 const blocks = item.data.rail ?? [];
-// 系列的多页在推荐池里同样只占一席：否则同一故事的续页会互相成为「相关阅读」。
+// A series counts once in the recommendation pool too: otherwise the continuations of one
+// story would keep offering each other as related reading.
 const pool = collapseSeries(await presentAll(await getArticles((other) => other.id !== article.id)));
 const more = pool.filter((other) => other.desk.id === item.desk.id).slice(0, 3);
 // A photo essay wants the measure to itself; everything else carries the rail, but only a
@@ -216,7 +219,8 @@ const jsonLd = [
       {gameEntry && <GameMeta item={item} details />}
       {pages.length > 1 && <Pager pages={pages} current={article.data.page ?? 1} />}
       {
-        /* 资料来源行：正文之后的固定一行灰色小字，纯文本、不含链接；没有填写的稿件不渲染。 */
+        /* The source line: one fixed grey line after the body, plain text and never a link;
+           a piece without one does not render it. */
         item.data.sourceLine && <p class="source-line">{item.data.sourceLine}</p>
       }
     </div>

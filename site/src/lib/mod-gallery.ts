@@ -2,8 +2,9 @@ import { z } from 'astro/zod';
 import { chinese, localWebp, namedWebp } from './game-gallery.ts';
 
 /**
- * mod 条目的截图画廊。与游戏六图同一套规则——仓库内 WebP、中文 alt、shot-N 命名——
- * 差别只在数量：封面必填，截图 0–4 张，所以这里是上限而不是定长。
+ * The screenshot gallery for a mod entry. Same rules as the game six-pack -- in-repo WebP,
+ * Chinese alt, shot-N naming -- differing only in count: the cover is required and screenshots
+ * run 0-4, so this is a maximum rather than a fixed length.
  */
 export const modGallerySchema = <T extends z.ZodType>(image: T) =>
   z

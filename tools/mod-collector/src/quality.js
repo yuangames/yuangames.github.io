@@ -1,10 +1,12 @@
 // 模组条目的质量门（docs/mods-template.md 第 9 节、spec 质量门）。
 // 命中任一原因即跳过发布；返回原因码数组，空数组表示可发布。
 import { forbiddenReason } from './download.js';
+import { DOWNLOAD_TYPES } from './links.js';
 
+// 必填字段清单的唯一出处；候选报告复用同一清单（report.js 转出口径一致）。
 export const REQUIRED_MOD_FIELDS = ['title', 'game', 'modAuthor', 'sourceName', 'sourceUrl', 'downloadLinks'];
 
-const DOWNLOAD_TYPES = new Set(['netdisk', 'page', 'afdian']);
+const DOWNLOAD_TYPE_SET = new Set(DOWNLOAD_TYPES);
 
 const present = (value) => {
   if (Array.isArray(value)) return value.length > 0;
@@ -14,7 +16,7 @@ const present = (value) => {
 /** 单条下载入口是否合规：类型在白名单内、URL 合法、不命中违禁词。 */
 export function isCompliantDownloadLink(link) {
   if (!link || typeof link !== 'object') return false;
-  if (!DOWNLOAD_TYPES.has(link.type)) return false;
+  if (!DOWNLOAD_TYPE_SET.has(link.type)) return false;
   if (!/^https?:\/\//i.test(link.url ?? '')) return false;
   if (link.type === 'afdian') {
     try {
