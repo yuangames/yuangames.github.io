@@ -70,6 +70,76 @@
       "publishedAt": "2020-06-07",
       "contentUpdatedAt": "2026-11-29",
       "hash": "339321a6254ca072b55869eec964f547ac0bb266d7d24d1ff51774dd2f7f00bd"
+    },
+    "from-jianghu-trainer": {
+      "sourceId": "from-jianghu-trainer",
+      "slug": "trainer-from-jianghu-from-jianghu-trainer",
+      "publishedAt": "2020-07-31",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "9d4ea31a87fa04ee1542debeacbab5f505e764b571d143980d3864f019514ec7"
+    },
+    "crusader-kings-iii-trainer": {
+      "sourceId": "crusader-kings-iii-trainer",
+      "slug": "trainer-crusader-kings-iii-crusader-kings-iii-trainer",
+      "publishedAt": "2020-09-03",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "b7f192aeed8c9bf7643d669c5684adb1c37a4a101ccec44f6a643fea32409c70"
+    },
+    "craftopia-trainer": {
+      "sourceId": "craftopia-trainer",
+      "slug": "trainer-craftopia-craftopia-trainer",
+      "publishedAt": "2020-09-10",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "8d3e34176aac90a167e99164129c7920698efbae98a9638a47ce90045c0605fd"
+    },
+    "medieval-dynasty-trainer": {
+      "sourceId": "medieval-dynasty-trainer",
+      "slug": "trainer-medieval-dynasty-medieval-dynasty-trainer",
+      "publishedAt": "2020-09-19",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "2cbe528c31a619639dc702275379a5fc575464ec3bc74416b2e5461e18ae280f"
+    },
+    "dragon-ball-xenoverse-2-trainer": {
+      "sourceId": "dragon-ball-xenoverse-2-trainer",
+      "slug": "trainer-dragon-ball-xenoverse-2-dragon-ball-xenoverse-2-trainer",
+      "publishedAt": "2020-11-15",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "7aa4b43ed33e6b29057f47aa586985d92d00c53a8190012b0711321908ebe9e9"
+    },
+    "cyberpunk-2077-trainer-16095388215": {
+      "sourceId": "cyberpunk-2077-trainer-16095388215",
+      "slug": "trainer-cyberpunk-2077-cyberpunk-2077-trainer",
+      "publishedAt": "2020-12-10",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "66181849fc06a0c1cb312d7ccb9f02a311c2c1f8c71ebbb8e0c429fda270029f"
+    },
+    "hearts-of-iron-iv-trainer": {
+      "sourceId": "hearts-of-iron-iv-trainer",
+      "slug": "trainer-hearts-of-iron-iv-hearts-of-iron-iv-trainer",
+      "publishedAt": "2021-01-03",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "f65ed5ffda1e76aa7b04b4616defadb48a7baa3aa561a57790191cbbf8aaaed2"
+    },
+    "hitman-3-trainer": {
+      "sourceId": "hitman-3-trainer",
+      "slug": "trainer-hitman-3-hitman-3-trainer",
+      "publishedAt": "2021-01-20",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "fa509fc1c0a44861d09d6640fdae681239f4b2f857764cc1180407b80fe38a08"
+    },
+    "valheim-trainer": {
+      "sourceId": "valheim-trainer",
+      "slug": "trainer-valheim-valheim-trainer",
+      "publishedAt": "2021-02-06",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "cac4fff2a53d8a377a983c2342d33d5dc802f0439b70b886b7ab43bdb81bd67d"
+    },
+    "mr-prepper-trainer-1674526007": {
+      "sourceId": "mr-prepper-trainer-1674526007",
+      "slug": "trainer-mr-prepper-mr-prepper-trainer",
+      "publishedAt": "2021-03-26",
+      "contentUpdatedAt": "2026-11-29",
+      "hash": "47d6357e614152d777f023f3c4ba06eba81feba2c776f9eb5acf3c029227ff2f"
     }
   },
   "retry": {},
