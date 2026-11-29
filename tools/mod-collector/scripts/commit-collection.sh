@@ -16,8 +16,9 @@ git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 mkdir -p site/src/content/articles site/src/assets/mods
 git add -- site/src/content/articles site/src/assets/mods
-# state.json 从工单 03 起才会产生；缺失时跳过，不影响文章与素材提交。
+# state.json 与 merge-review.json 都是可选产物：缺失时跳过，不影响文章与素材提交。
 git add -- tools/mod-collector/state.json 2>/dev/null || true
+git add -- tools/mod-collector/data/merge-review.json 2>/dev/null || true
 if git diff --cached --quiet; then
   echo '没有变更，跳过提交'
   exit 0

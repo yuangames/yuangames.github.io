@@ -46,3 +46,24 @@ test('无暂存变更时跳过提交且创建文章与素材目录', async (t) =
   assert.equal((await fs.stat(path.join(cwd, 'site/src/content/articles'))).isDirectory(), true);
   assert.equal((await fs.stat(path.join(cwd, 'site/src/assets/mods'))).isDirectory(), true);
 });
+
+test('定点暂存 state.json 与 merge-review.json，缺失时容忍', async (t) => {
+  const cwd = await repository(t);
+  await fs.mkdir(path.join(cwd, 'tools', 'mod-collector', 'data'), { recursive: true });
+  await fs.writeFile(path.join(cwd, 'tools', 'mod-collector', 'state.json'), '{"version":1}\n');
+  await fs.writeFile(path.join(cwd, 'tools', 'mod-collector', 'data', 'merge-review.json'), '{"version":1,"groups":[]}\n');
+  // 无远端时推送会失败，但本地提交必须已经生成并包含两份状态文件。
+  spawnSync('bash', [script], { cwd, encoding: 'utf8', env: { ...process.env, PUSH_TOKEN: token } });
+  const committed = git(cwd, ['show', '--stat', '--oneline', 'HEAD']).stdout;
+  assert.match(committed, /tools\/mod-collector\/state\.json/);
+  assert.match(committed, /tools\/mod-collector\/data\/merge-review\.json/);
+});
+
+test('merge-review.json 缺失时仍提交 state.json', async (t) => {
+  const cwd = await repository(t);
+  await fs.writeFile(path.join(cwd, 'tools', 'mod-collector', 'state.json'), '{"version":1}\n');
+  spawnSync('bash', [script], { cwd, encoding: 'utf8', env: { ...process.env, PUSH_TOKEN: token } });
+  const committed = git(cwd, ['show', '--stat', '--oneline', 'HEAD']).stdout;
+  assert.match(committed, /tools\/mod-collector\/state\.json/);
+  assert.doesNotMatch(committed, /merge-review\.json/);
+});
