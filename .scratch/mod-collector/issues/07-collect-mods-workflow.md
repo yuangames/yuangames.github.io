@@ -4,7 +4,7 @@
 
 **Blocked by:** 06
 
-**Status:** ready-for-agent
+**Status:** resolved（05a2984；113 测试全绿，`bash -n` 通过，构建 52 页）
 
 - [ ] cron `17 18 * * *` + `workflow_dispatch`（`dry_run`、`limit`）
 - [ ] 安装 mod-collector 与站点依赖，运行采集器测试
