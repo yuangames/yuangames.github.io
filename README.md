@@ -51,7 +51,7 @@
 | 首页 | `/` | 是 | — |
 | 游戏库 | `games` | 是 | 可开始 |
 | 攻略 | `guides` | 是 | 已就绪，由 guide-collector 供给 |
-| MOD | `mods` | 是 | 可开始 |
+| MOD | `mods` | 是 | 规划中（mod-collector） |
 | 关于 | `/colophon` | 是 | — |
 | 新闻 | `news` | 否（仅 `footer`） | 待注册 |
 | 评测 | `reviews` | 否（仅 `footer`） | 待注册 |
@@ -61,7 +61,7 @@
 
 ### 当前内容状态
 
-示例与旧演示稿件已清空。**游戏库由 `tools/game-collector` 每日自动填充**，从零开始累积；**攻略由 `tools/guide-collector` 按多页系列供给**；其它栏目需手动维护。
+示例与旧演示稿件已清空。**游戏库由 `tools/game-collector` 每日自动填充**，从零开始累积；**攻略由 `tools/guide-collector` 按多页系列供给**；**MOD 栏目已注册，采集器与规范设计中**，见 [`.scratch/mod-collector/spec.md`](.scratch/mod-collector/spec.md)；其它栏目需手动维护。
 
 站点在**零文章**状态下可正常构建与部署：`/colophon` 的「开站于」字段会自动省略，各栏目页存在但列表为空。因此采集器尚未产出首批条目时，线上站点依然可用、部署不会失败。
 
@@ -123,7 +123,7 @@ TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC
 
 可用环境变量：`COLLECTOR_SOURCE_BASE`、`COLLECTOR_LIST_PAGES`、`COLLECTOR_LIMIT`，以及 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` 和可选 `COLLECTOR_TRANSLATOR_URL`。简介翻译所需 LLM 三项缺失时相关条目待审，不使用模板正文替代。
 
-> 其它栏目（MOD / 新闻 / 评测 / 电竞）目前没有采集器，按下方方式二手动维护；若后续要自动化，可复用同一套 frontmatter 规范新增 workflow。攻略的采集见下节。
+> 新闻 / 评测 / 电竞目前没有采集器，按下方方式二手动维护；MOD 的规划见下节。
 
 ### 方式一（续）：定时任务自动采集（攻略）
 
@@ -143,6 +143,10 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect-guides.yml`
 > 质量门硬指标：全系列合计 ≥3000 字且单页 ≥400 字（过短分页章节先并入相邻页，合并后仍不足才拒发）、h2 分节 ≥5、配图 ≥8 张且第 1 页必有封面、正文无残留站名/外链/水印、frontmatter 通过 schema。命中任一项即跳过该系列；`--force <series>` 可绕过全部门槛与幂等去重发布指定游戏，官方素材不可用时以占位图降级发布，并在提交信息中标注 forced。采集器本体随工单 02–04 落地，命令路径以上述为准。
 
 > 种子必须带 `channel`/`sourceUrl` 才能采集。未配置的种子会被忽略；若本轮没有可采集种子，采集器与工作流会失败而不是静默成功。当前已配置来源：博德之门 3、赛博朋克 2077。
+
+### 方式一（续）：定时任务自动采集（MOD）
+
+MOD 采集器 `tools/mod-collector/` 与 `.github/workflows/collect-mods.yml` 正在按计划落地：从综合源（3DM MOD 站 / 游侠网 / 游民星空）采集免费 mod 的信息与获取入口，发布到 `/mods`。字段、下载信息白名单与质量门以 [docs/mods-template.md](docs/mods-template.md) 为唯一来源，内容边界见 [ADR-0006](docs/adr/0006-mod-content-boundary.md)，实施工单见 [`.scratch/mod-collector/spec.md`](.scratch/mod-collector/spec.md)。
 
 ### 方式二：手动放置
 
