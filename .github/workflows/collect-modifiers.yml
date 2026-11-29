@@ -2,8 +2,8 @@ name: Collect Modifier
 
 on:
   schedule:
-    # 每日一次（UTC 19:23，北京时间次日 03:23），与游戏库 16:17、攻略 17:03、MOD 18:17 错开。
-    - cron: '23 19 * * *'
+    # 验收后启用：先跑 workflow_dispatch 的 dry-run，人工确认后再打开每日定时。
+    # - cron: '23 19 * * *'
   workflow_dispatch:
     inputs:
       dry_run:

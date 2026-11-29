@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { config } from './config.js';
 import { fetchText } from './http.js';
-import { adapterId, listUrl, parseList, parseDetail } from './channels/flingtrainer.js';
+import { listUrl, parseList, parseDetail } from './channels/flingtrainer.js';
 import { trainerDownloadLink } from './download.js';
 import { renderTrainerArticle, writeArticle, slugify } from './article.js';
 import { fetchTrainerCover } from './images.js';
@@ -65,7 +65,10 @@ const buildTrainer = (detail, cover) => {
     sourceUpdatedAt: detail.updatedAt || detail.publishedAt || '',
     publishedAt: detail.publishedAt,
     downloadLinks,
-    descriptionParagraphs: detail.descriptionParagraphs,
+    descriptionParagraphs: [
+      ...(detail.options ? [`${detail.options} Options`] : []),
+      ...detail.descriptionParagraphs,
+    ].slice(0, 5),
     descriptionSourceUrl: detail.url,
     cover,
   };
@@ -96,7 +99,7 @@ async function main() {
       report.skipped.push({ sourceId: candidate.sourceId, reasons: ['missing:fields'] });
       continue;
     }
-    const trainer = buildTrainer(detail, candidate.cover);
+    const trainer = buildTrainer(detail, detail.cover || candidate.cover);
     const reasons = trainerQualityReasons(trainer);
     if (reasons.length > 0) {
       state.abandoned[trainerKey(candidate.sourceId)] = { reason: reasons.join(','), at: today() };
@@ -111,8 +114,10 @@ async function main() {
     const diff = String(a.detail.publishedAt).localeCompare(String(b.detail.publishedAt));
     return oldestFirst ? diff : -diff;
   });
+  let used = 0;
   for (const { candidate, detail, trainer } of ordered) {
-    if (report.published >= limit) break;
+    if (used >= limit) break;
+    used += 1;
     const base = slugify(`${detail.gameName}-${detail.title}`, 'trainer');
     let slug = `trainer-${base}`;
     let suffix = 2;
@@ -136,6 +141,29 @@ async function main() {
       };
     }
     report.published += 1;
+  }
+  // 已发布条目每轮刷新：内容变化才原地更新，URL 与首次发布日期不变。
+  for (const candidate of candidates) {
+    const record = published.get(candidate.sourceId);
+    if (!record?.slug) continue;
+    const html = await fetchText(candidate.url);
+    const detail = parseDetail(html, candidate.url);
+    if (!detail.title || !detail.gameName || !detail.publishedAt) continue;
+    const trainer = buildTrainer(detail, detail.cover || candidate.cover);
+    const reasons = trainerQualityReasons(trainer);
+    if (reasons.length > 0) continue;
+    const nextHash = hashTrainer(trainer);
+    if (nextHash === record.hash) continue;
+    if (!args.dryRun) {
+      await fetchTrainerCover(trainer.cover, record.slug);
+      await writeArticle(record.slug, renderTrainerArticle({ trainer, slug: record.slug, date: record.publishedAt }));
+      state.trainers[trainerKey(candidate.sourceId)] = {
+        ...record,
+        contentUpdatedAt: today(),
+        hash: nextHash,
+      };
+    }
+    report.updated.push({ sourceId: candidate.sourceId, slug: record.slug });
   }
   if (!args.dryRun) await saveState(state);
   if (args.json) console.log(JSON.stringify(report, null, 2));

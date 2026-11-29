@@ -51,7 +51,7 @@ const authors = await getAuthors(article);
 
 const essay = item.data.format === 'photoessay';
 const gameEntry = item.desk.id === 'games';
-const modEntry = item.desk.id === 'mods';
+const modEntry = item.desk.id === 'mods' || item.desk.id === 'trainers';
 // `images` is the union of the game six-pack and the mod screenshot gallery: a game has a
 // logo, a mod does not, and that is what tells them apart.
 const gallery = item.data.images;
@@ -84,7 +84,9 @@ const acquireLabel = gameEntry
     ? ui.whereToBuy
     : ''
   : modEntry && item.data.downloadLinks?.length
-    ? ui.modDownloads
+    ? item.desk.id === 'trainers'
+      ? ui.trainerDownloads
+      : ui.modDownloads
     : '';
 const url = (path: string) => new URL(path, Astro.site).href;
 

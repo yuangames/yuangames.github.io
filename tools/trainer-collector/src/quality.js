@@ -16,5 +16,6 @@ export function trainerQualityReasons(trainer) {
   if (links.length === 0 || !links.every((link) => link.type === 'page' && /^https?:\/\//i.test(link.url) && !forbiddenReason(`${link.label} ${link.url}`))) {
     reasons.push('download-links');
   }
+  if (forbiddenReason([trainer?.title, ...(trainer?.descriptionParagraphs ?? [])].join(' '))) reasons.push('forbidden-content');
   return reasons;
 }

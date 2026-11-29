@@ -198,7 +198,7 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect-mods.yml`�
 
 GitHub Actions 每日自动执行一次（`.github/workflows/collect-modifiers.yml`，UTC 19:23 / 北京次日 03:23），支持手动触发与 dry-run。每轮最多发布 10 条；按发布日期从旧到新补库，发满后追新。`game` 字段是游戏名文本，不强制匹配站内游戏条目。
 
-可用环境变量：`COLLECTOR_LIMIT`（整轮发布/更新总量上限，默认 10，跨全部启用源累计，达到即停止后续源）、`COLLECTOR_MOD_WINDOW`（每源候选窗口，默认 20）、`COLLECTOR_PER_GAME_WINDOW`（3DM 逐游戏候选数，默认 5）、`COLLECTOR_SCAN_LIMIT`（单轮详情抓取上限，默认 80）、`COLLECTOR_FETCH_TIMEOUT_MS` / `_RETRIES` / `_INTERVAL_MS`，以及各源 base 覆盖（`COLLECTOR_SOURCE_BASE`、`COLLECTOR_ASSETS_BASE`、`COLLECTOR_ALI213_BASE`、`COLLECTOR_GAMERSKY_BASE` / `_JSONP_BASE`、`COLLECTOR_PLAYERPOWER_*`、`COLLECTOR_MOUNTBLADE_*`、`COLLECTOR_AFDIAN_*`；魔岛 `COLLECTOR_XMODO_BASE` 与踩蘑菇 `COLLECTOR_CAIMOGU_BASE` 仅在源恢复后有用）。工作流另传 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`，预留给后续外文源翻译；当前启用源均为中文站，采集器只做中文简介清洗。
+可用环境变量：`COLLECTOR_LIMIT`（单轮最多发布几条，默认 10）、`COLLECTOR_TRAINER_LIST_PAGES`（最多扫描列表页数，默认 10）、`COLLECTOR_TRAINER_BASE`（来源站 base，默认 `https://flingtrainer.com`）。每轮还会刷新已发布条目。
 
 ### 方式二：手动放置
 

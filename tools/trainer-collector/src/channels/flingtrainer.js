@@ -100,7 +100,8 @@ export function parseDetail(html = '', pageUrl = '') {
   const options = Number.parseInt((/(\d+)\s*Options/i.exec(summaryText)?.[1]) ?? extractAfter(summaryText, 'Options') ?? '0', 10) || 0;
   const updatedAt = parseDate((/Last Updated\s*[:：]\s*([0-9]{4}\.[0-9]{2}\.[0-9]{2}|[0-9A-Za-z ,\/.-]{6,40})/i.exec(summaryText)?.[1]) ?? '');
   const jsonDate = (/datePublished["']?\s*[:=]\s*["']?(\d{4}-\d{2}-\d{2})[^"']*/i.exec(html)?.[1]) ?? '';
-  const publishedAt = updatedAt || jsonDate;
+  // 发布日期优先取结构化 datePublished；更新时间才是页面上的 Last Updated。
+  const publishedAt = jsonDate || updatedAt;
   const author = stripTags((/<a\b[^>]*href="[^"]*\/author\/[^"]*"[^>]*>([\s\S]*?)<\/a>/i.exec(html)?.[1]) ?? '') || 'FLiNG';
   const cover = absolute((/<meta\b[^>]*property="og:image"[^>]*content="([^"]+)"/i.exec(html)?.[1])
     ?? (/wp-content\/uploads\/[^"']+\.(?:jpg|jpeg|png|webp)/i.exec(html)?.[0]) ?? '');

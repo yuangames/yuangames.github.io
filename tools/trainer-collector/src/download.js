@@ -1,4 +1,4 @@
-const FORBIDDEN = /(磁力|bt|magnet|torrent|破解|激活码?|注册机|crack|keygen|付费|购买|充值|支付|会员|vip)/i;
+const FORBIDDEN = /(磁力|bt|magnet|torrent|破解|激活码?|注册机|crack|keygen|付费|购买|充值|支付|会员|vip|捆绑|整合包|含本体)/i;
 
 export const forbiddenReason = (text) => (FORBIDDEN.test(String(text ?? '')) ? 'forbidden' : '');
 
