@@ -4,7 +4,7 @@
 
 **Blocked by:** 02
 
-**Status:** ready-for-agent
+**Status:** resolved（d77281b；66 测试全绿，构建 52 页，21 条真实 mod 发布，state 21 条一致）
 
 - [ ] 字段提取与下载信息白名单（见 ADR-0006）：网盘/页面/爱发电，禁磁力/BT/破解/激活/捆绑本体/付费内容
 - [ ] 封面 1 张 + 截图 0–4 张，本地 WebP，中文 alt；无图跳过
