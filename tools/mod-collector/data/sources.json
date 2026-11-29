@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "3dmgame",
+      "name": "3DM MOD站",
+      "adapter": "3dmgame",
+      "tier": "综合查资源",
+      "entryUrl": "https://mod.3dmgame.com/",
+      "listUrl": "https://mod.3dmgame.com/mods",
+      "window": 20,
+      "perRunLimit": 10,
+      "enabled": true
+    }
+  ]
+}

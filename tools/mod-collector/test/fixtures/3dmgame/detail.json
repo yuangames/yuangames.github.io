@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "msg": "获取成功",
+  "data": {
+    "id": 261926,
+    "mods_title": "【转载】巫师3：狂猎 任务经验与金币奖励倍率",
+    "mods_desc": "调整任务经验与金币奖励倍率。",
+    "mods_content": "### 原址：https://www.nexusmods.com/witcher3/mods/123\r\n\r\n调整任务经验与金币奖励倍率，可游戏内配置。",
+    "mods_version": "1.6",
+    "mods_author": "A100N",
+    "mods_original_url": "https://www.nexusmods.com/witcher3/mods/123",
+    "mods_directions": "个人转载分享，严禁整合贩卖",
+    "mods_image_url": "/static/upload/logo/croppedImg_w3.png",
+    "mods_images_url": [
+      "202611/MODw3shot1.webp",
+      "202611/MODw3shot2.webp"
+    ],
+    "mods_resource": [
+      {
+        "id": 1,
+        "mods_id": 261926,
+        "mods_resource_name": "w3-reward-1.6.zip",
+        "mods_resource_url": "https://dmod.3dmgame.com/static/upload/resource2/202611/w3-reward.zip",
+        "mods_resource_version": "1.6",
+        "mods_resource_size": "1.2MB",
+        "mods_resource_formart": "本地下载",
+        "mods_resource_latest_version": true
+      },
+      {
+        "id": 2,
+        "mods_id": 261926,
+        "mods_resource_name": "迅雷网盘",
+        "mods_resource_url": "https://pan.xunlei.com/s/VP7XNSK-3wja3_UjjC7y82OXA1",
+        "mods_resource_version": "1.6",
+        "mods_resource_size": "",
+        "mods_resource_formart": "",
+        "mods_resource_latest_version": true
+      }
+    ],
+    "game_id": 4,
+    "game_name": "巫师3：狂猎",
+    "game_path": "TheWitcher3",
+    "mods_type_name": "功能修改",
+    "mods_updateTime": "2026-11-29T05:09:25.254Z",
+    "mods_createTime": "2026-11-20T01:00:00.000Z",
+    "user_nickName": "A100N"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "msg": "获取模组列表成功",
+  "data": {
+    "count": 3881,
+    "mods": [
+      {
+        "id": 261926,
+        "mods_title": "【转载】巫师3：狂猎 任务经验与金币奖励倍率",
+        "mods_desc": "调整任务经验与金币奖励倍率。",
+        "mods_image_url": "/static/upload/logo/croppedImg_w3.png",
+        "mods_updateTime": "2026-11-29T05:09:25.254Z",
+        "mods_createTime": "2026-11-20T01:00:00.000Z",
+        "game_id": 4,
+        "game_name": "巫师3：狂猎",
+        "game_path": "TheWitcher3",
+        "user_nickName": "A100N"
+      },
+      {
+        "id": 261224,
+        "mods_title": "BOSS挑战模式",
+        "mods_desc": "新增 BOSS 挑战模式。",
+        "mods_image_url": "/static/upload/logo/croppedImg_boss.png",
+        "mods_updateTime": "2026-11-29T04:09:25.254Z",
+        "mods_createTime": "2026-11-18T01:00:00.000Z",
+        "game_id": 548,
+        "game_name": "影之刃零",
+        "game_path": "PhantomBladeZero",
+        "user_nickName": "zhenxi2026"
+      },
+      {
+        "id": 260001,
+        "mods_title": "无人深空 地形改造器",
+        "mods_desc": "快速改造地形。",
+        "mods_image_url": "/static/upload/logo/croppedImg_nms.png",
+        "mods_updateTime": "2026-11-28T04:09:25.254Z",
+        "mods_createTime": "2026-11-10T01:00:00.000Z",
+        "game_id": 24,
+        "game_name": "无人深空",
+        "game_path": "nomanssky",
+        "user_nickName": "skybuilder"
+      }
+    ]
+  }
+}
