@@ -12,7 +12,8 @@
 */
 
 :root {
-  color-scheme: light dark;
+  /* 默认深色：未显式切换时（无 data-theme）按深色渲染。 */
+  color-scheme: dark;
 
   /* Colors */
   --background: light-dark(#f3f3f1, #111113); /* cool coated stock, not cream */
@@ -55,20 +56,20 @@
 }
 
 /*
-  Light-mode values for browsers without light-dark() (Safari < 17.5,
-  Chrome < 123). Must mirror the light values above.
+  Dark-mode values for browsers without light-dark() (Safari < 17.5,
+  Chrome < 123). Must mirror the dark values above.
 */
 @supports not (color: light-dark(#000, #fff)) {
   :root {
-    color-scheme: light;
-    --background: #f3f3f1;
-    --surface: #e7e7e4;
-    --foreground: #111113;
-    --muted: #5d6164;
-    --border: #d5d5d1;
-    --primary: #c60f26;
-    --primary-hover: #9c0b1e;
-    --on-primary: #ffffff;
+    color-scheme: dark;
+    --background: #111113;
+    --surface: #1c1c1f;
+    --foreground: #ececea;
+    --muted: #9ea2a5;
+    --border: #333336;
+    --primary: #f4454f;
+    --primary-hover: #ff8087;
+    --on-primary: #111113;
     --plate: #141416;
     --on-plate: #ffffff;
     --on-plate-muted: #c9c9c6;
@@ -76,10 +77,14 @@
   }
 }
 
-/* Theme switcher (ThemeToggle.astro). Without an explicit choice the OS decides. */
+/* Theme switcher (ThemeToggle.astro). Default is dark; light is an explicit choice,
+   and "system" hands the decision back to the OS. */
 :root[data-theme='light'] {
   color-scheme: light;
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
+}
+:root[data-theme='system'] {
+  color-scheme: light dark;
 }

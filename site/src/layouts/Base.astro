@@ -50,7 +50,7 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
       // Before first paint, or the page flashes the system theme.
       try {
         const saved = localStorage.getItem('theme');
-        if (saved === 'light' || saved === 'dark')
+        if (saved === 'light' || saved === 'dark' || saved === 'system')
           document.documentElement.setAttribute('data-theme', saved);
       } catch {}
     </script>

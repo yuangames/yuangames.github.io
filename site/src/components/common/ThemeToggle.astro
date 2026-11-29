@@ -46,15 +46,14 @@ const ui = t(Astro.currentLocale ?? site.locale);
 
     const read = () => {
       try {
-        return localStorage.getItem(KEY) || 'system';
+        return localStorage.getItem(KEY) || 'dark';
       } catch {
-        return 'system';
+        return 'dark';
       }
     };
 
     const apply = (value) => {
-      if (value === 'system') root.removeAttribute('data-theme');
-      else root.setAttribute('data-theme', value);
+      root.setAttribute('data-theme', value);
       icons.forEach((el) => {
         el.hidden = el.getAttribute('data-icon') !== value;
       });
