@@ -12,6 +12,8 @@ const int = (value, fallback) => {
 
 export const config = {
   sourceBase: process.env.COLLECTOR_SOURCE_BASE ?? 'https://byrutgame.org',
+  // 单轮扫描的列表页窗口；全站已积累上千页，逐页抓取全部详情会让每日任务失去可运行性。
+  listPages: int(process.env.COLLECTOR_LIST_PAGES, 8),
   // 单次运行最多新增或更新几篇，避免一次性刷屏。
   perRunLimit: int(process.env.COLLECTOR_LIMIT, 10),
 

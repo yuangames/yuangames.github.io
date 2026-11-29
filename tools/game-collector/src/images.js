@@ -22,8 +22,6 @@ const bytes = async (dir) => {
   }
 };
 
-export const repoImageSize = () => bytes(config.paths.assets);
-
 export const GALLERY_ROLES = ['cover', ...Array.from({ length: config.image.screenshotCount }, (_, index) => `shot-${index + 1}`), 'logo'];
 
 export class GalleryError extends Error {

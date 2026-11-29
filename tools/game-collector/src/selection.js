@@ -147,33 +147,6 @@ export function buildCandidateReport(entries, whitelist = [], options = {}) {
   return { generatedOn: today, candidates, excluded };
 }
 
-/** 有效候选与正式确认项都可发布；分类仍由 isConfirmed3A 决定。 */
-export function publicationCandidates(report, limit = 10) {
-  if (!Number.isInteger(limit) || limit <= 0) return [];
-  return report.candidates.filter((entry) =>
-    (entry.decision === 'candidate' || entry.decision === 'confirmed') && !entry.needsReview
-    && !entry.detailError && Boolean(entry.releaseDate),
-  ).slice(0, limit);
-}
-
-/** 把本轮正式确认依据同步到旧发布池；没有确认依据的旧对象直接移除。 */
-export function reconcilePublicationPool(pool, eligible) {
-  return pool.flatMap((game) => {
-    const candidate = eligible.find((entry) =>
-      (game.appid && entry.appid && String(game.appid) === String(entry.appid))
-      || (game.sourceId && entry.sourceId && String(game.sourceId) === String(entry.sourceId)),
-    );
-    if (!candidate) return [];
-    return [{
-      ...game,
-      sourceId: candidate.sourceId || game.sourceId,
-      appid: candidate.appid || game.appid,
-      isConfirmed3A: true,
-      confirmation: candidate.confirmation,
-    }];
-  });
-}
-
 /** 逐项渲染报告：候选明确标为待审，确认项另列正式依据。 */
 export function renderCandidateReport(report) {
   const lines = [`每日候选报告 ${report.generatedOn}`];

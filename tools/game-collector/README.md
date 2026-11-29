@@ -11,7 +11,7 @@ pnpm collect          # 正式运行
 pnpm collect -- --dry-run   # 只演算，不写文件
 ```
 
-GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮完整扫描来源站 TOP 250 与约定列表页；默认最多**发布或更新 10 篇**，限额不缩小扫描范围。
+GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用 `COLLECTOR_LIST_PAGES` 调整）；默认最多**发布或更新 10 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam 与翻译解析。
 
 ## 候选与分类
 
@@ -22,7 +22,7 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 
 ## 流水线
 
-每日完整扫描 → 按 appid 去重、重试优先 → 校验正式发售 PC 资格与候选分类 → Steam 补充中文名、元数据与官方素材 → 完整翻译 `.game_desc` → 准备六图并转为本地 WebP → 质量门 → 原子发布文章与图片 → 原子写入 `state.json` → 站点构建验证 → 提交并用 PAT 推送 → 触发 Pages 部署。
+扫描 TOP 250 与配置窗口 → 按 appid 去重、重试优先 → 校验正式发售 PC 资格与候选分类 → Steam 补充中文名、元数据与官方素材 → 完整翻译 `.game_desc` → 准备六图并转为本地 WebP → 质量门 → 原子发布文章与图片 → 原子写入 `state.json` → 站点构建验证 → 提交并用 PAT 推送 → 触发 Pages 部署。
 
 除 Metacritic 可显示“暂无”外，必填字段、完整中文简介和六图齐全后才允许发布。Steam 好评率与评价数量均为硬必填。单款缺字段、翻译失败或图片失败时保留旧内容、记录待重试，连续三次失败后转入放弃清单；这类单款失败不阻断整轮，但构建或 PAT 推送失败必须让工作流显式失败。
 
@@ -30,7 +30,7 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIST_PAGES` | 8 | 每日完整扫描的列表页深度，与 TOP 250 合并 |
+| `COLLECTOR_LIST_PAGES` | 8 | 每轮扫描的列表页深度，与 TOP 250 合并；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_LIMIT` | 10 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` | 空 | OpenAI 兼容接口；三项齐备才可自动翻译 `.game_desc`，缺失时相关条目待审，不改用模板正文 |
 | `COLLECTOR_TRANSLATOR_URL` | 空 | 可选的公共译名服务；留空关闭该降级层，不影响其他译名来源 |

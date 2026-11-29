@@ -25,6 +25,7 @@ steamReviewCount: 22607
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","捷克语","日语","俄语","简体中文","葡萄牙语 - 巴西","意大利语","韩语","越南语","波兰语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","捷克语","日语","俄语","简体中文","葡萄牙语 - 巴西","意大利语","韩语","越南语","波兰语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","捷克语","日语","俄语","简体中文","葡萄牙语 - 巴西","意大利语","韩语","越南语","波兰语"],"subtitlesSource":"steam"}
 version: "v 1.3.1.2 (95347) + DLC - Definitive Edition [Новая версия]"
 sourceUpdatedAt: "27 ноября 2026, 14:21"
+isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/219990/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1705-grim-dawn.html"}]
@@ -33,5 +34,5 @@ pcRecommended: {"os":"Windows 7 / Windows 10","processor":"x86 compatible 3.2GHz
 sourceUrl: "https://byrutgame.org/1705-grim-dawn.html"
 descriptionParagraphs: ["Grim Dawn中阴郁的黎明表明，既有宇宙的结构过于脆弱，因此凯恩接纳了强盗、匪徒、法师以及成群的各种怪物和不死生物，将它们拥入怀中。凯恩的领土陷入了黑暗时代。但此后，人类并未放弃攻击敌人的尝试，而是从另一个世界召唤来了外星人。人类为他们开启传送门，并放入了几个个体，以获取以太。显然，来自另一个世界的敌人被关进了专门的监狱。","在以太的影响下，人类变得强大了一个数量级，但完全失去了自我控制。他们唱着歌被派往前线，只要他们一路上杀人、掠夺，并在途中逐渐将世界从外星人和各种邪恶存在中解放出来。然而，人类不再因以太的作用而死亡，并自称以太族。此后，一部分最有能力的人被关进一座由方尖碑建造的特殊监狱——方尖碑是唯一不会受到以太伤害的存在。我们的英雄在这里开始了他的旅程。","我们的任务是摧毁以太的主要来源，让敌人开始与真正的敌人战斗；此后，我们就有可能与不死生物和各种怪物结盟，只要它们拿走所需之物，并永远离开凯恩。在游戏过程中，核心将是刷取和采集资源，这些资源会从敌人身上掉落，很少会自行散落在地上。这是一款融合了 RPG 元素的第三人称角色扮演游戏，一定会让你长久沉迷其中。"]
 descriptionSourceUrl: "https://byrutgame.org/1705-grim-dawn.html"
-tags: ["动作", "冒险", "独立", "游戏库"]
+tags: ["动作", "冒险", "独立", "游戏库", "3A 候选"]
 ---

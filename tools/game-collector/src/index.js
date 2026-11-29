@@ -36,7 +36,7 @@ function mergeLanguages(steam, source) {
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const today = () => new Date().toISOString().slice(0, 10);
 
-/** 全量扫描：榜单优先、sourceId/appid 去重，详情失败保留条目并标记待审。 */
+/** 扫描窗口合并：榜单优先、sourceId/appid 去重，详情失败保留条目并标记待审。 */
 export async function prepareDailyCandidates(topEntries, listEntries, whitelist = [], options = {}) {
   const fetch = options.fetchDetail ?? fetchDetail;
   const bySource = new Map(listEntries.map((entry) => [entry.sourceId, entry]));
@@ -228,6 +228,8 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
     ...raw,
     nameCn,
     nameSource,
+    // 新采集页面必须给出分类；没有确认依据时明确标为 3A 候选，不能省略成无分类。
+    isConfirmed3A: entry.isConfirmed3A === true,
     criticRating: Number.isInteger(raw.criticRating) && raw.criticRating > 0 && raw.criticRating <= 100
       ? raw.criticRating
       : null,
@@ -457,7 +459,8 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   const todo = [];
   const seenGames = new Set();
   state.pool = [];
-  for (const entry of candidates) {
+
+  const processCandidate = async (entry) => {
     const retried = hasRetry(state, entry);
     if (retried) result.retried += 1;
     let game;
@@ -470,28 +473,28 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
           result.failed += 1;
           if (state.abandoned[gameKey(game)]) result.abandoned += 1;
           await wait(350);
-          continue;
+          return;
         }
       } else {
         recordFailure(state, entry, 'Steam 解析失败');
         result.failed += 1;
         if (state.abandoned[gameKey(entry)]) result.abandoned += 1;
         await wait(350);
-        continue;
+        return;
       }
     } catch (error) {
       recordFailure(state, game ?? entry, error.message);
       result.failed += 1;
       if (state.abandoned[gameKey(game ?? entry)]) result.abandoned += 1;
       await wait(350);
-      continue;
+      return;
     }
     const key = gameKey(game);
     if (seenGames.has(key)) {
       state.aliases ??= {};
       if (game.sourceId) state.aliases[game.sourceId] = key;
       await wait(350);
-      continue;
+      return;
     }
     seenGames.add(key);
     const previous = publishedRecord(state, game);
@@ -502,7 +505,14 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
       todo.push({ game, previous });
     }
     await wait(350);
-  }
+  };
+
+  // 已发布条目每天都刷新；未发布候选只在剩余发布额度内解析，避免把全榜单都跑一遍 Steam 与翻译。
+  const published = candidates.filter((entry) => publishedRecord(state, entry));
+  const unpublished = candidates.filter((entry) => !publishedRecord(state, entry));
+  for (const entry of published) await processCandidate(entry);
+  const remaining = Math.max(0, limit - todo.length);
+  for (const entry of unpublished.slice(0, remaining)) await processCandidate(entry);
   const taken = new Set([
     ...(options.taken ?? []),
     ...Object.values(state.games).map((record) => record.slug),
@@ -532,14 +542,10 @@ async function main() {
   const nameTable = await loadNameMap();
   const whitelist = await loadWhitelist();
 
-  let topEntries = [];
-  try {
-    topEntries = await collectTopCandidates();
-  } catch (error) {
-    console.warn(`[source] TOP 250 抓取失败：${error.message}`);
-  }
+  // TOP 250 是硬性候选来源：抓取失败时整轮失败，不能静默用不完整候选继续发布。
+  const topEntries = await collectTopCandidates();
   const listEntries = await collectCandidates();
-  console.log(`[source] TOP ${topEntries.length} 条，列表 ${listEntries.length} 条`);
+  console.log(`[source] TOP ${topEntries.length} 条，列表 ${listEntries.length} 条（${config.listPages} 页窗口）`);
 
   const { report, entries } = await prepareDailyCandidates(topEntries, listEntries, whitelist);
   console.log(`[report]\n${renderCandidateReport(report)}`);

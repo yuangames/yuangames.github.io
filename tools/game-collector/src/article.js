@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { config } from './config.js';
-import { sanitizeText, hasForbidden } from './sanitize.js';
+import { sanitizeText } from './sanitize.js';
 
 const scalar = (value) => JSON.stringify(String(value));
 
@@ -124,11 +124,6 @@ export function renderArticle({ game, images, slug, date = today() }) {
     '',
   ];
   return lines.filter((line) => line !== null).join('\n').replace(/\n+$/, '\n');
-}
-
-/** 正文是否已符合符号规范；不合规则由调用方决定回退还是清洗。 */
-export function bodyIsClean(text) {
-  return !hasForbidden(text);
 }
 
 export async function writeArticle(slug, markdown, options = {}) {

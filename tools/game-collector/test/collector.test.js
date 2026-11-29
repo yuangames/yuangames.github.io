@@ -25,7 +25,7 @@ import { absorbName, nameKey } from '../src/namemap.js';
 import { translatorUrl, translateDescriptionParagraphs } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
 import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, runDaily, MAX_RETRIES } from '../src/index.js';
-import { buildCandidateReport, loadWhitelist, parseWhitelist, publicationCandidates, reconcilePublicationPool, renderCandidateReport } from '../src/selection.js';
+import { buildCandidateReport, loadWhitelist, parseWhitelist, renderCandidateReport } from '../src/selection.js';
 import { requiredGameReasons } from '../src/backfill.js';
 
 test('采集器所有模块均可离线导入且不启动采集', async () => {
@@ -151,28 +151,31 @@ test('collectTopCandidates 首屏加 AJAX 最多取前 250 条', async () => {
   assert.equal(calls.some((url) => url.includes('page=9')), false);
 });
 
-test('每日列表扫描跟随全部分页且不设页数或条目数上限', async () => {
+test('每日列表扫描完整读取配置窗口内的每一页并合并去重', async () => {
   const item = (id) => `<article class="short_item"><h3 class="short_title"><a href="/${id}-game.html">Game ${id}</a></h3></article>`;
   const calls = [];
   const entries = await collectCandidates({
+    pages: 3,
     fetchPage: async (url) => {
       calls.push(url);
-      const page = url.endsWith('/') && new URL(url).pathname === '/' ? 1 : Number(url.match(/\/page\/(\d+)\//)?.[1]);
-      const next = page < 12 ? `<nav class="pagination"><a href="/page/${page + 1}/">${page + 1}</a></nav>` : '';
-      return `${item(page)}${next}`;
+      return `${item(1)}${item(calls.length)}`;
     },
   });
-  assert.deepEqual(entries.map((entry) => entry.sourceId), Array.from({ length: 12 }, (_, index) => String(index + 1)));
-  assert.equal(calls.length, 12);
-  assert.equal(calls.at(-1), 'https://byrutgame.org/page/12/');
+  assert.deepEqual(calls, [
+    'https://byrutgame.org/',
+    'https://byrutgame.org/page/2/',
+    'https://byrutgame.org/page/3/',
+  ]);
+  assert.deepEqual(entries.map((entry) => entry.sourceId), ['1', '2', '3']);
 });
 
-test('列表任一分页失败时明确失败，不把部分扫描当作全量结果', async () => {
+test('列表任一分页失败时明确失败，不把部分扫描当作完整结果', async () => {
   const item = '<article class="short_item"><h3 class="short_title"><a href="/1-game.html">Game</a></h3></article>';
   await assert.rejects(collectCandidates({
+    pages: 2,
     fetchPage: async (url) => {
       if (url.endsWith('/page/2/')) throw new Error('offline page');
-      return `${item}<a class="page-next" href="/page/2/">2</a>`;
+      return item;
     },
   }), /offline page/);
 });
@@ -1365,7 +1368,7 @@ test('候选经报告与 Steam 解析后保留基础资料及来源口径', asyn
       descriptionParagraphs: ['Игрок исследует открытый мир.', 'Второй абзац о сражениях.'],
     }),
   });
-  const candidate = publicationCandidates(report)[0];
+  const candidate = report.candidates[0];
   assert.equal(candidate.decision, 'confirmed');
   const game = await resolveGame({ ...entries[0], ...candidate }, {}, {
     currentDate: '2026-11-28',
@@ -1516,6 +1519,7 @@ test('语言与配置以 Steam 为先，仅缺失类别用来源站并保留逐�
     }),
   });
   assert.equal(game.criticRating, null);
+  assert.equal(game.isConfirmed3A, false);
   assert.deepEqual(game.languages.interface, ['简体中文']);
   assert.deepEqual(game.languages.audio, []);
   assert.equal(game.languages.interfaceSource, 'steam');
@@ -1544,29 +1548,6 @@ test('Steam 好评率或评价数缺失进入待审，Metacritic 缺失不进入
   assert.equal(ready.needsReview, false);
 });
 
-test('旧发布池对象同步本轮确认依据，未确认对象不得残留', () => {
-  const pool = [
-    { sourceId: '1', appid: '10', nameCn: '旧对象', nameEn: 'Old Object', tags: ['动作'], coverAlt: '旧对象封面' },
-    { sourceId: '2', appid: '20', nameCn: '未确认', nameEn: 'Unconfirmed', tags: ['动作'] },
-  ];
-  const eligible = [{
-    sourceId: '1', appid: '10', isConfirmed3A: true,
-    confirmation: { source: 'whitelist', confirmedBy: '维护者' },
-  }];
-  const reconciled = reconcilePublicationPool(pool, eligible);
-  assert.equal(reconciled.length, 1);
-  assert.equal(reconciled[0].nameCn, '旧对象');
-  assert.equal(reconciled[0].isConfirmed3A, true);
-  assert.deepEqual(reconciled[0].confirmation, eligible[0].confirmation);
-  const markdown = renderArticle({
-    game: reconciled[0],
-    images: galleryImages('x'),
-    body: '正文', slug: 'game-x',
-  });
-  const tags = JSON.parse(markdown.match(/^tags: (.*)$/m)[1]);
-  assert.deepEqual(tags, ['动作', '3A']);
-});
-
 test('候选报告把缺少或含禁止内容的 game_desc 标记为待审', () => {
   const report = buildCandidateReport([
     { sourceId: '1', title: 'Missing', confirmed3A: true, detail: { releaseText: '1 января 2020', descriptionParagraphs: [] } },
@@ -1577,32 +1558,7 @@ test('候选报告把缺少或含禁止内容的 game_desc 标记为待审', () 
   assert.deepEqual(report.candidates[0].reasonCodes, ['manual-confirmation', 'description-missing']);
   assert.equal(report.candidates[1].decision, 'pending-review');
   assert.deepEqual(report.candidates[1].reasonCodes, ['manual-confirmation', 'description-invalid']);
-  assert.deepEqual(publicationCandidates(report).map((entry) => entry.sourceId), ['3']);
-});
-
-test('自动发布拒绝详情失败、发售日期未知或仍待审的确认项', () => {
-  const report = buildCandidateReport([
-    { sourceId: '1', title: 'Offline', confirmed3A: true, detailError: 'offline', detail: { releaseText: '1 января 2020' } },
-    { sourceId: '2', title: 'Unknown', confirmed3A: true, detail: { releaseText: '' } },
-    { sourceId: '3', title: 'Pending', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
-    { sourceId: '4', title: 'Ready', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
-  ], [], { today: '2026-11-28' });
-  const pending = report.candidates.find((entry) => entry.sourceId === '3');
-  pending.needsReview = true;
-  pending.decision = 'pending-review';
-  assert.deepEqual(publicationCandidates(report, 10).map((entry) => entry.sourceId), ['4']);
-});
-
-test('自动发布允许有效候选与正式确认项，并严格保持报告顺序', () => {
-  const report = buildCandidateReport([
-    { sourceId: '1', title: 'Top only', topRank: 1, downloads: 999, detail: { releaseText: '1 января 2020' } },
-    { sourceId: '2', title: 'Confirmed', downloads: 2, detail: { releaseText: '1 января 2020' } },
-    { sourceId: '3', title: 'Manual', downloads: 1, confirmed3A: true, detail: { releaseText: '1 января 2020' } },
-    { sourceId: '4', title: 'Large', detail: { releaseText: '1 января 2020', downloadSizes: ['8 ГБ'] } },
-  ], [{ sourceId: '2', title: 'Confirmed', confirmedBy: '维护者' }]);
-  report.candidates.find((entry) => entry.sourceId === '2').needsReview = true;
-  assert.deepEqual(publicationCandidates(report, 10).map((entry) => entry.sourceId), ['1', '3', '4']);
-  assert.deepEqual(publicationCandidates(report, 0), []);
+  assert.equal(report.candidates[2].decision, 'confirmed');
 });
 
 test('dry-run 文本逐项输出状态、稳定优先级和确认依据', () => {
@@ -1815,6 +1771,31 @@ test('每日运行只新增缺失文章，哈希相同条目不重复发布', as
   assert.equal(state.games['275850'].postedAt, '2026-11-29');
   assert.equal(state.aliases['997'], '275850');
   assert.equal(Object.keys(state.games).length, 2);
+});
+
+test('每日只解析已发布条目与限额内的未发布候选', async () => {
+  const entries = Array.from({ length: 5 }, (_, index) => {
+    const id = String(index + 1);
+    return completeGame({
+      appid: id, sourceId: id, nameCn: `游戏${id}`, nameEn: `Game ${id}`, topRank: index + 1,
+      sourceUrl: `https://byrutgame.org/${id}-game.html`, url: `https://byrutgame.org/${id}-game.html`,
+      descriptionSourceUrl: `https://byrutgame.org/${id}-game.html`,
+      storeUrl: `https://store.steampowered.com/app/${id}/`,
+    });
+  });
+  const report = buildCandidateReport(entries, [], { today: '2026-11-29' });
+  const state = {
+    games: { '1': { slug: 'game-1', hash: hashGame(entries[0]) } },
+    retry: {}, abandoned: {}, aliases: {},
+  };
+  const resolved = [];
+  const result = await runDaily(report, entries, state, { confirmed: {}, pending: {} }, {
+    limit: 2,
+    resolveGame: async (entry) => { resolved.push(entry.sourceId); return null; },
+    sleep: async () => {},
+  });
+  assert.deepEqual(resolved, ['1', '2', '3']);
+  assert.equal(result.failed, 3);
 });
 
 test('Steam 解析后同一 appid 只发布一次并登记来源站别名', async () => {

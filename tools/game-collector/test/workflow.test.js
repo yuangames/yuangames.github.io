@@ -65,6 +65,7 @@ exec "${realGit}" "$@"
 test('采集工作流保留定时、dry-run、默认限额并在发布前运行两套测试与站点检查构建', async () => {
   const text = await fs.readFile(workflow, 'utf8');
   assert.match(text, /cron: '17 16 \* \* \*'/);
+  assert.match(text, /COLLECTOR_LIST_PAGES: \$\{\{ vars\.COLLECTOR_LIST_PAGES \|\| '8' \}\}/);
   assert.match(text, /COLLECTOR_LIMIT: \$\{\{ vars\.COLLECTOR_LIMIT \|\| '10' \}\}/);
   assert.match(text, /node src\/index\.js \$\{\{ inputs\.dry_run && '--dry-run' \|\| '' \}\}/);
   assert.match(text, /name: Test collector[\s\S]*?run: pnpm check[\s\S]*?working-directory: tools\/game-collector/);

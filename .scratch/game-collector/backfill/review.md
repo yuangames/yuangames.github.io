@@ -29,6 +29,8 @@
 
 详细文件哈希、图片角色与自动校验见同目录 `manifest.json`。
 
+2026-11-29 发布前审查为六篇新模板文章补写 `isConfirmed3A: false` 与“3A 候选”标签；`manifest.json` 中的文章哈希对应回填当时版本，状态哈希会在下一次内容刷新时更新。
+
 ## 工单 21 DOM/HTTP 回归记录（非视觉验收）
 
 2026-11-29 对本地构建产物执行 HTTP/DOM 回归。以下 6 篇是工单 20 已完成的新模板回填，不包含远端竞态新增条目：
@@ -85,6 +87,6 @@
 
 ### 新工作流预计闭合方式（尚未验收）
 
-代码与工作流修复集成后，预期链路为：每日完整扫描 → 限额 10 次发布/更新 → 质量门与站点构建 → 文章、六图、`state.json` 协调提交 → 使用 `COLLECTOR_PUSH_TOKEN` 推送 `main` → PAT 推送触发 Pages → 同一 HEAD 的 Pages run 成功 → 线上页面与图片 HTTP 200。
+代码与工作流修复集成后，预期链路为：每日扫描 TOP 250 与配置窗口内全部列表页 → 限额 10 次发布/更新 → 质量门与站点构建 → 文章、六图、`state.json` 协调提交 → 使用 `COLLECTOR_PUSH_TOKEN` 推送 `main` → PAT 推送触发 Pages → 同一 HEAD 的 Pages run 成功 → 线上页面与图片 HTTP 200。
 
 PAT 为空或 PAT 推送失败时，`Commit and push` 必须显式失败，且不得回退 `GITHUB_TOKEN` 后报告成功。**尚未运行的新工作流没有成功记录**；必须取得新的 Collect run、同 HEAD 的成功 Pages run 和线上 HTTP 证据后，才能关闭端到端部署验收。

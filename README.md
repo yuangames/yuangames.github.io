@@ -101,10 +101,10 @@ pnpm collect                 # 正式运行，写入文章与图片并更新 sta
 pnpm collect -- --dry-run    # 只演算，不落盘
 ```
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17），也支持手动触发与 dry-run。每轮完整扫描来源站 TOP 250 与列表页，默认最多**发布或更新 10 篇**；限额不缩小扫描范围。流水线为：
+GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17），也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用仓库变量 `COLLECTOR_LIST_PAGES` 调整），默认最多**发布或更新 10 篇**；限额不缩小扫描范围，但未发布候选的深度解析只按剩余额度进行。流水线为：
 
 ```
-完整扫描 → appid 去重 / 重试优先 → 正式发售 PC 与候选分类 → Steam 元数据
+TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC 与候选分类 → Steam 元数据
 → .game_desc 完整翻译 → 六图本地 WebP → 质量门 → 原子发布文章与图片
 → 原子写入 state.json → pnpm build 验证 → PAT 推送 → Pages 部署
 ```
@@ -112,7 +112,7 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 
 关键约定：
 
 - **只写游戏库**：生成稿件的 `desk` 固定为 `games`，图片落在 `src/assets/games/`。
-- **候选与 3A 分开**：TOP 250 或任一下载规格 ≥8GB 进入候选；候选通过质量门即可发布，分类为“3A 候选”。只有白名单或人工确认才显示正式“3A”。
+- **候选与 3A 分开**：TOP 250、任一下载规格 ≥8GB 或命中白名单/人工确认的记录进入候选；候选通过质量门即可发布，分类为“3A 候选”。只有白名单或人工确认才显示正式“3A”。
 - **收录资格**：仅正式发售 PC 游戏；未发售、抢先体验、非官方模拟器或移植内容排除，免费游戏不因价格额外排除。
 - **字段质量门**：Steam 好评率与评价数量硬必填；Metacritic 可为空并显示“暂无”。资料、`.game_desc` 完整译文、语言、最低/推荐配置和六图缺一即待审。
 - **内容边界**：仅翻译详情页 `.game_desc`；不采集、翻译或发布下载、种子、磁力、网盘、破解、激活绕过、DRM 绕过步骤及其他来源站正文。见 [ADR-0001](docs/adr/0001-collection-content-boundary.md) 与 [ADR-0004](docs/adr/0004-game-description-translation.md)。
@@ -244,7 +244,7 @@ steamRating: 92.5
 steamReviewCount: 1234
 criticRating: null
 sourceName: 'byrutgame'
-sourceUrl: 'https://byrutgame.org/example.html'
+sourceUrl: 'https://byrutgame.org/1234-example.html'
 storeLinks:
   - { label: 'Steam', href: 'https://store.steampowered.com/app/000000' }
 ```

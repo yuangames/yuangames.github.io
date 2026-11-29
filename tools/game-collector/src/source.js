@@ -225,39 +225,16 @@ export async function collectTopCandidates({ fetchPage = fetchText } = {}) {
   return [...seen.values()];
 }
 
-/** 从来源站分页导航找下一页；只跟随本站 /page/N/，防止外链或回环。 */
-function nextListPage(html, currentUrl) {
-  const $ = cheerio.load(html);
-  const current = new URL(currentUrl);
-  const currentPage = current.pathname.match(/^\/page\/(\d+)\/?$/)?.[1];
-  const page = Number(currentPage ?? 1);
-  const pages = $('a[href]')
-    .map((_, el) => {
-      try {
-        const url = new URL($(el).attr('href'), current);
-        const match = url.pathname.match(/^\/page\/(\d+)\/?$/);
-        return url.origin === current.origin && match ? Number(match[1]) : 0;
-      } catch { return 0; }
-    })
-    .get()
-    .filter((candidate) => candidate > page);
-  const next = pages.includes(page + 1) ? page + 1 : Math.min(...pages);
-  return Number.isFinite(next) ? new URL(`/page/${next}/`, current.origin).href : null;
-}
-
-/** 每日全量扫描：跟随分页直到没有下一页，不设页数或条目数上限。 */
-export async function collectCandidates({ fetchPage = fetchText } = {}) {
+/** 扫描配置窗口内的全部列表页；任一分页失败都终止整轮，不把部分结果当作完整候选。 */
+export async function collectCandidates({ pages = config.listPages, fetchPage = fetchText } = {}) {
+  if (!Number.isInteger(pages) || pages <= 0) throw new Error(`列表页扫描深度无效：${pages}`);
   const seen = new Map();
-  const visited = new Set();
-  let url = `${config.sourceBase}/`;
-  while (url) {
-    if (visited.has(url)) throw new Error(`来源站列表分页回环：${url}`);
-    visited.add(url);
+  for (let page = 1; page <= pages; page += 1) {
+    const url = page === 1 ? `${config.sourceBase}/` : `${config.sourceBase}/page/${page}/`;
     const html = await fetchPage(url);
     for (const entry of parseListPage(html)) {
       if (!seen.has(entry.sourceId)) seen.set(entry.sourceId, entry);
     }
-    url = nextListPage(html, url);
   }
   return [...seen.values()];
 }
