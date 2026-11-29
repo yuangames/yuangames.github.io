@@ -90,3 +90,11 @@
 代码与工作流修复集成后，预期链路为：每日扫描 TOP 250 与配置窗口内全部列表页 → 限额 10 次发布/更新 → 质量门与站点构建 → 文章、六图、`state.json` 协调提交 → 使用 `COLLECTOR_PUSH_TOKEN` 推送 `main` → PAT 推送触发 Pages → 同一 HEAD 的 Pages run 成功 → 线上页面与图片 HTTP 200。
 
 PAT 为空或 PAT 推送失败时，`Commit and push` 必须显式失败，且不得回退 `GITHUB_TOKEN` 后报告成功。**尚未运行的新工作流没有成功记录**；必须取得新的 Collect run、同 HEAD 的成功 Pages run 和线上 HTTP 证据后，才能关闭端到端部署验收。
+
+## 2026-11-29 最终发布与线上验收
+
+- 发布提交 `17832f1` 已推送到 `origin/main`；远端 main 与该提交一致。
+- 同 HEAD 的 Deploy Pages run `46213429069` 成功（[Actions run](https://github.com/yuangames/yuangames.github.io/actions/runs/46213429069)）。
+- 线上六篇新模板页面均返回 HTTP 200，均含“PC · 3A 候选”、byrutgame 来源 URL 与 Steam 商店链接；每页响应式图片 URL 均返回 `image/webp`（一次 HEAD 请求被本地网络重置，未影响六图存在性）。
+- 发布前在 main 复跑：采集器 127/127、站点 11/11、Astro check 45 文件 0 诊断、build 23 页、ESLint 与对比度检查通过。
+- **新的 Collect games 工作流尚未运行**：推送后仅验证了 Pages 部署；下一次定时运行需在 UTC 16:17 之后取得 Collect run、PAT 推送与同 HEAD Pages 证据。`COLLECTOR_PUSH_TOKEN` 是否已配置无法通过公开 API 核实。
