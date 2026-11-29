@@ -16,11 +16,32 @@ const groups = modDownloadGroups(d.downloadLinks, {
   page: ui.modDownloadPage,
   afdian: ui.modDownloadAfdian,
 });
+const isTrainer = item.desk.id === 'trainers';
+const label = isTrainer
+  ? {
+      info: ui.trainerInfo,
+      game: ui.trainerGame,
+      author: ui.trainerAuthor,
+      source: ui.trainerSource,
+      version: ui.trainerVersion,
+      updated: ui.trainerUpdatedAt,
+      downloads: ui.trainerDownloads,
+    }
+  : {
+      info: ui.modInfo,
+      game: ui.modGame,
+      author: ui.modAuthor,
+      source: ui.modSource,
+      version: ui.modVersion,
+      updated: ui.modUpdatedAt,
+      downloads: ui.modDownloads,
+    };
 const paragraphs = d.descriptionParagraphs ?? [];
 const sources = d.sources ?? [];
 const showDescription = paragraphs.length > 0;
 const show = !!(
   game ||
+  (isTrainer && d.game) ||
   d.modAuthor ||
   d.sourceName ||
   d.modVersion ||
@@ -34,13 +55,13 @@ const show = !!(
 
 {
   show && (
-    <section class="border-foreground mt-8 border-t-2 pt-5" aria-label={ui.modInfo}>
-      <h2 class="font-mono text-xs font-semibold uppercase">{ui.modInfo}</h2>
+    <section class="border-foreground mt-8 border-t-2 pt-5" aria-label={label.info}>
+      <h2 class="font-mono text-xs font-semibold uppercase">{label.info}</h2>
 
       <dl class="mt-4 grid gap-y-3 text-base">
         {game && (
           <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
-            <dt class="text-muted font-mono text-xs uppercase">{ui.modGame}</dt>
+            <dt class="text-muted font-mono text-xs uppercase">{label.game}</dt>
             <dd>
               <a class="underline" href={articleHref(game)}>
                 {game.data.title}
@@ -48,21 +69,27 @@ const show = !!(
             </dd>
           </div>
         )}
+        {!game && isTrainer && d.game && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{label.game}</dt>
+            <dd>{d.game}</dd>
+          </div>
+        )}
         {d.modAuthor && (
           <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
-            <dt class="text-muted font-mono text-xs uppercase">{ui.modAuthor}</dt>
+            <dt class="text-muted font-mono text-xs uppercase">{label.author}</dt>
             <dd>{d.modAuthor}</dd>
           </div>
         )}
         {d.sourceName && sources.length <= 1 && (
           <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
-            <dt class="text-muted font-mono text-xs uppercase">{ui.modSource}</dt>
+            <dt class="text-muted font-mono text-xs uppercase">{label.source}</dt>
             <dd>{d.sourceName}</dd>
           </div>
         )}
         {sources.length > 1 && (
           <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
-            <dt class="text-muted font-mono text-xs uppercase">{ui.modSource}</dt>
+            <dt class="text-muted font-mono text-xs uppercase">{label.source}</dt>
             <dd>
               <ul class="space-y-1">
                 {sources.map((source) => (
@@ -80,7 +107,7 @@ const show = !!(
 
       {groups.length > 0 && (
         <div class="mt-6 scroll-mt-20" id="acquire">
-          <h3 class="text-primary font-mono text-xs font-semibold uppercase">{ui.modDownloads}</h3>
+          <h3 class="text-primary font-mono text-xs font-semibold uppercase">{label.downloads}</h3>
           <div class="mt-3 space-y-5">
             {groups.map((group) => (
               <div>
@@ -108,13 +135,13 @@ const show = !!(
         <dl class="mt-6 grid gap-y-3 text-base">
           {d.modVersion && (
             <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
-              <dt class="text-muted font-mono text-xs uppercase">{ui.modVersion}</dt>
+              <dt class="text-muted font-mono text-xs uppercase">{label.version}</dt>
               <dd>{d.modVersion}</dd>
             </div>
           )}
           {d.sourceUpdatedAt && (
             <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
-              <dt class="text-muted font-mono text-xs uppercase">{ui.modUpdatedAt}</dt>
+              <dt class="text-muted font-mono text-xs uppercase">{label.updated}</dt>
               <dd>{d.sourceUpdatedAt}</dd>
             </div>
           )}

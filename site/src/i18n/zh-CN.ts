@@ -64,6 +64,13 @@ export default {
   modDownloadAfdian: '赞助',
   modCode: '提取码',
   modDescription: '模组简介',
+  trainerInfo: '修改器资料',
+  trainerGame: '所属游戏',
+  trainerAuthor: '作者',
+  trainerSource: '来源站',
+  trainerVersion: '版本',
+  trainerUpdatedAt: '更新时间',
+  trainerDownloads: '下载信息',
 
   // Counts and datelines. `stories` 是版次统计用的量词。
   by: '作者',

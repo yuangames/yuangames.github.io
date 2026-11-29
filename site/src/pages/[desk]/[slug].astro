@@ -23,10 +23,11 @@ const { article } = Astro.props as { article: Article };
 const pages = await getSeriesPages(article);
 // The page gathers content and passes it down: a mod's game entry is looked up here,
 // by slug, and drafts are dropped so no link prints for an unpublished game.
-const gameEntry = article.data.desk.id === 'mods' && article.data.game
+const gameEntry = (article.data.desk.id === 'mods' || article.data.desk.id === 'trainers') && article.data.game
   ? await getEntry('articles', article.data.game)
   : undefined;
 const modGame = gameEntry && !gameEntry.data.draft ? gameEntry : undefined;
+// trainers 的 game 是游戏名文本，不一定能解析为站内条目；解析不到时按文本展示。
 ---
 
 <ArticleView article={article} pages={pages} game={modGame} />

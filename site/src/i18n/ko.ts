@@ -67,6 +67,13 @@ const ko: Strings = {
   modDownloadAfdian: '후원',
   modCode: '추출 코드',
   modDescription: '모드 소개',
+  trainerInfo: '트레이너 정보',
+  trainerGame: '해당 게임',
+  trainerAuthor: '제작자',
+  trainerSource: '출처 사이트',
+  trainerVersion: '버전',
+  trainerUpdatedAt: '업데이트',
+  trainerDownloads: '다운로드 정보',
 
   by: '글',
   minutes: (n) => `${n}분`,

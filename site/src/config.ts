@@ -22,6 +22,7 @@ export const nav = {
     { label: '游戏库', href: '/games' },
     { label: '攻略', href: '/guides' },
     { label: 'MOD', href: '/mods' },
+    { label: '修改器', href: '/trainers' },
     { label: '关于', href: '/colophon' },
   ],
   footer: [

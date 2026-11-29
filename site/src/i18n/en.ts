@@ -73,6 +73,13 @@ export default {
   modDownloadAfdian: 'Support',
   modCode: 'Code',
   modDescription: 'Description',
+  trainerInfo: 'Trainer details',
+  trainerGame: 'Game',
+  trainerAuthor: 'Author',
+  trainerSource: 'Source site',
+  trainerVersion: 'Version',
+  trainerUpdatedAt: 'Updated',
+  trainerDownloads: 'Downloads',
 
   // Counts and datelines. `stories` is what a folio counts.
   by: 'By',

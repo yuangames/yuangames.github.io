@@ -1,0 +1,86 @@
+name: Collect Modifier
+
+on:
+  schedule:
+    # 每日一次（UTC 19:23，北京时间次日 03:23），与游戏库 16:17、攻略 17:03、MOD 18:17 错开。
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '只演算不落盘'
+        type: boolean
+        default: false
+      limit:
+        description: '单轮最多发布或更新几条，留空用采集器默认（10）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trainer-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 10.34.5
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: |
+            site/pnpm-lock.yaml
+            tools/trainer-collector/pnpm-lock.yaml
+
+      - name: Install collector dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: tools/trainer-collector
+
+      - name: Install site dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: site
+
+      - name: Test collector
+        run: pnpm --dir tools/trainer-collector check
+
+      - name: Collect
+        working-directory: tools/trainer-collector
+        env:
+          DRY_RUN_INPUT: ${{ inputs.dry_run }}
+          LIMIT_INPUT: ${{ inputs.limit }}
+        run: |
+          set -euo pipefail
+          ARGS=()
+          if [ "${DRY_RUN_INPUT}" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ -n "${LIMIT_INPUT}" ]; then
+            ARGS+=(--limit "${LIMIT_INPUT}")
+          fi
+          node src/index.js "${ARGS[@]}"
+
+      - name: Verify site build
+        if: ${{ !inputs.dry_run }}
+        run: pnpm check && pnpm build
+        working-directory: site
+        env:
+          SITE_URL: https://yuangames.github.io
+
+      - name: Commit and push
+        if: ${{ !inputs.dry_run }}
+        env:
+          PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
+        run: bash tools/trainer-collector/scripts/commit-collection.sh

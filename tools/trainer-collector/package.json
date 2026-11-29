@@ -1,0 +1,17 @@
+{
+  "name": "trainer-collector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "定时采集 flingtrainer.com 修改器条目，生成 yuangames.github.io 的「修改器」栏目文章。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "node src/index.js",
+    "check": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}

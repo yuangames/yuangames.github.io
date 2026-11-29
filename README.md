@@ -19,11 +19,13 @@
 ├── tools/game-collector/  # 游戏库定时采集器（独立依赖与锁文件）
 ├── tools/guide-collector/ # 攻略定时采集器（独立依赖与锁文件，随工单 02 落地）
 ├── tools/mod-collector/   # MOD 定时采集器（独立依赖与锁文件，随工单 01–09 落地）
+├── tools/trainer-collector/ # 修改器定时采集器（独立依赖与锁文件）
 ├── .github/workflows/
 │   ├── deploy.yml          # 构建并部署到 GitHub Pages
 │   ├── collect.yml         # 每日采集游戏条目并提交
 │   ├── collect-guides.yml  # 每日采集攻略系列并提交（随工单 05 落地）
-│   └── collect-mods.yml    # 每日采集模组条目并提交（随工单 07 落地）
+│   ├── collect-mods.yml    # 每日采集模组条目并提交（随工单 07 落地）
+│   └── collect-modifiers.yml # 每日采集修改器条目并提交
 └── docs/                 # agent 约定与 ADR
 ```
 
@@ -33,7 +35,7 @@
 
 | 集合 | 位置 | 说明 |
 | --- | --- | --- |
-| `desks` | `src/content/desks.json` | `id` 即路由段，现有 `games` / `guides` / `mods` / `news` / `reviews` / `esports` |
+| `desks` | `src/content/desks.json` | `id` 即路由段，现有 `games` / `guides` / `mods` / `trainers` / `news` / `reviews` / `esports` |
 | `articles` | `src/content/articles/*.md` | 文件名即 slug，路由为 `/<desk>/<slug>` |
 | `authors` | `src/content/authors.json` | 署名条目 |
 
@@ -54,6 +56,7 @@
 | 游戏库 | `games` | 是 | 可开始 |
 | 攻略 | `guides` | 是 | 已就绪，由 guide-collector 供给 |
 | MOD | `mods` | 是 | 已就绪，由 mod-collector 供给 |
+| 修改器 | `trainers` | 是 | 已就绪，由 trainer-collector 供给 |
 | 关于 | `/colophon` | 是 | — |
 | 新闻 | `news` | 否（仅 `footer`） | 待注册 |
 | 评测 | `reviews` | 否（仅 `footer`） | 待注册 |
@@ -125,7 +128,7 @@ TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC
 
 可用环境变量：`COLLECTOR_SOURCE_BASE`、`COLLECTOR_LIST_PAGES`、`COLLECTOR_LIMIT`，以及 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` 和可选 `COLLECTOR_TRANSLATOR_URL`。简介翻译所需 LLM 三项缺失时相关条目待审，不使用模板正文替代。
 
-> 新闻 / 评测 / 电竞目前没有采集器，按下方方式二手动维护；MOD 的采集见下节。
+> 新闻 / 评测 / 电竞目前没有采集器，按下方方式二手动维护；MOD 与修改器的采集见下节。
 
 ### 方式一（续）：定时任务自动采集（攻略）
 
@@ -188,6 +191,12 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect-mods.yml`�
 - **先验证再推送**：非 dry-run 先跑 `pnpm check && pnpm build`，再由 `scripts/commit-collection.sh` 校验 PAT 格式（`ghp_` / `github_pat_`）、定点 `git add` 并推 `main`。`COLLECTOR_PUSH_TOKEN` 缺失或非法时显式失败，不回退 `GITHUB_TOKEN`——后者的推送不会触发 Pages 部署。并发组 `mod-collector`，`cancel-in-progress: false`。
 - **容错边界**：单条缺字段或图片失败只保留旧内容并重试，连续三次转放弃清单；单个源失败只记录并跳过，不阻断其他源，全部源失败才判整轮失败。
 - **图片预算**：封面必填，截图 0–4 张，最大宽度 1920px、单张 ≤500KB，图床累计上限 200MB；无封面即跳过该 mod。
+
+### 方式一（续）：定时任务自动采集（修改器）
+
+修改器采集器位于 `tools/trainer-collector/`，从 flingtrainer.com 采集修改器，写入 `desk: trainers`，路由 `/trainers/<slug>`。内容边界见 [ADR-0007](docs/adr/0007-trainer-content-boundary.md)，模板见 [docs/trainers-template.md](docs/trainers-template.md)。
+
+GitHub Actions 每日自动执行一次（`.github/workflows/collect-modifiers.yml`，UTC 19:23 / 北京次日 03:23），支持手动触发与 dry-run。每轮最多发布 10 条；按发布日期从旧到新补库，发满后追新。`game` 字段是游戏名文本，不强制匹配站内游戏条目。
 
 可用环境变量：`COLLECTOR_LIMIT`（整轮发布/更新总量上限，默认 10，跨全部启用源累计，达到即停止后续源）、`COLLECTOR_MOD_WINDOW`（每源候选窗口，默认 20）、`COLLECTOR_PER_GAME_WINDOW`（3DM 逐游戏候选数，默认 5）、`COLLECTOR_SCAN_LIMIT`（单轮详情抓取上限，默认 80）、`COLLECTOR_FETCH_TIMEOUT_MS` / `_RETRIES` / `_INTERVAL_MS`，以及各源 base 覆盖（`COLLECTOR_SOURCE_BASE`、`COLLECTOR_ASSETS_BASE`、`COLLECTOR_ALI213_BASE`、`COLLECTOR_GAMERSKY_BASE` / `_JSONP_BASE`、`COLLECTOR_PLAYERPOWER_*`、`COLLECTOR_MOUNTBLADE_*`、`COLLECTOR_AFDIAN_*`；魔岛 `COLLECTOR_XMODO_BASE` 与踩蘑菇 `COLLECTOR_CAIMOGU_BASE` 仅在源恢复后有用）。工作流另传 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`，预留给后续外文源翻译；当前启用源均为中文站，采集器只做中文简介清洗。
 

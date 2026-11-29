@@ -112,10 +112,11 @@ const articles = defineCollection({
       isConfirmed3A: z.boolean().optional(), // absent on articles collected before classification
       developerSource: z.enum(['steam', 'byrutgame']).optional(),
       publisherSource: z.enum(['steam', 'byrutgame']).optional(),
-      // The structured half of a mod entry; field semantics in docs/mods-template.md. All
-      // optional as on a game entry: news, reviews and guides carry none of it, and ModMeta
-      // prints only what is present. `game` holds the game entry's slug text; the collector
-      // validates that it exists, and rendering looks it up by slug to link it.
+      // The structured half of a mod or trainer entry; field semantics in docs/mods-template.md
+      // and docs/trainers-template.md. All optional as on a game entry: news, reviews and guides
+      // carry none of it, and ModMeta prints only what is present. On `mods`, `game` is the game
+      // entry's slug text and the collector validates that it exists. On `trainers`, `game` is the
+      // game's display name and may not exist in this site; rendering links only when it does.
       game: z.string().optional(),
       modAuthor: z.string().optional(),
       modVersion: z.string().optional(), // raw version string from the source page
@@ -139,9 +140,9 @@ const articles = defineCollection({
         .optional(),
     }).superRefine((article, context) => {
       // ADR-0001's boundary is not relaxed by the mods exception: a game description's Chinese
-      // translation still only comes from byrutgame, while a mod entry's description may come
-      // from any source site (ADR-0006).
-      if (article.desk.id !== 'mods' && article.descriptionSourceUrl) {
+      // translation still only comes from byrutgame, while a mod or trainer entry's description
+      // may come from any source site (ADR-0006 / ADR-0007).
+      if (article.desk.id !== 'mods' && article.desk.id !== 'trainers' && article.descriptionSourceUrl) {
         const host = new URL(article.descriptionSourceUrl).hostname.toLowerCase();
         if (host !== 'byrutgame.org' && !host.endsWith('.byrutgame.org')) {
           context.addIssue({

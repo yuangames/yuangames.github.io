@@ -1,0 +1,66 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { randomUUID } from 'node:crypto';
+import { config } from './config.js';
+
+const scalar = (value) => JSON.stringify(String(value));
+
+export const slugify = (text, fallback = '') => {
+  const slug = (text ?? '')
+    .toLowerCase()
+    .replace(/['’]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 60);
+  return slug || fallback;
+};
+
+const imagePath = (slug, file) => `../../assets/trainers/${slug}/${file}`;
+
+export function renderTrainerArticle({ trainer, slug, date }) {
+  const deck = trainer.deck || trainer.descriptionParagraphs?.[0] || trainer.title;
+  const heroAlt = trainer.coverAlt || `${trainer.gameName}修改器《${trainer.title}》封面图`;
+  const lines = [
+    '---',
+    `title: ${scalar(trainer.title)}`,
+    `deck: ${scalar(deck)}`,
+    `desk: 'trainers'`,
+    `kicker: '修改器条目'`,
+    `byline: ['yuangames-trainers']`,
+    `date: '${date}'`,
+    `hero: '${imagePath(slug, 'cover.webp')}'`,
+    `heroAlt: ${scalar(heroAlt)}`,
+    `heroCredit: ${scalar(`封面来源：${trainer.sourceName}`)}`,
+    `heroFocus: 'center'`,
+    `format: 'brief'`,
+    'featured: false',
+    trainer.gameName ? `game: ${scalar(trainer.gameName)}` : null,
+    trainer.modAuthor ? `modAuthor: ${scalar(trainer.modAuthor)}` : null,
+    trainer.sourceName ? `sourceName: ${scalar(trainer.sourceName)}` : null,
+    trainer.sourceUrl ? `sourceUrl: ${scalar(trainer.sourceUrl)}` : null,
+    trainer.modVersion ? `modVersion: ${scalar(trainer.modVersion)}` : null,
+    trainer.sourceUpdatedAt ? `sourceUpdatedAt: ${scalar(trainer.sourceUpdatedAt)}` : null,
+    trainer.downloadLinks?.length ? `downloadLinks: ${JSON.stringify(trainer.downloadLinks)}` : null,
+    trainer.descriptionParagraphs?.length ? `descriptionParagraphs: ${JSON.stringify(trainer.descriptionParagraphs)}` : null,
+    trainer.descriptionSourceUrl ? `descriptionSourceUrl: ${scalar(trainer.descriptionSourceUrl)}` : null,
+    '---',
+    '',
+    '',
+  ];
+  return lines.filter((line) => line !== null).join('\n').replace(/\n+$/, '\n');
+}
+
+export async function writeArticle(slug, markdown, options = {}) {
+  const articlesDir = options.articlesDir ?? config.paths.articles;
+  await fs.mkdir(articlesDir, { recursive: true });
+  const file = path.join(articlesDir, `${slug}.md`);
+  const temporary = path.join(articlesDir, `.${slug}.${process.pid}.${randomUUID()}.tmp`);
+  try {
+    await fs.writeFile(temporary, markdown, 'utf8');
+    await fs.rename(temporary, file);
+  } catch (error) {
+    await fs.rm(temporary, { force: true }).catch(() => {});
+    throw error;
+  }
+  return file;
+}
