@@ -50,11 +50,27 @@ test('gamersky 真实页面能发现 33 页分页', async () => {
 test('gamersky GsWeTxt 小节标题提升为 h2', () => {
   const $ = cheerio.load(fs.readFileSync(fixture, 'utf8'));
   const root = extractContentRoot($, channel.contentSelectors);
-  const cleaned = cleanRoot($, root);
+  const cleaned = cleanRoot($, root, channel.stripSelectors);
   const out = cleanHtmlToMarkdown(cleaned.html() ?? '', { headingSelectors: channel.headingSelectors });
   assert.equal(out.headingCount, 3);
   assert.ok(out.markdown.includes('## 欢迎来到费伦'));
   assert.ok(out.markdown.includes('## 基础背景介绍'));
+});
+
+test('gamersky 正文尾部的翻页/投票/导航噪声被清除', () => {
+  const $ = cheerio.load(fs.readFileSync(fixture, 'utf8'));
+  const root = extractContentRoot($, channel.contentSelectors);
+  const cleaned = cleanRoot($, root, channel.stripSelectors);
+  const out = cleanHtmlToMarkdown(cleaned.html() ?? '', { headingSelectors: channel.headingSelectors });
+  for (const noise of [
+    '更多相关内容请关注',
+    '友情提示：支持键盘左右键',
+    '本文是否解决了您的问题',
+    '文章内容导航',
+    '下一页',
+  ]) {
+    assert.ok(!out.markdown.includes(noise), `正文仍含噪声：${noise}`);
+  }
 });
 
 test('splitByH2 把 GsWeTxt 当作分页边界', () => {

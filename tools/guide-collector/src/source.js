@@ -107,7 +107,7 @@ export async function fetchSeries(pick, options = {}) {
       if (!root) {
         throw new EmptyContentError(`第 ${target.page} 页找不到正文容器（${target.url}）`);
       }
-      const cleaned = cleanRoot($, root);
+      const cleaned = cleanRoot($, root, channel.stripSelectors);
       const bodyHtml = (cleaned.html() ?? '').trim();
       const textLength = normalizeText(cleaned.text()).length;
       if (!textLength && countImages(cleaned) === 0) {
@@ -132,7 +132,7 @@ export async function fetchSeries(pick, options = {}) {
     if (!root) {
       throw new EmptyContentError(`入口页找不到正文容器（${entryUrl}）`);
     }
-    const cleaned = cleanRoot($entry, root);
+    const cleaned = cleanRoot($entry, root, channel.stripSelectors);
     const docTitle = extractTitle($entry, channel.titleSelectors) || baseTitle;
     const parts = splitByH2($entry, cleaned, {
       docTitle,

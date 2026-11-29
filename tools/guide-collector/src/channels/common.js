@@ -235,9 +235,14 @@ export function extractContentRoot($, selectors = []) {
 }
 
 /** 轻量清洗：只去掉脚本/样式/导航/广告/分页等噪声，不改写任何正文句子。04 会再做 HTML→Markdown 清洗。 */
-export function cleanRoot($, root) {
+export function cleanRoot($, root, extraSelectors = []) {
   const $clone = root.clone();
-  $clone.find(STRIP_SELECTORS.join(',')).remove();
+  const selectors = [...new Set([...extraSelectors, ...STRIP_SELECTORS])];
+  $clone.find(selectors.join(',')).remove();
+  // 源站尾部的专题引导段（「更多相关内容请关注：X专区」）没有 class，按文本特征整节点删除。
+  $clone.find('p').each((_, el) => {
+    if (/^更多相关内容请关注[：:]/.test(normalizeText($(el).text()))) $(el).remove();
+  });
   $clone
     .find('*')
     .addBack()

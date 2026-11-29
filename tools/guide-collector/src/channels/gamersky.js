@@ -15,4 +15,13 @@ export default {
   contentSelectors: ['#bodyMsg', '.Mid2L_con', '.detail', '.content', '#content'],
   titleSelectors: ['.Mid2L_tit h1', '.detail-title', 'h1'],
   headingSelectors: ['div.GsWeTxt1', 'div.GsWeTxt2', 'div.GsWeTxt3'],
+  // 正文尾部自带的翻页、投票与「文章内容导航」全是源站控件，本站用系列页码与目录代替。
+  stripSelectors: [
+    '#pe100_page_contentpage',
+    '.pagecss',
+    '.page_css',
+    '.gs_ccs_solve',
+    '.post_ding',
+    '.Content_Paging',
+  ],
 };
