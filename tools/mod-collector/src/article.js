@@ -43,6 +43,9 @@ export function renderModArticle({ mod, slug, date }) {
     mod.modAuthor ? `modAuthor: ${scalar(mod.modAuthor)}` : null,
     mod.sourceName ? `sourceName: ${scalar(mod.sourceName)}` : null,
     mod.sourceUrl ? `sourceUrl: ${scalar(mod.sourceUrl)}` : null,
+    mod.sources?.length
+      ? `sources: ${JSON.stringify(mod.sources.map(({ name, url }) => ({ name, url })))}`
+      : null,
     mod.modVersion ? `modVersion: ${scalar(mod.modVersion)}` : null,
     mod.sourceUpdatedAt ? `sourceUpdatedAt: ${scalar(mod.sourceUpdatedAt)}` : null,
     mod.downloadLinks?.length ? `downloadLinks: ${JSON.stringify(mod.downloadLinks)}` : null,

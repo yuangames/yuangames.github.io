@@ -16,26 +16,40 @@ import { modQualityReasons } from './quality.js';
 import { renderModArticle, writeArticle as writeArticleFile, slugify } from './article.js';
 import { fetchModImages } from './images.js';
 import { loadState as loadStateFile, saveState as saveStateFile, modKey, hashMod } from './state.js';
+import {
+  createRecordMeta,
+  findMergeTarget,
+  mergeExistingMod,
+  mergeIdFor,
+  recordMerge,
+  revertMerge,
+  buildMergeReview,
+  readMergeReview,
+  writeMergeReview,
+} from './merge.js';
 
 const HELP_TEXT = `用法：node src/index.js [--dry-run] [--source <id>] [--window <n>] [--limit <n>] [--json]
+  node src/index.js --rollback-merge <mergeId>
 
-  --dry-run   只输出候选报告，不写文章、图片与 state
-  --source    指定来源 id（默认跑全部启用源；单源失败只记录并跳过）
-  --window    默认列表候选窗口大小，默认取配置（20）
-  --limit     单轮最多发布或更新几条，默认取配置（10）
-  --json      以 JSON 输出候选报告`;
+  --dry-run            只输出候选报告，不写文章、图片与 state
+  --source             指定来源 id（默认跑全部启用源；单源失败只记录并跳过）
+  --window             默认列表候选窗口大小，默认取配置（20）
+  --limit              单轮最多发布或更新几条，默认取配置（10）
+  --json               以 JSON 输出候选报告
+  --rollback-merge     回退一次跨源合并：主条目只保留主来源，mergeId 见 data/merge-review.json`;
 
 const MAX_RETRIES = 3;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 const parseArgs = (argv) => {
-  const args = { dryRun: false, source: '', window: 0, limit: 0, json: false, help: false };
+  const args = { dryRun: false, source: '', window: 0, limit: 0, json: false, help: false, rollbackMerge: '' };
   for (let index = 0; index < argv.length; index += 1) {
     const arg = argv[index];
     if (arg === '--dry-run') args.dryRun = true;
     else if (arg === '--json') args.json = true;
     else if (arg === '--help' || arg === '-h') args.help = true;
     else if (arg === '--source') args.source = argv[++index] ?? '';
+    else if (arg === '--rollback-merge') args.rollbackMerge = argv[++index] ?? '';
     else if (arg === '--window' || arg === '--limit') {
       const value = Number.parseInt(argv[++index] ?? '', 10);
       if (!Number.isFinite(value) || value <= 0) throw new Error(`数值无效：${argv[index]}`);
@@ -146,7 +160,7 @@ function recordFailure(state, key, previous, reason, today) {
  * 单条发布：图片先延迟提交，文章写入后更新 state 并原子保存；
  * 任一步失败都回滚图片与文章，旧内容原样保留。
  */
-async function publishMod({ mod, detail, source, state, key, previous, slug, ctx }) {
+async function publishMod({ mod, detail, source, state, key, previous, slug, ctx, merge = null, failureKey = key, failurePrevious = previous }) {
   const { articlesDir, assetsDir, download, fetchImages, writeArticle: write, saveState: save, today, stdout } = ctx;
   // 首次发布日期取本站首次发布日，更新时保持不变。
   const date = previous?.publishedAt ?? today;
@@ -158,7 +172,7 @@ async function publishMod({ mod, detail, source, state, key, previous, slug, ctx
     imagePublication = Array.isArray(prepared) ? null : prepared;
     images = imagePublication?.images ?? prepared;
   } catch (error) {
-    recordFailure(state, key, previous, `图片采集失败：${error.message}`, today);
+    recordFailure(state, failureKey, failurePrevious, `图片采集失败：${error.message}`, today);
     stdout(`[publish] ${mod.title} 图片未齐，跳过：${error.message}`);
     return 'failed';
   }
@@ -174,7 +188,7 @@ async function publishMod({ mod, detail, source, state, key, previous, slug, ctx
     });
   } catch (error) {
     await imagePublication?.rollback();
-    recordFailure(state, key, previous, `成稿失败：${error.message}`, today);
+    recordFailure(state, failureKey, failurePrevious, `成稿失败：${error.message}`, today);
     stdout(`[publish] ${mod.title} 成稿失败，跳过：${error.message}`);
     return 'failed';
   }
@@ -183,7 +197,7 @@ async function publishMod({ mod, detail, source, state, key, previous, slug, ctx
   const reasons = modQualityReasons({ ...mod, coverFile }, { gameSlugs: ctx.gameSlugs });
   if (reasons.length) {
     await imagePublication?.rollback();
-    recordFailure(state, key, previous, `质量门未过：${reasons.join('、')}`, today);
+    recordFailure(state, failureKey, failurePrevious, `质量门未过：${reasons.join('、')}`, today);
     stdout(`[publish] ${mod.title} 质量门未过，跳过：${reasons.join('、')}`);
     return 'failed';
   }
@@ -205,18 +219,23 @@ async function publishMod({ mod, detail, source, state, key, previous, slug, ctx
     } catch (restoreError) {
       throw new Error(`文章或图片提交失败且回滚失败：${error.message}`, { cause: restoreError });
     }
-    recordFailure(state, key, previous, `提交失败：${error.message}`, today);
+    recordFailure(state, failureKey, failurePrevious, `提交失败：${error.message}`, today);
     stdout(`[publish] ${mod.title} 提交失败，保留旧内容：${error.message}`);
     return 'failed';
   }
 
   state.mods[key] = {
     slug,
-    sources: [{ name: source.name, url: detail.url }],
+    title: mod.title,
+    modAuthor: mod.modAuthor,
+    sources: mod.sources?.length ? mod.sources : (previous?.sources ?? [{ name: source.name, url: detail.url }]),
+    downloadLinks: mod.downloadLinks,
+    cover: mod.cover,
     hash: hashMod(canonicalMod(mod)),
     publishedAt: previous?.publishedAt ?? date,
     retries: 0,
     abandonedReason: null,
+    ...(merge?.id ? { mergeId: merge.id } : {}),
   };
   try {
     await save(state, { file: ctx.stateFile });
@@ -230,7 +249,7 @@ async function publishMod({ mod, detail, source, state, key, previous, slug, ctx
     } catch {
       // 已记录提交失败，回滚失败保留备份由人工处理。
     }
-    recordFailure(state, key, previous, `state 写入失败：${error.message}`, today);
+    recordFailure(state, failureKey, failurePrevious, `state 写入失败：${error.message}`, today);
     stdout(`[publish] ${mod.title} state 写入失败，已回滚文章与图片：${error.message}`);
     return 'failed';
   }
@@ -265,6 +284,7 @@ export async function run({
   fetchImages = fetchModImages,
   writeArticle = writeArticleFile,
   saveState = saveStateFile,
+  mergeReviewFile = config.paths.mergeReviewFile,
   today = new Date().toISOString().slice(0, 10),
 } = {}) {
   const adapter = adapterOverride ?? resolveAdapter(source.adapter ?? source.id);
@@ -274,6 +294,7 @@ export async function run({
   state.mods ??= {};
   state.retry ??= {};
   state.abandoned ??= {};
+  state.merges ??= {};
 
   const defaultEntries = await adapter.collectCandidates({
     window: windowSize,
@@ -332,22 +353,24 @@ export async function run({
     articlesDir, assetsDir, download, fetchImages, writeArticle, saveState, stateFile, gameSlugs, today, stdout,
   };
 
+  // 旧 state 记录没有 title/modAuthor/downloadLinks，读文章 frontmatter 补上，才能参与跨源匹配。
+  const recordMeta = await createRecordMeta(state, articlesDir);
+  const mergeEvents = [];
+
   for (const candidate of report.candidates) {
     if (result.added + result.updated >= limit) break;
     if (candidate.ambiguous) {
       result.skipped += 1;
       continue;
     }
-    const key = modKey({ game: candidate.game, sourceId: candidate.sourceId });
-    const previous = state.mods[key];
-    if (previous?.abandonedReason || state.abandoned[key]) {
-      result.skipped += 1;
-      continue;
-    }
+    const ownKey = modKey({ game: candidate.game, sourceId: candidate.sourceId });
+    let key = ownKey;
+    let previous = state.mods[ownKey];
+    let merge = null;
 
     const { links } = filterDownloadLinks(candidate);
     const { paragraphs, error } = cleanDescription(candidate.content || candidate.description);
-    const mod = buildMod({
+    let mod = buildMod({
       detail: candidate,
       source,
       candidate,
@@ -355,21 +378,116 @@ export async function run({
       descriptionParagraphs: error ? [] : paragraphs,
     });
 
+    // 跨源合并：本条自身 key 不存在时，按「游戏 + mod 名 + 作者」找既有条目。
+    if (!previous) {
+      const target = findMergeTarget(state, recordMeta, {
+        game: candidate.game,
+        title: mod.title,
+        author: mod.modAuthor,
+        sourceId: candidate.sourceId,
+        gameTitles: [candidate.gameTitle, candidate.gameName, candidate.gameEname].filter(Boolean),
+      });
+      if (target) {
+        const merged = mergeExistingMod(target.key, recordMeta, mod, {
+          sourceName: source.name,
+          sourceUrl: candidate.url,
+        });
+        const mergeId = mergeIdFor({
+          game: candidate.game,
+          normalizedTitle: target.normalizedTitle,
+          normalizedAuthor: target.normalizedAuthor,
+        });
+        merge = {
+          id: mergeId,
+          ownKey,
+          event: {
+            mergeId,
+            game: candidate.game,
+            title: merged.mod.title,
+            modAuthor: merged.mod.modAuthor,
+            normalizedTitle: target.normalizedTitle,
+            normalizedAuthor: target.normalizedAuthor,
+            primaryKey: target.key,
+            primarySlug: target.record.slug,
+            primarySource: target.record.sources?.[0] ?? null,
+            secondaryKey: ownKey,
+            secondarySource: { name: source.name, url: candidate.url },
+            sources: merged.sources.sources,
+            appendedSources: merged.sources.appended,
+            duplicateSources: merged.sources.duplicate ? [merged.sources.duplicate] : [],
+            keptLinks: merged.links.links.length,
+            appendedLinks: merged.links.appended,
+            supersededLinks: merged.links.superseded,
+            status: 'pending',
+            mergedAt: today,
+          },
+        };
+        key = target.key;
+        previous = target.record;
+        mod = merged.mod;
+      }
+    }
+
+    if (previous?.abandonedReason || state.abandoned[key] || (merge && state.abandoned[ownKey])) {
+      result.skipped += 1;
+      continue;
+    }
+
     const preReasons = modQualityReasons(mod, { gameSlugs });
     if (preReasons.length) {
-      recordFailure(state, key, previous, `质量门未过：${preReasons.join('、')}`, today);
+      recordFailure(state, merge ? ownKey : key, merge ? state.mods[ownKey] : previous, `质量门未过：${preReasons.join('、')}`, today);
+      if (merge) merge.event.status = 'failed';
       result.failed += 1;
       continue;
     }
 
     const hash = hashMod(canonicalMod(mod));
-    if (previous?.hash === hash && previous.slug && await artifactsComplete(previous, { articlesDir, assetsDir })) {
+    const sourcesChanged = Boolean(merge?.event.appendedSources.length);
+    if (previous?.hash === hash && !sourcesChanged && previous.slug && await artifactsComplete(previous, { articlesDir, assetsDir })) {
       result.unchanged += 1;
+      if (merge) {
+        merge.event.status = 'unchanged';
+        mergeEvents.push(merge.event);
+      }
       continue;
     }
 
     const slug = previous?.slug ?? uniqueSlug(candidate, taken);
-    const outcome = await publishMod({ mod, detail: candidate, source, state, key, previous, slug, ctx });
+    const outcome = await publishMod({
+      mod,
+      detail: candidate,
+      source,
+      state,
+      key,
+      previous,
+      slug,
+      ctx,
+      merge,
+      failureKey: merge ? ownKey : key,
+      failurePrevious: merge ? state.mods[ownKey] : previous,
+    });
+    if (merge) {
+      merge.event.status = outcome === 'failed' ? 'failed' : outcome === 'added' || outcome === 'updated' ? 'merged' : 'unchanged';
+      if (outcome !== 'failed') recordMerge(state, merge.event, { today });
+      mergeEvents.push(merge.event);
+    }
+    if (outcome === 'added' || outcome === 'updated') {
+      // 同一轮里后续候选可能再并入同一条，刷新元数据避免丢掉刚追加的来源。
+      recordMeta.set(key, {
+        title: mod.title,
+        modAuthor: mod.modAuthor,
+        deck: mod.deck,
+        modVersion: mod.modVersion,
+        sourceUpdatedAt: mod.sourceUpdatedAt,
+        sourceUrl: mod.sourceUrl,
+        descriptionSourceUrl: mod.descriptionSourceUrl,
+        downloadLinks: mod.downloadLinks,
+        descriptionParagraphs: mod.descriptionParagraphs,
+        screenshots: mod.screenshots,
+        sources: mod.sources ?? state.mods[key].sources ?? [],
+        cover: mod.cover,
+      });
+    }
     if (outcome === 'added') result.added += 1;
     else if (outcome === 'updated') result.updated += 1;
     else if (outcome === 'failed') result.failed += 1;
@@ -377,8 +495,15 @@ export async function run({
   }
 
   await saveState(state, { file: stateFile });
+  if (mergeEvents.length) {
+    const existingReview = await readMergeReview(mergeReviewFile);
+    const groups = new Map((existingReview.groups ?? []).map((group) => [group.mergeId, group]));
+    for (const event of mergeEvents) groups.set(event.mergeId, buildMergeReview([event], { generatedAt: today }).groups[0]);
+    const file = await writeMergeReview({ version: 1, generatedAt: today, groups: [...groups.values()] }, { file: mergeReviewFile });
+    if (file) stdout(`[merge] 合并 ${mergeEvents.length} 组，复核清单 ${file}`);
+  }
   stdout(`[run] ${JSON.stringify(result)}；关联率 ${(report.associationRate * 100).toFixed(1)}%`);
-  return { report, result, state };
+  return { report, result, state, mergeEvents };
 }
 
 /**
@@ -427,6 +552,18 @@ async function main() {
   }
   if (args.help) {
     console.log(HELP_TEXT);
+    return;
+  }
+
+  if (args.rollbackMerge) {
+    const state = await loadStateFile({});
+    if (!revertMerge(state, args.rollbackMerge)) {
+      console.error(`[merge] 未找到合并记录或已回退：${args.rollbackMerge}`);
+      process.exitCode = 1;
+      return;
+    }
+    await saveStateFile(state, {});
+    console.log(`[merge] 已回退 ${args.rollbackMerge}：主条目只保留主来源，下一轮原地刷新文章`);
     return;
   }
 

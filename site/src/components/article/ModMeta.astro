@@ -16,6 +16,7 @@ const groups = modDownloadGroups(d.downloadLinks, {
   afdian: ui.modDownloadAfdian,
 });
 const paragraphs = d.descriptionParagraphs ?? [];
+const sources = d.sources ?? [];
 const showDescription = paragraphs.length > 0;
 const show = !!(
   game ||
@@ -25,7 +26,8 @@ const show = !!(
   d.sourceUpdatedAt ||
   groups.length > 0 ||
   showDescription ||
-  d.sourceUrl
+  d.sourceUrl ||
+  sources.length > 1
 );
 ---
 
@@ -51,10 +53,26 @@ const show = !!(
             <dd>{d.modAuthor}</dd>
           </div>
         )}
-        {d.sourceName && (
+        {d.sourceName && sources.length <= 1 && (
           <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
             <dt class="text-muted font-mono text-xs uppercase">{ui.modSource}</dt>
             <dd>{d.sourceName}</dd>
+          </div>
+        )}
+        {sources.length > 1 && (
+          <div class="border-border grid grid-cols-[5.5rem_1fr] gap-4 border-b pb-3">
+            <dt class="text-muted font-mono text-xs uppercase">{ui.modSource}</dt>
+            <dd>
+              <ul class="space-y-1">
+                {sources.map((source) => (
+                  <li>
+                    <a class="underline" href={source.url} target="_blank" rel="noopener noreferrer">
+                      {source.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </dd>
           </div>
         )}
       </dl>

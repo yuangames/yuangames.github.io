@@ -275,31 +275,28 @@
       "abandonedReason": null
     }
   },
-  "retry": {
+  "retry": {},
+  "abandoned": {
     "game-grim-dawn|187808": {
-      "count": 2,
+      "count": 3,
       "reason": "质量门未过：cover-missing",
-      "title": "game-grim-dawn|187808",
-      "updatedAt": "2026-11-29"
+      "abandonedAt": "2026-11-29"
     },
     "game-grim-dawn|204686": {
-      "count": 2,
+      "count": 3,
       "reason": "质量门未过：cover-missing",
-      "title": "game-grim-dawn|204686",
-      "updatedAt": "2026-11-29"
+      "abandonedAt": "2026-11-29"
     },
     "game-rimworld|230775": {
-      "count": 2,
+      "count": 3,
       "reason": "质量门未过：cover-missing",
-      "title": "game-rimworld|230775",
-      "updatedAt": "2026-11-29"
+      "abandonedAt": "2026-11-29"
     },
     "game-rimworld|222094": {
-      "count": 2,
+      "count": 3,
       "reason": "质量门未过：cover-missing",
-      "title": "game-rimworld|222094",
-      "updatedAt": "2026-11-29"
+      "abandonedAt": "2026-11-29"
     }
   },
-  "abandoned": {}
+  "merges": {}
 }

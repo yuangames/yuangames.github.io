@@ -97,6 +97,8 @@ const articles = defineCollection({
       ]).optional(),
       sourceName: z.string().optional(), // who published the fact sheet being reported
       sourceUrl: z.url().optional(),
+      // 跨源合并（工单 06）：同一 mod 的多个来源站；sourceName/sourceUrl 始终是主来源。
+      sources: z.array(z.object({ name: z.string(), url: z.url() })).optional(),
       descriptionParagraphs: z.array(z.string().trim().min(1)).min(1).optional(),
       // 游戏简介的译文只来自 byrutgame；mods 栏目是 ADR-0006 的明示例外，来源可以是任何站点。
       // 这条边界因此在文章级 superRefine 里按 desk 判断，而不是写死在字段上。

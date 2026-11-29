@@ -7,7 +7,7 @@ import { config } from './config.js';
 
 export const STATE_VERSION = 1;
 
-export const emptyState = () => ({ version: STATE_VERSION, mods: {}, retry: {}, abandoned: {} });
+export const emptyState = () => ({ version: STATE_VERSION, mods: {}, retry: {}, abandoned: {}, merges: {} });
 
 /** 去重主键：游戏 slug + 来源站 mod id。 */
 export const modKey = ({ game, sourceId }) => `${game}|${sourceId}`;
@@ -37,7 +37,7 @@ export async function loadState({ file = config.paths.stateFile } = {}) {
     throw error;
   }
   const parsed = JSON.parse(text);
-  return { ...emptyState(), ...parsed, mods: parsed.mods ?? {} };
+  return { ...emptyState(), ...parsed, mods: parsed.mods ?? {}, merges: parsed.merges ?? {} };
 }
 
 /** 临时文件写入后原子替换，避免半写状态被下一轮读到。 */
