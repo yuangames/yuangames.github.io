@@ -213,6 +213,15 @@ test('markPublished 记录 ADR-0003 追溯字段：fetchedAt / authorization / p
   assert.equal(legacy.series.old.skippedReason, '门禁不过');
 });
 
+test('markPublished 覆盖跳过记录里的空 sourceUrl / contentHash', () => {
+  const state = emptyState();
+  markSkipped(state, 'z-game', '未知渠道', { sourceUrl: '' });
+  markPublished(state, { series: 'z-game', sourceUrl: 'https://www.gamersky.com/a/', contentHash: 'hash', pages: 2, publishedAt: '2026-11-29' });
+  assert.equal(state.series['z-game'].sourceUrl, 'https://gamersky.com/a');
+  assert.equal(state.series['z-game'].contentHash, 'hash');
+  assert.equal(state.series['z-game'].publishedAt, '2026-11-29');
+});
+
 test('parseArgs 解析 --dry-run 与 --force 列表', () => {
   const options = parseArgs(['--dry-run', '--force', 'a,b', '--force=c']);
   assert.equal(options.dryRun, true);

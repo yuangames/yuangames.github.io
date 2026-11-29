@@ -114,8 +114,8 @@ export function markPublished(state, {
 }) {
   const existing = state.series[series] ?? {};
   state.series[series] = {
-    sourceUrl: existing.sourceUrl ?? normalizeUrl(sourceUrl),
-    contentHash: existing.contentHash ?? contentHash,
+    sourceUrl: existing.sourceUrl || normalizeUrl(sourceUrl),
+    contentHash: existing.contentHash || contentHash,
     // 兼容两种形态：数字页数（旧记录）与 [{page,sourceUrl,splitMode}]（新记录）。
     // 新记录优先；否则保留旧值（数字或数组），都没有才写本次的页数。
     pages: Array.isArray(pageRecords) && pageRecords.length
@@ -137,7 +137,7 @@ export function markSkipped(state, series, reason, { sourceUrl = '' } = {}) {
     ? existing.pages
     : (Number.isInteger(existing.pages) ? existing.pages : 0);
   state.series[series] = {
-    sourceUrl: existing.sourceUrl ?? normalizeUrl(sourceUrl),
+    sourceUrl: existing.sourceUrl || normalizeUrl(sourceUrl),
     contentHash: existing.contentHash ?? '',
     pages: keptPages,
     publishedAt: existing.publishedAt ?? null,
