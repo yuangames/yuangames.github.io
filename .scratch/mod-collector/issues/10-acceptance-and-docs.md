@@ -4,7 +4,7 @@
 
 **Blocked by:** 07, 09
 
-**Status:** ready-for-agent
+**Status:** resolved（f2a45bf；150 测试全绿，构建 52 页，dry-run 冒烟通过，文档与实现一致）
 
 - [ ] `docs/mods-template.md` 与实现一致
 - [ ] GLOSSARY 术语（模组条目、下载信息）与 ADR-0006 与实现一致
