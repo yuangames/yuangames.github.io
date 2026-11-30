@@ -124,7 +124,8 @@ test('buildIssueBody 与 issue 模板正文保持同一口径', () => {
   const templatePath = fileURLToPath(
     new URL('../../../.github/ISSUE_TEMPLATE/feedback.md', import.meta.url),
   );
-  const raw = readFileSync(templatePath, 'utf8');
+  // Windows 检出（core.autocrlf=true）会把模板转成 CRLF，比较前统一成 LF。
+  const raw = readFileSync(templatePath, 'utf8').replace(/\r\n/g, '\n');
   const body = raw
     .replace(/^---\n[\s\S]*?\n---\n/, '')
     .replace(/^\n+/, '')
