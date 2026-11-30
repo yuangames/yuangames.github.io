@@ -242,8 +242,8 @@
       ],
       "hash": "8353547a3e15a83239c79d63f6b352009891d57d0de8abcd2d9adcc765ffe4e2",
       "publishedAt": "2026-11-29",
-      "retries": 2,
-      "abandonedReason": null
+      "retries": 3,
+      "abandonedReason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://mod.3dmgame.com/static/upload/mod/202611/MODdc59c80f322d824f0f9434eb33a77c72.png@webp: 图片宽度 256px 低于 800px；https://assets-mod.3dmgame.com/static/upload/mod/202611/MODe79fd0a9738f961ec68cc7466dc323b7.png: 图片宽度 256px 低于 800px）"
     },
     "game-no-mans-sky|260963": {
       "slug": "mod-no-mans-sky-260963",
@@ -373,7 +373,7 @@
       ],
       "hash": "cc2e4879d5159da6819cf1e5dc03e3f2d59e4b2385d744036342b7f97380cb0a",
       "publishedAt": "2026-11-29",
-      "retries": 1,
+      "retries": 2,
       "abandonedReason": null
     },
     "game-rimworld|221800": {
@@ -399,7 +399,7 @@
       ],
       "hash": "f86029eb8c6e7d3fb8b7a022b7b20cfb8a3d25047e3f52b6f2c646caae42b08d",
       "publishedAt": "2026-11-29",
-      "retries": 1,
+      "retries": 2,
       "abandonedReason": null
     },
     "game-rimworld|221239": {
@@ -412,7 +412,7 @@
       ],
       "hash": "346887de09da9bf7daf93d019d6f66d5895b991704c463d0eb84ba2c62ab5a97",
       "publishedAt": "2026-11-29",
-      "retries": 1,
+      "retries": 2,
       "abandonedReason": null
     },
     "game-factorio|253171": {
@@ -656,6 +656,138 @@
       "publishedAt": "2026-11-30",
       "retries": 0,
       "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|262115": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-262115",
+      "title": "【转载】巫师3：狂猎 物品操作通知图标",
+      "modAuthor": "MrCementKnight and 01DarkLord04",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262115"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Notification Item Icons.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_ed00daff4261e2bf4061b6abd9fb8d8a.zip",
+          "size": "0.00MB",
+          "version": "1.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7geGFiOvrd4X4kJQhVvlbxA1",
+          "code": "kqug",
+          "size": "0.00MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD4d6afd4881b6922b1cde2adadd31ceb9.png@webp",
+      "hash": "6965facb491e5c9d40994ecc5e7437f968534965b43ccb40166aaf10d626d23c",
+      "publishedAt": "2026-11-30",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|262109": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-262109",
+      "title": "【转载】巫师3：狂猎 常用菜单快速访问与排序",
+      "modAuthor": "Teiji",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262109"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Faster Essential Menu.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_9d311d147a3a80b9fa0b2b2976926b5b.zip",
+          "size": "4.88MB",
+          "version": "5.02.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7gYP_xNsqAKmW526mtcSqDA1",
+          "code": "e99a",
+          "size": "4.88MB",
+          "version": "5.02.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODff22a1ac319a863a7b18908e52a97be1.png@webp",
+      "hash": "bc49d8b14bf4a83dfd9b446621bf091def82e9da4ebcb0e637bc8387d2dcb2c4",
+      "publishedAt": "2026-11-30",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|262106": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-262106",
+      "title": "【转载】巫师3：狂猎 洞穴与夜间动态猫眼视觉",
+      "modAuthor": "Teiji",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262106"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Dynamic Cat Potion.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_4df81f4fca9a79c5dc0691a762c761da.zip",
+          "size": "0.02MB",
+          "version": "5.02.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7gUYxKVpiqrPk3AfeawmtcA1",
+          "code": "ax3y",
+          "size": "0.02MB",
+          "version": "5.02.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD74234a630477f31da57491bc68935f76.png@webp",
+      "hash": "a81c8174af3393ca0c900a388242364f0bb297a3981a37b14b2d0a0347661c05",
+      "publishedAt": "2026-11-30",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|262105": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-262105",
+      "title": "【转载】巫师3：狂猎 商人低品质装备清理与加载加速",
+      "modAuthor": "Teiji",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262105"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Improved Merchants.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_25e1049c60113dd794ad62f403c40081.zip",
+          "size": "0.05MB",
+          "version": "5.02.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7gR_fBvN11G0b_g-HteuTMA1",
+          "code": "q2j6",
+          "size": "0.05MB",
+          "version": "5.02.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODde9c63fb84fbe33e63639af0a1c56d29.png@webp",
+      "hash": "1b7e60f1ac6e19501e95ffbc223657c70bb3e27d9b84ee048a7caa4b93ca9743",
+      "publishedAt": "2026-11-30",
+      "retries": 0,
+      "abandonedReason": null
     }
   },
   "retry": {
@@ -684,195 +816,201 @@
       "updatedAt": "2026-11-30"
     },
     "game-factorio|143436": {
-      "count": 1,
-      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/8d4067126e26f882f724d08a4541efbd25705d6.png: fetch failed；https://pic.wanjiadongli.com/mod/d78af9456e26f89a197409892633fc77166dedb.png: 图片宽度 144px 低于 800px）",
+      "count": 2,
+      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/8d4067126e26f882f724d08a4541efbd25705d6.png: fetch failed；https://pic.wanjiadongli.com/mod/d78af9456e26f89a197409892633fc77166dedb.png: fetch failed）",
       "title": "game-factorio|143436",
       "updatedAt": "2026-11-30"
     },
     "game-factorio|144812": {
-      "count": 1,
-      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/c6c24f076e3c850478a430ea52e722eaf851540.png: 图片宽度 144px 低于 800px；https://pic.wanjiadongli.com/mod/e6ff0df86e3c851c8f344e5b7a9bccfc1ea5cb2.png: 图片宽度 144px 低于 800px）",
+      "count": 2,
+      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/c6c24f076e3c850478a430ea52e722eaf851540.png: fetch failed；https://pic.wanjiadongli.com/mod/e6ff0df86e3c851c8f344e5b7a9bccfc1ea5cb2.png: fetch failed）",
       "title": "game-factorio|144812",
       "updatedAt": "2026-11-30"
     },
     "game-factorio|95185": {
-      "count": 1,
-      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/f4ebd16069987e34e1a43d8850133e3be16891a.png: 图片宽度 144px 低于 800px；https://assets-mod.factorio.com/assets/6c249dbcdcd0bdc668c88006350bb651cf5ce6f8.thumb.png: 图片域名不在允许列表：https://assets-mod.factorio.com/assets/6c249dbcdcd0bdc668c88006350bb651cf5ce6f8.thumb.png）",
+      "count": 2,
+      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/f4ebd16069987e34e1a43d8850133e3be16891a.png: fetch failed；https://assets-mod.factorio.com/assets/6c249dbcdcd0bdc668c88006350bb651cf5ce6f8.thumb.png: 图片域名不在允许列表：https://assets-mod.factorio.com/assets/6c249dbcdcd0bdc668c88006350bb651cf5ce6f8.thumb.png）",
       "title": "game-factorio|95185",
       "updatedAt": "2026-11-30"
     },
     "game-factorio|106836": {
-      "count": 1,
-      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/5d8e3e4c6ad30e6d44b42f7b7bd83b9ab91b840.png: 图片宽度 142px 低于 800px；https://pic.wanjiadongli.com/mod/abcebad16ad30e6769e4f0689747784d6e1e913.png: 图片宽度 144px 低于 800px）",
+      "count": 2,
+      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/5d8e3e4c6ad30e6d44b42f7b7bd83b9ab91b840.png: fetch failed；https://pic.wanjiadongli.com/mod/abcebad16ad30e6769e4f0689747784d6e1e913.png: 图片宽度 144px 低于 800px）",
       "title": "game-factorio|106836",
       "updatedAt": "2026-11-30"
     },
     "game-factorio|94501": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/90553f0e6985fdca5e94588bb4f20e6dd94ae44.png: 图片宽度 144px 低于 800px；https://assets-mod.factorio.com/assets/48bb5a2757e5599f3cc5e21bd6c6ada94282ecbc.thumb.png: 图片域名不在允许列表：https://assets-mod.factorio.com/assets/48bb5a2757e5599f3cc5e21bd6c6ada94282ecbc.thumb.png）",
       "title": "game-factorio|94501",
       "updatedAt": "2026-11-30"
     },
     "game-grim-dawn|5969": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-grim-dawn|5969",
       "updatedAt": "2026-11-30"
     },
     "game-grim-dawn|6476": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/8f996160439daf7bedb4d689efcf357e8f5614a.webp: 图片宽度 600px 低于 800px）",
       "title": "game-grim-dawn|6476",
       "updatedAt": "2026-11-30"
     },
     "game-grim-dawn|5967": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-grim-dawn|5967",
       "updatedAt": "2026-11-30"
     },
     "game-grim-dawn|6519": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-grim-dawn|6519",
       "updatedAt": "2026-11-30"
     },
     "game-grim-dawn|6404": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-grim-dawn|6404",
       "updatedAt": "2026-11-30"
     },
     "game-mindustry|199340": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/db83801075a4a4caec041abb1e04ec22f21aa31.jpg: 图片宽度 456px 低于 800px；https://pic.wanjiadongli.com/mod/48306abf75a49370fae44e9a205693c246c6b00.png: 图片宽度 475px 低于 800px）",
       "title": "game-mindustry|199340",
       "updatedAt": "2026-11-30"
     },
     "game-mindustry|273421": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/a90c685688ad297dfe547b3bbb0bb268ea0c182.jpg: 图片宽度 32px 低于 800px）",
       "title": "game-mindustry|273421",
       "updatedAt": "2026-11-30"
     },
     "game-no-mans-sky|180053": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-no-mans-sky|180053",
       "updatedAt": "2026-11-30"
     },
     "game-no-mans-sky|255291": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/825617dd80c1d6e0ce14ce4bb267b3998cb7b24.png: 图片宽度 385px 低于 800px；https://pic.wanjiadongli.com/mod/de847a5980c1d76dee84bf2ba26983692827523.png: 图片宽度 385px 低于 800px；https://pic.wanjiadongli.com/mod/ff89551780c1d7a7eed48a38e3cf9365fdebde6.png: 图片宽度 385px 低于 800px；https://pic.wanjiadongli.com/mod/3dd0f09980c1d7d3b784b94aedc1ff215861c00.png: 图片宽度 385px 低于 800px）",
       "title": "game-no-mans-sky|255291",
       "updatedAt": "2026-11-30"
     },
     "game-no-mans-sky|259933": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-no-mans-sky|259933",
       "updatedAt": "2026-11-30"
     },
     "game-no-mans-sky|44517": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-no-mans-sky|44517",
       "updatedAt": "2026-11-30"
     },
     "game-no-mans-sky|49194": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-no-mans-sky|49194",
       "updatedAt": "2026-11-30"
     },
     "game-pillars-of-eternity-2-deadfire|200908": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/6f6de2ad75d3b23c8624e4a8c61cfce1d1f9907.webp: 图片宽度 307px 低于 800px；https://pic.wanjiadongli.com/mod/66bf093d75d3b19195d423086d357b3e708b3d3.png: 图片宽度 385px 低于 800px；https://pic.wanjiadongli.com/mod/f20fb26f75d3b1c3569428492e0629e1f13b5a0.png: 图片宽度 385px 低于 800px）",
       "title": "game-pillars-of-eternity-2-deadfire|200908",
       "updatedAt": "2026-11-30"
     },
     "game-pillars-of-eternity-2-deadfire|196951": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-pillars-of-eternity-2-deadfire|196951",
       "updatedAt": "2026-11-30"
     },
     "game-pillars-of-eternity-2-deadfire|200156": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-pillars-of-eternity-2-deadfire|200156",
       "updatedAt": "2026-11-30"
     },
     "game-pillars-of-eternity-2-deadfire|191140": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/fa26bed174a1f8fcc874942b0a832317a4145b7.webp: 图片宽度 483px 低于 800px）",
       "title": "game-pillars-of-eternity-2-deadfire|191140",
       "updatedAt": "2026-11-30"
     },
     "game-pillars-of-eternity-2-deadfire|190558": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-pillars-of-eternity-2-deadfire|190558",
       "updatedAt": "2026-11-30"
     },
     "game-rimworld|70576": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/0ab5bdf2660d583501b4a22b4bbc2dbb0906d72.png: 图片宽度 512px 低于 800px）",
       "title": "game-rimworld|70576",
       "updatedAt": "2026-11-30"
     },
     "game-rimworld|254702": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-rimworld|254702",
       "updatedAt": "2026-11-30"
     },
     "game-rimworld|282568": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/7ac8f6458bd2dfa3d204bbd8b3a136d3f3e5d0c.png: 图片宽度 634px 低于 800px）",
       "title": "game-rimworld|282568",
       "updatedAt": "2026-11-30"
     },
     "game-rimworld|70585": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/3929d9a1660e09e44854d8e84c16eadbd26018f.png: 图片宽度 636px 低于 800px）",
       "title": "game-rimworld|70585",
       "updatedAt": "2026-11-30"
     },
     "game-rimworld|70590": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/f1dc6ca4660e872818647258f8c3e4433a15fac.png: 图片宽度 450px 低于 800px；https://pic.wanjiadongli.com/mod/bc98a1da660e873eb50479ca4cd55e65218b160.jpeg: 图片宽度 640px 低于 800px；https://pic.wanjiadongli.com/mod/8eab2c71660e873e33f4f39a062066a23c970a1.jpeg: 图片宽度 640px 低于 800px）",
       "title": "game-rimworld|70590",
       "updatedAt": "2026-11-30"
     },
     "game-the-witcher-3-wild-hunt-remastered|37369": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/c101129f6fdd247941e44d5b9524b527be90354.png: 图片宽度 378px 低于 800px）",
       "title": "game-the-witcher-3-wild-hunt-remastered|37369",
       "updatedAt": "2026-11-30"
     },
     "game-the-witcher-3-wild-hunt-remastered|21536": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://pic.wanjiadongli.com/mod/a550deb151f124e3b7b42d4ba4866773e1ef900.webp: 图片宽度 722px 低于 800px）",
       "title": "game-the-witcher-3-wild-hunt-remastered|21536",
       "updatedAt": "2026-11-30"
     },
     "game-the-witcher-3-wild-hunt-remastered|11803": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-the-witcher-3-wild-hunt-remastered|11803",
       "updatedAt": "2026-11-30"
     },
     "game-the-witcher-3-wild-hunt-remastered|254744": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-the-witcher-3-wild-hunt-remastered|254744",
       "updatedAt": "2026-11-30"
     },
     "game-the-witcher-3-wild-hunt-remastered|267642": {
-      "count": 1,
+      "count": 2,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-the-witcher-3-wild-hunt-remastered|267642",
+      "updatedAt": "2026-11-30"
+    },
+    "game-the-witcher-3-wild-hunt-remastered|262104": {
+      "count": 1,
+      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://mod.3dmgame.com/static/upload/mod/202611/MOD50db7194658548ce1d2c96f195511a21.png@webp: 图片宽度 757px 低于 800px；https://assets-mod.3dmgame.com/static/upload/mod/202611/MODb7b06bc1b4c404933d5457c179570312.png: 图片宽度 757px 低于 800px）",
+      "title": "game-the-witcher-3-wild-hunt-remastered|262104",
       "updatedAt": "2026-11-30"
     }
   },
