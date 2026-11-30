@@ -22,6 +22,8 @@ async function repository(t) {
   t.after(() => fs.rm(cwd, { recursive: true, force: true }));
   git(cwd, ['init', '-q']);
   await fs.mkdir(path.join(cwd, 'tools', 'game-collector', 'data'), { recursive: true });
+  await fs.mkdir(path.join(cwd, 'site', 'src', 'data'), { recursive: true });
+  await fs.writeFile(path.join(cwd, 'site', 'src', 'data', 'game-index.json'), '[]\n');
   await fs.writeFile(path.join(cwd, 'tools', 'game-collector', 'state.json'), '{}\n');
   await fs.writeFile(path.join(cwd, 'tools', 'game-collector', 'data', 'name-map.json'), '{}\n');
   await fs.writeFile(path.join(cwd, 'tools', 'game-collector', 'data', 'game-list.json'), '{"games":[]}\n');

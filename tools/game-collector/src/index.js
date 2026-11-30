@@ -15,6 +15,7 @@ import { lookupWikiName } from './wiki.js';
 import { candidatesFromLlm, translateDescriptionParagraphs, translateFromService } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
 import { findByName as findMappingByName, isTrustedSource, loadComingSoon, loadGameList } from './game-list.js';
+import { writeGameIndex } from './game-index.js';
 import { updateMapping } from './mapping.js';
 import { gameReviewReasons, publicationReady, requiredGameReasons } from './quality.js';
 export { gameReviewReasons } from './quality.js';
@@ -598,6 +599,16 @@ async function main() {
   console.log(`[mapping] ${JSON.stringify(mappingReport)}`);
   if (!mappingReport.ok) {
     console.error(`[mapping] 部分来源失败，已保留旧数据：${JSON.stringify(mappingReport.errors)}`);
+  }
+
+  // 站点不读 tools/：映射落盘后生成游戏索引投影，随采集一并提交。
+  if (!dryRun) {
+    const index = await writeGameIndex(
+      config.paths.siteData.gameIndex,
+      (await loadGameList()).games,
+      state,
+    );
+    console.log(`[game-index] 已写入 ${index.length} 条`);
   }
 
   state.seeded = true;

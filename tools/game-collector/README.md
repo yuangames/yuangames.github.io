@@ -35,6 +35,7 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 - 一次性种子 `pnpm seed`，单独跑映射 `pnpm mapping`，两者都支持 `--dry-run`。
 - 映射更新失败只记录原因并保留旧数据，不阻断游戏条目发布；两个 JSON 与 `state.json` 同一次提交推送。
 - 映射文件同时供 mod-collector 与 trainer-collector 把来源站游戏名解析到站内 slug；站点构建期不读取。
+- 每轮采集另生成 `site/src/data/game-index.json` 投影（只取主映射、过滤 `delisted`、附已发布条目的 slug），供站点反馈入口选择游戏；站点只读该投影，不读 `tools/`。
 
 ## 配置
 

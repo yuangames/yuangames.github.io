@@ -1,0 +1,8 @@
+{
+  "name": "feedback",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "node --test \"test/*.test.js\""
+  }
+}

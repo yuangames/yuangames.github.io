@@ -60,6 +60,9 @@ export const config = {
     backfillTranslations: path.join(repoRoot, 'tools', 'game-collector', 'data', 'backfill', 'translations'),
     backfillManifest: path.join(repoRoot, '.scratch', 'game-collector', 'backfill', 'manifest.json'),
     backfillReview: path.join(repoRoot, '.scratch', 'game-collector', 'backfill', 'review.md'),
+    siteData: {
+      gameIndex: path.join(repoRoot, 'site', 'src', 'data', 'game-index.json'),
+    },
   },
 
   image: {
