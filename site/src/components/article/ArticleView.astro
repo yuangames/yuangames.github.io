@@ -20,6 +20,7 @@ import GameGallery from './GameGallery.astro';
 import ModMeta from './ModMeta.astro';
 import ModGallery from './ModGallery.astro';
 import Pager from './Pager.astro';
+import FeedbackWidget from '../common/FeedbackWidget.astro';
 import { blog, site } from '../../config';
 import { isGameGallery, isModGallery } from '../../lib/gallery';
 import {
@@ -119,6 +120,7 @@ const jsonLd = [
   image={item.data.hero}
   type="article"
   jsonLd={jsonLd}
+  feedback={false}
 >
   <div class="article-wide">
   {essay ? (
@@ -261,6 +263,7 @@ const jsonLd = [
     </div>
   </div>
   <div class="fixed right-4 bottom-4 z-40 flex flex-col gap-2 sm:right-6 sm:bottom-6">
+    <FeedbackWidget stacked />
     {acquireLabel && (
       <a
         href="#acquire"

@@ -8,6 +8,8 @@ import { FEEDBACK_TYPE_OPTIONS } from '../../lib/feedback-widget';
 
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
+// stacked：入口并入文章页右下角的悬浮组（与「下载信息 / 返回顶部」同列），不再独立 fixed。
+const { stacked = false } = Astro.props;
 const listboxId = 'feedback-game-listbox';
 const strings = {
   loading: ui.feedbackLoading,
@@ -23,7 +25,10 @@ const strings = {
     type="button"
     data-feedback-open
     aria-label={ui.feedbackOpen}
-    class="bg-primary text-on-primary hover:bg-primary-hover fixed right-4 bottom-4 z-30 flex size-12 items-center justify-center rounded-none"
+    class:list={[
+      'bg-primary text-on-primary hover:bg-primary-hover flex size-12 items-center justify-center rounded-none',
+      stacked ? 'mx-auto' : 'fixed right-4 bottom-4 z-30',
+    ]}
   >
     <Icon name="lucide:message-square-plus" class="size-6" />
   </button>

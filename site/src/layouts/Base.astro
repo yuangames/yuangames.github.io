@@ -14,8 +14,8 @@ import { contact, features, nav, site } from '../config';
 import { t } from '../i18n';
 
 // The left end of the sticky bar: the wordmark and the English brand, on every page.
-type Props = ComponentProps<typeof SEO>;
-const { ...seoProps } = Astro.props;
+type Props = ComponentProps<typeof SEO> & { feedback?: boolean };
+const { feedback = true, ...seoProps } = Astro.props;
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const year = new Date().getFullYear();
@@ -66,8 +66,9 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
 
     <DemoBar />
 
-    {/* 全站反馈入口：悬浮按钮 + <dialog>，挂在 header 之外，z-30 低于 sticky header 的 z-40。 */}
-    <FeedbackWidget />
+    {/* 全站反馈入口：悬浮按钮 + <dialog>，挂在 header 之外，z-30 低于 sticky header 的 z-40。
+        文章页把入口交给右下角悬浮组（与「下载信息 / 返回顶部」同列、在其上方），见 ArticleView。 */}
+    {feedback && <FeedbackWidget />}
 
     {/* One line, hairline rule under it. The desks are the navigation; there is nothing else
         in it, because everything else about this magazine is on the page below. */}
