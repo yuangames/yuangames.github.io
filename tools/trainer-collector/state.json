@@ -1,156 +1,226 @@
 {
   "version": 1,
   "trainers": {
+    "1779375894": {
+      "sourceId": "1779375894",
+      "slug": "trainer-disney-dreamlight-valley-disney-dreamlight-valley-trainer",
+      "publishedAt": "2022-09-07",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "27b7d96a5e83f07e356aec6b12edf6311877a2d46511c1fa0c8a3f12b68abd76"
+    },
     "no-mans-sky-trainer": {
       "sourceId": "no-mans-sky-trainer",
       "slug": "trainer-no-man-8217-s-sky-no-man-8217-s-sky-trainer",
       "publishedAt": "2019-08-15",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "281f773c738e9983edd3ee67424ddc78b5d2f3142fa951dff976872d5cb6eee7"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "1b72e9b871afc0f9ef8bfa7fc81ea8fe5d0ae478b4d8fd6ce3234ba2975bcc20"
     },
     "red-dead-redemption-2-trainer": {
       "sourceId": "red-dead-redemption-2-trainer",
       "slug": "trainer-red-dead-redemption-2-red-dead-redemption-2-trainer",
       "publishedAt": "2019-11-06",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "ee985706d3b1fcf92a862591afae1402433a98b2f0c1d23b5ac04fd25f6cc7c5"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "4605d2078df1cc2189a3d9f556cf6c80b4c4986b67c9e5159bb842af34246325"
     },
     "satisfactory-trainer": {
       "sourceId": "satisfactory-trainer",
       "slug": "trainer-satisfactory-satisfactory-trainer",
       "publishedAt": "2020-01-03",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "f132191cfcbdc2fad3013a8a2e2153ad5399acc7063d1eb31d79bc32861390bd"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "411c165d58a2bcfbea24cd7a18a1a60ef3e0ff8699e2807d40d72667627842a0"
     },
     "romance-of-the-three-kingdoms-xiv-trainer": {
       "sourceId": "romance-of-the-three-kingdoms-xiv-trainer",
       "slug": "trainer-romance-of-the-three-kingdoms-xiv-romance-of-the-three-kingd",
       "publishedAt": "2020-01-16",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "51ae0370f7b443c0248cf6a20f36238be8ca609b399b55b06f6365cecdcec70c"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "99f790c7c0c78e9ffcf5762230bd52e12f1888a2ac25a853b33664c60587c633"
     },
     "dragon-ball-z-kakarot-trainer-1673817987": {
       "sourceId": "dragon-ball-z-kakarot-trainer-1673817987",
       "slug": "trainer-dragon-ball-z-kakarot-dragon-ball-z-kakarot-trainer",
       "publishedAt": "2020-01-17",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "06acedf32a36ab0ba8c12809452a4f9086928ad361af5297fa1b76d66aa0fc5b"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "06a1f6c11fc2b73cc63a4a8984c45f8672e622e36fed857a9c19976e661f6d26"
     },
     "stellaris-trainer": {
       "sourceId": "stellaris-trainer",
       "slug": "trainer-stellaris-stellaris-trainer",
       "publishedAt": "2020-03-23",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "7ed72695fbd67a8b2a3d8cd03054cbfe2befa3456c2103dd42b2aa460c36972b"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "d8fcf79df875ab074d07b11ec31644d70e12c861acd82afd46626b80c232cb9a"
     },
     "mount-blade-ii-bannerlord-trainer": {
       "sourceId": "mount-blade-ii-bannerlord-trainer",
       "slug": "trainer-mount-038-blade-ii-bannerlord-mount-038-blade-ii-bannerlord-",
       "publishedAt": "2020-03-30",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "e762b50d1d166a90acaee89abd70aac96f648e93fbcffdffba72e11f24e55b5f"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "9a1838a4702c52c5766b662f0753621c278267758e61301c4f5ac5b1168c88a8"
     },
     "world-war-z-trainer": {
       "sourceId": "world-war-z-trainer",
       "slug": "trainer-world-war-z-world-war-z-aftermath-world-war-z-world-war-z-af",
       "publishedAt": "2020-04-05",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "0fd2f63124e2e6950ccaddea8b73f2c11296c4c15cd209df27db6db495c62829"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "7db73dd49464f9ed59043b0ebfd912c03f69baead97f8261b53e14b3c73f098f"
     },
     "terraria-trainer": {
       "sourceId": "terraria-trainer",
       "slug": "trainer-terraria-terraria-trainer",
       "publishedAt": "2020-05-21",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "7746bc137d7f75f98aed1a443850b81cc47fb46dbd45bccfd5a9b6da5925cddf"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "d2f8155082d1104ce4f7727db53e95a318b0936df6c1bc062694ff9d07bf21f7"
     },
     "darkest-dungeon-trainer": {
       "sourceId": "darkest-dungeon-trainer",
       "slug": "trainer-darkest-dungeon-darkest-dungeon-trainer",
       "publishedAt": "2020-06-07",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "339321a6254ca072b55869eec964f547ac0bb266d7d24d1ff51774dd2f7f00bd"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "9377818115b13db20ce5338103d50d2f225a015138d06aee0eb6df165347673d"
     },
     "from-jianghu-trainer": {
       "sourceId": "from-jianghu-trainer",
       "slug": "trainer-from-jianghu-from-jianghu-trainer",
       "publishedAt": "2020-07-31",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "9d4ea31a87fa04ee1542debeacbab5f505e764b571d143980d3864f019514ec7"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "bb09822a03f684f57ad7f1e7a197ce4454e2cc6ba1ae818454f970a3b953afc0"
     },
     "crusader-kings-iii-trainer": {
       "sourceId": "crusader-kings-iii-trainer",
       "slug": "trainer-crusader-kings-iii-crusader-kings-iii-trainer",
       "publishedAt": "2020-09-03",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "b7f192aeed8c9bf7643d669c5684adb1c37a4a101ccec44f6a643fea32409c70"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "8ab9cb6b93c54886ea06c91137cfc19e21629dcf38cd515b755bbb58389a597a"
     },
     "craftopia-trainer": {
       "sourceId": "craftopia-trainer",
       "slug": "trainer-craftopia-craftopia-trainer",
       "publishedAt": "2020-09-10",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "8d3e34176aac90a167e99164129c7920698efbae98a9638a47ce90045c0605fd"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "e2e505d39c7ce0a26bb90611b4977c58f7665d5004cff9547add73284f97d70d"
     },
     "medieval-dynasty-trainer": {
       "sourceId": "medieval-dynasty-trainer",
       "slug": "trainer-medieval-dynasty-medieval-dynasty-trainer",
       "publishedAt": "2020-09-19",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "2cbe528c31a619639dc702275379a5fc575464ec3bc74416b2e5461e18ae280f"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "cae83ac19a4016fc4a700a6696d86f227af426c4bf92e607ffd06f63c94ea0ad"
     },
     "dragon-ball-xenoverse-2-trainer": {
       "sourceId": "dragon-ball-xenoverse-2-trainer",
       "slug": "trainer-dragon-ball-xenoverse-2-dragon-ball-xenoverse-2-trainer",
       "publishedAt": "2020-11-15",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "7aa4b43ed33e6b29057f47aa586985d92d00c53a8190012b0711321908ebe9e9"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "47778dc3aba420e36df5ca627e8e59c69aee79f53c3209c33f9da5b6b485c185"
     },
     "cyberpunk-2077-trainer-16095388215": {
       "sourceId": "cyberpunk-2077-trainer-16095388215",
       "slug": "trainer-cyberpunk-2077-cyberpunk-2077-trainer",
       "publishedAt": "2020-12-10",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "66181849fc06a0c1cb312d7ccb9f02a311c2c1f8c71ebbb8e0c429fda270029f"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "336093d2ed1e1dcc22922ed69426846ec3c1bbedac56c14de7fc2278681ebd9b"
     },
     "hearts-of-iron-iv-trainer": {
       "sourceId": "hearts-of-iron-iv-trainer",
       "slug": "trainer-hearts-of-iron-iv-hearts-of-iron-iv-trainer",
       "publishedAt": "2021-01-03",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "f65ed5ffda1e76aa7b04b4616defadb48a7baa3aa561a57790191cbbf8aaaed2"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "2ffd28cdda7111e178d17f4a94aea4a8719984eab897856c3d04b23834868c22"
     },
     "hitman-3-trainer": {
       "sourceId": "hitman-3-trainer",
       "slug": "trainer-hitman-3-hitman-3-trainer",
       "publishedAt": "2021-01-20",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "fa509fc1c0a44861d09d6640fdae681239f4b2f857764cc1180407b80fe38a08"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "92b3e3309638f922b4a52fc723ff7892b5fd5aad4b453e1fdcb34ab39fd1a469"
     },
     "valheim-trainer": {
       "sourceId": "valheim-trainer",
       "slug": "trainer-valheim-valheim-trainer",
       "publishedAt": "2021-02-06",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "cac4fff2a53d8a377a983c2342d33d5dc802f0439b70b886b7ab43bdb81bd67d"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "880d677351c2352a9386a24e28e22c3e74d6444dc051dbd38343d660ccd37e26"
     },
     "mr-prepper-trainer-1674526007": {
       "sourceId": "mr-prepper-trainer-1674526007",
       "slug": "trainer-mr-prepper-mr-prepper-trainer",
       "publishedAt": "2021-03-26",
-      "contentUpdatedAt": "2026-11-29",
-      "hash": "47d6357e614152d777f023f3c4ba06eba81feba2c776f9eb5acf3c029227ff2f"
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "a3498c42e866142512ee5da230bc35c24fdaf6fd5962c6ea88ab0dee2a6212f1"
+    },
+    "the-ascent-trainer": {
+      "sourceId": "the-ascent-trainer",
+      "slug": "trainer-the-ascent-the-ascent-trainer",
+      "publishedAt": "2021-07-29",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "ef07c6a4a386f68aa8787a3e8fae942ab02ca4ff810b1807628857589e3233ce"
+    },
+    "icarus-trainer": {
+      "sourceId": "icarus-trainer",
+      "slug": "trainer-icarus-icarus-trainer",
+      "publishedAt": "2021-12-15",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "0f492c465204a8a5a4de69944d13d580de7035034a67ccc5110ff9bd70d45e6f"
+    },
+    "final-fantasy-vii-remake-intergrade-trainer": {
+      "sourceId": "final-fantasy-vii-remake-intergrade-trainer",
+      "slug": "trainer-final-fantasy-vii-remake-intergrade-final-fantasy-vii-remake",
+      "publishedAt": "2021-12-17",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "d9cac1628852bdf8726042e5cb5e54df32fa28bfb6bb9395d6a6fbe38cd0ac62"
+    },
+    "dying-light-2-stay-human-trainer-1675224644": {
+      "sourceId": "dying-light-2-stay-human-trainer-1675224644",
+      "slug": "trainer-dying-light-2-stay-human-dying-light-2-stay-human-trainer",
+      "publishedAt": "2022-02-04",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "885e5d01962d31c4414a8f3f01a01cf00fcbaf3e3a199fc6b5d14dc1acfa2104"
+    },
+    "total-war-warhammer-iii-trainer": {
+      "sourceId": "total-war-warhammer-iii-trainer",
+      "slug": "trainer-total-war-warhammer-iii-total-war-warhammer-iii-trainer",
+      "publishedAt": "2022-02-17",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "1faea9ce146e96e17cf4ba221209fe651ea90628087ccbe1934257095e3b4819"
+    },
+    "chinese-parents-trainer": {
+      "sourceId": "chinese-parents-trainer",
+      "slug": "trainer-chinese-parents-chinese-parents-trainer",
+      "publishedAt": "2022-05-20",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "6594fef68d0b88120bb063767d57e0f9887bd3fede28c89cbdd50fc965c865bc"
+    },
+    "dream-rivakes-trainer": {
+      "sourceId": "dream-rivakes-trainer",
+      "slug": "trainer-dream-rivakes-dream-rivakes-trainer",
+      "publishedAt": "2022-07-22",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "aa45d24df78f04bbfd819206941039ad654e9e1d21576fa4aedf4915707d32fa"
+    },
+    "pc-building-simulator-2-trainer": {
+      "sourceId": "pc-building-simulator-2-trainer",
+      "slug": "trainer-pc-building-simulator-2-pc-building-simulator-2-trainer",
+      "publishedAt": "2022-10-12",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "cacaae681610acb339c28eb7c58da55b0c317d4be1e936f6ced90cd214d34d7e"
+    },
+    "victoria-3-trainer": {
+      "sourceId": "victoria-3-trainer",
+      "slug": "trainer-victoria-3-victoria-3-trainer",
+      "publishedAt": "2022-10-26",
+      "contentUpdatedAt": "2026-11-30",
+      "hash": "26bd90dd869dd8b403c5347f288bde2c648701747c568760a563f942cf8d9c78"
     }
   },
   "retry": {},
   "abandoned": {
     "anno-117-pax-romana-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-11-29"
+      "at": "2026-11-30"
     },
     "galactic-civilizations-iv-supernova-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-11-29"
+      "at": "2026-11-30"
     }
   }
 }
