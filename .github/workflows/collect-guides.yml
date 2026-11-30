@@ -126,6 +126,7 @@ jobs:
         working-directory: site
         env:
           SITE_URL: https://yuangames.github.io
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit and push
         if: ${{ !inputs.dry_run }}

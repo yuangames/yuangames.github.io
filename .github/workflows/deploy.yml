@@ -54,6 +54,8 @@ jobs:
         env:
           # 用户站点仓库：不设 base，构建产物直接落在根路径
           SITE_URL: https://yuangames.github.io
+          # /feedback 构建期读取 GitHub Issues；自动令牌不会自动进 process.env，需显式传入。
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
