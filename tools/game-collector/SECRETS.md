@@ -21,8 +21,13 @@ Steam 公开商店接口与官方素材不需要 API 密钥。
 | 名称 | 默认 | 说明 |
 | --- | --- | --- |
 | `COLLECTOR_LIMIT` | `10` | 单轮最多新增或更新篇数；正整数。每日仍扫描 TOP 250 与配置窗口内全部列表页；已发布条目每轮刷新，未发布候选的深度解析不超过剩余额度。 |
+| `COLLECTOR_MAPPING_PAGES` | `3` | 每日映射扫描 Steam 发售列表的页数（单页 100 条）。 |
 
 `COLLECTOR_LIST_PAGES`（默认 `8`）控制每轮列表页扫描深度，可在本地或作为同名 Actions 仓库变量设置；它不是 Secret。
+
+## 游戏基础映射
+
+`data/game-list.json`、`data/coming-soon.json` 与 `data/name-map.json` 随采集任务一起提交，**不需要新增密钥**。数据来自 Steam 商店公开接口与游民星空公开页面；Steam 请求约 1 req/s、失败指数退避，游民快照失败时保留旧映射并在日志中记录原因，不阻断游戏条目发布。
 
 ## 部署链路验收
 

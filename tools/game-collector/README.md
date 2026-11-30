@@ -26,12 +26,25 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 
 除 Metacritic 可显示“暂无”外，必填字段、完整中文简介和六图齐全后才允许发布。Steam 好评率与评价数量均为硬必填。单款缺字段、翻译失败或图片失败时保留旧内容、记录待重试，连续三次失败后转入放弃清单；这类单款失败不阻断整轮，但构建或 PAT 推送失败必须让工作流显式失败。
 
+## 游戏基础映射
+
+`data/game-list.json` 以 Steam appid 为主键记录游戏中英文名与发售事实，`data/coming-soon.json` 是尚未发售的新游观察名单。两者由每轮采集顺带更新：每日扫 Steam 发售列表前 3 页（`COLLECTOR_MAPPING_PAGES` 调整，单页 100 条）与游民星空「最新单机大作一览」，超过 7 天的条目按周回补；只增不删，下架标 `delisted`。
+
+- 正式中文名以 Steam 官方为准；游民星空与机翻只写入 `name-map.json` 的待核对区，人工确认后再写回映射。
+- 游民条目按中文名精确匹配或 `storesearch` 反查；匹配不到标 `unmatched`，不猜。
+- 一次性种子 `pnpm seed`，单独跑映射 `pnpm mapping`，两者都支持 `--dry-run`。
+- 映射更新失败只记录原因并保留旧数据，不阻断游戏条目发布；两个 JSON 与 `state.json` 同一次提交推送。
+- 映射文件同时供 mod-collector 与 trainer-collector 把来源站游戏名解析到站内 slug；站点构建期不读取。
+
 ## 配置
 
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
 | `COLLECTOR_LIST_PAGES` | 8 | 每轮扫描的列表页深度，与 TOP 250 合并；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_LIMIT` | 10 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_MAPPING_PAGES` | 3 | 每日映射扫描 Steam 发售列表的页数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_MAPPING_REFRESH_LIMIT` | 200 | 单周回补条目上限 |
+| `COLLECTOR_MAPPING_ENRICH_LIMIT` | 20 | 单轮补齐游民条目英文名的上限 |
 | `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` | 空 | OpenAI 兼容接口；三项齐备才可自动翻译 `.game_desc`，缺失时相关条目待审，不改用模板正文 |
 | `COLLECTOR_TRANSLATOR_URL` | 空 | 可选的公共译名服务；留空关闭该降级层，不影响其他译名来源 |
 
