@@ -4,6 +4,7 @@ import {
   RESULT_MARKER,
   parseFeedbackFields,
   resultSummary,
+  sortFeedbackEntries,
   statusFromLabels,
   toFeedbackEntry,
 } from '../src/lib/feedback-list.ts';
@@ -86,6 +87,27 @@ test('条目由 issue 与评论合成，游戏名缺失时回退到标题', () =
     'https://github.com/yuangames/yuangames.github.io/issues/12',
   );
   assert.equal(entry.createdAt, '2026-11-01T00:00:00Z');
+});
+
+test('同一时间按 issue 号倒序，排序结果确定', () => {
+  const make = (number, createdAt) =>
+    toFeedbackEntry(
+      {
+        number,
+        title: `[反馈] ${number}`,
+        body: null,
+        html_url: `https://github.com/yuangames/yuangames.github.io/issues/${number}`,
+        created_at: createdAt,
+        labels: [],
+      },
+      [],
+    );
+  const sorted = sortFeedbackEntries([
+    make(2, '2026-11-01T00:00:00Z'),
+    make(3, '2026-11-01T00:00:00Z'),
+    make(1, '2026-11-02T00:00:00Z'),
+  ]);
+  assert.deepEqual(sorted.map((entry) => entry.number), [1, 3, 2]);
 });
 
 test('正文没有游戏名时用 issue 标题兜底，没有结果评论时摘要为空', () => {

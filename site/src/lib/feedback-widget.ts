@@ -4,7 +4,15 @@
 export const FEEDBACK_MARKER = '<!-- feedback-form:v1 -->';
 export const FEEDBACK_ISSUE_REPO = 'yuangames/yuangames.github.io';
 
-export const FEEDBACK_TYPES = ['游戏资料', '模组', '修改器', '攻略', '站点问题', '其他'];
+// 反馈类型的唯一有序枚举：value 进 issue 正文，labelKey 指向 i18n 文案。
+export const FEEDBACK_TYPE_OPTIONS = [
+  { value: '游戏资料', labelKey: 'feedbackTypeGame' },
+  { value: '模组', labelKey: 'feedbackTypeMod' },
+  { value: '修改器', labelKey: 'feedbackTypeTrainer' },
+  { value: '攻略', labelKey: 'feedbackTypeGuide' },
+  { value: '站点问题', labelKey: 'feedbackTypeSite' },
+  { value: '其他', labelKey: 'feedbackTypeOther' },
+] as const;
 
 export type FeedbackEntry = {
   game: string;
@@ -103,12 +111,11 @@ export function normalizeForMatch(value: string): string {
     .replace(/[^\p{L}\p{N}]+/gu, '');
 }
 
-// 按中文名 / 英文名 / appid 过滤，最多返回 limit 条（默认 50）。
-export function matchGames(
-  games: GameIndexEntry[],
-  query: string,
-  limit = 50,
-): GameIndexEntry[] {
+// 选项上限：匹配再多也只渲染前 50 条。
+export const MAX_OPTIONS = 50;
+
+// 按中文名 / 英文名 / appid 过滤，最多返回 MAX_OPTIONS 条。
+export function matchGames(games: GameIndexEntry[], query: string): GameIndexEntry[] {
   const needle = normalizeForMatch(query);
   if (!needle) return [];
 
@@ -131,7 +138,7 @@ export function matchGames(
 
   return scored
     .sort((a, b) => a.score - b.score || a.appid - b.appid)
-    .slice(0, limit)
+    .slice(0, MAX_OPTIONS)
     .map(({ game }) => game);
 }
 

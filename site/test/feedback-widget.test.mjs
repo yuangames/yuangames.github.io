@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {
   FEEDBACK_ISSUE_REPO,
   FEEDBACK_MARKER,
-  FEEDBACK_TYPES,
+  FEEDBACK_TYPE_OPTIONS,
   buildFeedbackUrl,
   buildIssueBody,
   buildIssueTitle,
@@ -42,7 +42,21 @@ const entry = {
 test('反馈标记与仓库与六种类型为固定契约', () => {
   assert.equal(FEEDBACK_MARKER, '<!-- feedback-form:v1 -->');
   assert.equal(FEEDBACK_ISSUE_REPO, 'yuangames/yuangames.github.io');
-  assert.deepEqual(FEEDBACK_TYPES, ['游戏资料', '模组', '修改器', '攻略', '站点问题', '其他']);
+  assert.deepEqual(
+    FEEDBACK_TYPE_OPTIONS.map((option) => option.value),
+    ['游戏资料', '模组', '修改器', '攻略', '站点问题', '其他'],
+  );
+  assert.deepEqual(
+    FEEDBACK_TYPE_OPTIONS.map((option) => option.labelKey),
+    [
+      'feedbackTypeGame',
+      'feedbackTypeMod',
+      'feedbackTypeTrainer',
+      'feedbackTypeGuide',
+      'feedbackTypeSite',
+      'feedbackTypeOther',
+    ],
+  );
 });
 
 test('buildIssueTitle 渲染 [反馈] 类型 · 游戏', () => {
@@ -151,6 +165,7 @@ test('三种语言的反馈键齐全且一致', () => {
     'feedbackContentPlaceholder',
     'feedbackSubmit',
     'feedbackClose',
+    'feedbackEsc',
   ];
   for (const key of required) {
     assert.ok(key in zhCN, `zh-CN 缺少 ${key}`);

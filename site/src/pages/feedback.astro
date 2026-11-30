@@ -8,8 +8,9 @@ import { site } from '../config';
 import { t } from '../i18n';
 import { formatDate } from '../lib/content';
 import {
+  sortFeedbackEntries,
   toFeedbackEntry,
-  type FeedbackEntry,
+  type FeedbackListEntry,
   type FeedbackStatus,
   type GithubComment,
   type GithubIssue,
@@ -64,7 +65,7 @@ async function fetchAllComments(issues: GithubIssue[]): Promise<GithubComment[][
   return results;
 }
 
-let entries: FeedbackEntry[] = [];
+let entries: FeedbackListEntry[] = [];
 let loadFailed = false;
 
 if (!token) {
@@ -78,7 +79,9 @@ if (!token) {
     // 标签过滤仍可能带回 PR，列表只收 issue。
     const feedbackIssues = issues.filter((issue) => !issue.pull_request);
     const comments = await fetchAllComments(feedbackIssues);
-    entries = feedbackIssues.map((issue, index) => toFeedbackEntry(issue, comments[index]));
+    entries = sortFeedbackEntries(
+      feedbackIssues.map((issue, index) => toFeedbackEntry(issue, comments[index])),
+    );
   } catch {
     entries = [];
     loadFailed = true;

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { compareOutcome, applyPendingName } from '../src/result.js';
+import { compareOutcome, applyPendingName, parseNameMap } from '../src/result.js';
 
 const mapping = (overrides = {}) => ({
   appid: '526870',
@@ -74,6 +74,27 @@ test('两侧页面均为空时只比较映射', () => {
     after: { pageFile: null, mappingEntry: mapping({ nameEn: 'Factorio 2' }) },
   });
   assert.equal(outcome, 'mapping-updated');
+});
+
+test('parseNameMap 从原始文本恢复 confirmed 与 pending', () => {
+  const map = parseNameMap(
+    JSON.stringify({ confirmed: { factorio: '异星工厂' }, pending: { witcher: '巫师' } }),
+  );
+  assert.deepEqual(map, {
+    confirmed: { factorio: '异星工厂' },
+    pending: { witcher: '巫师' },
+  });
+});
+
+test('parseNameMap 兼容旧版 names 分区', () => {
+  const map = parseNameMap(JSON.stringify({ names: { factorio: '异星工厂' } }));
+  assert.deepEqual(map, { confirmed: { factorio: '异星工厂' }, pending: {} });
+});
+
+test('parseNameMap 文件缺失或内容非法时返回 null，由调用方回退', () => {
+  assert.equal(parseNameMap(null), null);
+  assert.equal(parseNameMap(undefined), null);
+  assert.equal(parseNameMap('{ 不是 JSON'), null);
 });
 
 test('applyPendingName 写入 pending[nameKey(nameEn)]', () => {

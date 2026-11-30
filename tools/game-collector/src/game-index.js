@@ -2,7 +2,6 @@
 // 站点不读 tools/（ADR-0008），只消费这里生成的 site/src/data/game-index.json。
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { config } from './config.js';
 
 const asString = (value) => (value == null ? '' : String(value));
 
@@ -34,6 +33,3 @@ export async function writeGameIndex(file, games, state, { mkdir = fs.mkdir, wri
   await writeFile(file, `${JSON.stringify(index, null, 2)}\n`, 'utf8');
   return index;
 }
-
-export const saveGameIndex = (games, state, file = config.paths.siteData.gameIndex, options = {}) =>
-  writeGameIndex(file, games, state, options);
