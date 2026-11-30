@@ -31,11 +31,24 @@ export const config = {
     timeoutMs: 90_000,
   },
 
+  mapping: {
+    // 每日扫 Steam 发售列表的页数；单页上限实测 100 条。
+    steamListPages: int(process.env.COLLECTOR_MAPPING_PAGES, 3),
+    steamPageSize: 100,
+    // 商店接口按社区惯例约 1 req/s，加指数退避。
+    requestIntervalMs: 1_000,
+    // 已收录条目超过这个天数才回补，避免每天重刷全部 appdetails。
+    refreshAfterDays: 7,
+    gamerskyUrl: 'https://www.gamersky.com/z/list_hot/',
+  },
+
   paths: {
     articles: path.join(repoRoot, 'site', 'src', 'content', 'articles'),
     assets: path.join(repoRoot, 'site', 'src', 'assets', 'games'),
     stateFile: path.join(repoRoot, 'tools', 'game-collector', 'state.json'),
     nameMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'name-map.json'),
+    gameList: path.join(repoRoot, 'tools', 'game-collector', 'data', 'game-list.json'),
+    comingSoon: path.join(repoRoot, 'tools', 'game-collector', 'data', 'coming-soon.json'),
     genreMap: path.join(repoRoot, 'tools', 'game-collector', 'data', 'genre-map.json'),
     majorStudios: path.join(repoRoot, 'tools', 'game-collector', 'data', 'major-studios.json'),
     confirmed3A: path.join(repoRoot, 'tools', 'game-collector', 'data', 'confirmed-3a.json'),
