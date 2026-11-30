@@ -6,7 +6,7 @@
 
 | 名称 | 必需性 | 用途与失败语义 |
 | --- | --- | --- |
-| `COLLECTOR_PUSH_TOKEN` | 正式运行必需 | 用于把文章、图片与 `state.json` 推送到 `main`，并由 PAT 身份触发 `Deploy to GitHub Pages`。推荐 classic PAT 的 `repo` 权限（至少仓库 Contents: Read and write）。为空或 PAT 推送失败时，`Commit and push` 必须非零退出；禁止回退 `GITHUB_TOKEN` 后假报成功，也不得回显令牌。 |
+| `COLLECTOR_PUSH_TOKEN` | 正式运行必需 | 用于把文章、图片与 `state.json` 推送到 `main`，并由 PAT 身份触发 `Deploy to GitHub Pages`。推荐 classic PAT 的 `repo` 权限（至少仓库 Contents: Read and write）。为空或 PAT 推送失败时，`Commit and push` 必须非零退出；禁止回退 `GITHUB_TOKEN` 后假报成功，也不得回显令牌。反馈 workflow 也复用该 PAT 派发 `repository_dispatch`（触发采集器与 `deploy.yml`）并推送配额等状态文件。 |
 | `COLLECTOR_LLM_BASE_URL` | 自动翻译简介时必需 | OpenAI 兼容接口地址；采集器在其后追加 `/chat/completions`。 |
 | `COLLECTOR_LLM_API_KEY` | 自动翻译简介时必需 | 上述接口的密钥，仅作为请求凭据使用，不得输出。 |
 | `COLLECTOR_LLM_MODEL` | 自动翻译简介时必需 | 上述接口使用的模型名称。 |
