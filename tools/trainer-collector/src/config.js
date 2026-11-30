@@ -13,5 +13,7 @@ export const config = {
     articles: path.join(root, 'site/src/content/articles'),
     assets: path.join(root, 'site/src/assets/trainers'),
     stateFile: path.join(root, 'tools/trainer-collector/state.json'),
+    gameListFile: path.join(root, 'tools/game-collector/data/game-list.json'),
+    publishedStateFile: path.join(root, 'tools/game-collector/state.json'),
   },
 };

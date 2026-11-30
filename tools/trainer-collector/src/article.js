@@ -34,7 +34,8 @@ export function renderTrainerArticle({ trainer, slug, date }) {
     `heroFocus: 'center'`,
     `format: 'brief'`,
     'featured: false',
-    trainer.gameName ? `game: ${scalar(trainer.gameName)}` : null,
+    const gameRef = trainer.gameSlug || trainer.gameName;
+    gameRef ? `game: ${scalar(gameRef)}` : null,
     trainer.modAuthor ? `modAuthor: ${scalar(trainer.modAuthor)}` : null,
     trainer.sourceName ? `sourceName: ${scalar(trainer.sourceName)}` : null,
     trainer.sourceUrl ? `sourceUrl: ${scalar(trainer.sourceUrl)}` : null,

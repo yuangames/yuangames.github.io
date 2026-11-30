@@ -73,6 +73,8 @@ export const config = {
     stateFile: path.join(repoRoot, 'tools', 'mod-collector', 'state.json'),
     sourcesFile: path.join(repoRoot, 'tools', 'mod-collector', 'data', 'sources.json'),
     aliasesFile: path.join(repoRoot, 'tools', 'mod-collector', 'data', 'game-aliases.json'),
+    gameListFile: path.join(repoRoot, 'tools', 'game-collector', 'data', 'game-list.json'),
+    publishedStateFile: path.join(repoRoot, 'tools', 'game-collector', 'state.json'),
     // 跨源合并的人工复核清单（工单 06）。
     mergeReviewFile: path.join(repoRoot, 'tools', 'mod-collector', 'data', 'merge-review.json'),
   },

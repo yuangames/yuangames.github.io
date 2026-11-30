@@ -8,6 +8,7 @@ import { renderTrainerArticle, writeArticle, slugify } from './article.js';
 import { fetchTrainerCover } from './images.js';
 import { trainerQualityReasons } from './quality.js';
 import { hashTrainer, loadState, saveState, trainerKey } from './state.js';
+import { loadGameContext, resolveGameSlug } from './games.js';
 
 const HELP_TEXT = `用法：node src/index.js [--dry-run] [--limit <n>] [--pages <n>] [--json]
   --dry-run   只输出报告，不写文章、图片与 state
@@ -52,12 +53,13 @@ async function collectCandidates(pages) {
   return candidates;
 }
 
-const buildTrainer = (detail, cover) => {
+const buildTrainer = (detail, cover, gameSlug = '') => {
   const downloadLinks = [trainerDownloadLink({ url: detail.url })].filter(Boolean);
   return {
     title: detail.title.replace(/\s*Trainer\s*$/i, ''),
     deck: detail.descriptionParagraphs[0] || `${detail.gameName} 修改器`,
     gameName: detail.gameName,
+    gameSlug,
     modAuthor: detail.author || 'FLiNG',
     sourceName: 'FLiNG Trainer',
     sourceUrl: detail.url,
@@ -81,6 +83,7 @@ async function main() {
     return;
   }
   const state = await loadState();
+  const gameContext = await loadGameContext(config.paths.gameListFile, config.paths.publishedStateFile);
   const pages = args.pages || config.listPages;
   const limit = args.limit || config.limit;
   const candidates = await collectCandidates(pages);
@@ -99,7 +102,11 @@ async function main() {
       report.skipped.push({ sourceId: candidate.sourceId, reasons: ['missing:fields'] });
       continue;
     }
-    const trainer = buildTrainer(detail, detail.cover || candidate.cover);
+    const trainer = buildTrainer(
+      detail,
+      detail.cover || candidate.cover,
+      resolveGameSlug({ gameName: detail.gameName }, gameContext)?.slug ?? '',
+    );
     const reasons = trainerQualityReasons(trainer);
     if (reasons.length > 0) {
       state.abandoned[trainerKey(candidate.sourceId)] = { reason: reasons.join(','), at: today() };
@@ -149,7 +156,11 @@ async function main() {
     const html = await fetchText(candidate.url);
     const detail = parseDetail(html, candidate.url);
     if (!detail.title || !detail.gameName || !detail.publishedAt) continue;
-    const trainer = buildTrainer(detail, detail.cover || candidate.cover);
+    const trainer = buildTrainer(
+      detail,
+      detail.cover || candidate.cover,
+      resolveGameSlug({ gameName: detail.gameName }, gameContext)?.slug ?? '',
+    );
     const reasons = trainerQualityReasons(trainer);
     if (reasons.length > 0) continue;
     const nextHash = hashTrainer(trainer);

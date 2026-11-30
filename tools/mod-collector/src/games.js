@@ -97,3 +97,58 @@ export async function loadAliases(file) {
     throw error;
   }
 }
+
+/** 游戏基础映射缺失或损坏时视为无补强，不阻断 mod 采集。 */
+export async function loadMapping(file) {
+  try {
+    const data = JSON.parse(await fs.readFile(file, 'utf8'));
+    return Array.isArray(data.games) ? data.games : [];
+  } catch {
+    return [];
+  }
+}
+
+/** game-collector 的发布记录：appid -> 站内 slug。 */
+export async function loadPublishedSlugs(file) {
+  try {
+    const data = JSON.parse(await fs.readFile(file, 'utf8'));
+    const result = new Map();
+    for (const [appid, record] of Object.entries(data.games ?? {})) {
+      if (record?.slug) result.set(String(appid), record.slug);
+    }
+    return result;
+  } catch {
+    return new Map();
+  }
+}
+
+/**
+ * 把映射中已发布到站内的游戏并入索引；同一 slug 以已发布文章为准，
+ * 避免同名条目在 matchGame 里被误判为歧义。
+ */
+export function buildMappingIndex(entries, published, index = []) {
+  const known = new Set(index.map((game) => game.slug));
+  const merged = [];
+  for (const entry of entries) {
+    if (entry.appid == null || entry.delisted === true) continue;
+    const slug = published.get(String(entry.appid));
+    if (!slug || known.has(slug)) continue;
+    known.add(slug);
+    merged.push({
+      slug,
+      title: entry.nameCn || entry.nameEn || '',
+      subtitle: entry.nameEn || '',
+      appid: String(entry.appid),
+    });
+  }
+  return merged;
+}
+
+/** 读取映射与发布记录并生成补强索引。 */
+export async function loadMappingIndex(mappingFile, publishedStateFile, index = []) {
+  return buildMappingIndex(
+    await loadMapping(mappingFile),
+    await loadPublishedSlugs(publishedStateFile),
+    index,
+  );
+}

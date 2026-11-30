@@ -7,7 +7,7 @@ import path from 'node:path';
 import { config } from './config.js';
 import { fetchJson, fetchText, downloadBuffer, resolveRedirect } from './http.js';
 import { resolveAdapter } from './channels/index.js';
-import { loadGameIndex, loadAliases, matchGame } from './games.js';
+import { loadGameIndex, loadAliases, matchGame, loadMappingIndex } from './games.js';
 import { buildCandidateReport, renderCandidateReport } from './report.js';
 import { readSources, selectSources } from './sources.js';
 import { filterDownloadLinks } from './download.js';
@@ -273,6 +273,7 @@ export async function run({
   stdout = console.log,
   json = false,
   gameIndex,
+  mappingIndex,
   aliases,
   state: incomingState,
   stateFile = config.paths.stateFile,
@@ -286,7 +287,11 @@ export async function run({
   today = new Date().toISOString().slice(0, 10),
 } = {}) {
   const adapter = adapterOverride ?? resolveAdapter(source.adapter ?? source.id);
-  const index = gameIndex ?? await loadGameIndex(articlesDir);
+  const baseIndex = gameIndex ?? await loadGameIndex(articlesDir);
+  // 注入 gameIndex 时不自动读映射，保持测试可控；默认路径用映射补强未覆盖的已发布游戏。
+  const mappedIndex = mappingIndex
+    ?? (gameIndex ? [] : await loadMappingIndex(config.paths.gameListFile, config.paths.publishedStateFile, baseIndex));
+  const index = [...baseIndex, ...mappedIndex];
   const aliasTable = aliases ?? await loadAliases(config.paths.aliasesFile);
   const state = incomingState ?? await loadStateFile({ file: stateFile });
   state.mods ??= {};
