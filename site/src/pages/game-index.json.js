@@ -2,23 +2,22 @@
 // 文件缺失（首次构建、投影尚未生成）时返回空数组，不阻断构建。
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 
-const gameIndexFile = path.join(
-  path.dirname(fileURLToPath(import.meta.url)),
-  '..',
-  'data',
-  'game-index.json',
-);
+// Astro 在构建期执行本端点，import.meta.url 指向打包产物而非源文件，因此以站点根为基准解析。
+const candidates = [
+  path.join(process.cwd(), 'src', 'data', 'game-index.json'),
+  path.join(process.cwd(), 'site', 'src', 'data', 'game-index.json'),
+];
 
 export async function GET() {
-  let data = [];
-  try {
-    data = JSON.parse(await fs.readFile(gameIndexFile, 'utf8'));
-  } catch {
-    data = [];
+  for (const file of candidates) {
+    try {
+      return new Response(await fs.readFile(file, 'utf8'), {
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      });
+    } catch {}
   }
-  return new Response(JSON.stringify(data), {
+  return new Response('[]', {
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
   });
 }
