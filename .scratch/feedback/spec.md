@@ -13,7 +13,7 @@
 - 站点纯静态，无后端。Issue 用预填 URL 创建：`https://github.com/yuangames/yuangames.github.io/issues/new?title=<encoded>&body=<encoded>&labels=feedback`；「自动」= 一键确认，提交者需 GitHub 账号。
 - **Issue 是唯一真相源**。站点构建期用 `GITHUB_TOKEN` 读 `feedback` 标签 issue 与最新结果评论，静态生成 `/feedback`；读取失败渲染空列表 + 提示，**不阻断构建**。
 - 复用现有 `COLLECTOR_PUSH_TOKEN`（classic PAT，`repo` scope）派发 `repository_dispatch`、推送 pending、触发部署。`workflow_dispatch` 需要 `workflow` scope，**不要使用**。
-- `deploy.yml` 与四个采集器（`collect` / `collect-guides` / `collect-mods` / `collect-modifiers`）都增加 `on: repository_dispatch: types: [feedback]`。
+- `deploy.yml` 订阅 `repository_dispatch: types: [feedback]`；四个采集器各自订阅自己的事件类型（`feedback-collect` / `feedback-guides` / `feedback-mods` / `feedback-modifiers`）。反馈流程按类型派发，只有对应采集器与部署响应，避免一次反馈触发全部采集器。
 - 站点不读 `tools/`：由采集器生成 `site/src/data/game-index.json` 投影（工单 02）。
 
 ## 反馈条目数据契约
@@ -96,7 +96,7 @@
 4. 打 `feedback:processing`，记录配额。
 5. 类型→采集器：`游戏资料→collect`、`模组→collect-mods`、`修改器→collect-modifiers`、`攻略→collect-guides`、`站点问题/其他→不触发`（直接 `feedback:done` + 评论）。
 6. 快照目标：记录 `site/src/content/articles/<slug>.md`（有页面）与 `game-list.json` 中该 appid 条目在当前 SHA 的内容。
-7. 用 PAT 调 `POST /repos/{owner}/{repo}/dispatches`，`event_type: feedback`，`client_payload: { issue, appid, slug, type }`。
+7. 用 PAT 调 `POST /repos/{owner}/{repo}/dispatches`，`event_type` 按类型选择（`feedback-collect` / `feedback-mods` / `feedback-modifiers` / `feedback-guides`），payload 带 issue 编号与游戏标识。
 8. 轮询 `gh run list --workflow <file> --event repository_dispatch --limit 5` 找到本轮 run，`gh run watch`，超时 60 分钟；失败 → `feedback:failed`。
 9. 结果判定：`git fetch origin main` 后对比快照与 `origin/main` 的页面文件/映射条目；输出 `page-updated` / `mapping-updated` / `none`。
 10. 中文名纠错：采集完成后写 `name-map.json` 的 `pending[nameKey(nameEn)] = suggestedNameCn` 并推送（有建议且 nameEn 非空）；英文名纠错只写进结果评论。

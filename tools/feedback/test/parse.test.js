@@ -10,6 +10,7 @@ import {
   hasMarker,
   parseFeedbackBody,
   TYPE_TO_WORKFLOW,
+  TYPE_TO_EVENT,
   buildIssueTitle,
   buildIssueBody,
 } from '../src/parse.js';
@@ -106,6 +107,20 @@ test('TYPE_TO_WORKFLOW 覆盖 6 种类型', () => {
     站点问题: null,
     其他: null,
   });
+});
+
+test('TYPE_TO_EVENT 与 TYPE_TO_WORKFLOW 一一对应', () => {
+  assert.deepEqual(TYPE_TO_EVENT, {
+    游戏资料: 'feedback-collect',
+    模组: 'feedback-mods',
+    修改器: 'feedback-modifiers',
+    攻略: 'feedback-guides',
+    站点问题: null,
+    其他: null,
+  });
+  for (const [type, workflow] of Object.entries(TYPE_TO_WORKFLOW)) {
+    assert.equal(TYPE_TO_EVENT[type] != null, workflow != null, type);
+  }
 });
 
 test('buildIssueTitle 渲染标题', () => {

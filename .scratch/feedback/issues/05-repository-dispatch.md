@@ -16,3 +16,4 @@
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。工单 06 的反馈 workflow 将用 PAT 派发这些事件。
 - 2026-11-30：已实现，提交 `81575db`；五个 workflow 均加 `repository_dispatch`，YAML 校验通过。
+- 2026-11-30（端到端后修正）：单一 `types: [feedback]` 会触发全部采集器（`repository_dispatch` 只按 event_type 过滤）。改为四个采集器各自订阅 `feedback-collect` / `feedback-guides` / `feedback-mods` / `feedback-modifiers`，`deploy.yml` 仍订阅 `feedback`。

@@ -16,7 +16,7 @@ on:
         default: ''
   # 反馈处理流程（feedback.yml）用 PAT 派发 feedback 事件；此时 inputs 为空，按默认参数执行
   repository_dispatch:
-    types: [feedback]
+    types: [feedback-guides]
 
 permissions:
   contents: write

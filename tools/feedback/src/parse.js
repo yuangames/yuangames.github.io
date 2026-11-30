@@ -10,6 +10,17 @@ export const TYPE_TO_WORKFLOW = Object.freeze({
   其他: null,
 });
 
+// repository_dispatch 的 event_type：每个采集器只订阅自己的事件，避免一次反馈触发全部采集器。
+// deploy.yml 仍订阅通用的 `feedback`，由反馈流程末尾显式触发重建。
+export const TYPE_TO_EVENT = Object.freeze({
+  游戏资料: 'feedback-collect',
+  模组: 'feedback-mods',
+  修改器: 'feedback-modifiers',
+  攻略: 'feedback-guides',
+  站点问题: null,
+  其他: null,
+});
+
 const TYPES = Object.keys(TYPE_TO_WORKFLOW);
 
 const FIELDS = [

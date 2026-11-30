@@ -10,6 +10,7 @@ import {
   hasMarker,
   parseFeedbackBody,
   TYPE_TO_WORKFLOW,
+  TYPE_TO_EVENT,
   RESULT_MARKER,
 } from '../src/parse.js';
 import {
@@ -135,6 +136,7 @@ async function decide(issueNumber) {
   entry.slug = safeSlug(entry.slug);
 
   const workflow = TYPE_TO_WORKFLOW[entry.type] ?? null;
+  const event = TYPE_TO_EVENT[entry.type] ?? null;
   const state = await loadQuotaState();
   const quota = checkQuota(state, Date.now());
 
@@ -168,6 +170,7 @@ async function decide(issueNumber) {
     issue: issueNumber,
     entry,
     workflow,
+    event,
     quota,
   };
 }
@@ -279,6 +282,7 @@ try {
       reason: result.reason,
       issue: String(result.issue ?? ''),
       workflow: result.workflow ?? '',
+      event: result.event ?? '',
       appid: result.entry?.appid ?? '',
       slug: result.entry?.slug ?? '',
       type: result.entry?.type ?? '',

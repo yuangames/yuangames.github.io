@@ -23,3 +23,4 @@
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。解析契约来自工单 01，采集器接入来自工单 05。
 - 2026-11-30：已实现，提交 `d06a90f`；`tools/feedback` 40/40 通过。
+- 2026-11-30（端到端后修正）：`Decide` 增加 `event` 输出，派发按 `TYPE_TO_EVENT` 选择 event_type；workflow 注入 `GH_TOKEN`。

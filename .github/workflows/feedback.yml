@@ -113,6 +113,7 @@ jobs:
           APPID: ${{ steps.decide.outputs.appid }}
           SLUG: ${{ steps.decide.outputs.slug }}
           TYPE: ${{ steps.decide.outputs.type }}
+          EVENT: ${{ steps.decide.outputs.event }}
         run: |
           set -euo pipefail
           if [ -z "${TOKEN}" ]; then
@@ -125,7 +126,7 @@ jobs:
             -H "Authorization: token ${TOKEN}" \
             -H "Accept: application/vnd.github+json" \
             -H "Content-Type: application/json" \
-            --data "{\"event_type\":\"feedback\",\"client_payload\":{\"issue\":${ISSUE},\"appid\":\"${APPID}\",\"slug\":\"${SLUG}\",\"type\":\"${TYPE}\"}}" \
+            --data "{\"event_type\":\"${EVENT}\",\"client_payload\":{\"issue\":${ISSUE},\"appid\":\"${APPID}\",\"slug\":\"${SLUG}\",\"type\":\"${TYPE}\"}}" \
             "https://api.github.com/repos/${GITHUB_REPOSITORY}/dispatches"
 
       - name: Wait for collector
