@@ -5,6 +5,7 @@ import '../styles/global.css';
 import SEO from '../components/common/SEO.astro';
 import Analytics from '../components/common/Analytics.astro';
 import DemoBar from '../components/common/DemoBar.astro';
+import FeedbackWidget from '../components/common/FeedbackWidget.astro';
 import ThemeToggle from '../components/common/ThemeToggle.astro';
 import BrandMark from '../components/common/BrandMark.astro';
 import Search from '../components/common/Search.astro';
@@ -64,6 +65,9 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
     </a>
 
     <DemoBar />
+
+    {/* 全站反馈入口：悬浮按钮 + <dialog>，挂在 header 之外，z-30 低于 sticky header 的 z-40。 */}
+    <FeedbackWidget />
 
     {/* One line, hairline rule under it. The desks are the navigation; there is nothing else
         in it, because everything else about this magazine is on the page below. */}
