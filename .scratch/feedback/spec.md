@@ -1,6 +1,6 @@
 # 游戏反馈入口 · 规格
 
-状态：已实现，7 张工单全部 resolved；代码审查修复见提交 `b68bb25`。
+状态：已实现，7 张工单全部 resolved；代码审查修复见 `b68bb25`，上线后修复见 `086ad01`（game-index 端点按站点根解析）与 `0edb741`（构建期显式传 `GITHUB_TOKEN`）。
 
 相关决策见 [ADR-0008](../../docs/adr/0008-game-mapping-source-and-identity.md)（站点构建期不读 `tools/`）与新增 [ADR-0009](../../docs/adr/0009-feedback-issue-backend.md)。
 
