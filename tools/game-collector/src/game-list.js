@@ -136,12 +136,22 @@ const compareEntries = (left, right) => {
   return String(left.nameCn ?? left.nameEn ?? '').localeCompare(String(right.nameCn ?? right.nameEn ?? ''), 'zh');
 };
 
+// 参与「内容是否变化」判定的字段；updatedAt 本身不算内容。
+const CONTENT_FIELDS = [
+  'nameEn', 'nameCn', 'nameCnSource', 'releaseDate', 'platforms', 'genres',
+  'categories', 'singlePlayer', 'gamerskyUrl', 'delisted', 'matchStatus',
+];
+
+const sameContent = (left, right) =>
+  CONTENT_FIELDS.every((field) => JSON.stringify(left[field] ?? null) === JSON.stringify(right[field] ?? null));
+
 /**
  * 合并写入：按主键只增不删，下架标记保留；
- * 已有可信中文名不会被游民或机翻来源覆盖。
+ * 已有可信中文名不会被游民或机翻来源覆盖；内容无变化时不刷新 updatedAt，重复运行不产生 diff。
  */
-export function upsertGames(list, incoming, { today = new Date().toISOString().slice(0, 10) } = {}) {
+export function upsertGames(list, incoming, { today = new Date().toISOString().slice(0, 10), touchUpdatedAt = false } = {}) {
   const byKey = new Map(list.games.map((entry) => [entryKey(entry), entry]));
+  let changed = false;
   for (const entry of incoming) {
     const key = entryKey(entry);
     const previous = byKey.get(key);
@@ -152,12 +162,17 @@ export function upsertGames(list, incoming, { today = new Date().toISOString().s
       merged.nameCn = previous.nameCn;
       merged.nameCnSource = previous.nameCnSource;
     }
-    merged.updatedAt = entry.updatedAt ?? today;
+    if (!touchUpdatedAt && previous && sameContent(previous, merged)) {
+      merged.updatedAt = previous.updatedAt;
+    } else {
+      merged.updatedAt = entry.updatedAt ?? today;
+      changed = true;
+    }
     byKey.set(key, merged);
   }
   return {
     ...list,
-    updatedAt: today,
+    updatedAt: changed ? today : list.updatedAt,
     games: [...byKey.values()].sort(compareEntries),
   };
 }

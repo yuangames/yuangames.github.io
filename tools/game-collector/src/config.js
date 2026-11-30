@@ -39,6 +39,9 @@ export const config = {
     requestIntervalMs: 1_000,
     // 已收录条目超过这个天数才回补，避免每天重刷全部 appdetails。
     refreshAfterDays: 7,
+    // 单轮回补与英文名补齐的上限，防止映射规模变大后拖垮任务。
+    refreshLimit: int(process.env.COLLECTOR_MAPPING_REFRESH_LIMIT, 200),
+    enrichLimit: int(process.env.COLLECTOR_MAPPING_ENRICH_LIMIT, 20),
     gamerskyUrl: 'https://www.gamersky.com/z/list_hot/',
   },
 

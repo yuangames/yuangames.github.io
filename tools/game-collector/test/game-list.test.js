@@ -123,6 +123,14 @@ test('可信中文名不会被游民或机翻来源覆盖', () => {
   assert.equal(third.games[0].nameCn, '赛博朋克2077 官方译名');
 });
 
+test('内容无变化时重复合并不产生 diff', () => {
+  const first = upsertGames({ updatedAt: '', games: [] }, [game({ updatedAt: '2026-11-30' })], { today: '2026-11-30' });
+  const second = upsertGames(first, [game({ updatedAt: '2026-12-01' })], { today: '2026-12-01' });
+  assert.equal(second.games[0].updatedAt, '2026-11-30');
+  assert.equal(second.updatedAt, '2026-11-30');
+  assert.equal(JSON.stringify(second), JSON.stringify(first));
+});
+
 test('来源可信度判定与主键口径', () => {
   assert.equal(isTrustedSource('steam'), true);
   assert.equal(isTrustedSource('gamersky'), false);

@@ -16,7 +16,8 @@ git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 mkdir -p site/src/content/articles site/src/assets/games
 git add -- site/src/content/articles site/src/assets/games \
-  tools/game-collector/state.json tools/game-collector/data/name-map.json
+  tools/game-collector/state.json tools/game-collector/data/name-map.json \
+  tools/game-collector/data/game-list.json tools/game-collector/data/coming-soon.json
 if git diff --cached --quiet; then
   echo '没有变更，跳过提交'
   exit 0

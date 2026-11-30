@@ -14,7 +14,8 @@ import { hashGame, loadState, saveState } from './state.js';
 import { lookupWikiName } from './wiki.js';
 import { candidatesFromLlm, translateDescriptionParagraphs, translateFromService } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
-import { findByName as findMappingByName, isTrustedSource, loadGameList } from './game-list.js';
+import { findByName as findMappingByName, isTrustedSource, loadComingSoon, loadGameList } from './game-list.js';
+import { updateMapping } from './mapping.js';
 import { gameReviewReasons, publicationReady, requiredGameReasons } from './quality.js';
 export { gameReviewReasons } from './quality.js';
 import { hasRequirements } from './requirements.js';
@@ -582,6 +583,25 @@ async function main() {
   const result = await runDaily(report, entries, state, nameTable, {
     dryRun, limit: config.perRunLimit, taken, mapping,
   });
+
+  // 映射更新失败只记录原因并保留旧数据，不影响本轮游戏发布与推送。
+  let mappingReport;
+  try {
+    mappingReport = await updateMapping({
+      mapping,
+      comingSoon: await loadComingSoon(),
+      nameTable,
+      dryRun,
+      today: today(),
+    });
+  } catch (error) {
+    mappingReport = { ok: false, errors: [{ stage: 'mapping', reason: error.message }] };
+  }
+  console.log(`[mapping] ${JSON.stringify(mappingReport)}`);
+  if (!mappingReport.ok) {
+    console.error(`[mapping] 部分来源失败，已保留旧数据：${JSON.stringify(mappingReport.errors)}`);
+  }
+
   state.seeded = true;
   console.log(`[run] ${JSON.stringify(result)}${dryRun ? '（dry-run）' : ''}`);
 

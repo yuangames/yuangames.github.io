@@ -97,7 +97,7 @@ const defaultNow = () => new Date().toISOString().slice(0, 10);
 // 退避统一由本模块负责，默认不再叠加 http.js 内部的重试。
 const defaultFetchJson = (url) => fetchJson(url, {}, 0);
 
-function appDetailsUrl(appid, language) {
+export function appDetailsUrl(appid, language) {
   const url = new URL(DETAILS_URL);
   url.searchParams.set('appids', String(appid));
   url.searchParams.set('l', language);

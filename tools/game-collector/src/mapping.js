@@ -1,0 +1,193 @@
+// 每日映射增量：Steam 新发售列表 + 游民快照，并按周回补已收录条目。
+// 任一来源失败只记录原因并保留旧数据，不阻断游戏发布主流程。
+import { pathToFileURL } from 'node:url';
+import { config } from './config.js';
+import { fetchJson, fetchText } from './http.js';
+import { appDetailsUrl, buildMappingEntry, collectNewReleases, parseAppDetails } from './steam-list.js';
+import { collectGamersky } from './gamersky.js';
+import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
+import { toIsoDate } from './steam.js';
+import {
+  entryKey,
+  loadComingSoon,
+  loadGameList,
+  saveComingSoon,
+  saveGameList,
+  upsertGames,
+} from './game-list.js';
+
+const defaultSleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const defaultToday = () => new Date().toISOString().slice(0, 10);
+
+const daysSince = (from, to) => {
+  const start = Date.parse(from);
+  const end = Date.parse(to);
+  if (Number.isNaN(start) || Number.isNaN(end)) return Number.POSITIVE_INFINITY;
+  return Math.floor((end - start) / 86_400_000);
+};
+
+const defaultFetchDetails = async (appid, language) =>
+  parseAppDetails(await fetchJson(appDetailsUrl(appid, language)), appid);
+
+/** 游民命中但缺英文名时补一次；失败保留空串，不阻断。 */
+async function withEnglishName(entries, { fetchDetails, wait, limit, intervalMs }) {
+  const result = [];
+  let used = 0;
+  for (const entry of entries) {
+    if (entry.nameEn || used >= limit) {
+      result.push(entry);
+      continue;
+    }
+    used += 1;
+    try {
+      const en = await fetchDetails(entry.appid, 'english');
+      result.push(en?.name ? { ...entry, nameEn: en.name } : entry);
+    } catch {
+      result.push(entry);
+    }
+    await wait(intervalMs);
+  }
+  return result;
+}
+
+/** 回补单条已收录游戏；已下架或取不到资料时返回 null，保留旧条目。 */
+async function refreshEntry(entry, { fetchDetails, wait, today, intervalMs }) {
+  const cn = await fetchDetails(entry.appid, 'schinese');
+  await wait(intervalMs);
+  const en = await fetchDetails(entry.appid, 'english');
+  if (!cn || !en || cn.releaseDate.comingSoon) return null;
+  const releaseDate = toIsoDate(cn.releaseDate.date);
+  if (!releaseDate) return null;
+  return {
+    ...buildMappingEntry({ appid: entry.appid, cn, en, releaseDate, today }),
+    gamerskyUrl: entry.gamerskyUrl ?? '',
+    delisted: entry.delisted === true,
+    ...(entry.matchStatus ? { matchStatus: entry.matchStatus } : {}),
+  };
+}
+
+/**
+ * 一轮映射更新。Steam 与游民各自容错；游民结构变化会进 errors 并保留旧数据。
+ * 返回报告，不改调用方传入的对象本身。
+ */
+export async function updateMapping({
+  mapping,
+  comingSoon,
+  nameTable,
+  today = defaultToday(),
+  dryRun = false,
+  fetchJson: requestJson = fetchJson,
+  fetchText: requestText = fetchText,
+  sleep: wait = defaultSleep,
+  pages = config.mapping.steamListPages,
+  refreshAfterDays = config.mapping.refreshAfterDays,
+  refreshLimit = config.mapping.refreshLimit,
+  enrichLimit = config.mapping.enrichLimit,
+  intervalMs = config.mapping.requestIntervalMs,
+  fetchDetails = defaultFetchDetails,
+  steamCollector = collectNewReleases,
+  gamerskyCollector = collectGamersky,
+  saveMain = saveGameList,
+  saveSoon = saveComingSoon,
+} = {}) {
+  const errors = [];
+  const knownAppids = [...mapping.games, ...comingSoon.games]
+    .map((entry) => entry.appid)
+    .filter((appid) => appid != null)
+    .map(String);
+
+  let steamEntries = [];
+  try {
+    const result = await steamCollector({
+      pages,
+      knownAppids,
+      fetchJson: requestJson,
+      sleep: wait,
+      now: () => today,
+    });
+    steamEntries = result.entries ?? [];
+  } catch (error) {
+    errors.push({ stage: 'steam', reason: error.message });
+  }
+
+  let gamersky = { main: [], comingSoon: [], pending: [], unmatched: [] };
+  try {
+    const html = await requestText(config.mapping.gamerskyUrl);
+    gamersky = await gamerskyCollector({
+      html,
+      games: [...mapping.games, ...comingSoon.games],
+      fetchJson: requestJson,
+      sleep: wait,
+      now: () => today,
+    });
+  } catch (error) {
+    errors.push({ stage: 'gamersky', reason: error.message });
+  }
+
+  const gamerskyMain = await withEnglishName(gamersky.main ?? [], {
+    fetchDetails,
+    wait,
+    limit: enrichLimit,
+    intervalMs,
+  });
+
+  const beforeMain = new Set(mapping.games.map((entry) => entryKey(entry)));
+  const beforeSoon = new Set(comingSoon.games.map((entry) => entryKey(entry)));
+
+  let nextMain = upsertGames(mapping, [...steamEntries, ...gamerskyMain], { today });
+  let nextSoon = upsertGames(comingSoon, gamersky.comingSoon ?? [], { today });
+
+  const stale = nextMain.games
+    .filter((entry) => daysSince(entry.updatedAt, today) >= refreshAfterDays)
+    .slice(0, refreshLimit);
+  const refreshed = [];
+  for (const entry of stale) {
+    try {
+      const updated = await refreshEntry(entry, { fetchDetails, wait, today, intervalMs });
+      if (updated) refreshed.push(updated);
+    } catch (error) {
+      errors.push({ stage: 'refresh', appid: entry.appid, reason: error.message });
+    }
+  }
+  if (refreshed.length) {
+    nextMain = upsertGames(nextMain, refreshed, { today, touchUpdatedAt: true });
+  }
+
+  let pendingAdded = 0;
+  for (const item of gamersky.pending ?? []) {
+    if (nameTable && absorbName(nameTable, item.nameEn || '', item.nameCn, 'gamersky')) pendingAdded += 1;
+  }
+
+  if (!dryRun) {
+    await saveMain(nextMain);
+    await saveSoon(nextSoon);
+  }
+
+  return {
+    ok: errors.length === 0,
+    added: nextMain.games.filter((entry) => !beforeMain.has(entryKey(entry))).length,
+    soonAdded: nextSoon.games.filter((entry) => !beforeSoon.has(entryKey(entry))).length,
+    refreshed: refreshed.length,
+    pendingAdded,
+    unmatched: gamersky.unmatched?.length ?? 0,
+    errors,
+  };
+}
+
+async function main() {
+  const dryRun = process.argv.includes('--dry-run');
+  const mapping = await loadGameList();
+  const comingSoon = await loadComingSoon();
+  const nameTable = await loadNameMap();
+  const report = await updateMapping({ mapping, comingSoon, nameTable, dryRun });
+  if (!dryRun) await saveNameMap(nameTable);
+  console.log(`[mapping] ${JSON.stringify(report)}${dryRun ? '（dry-run）' : ''}`);
+  if (!report.ok) process.exitCode = 1;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
+}

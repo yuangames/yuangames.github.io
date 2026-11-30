@@ -24,6 +24,8 @@ async function repository(t) {
   await fs.mkdir(path.join(cwd, 'tools', 'game-collector', 'data'), { recursive: true });
   await fs.writeFile(path.join(cwd, 'tools', 'game-collector', 'state.json'), '{}\n');
   await fs.writeFile(path.join(cwd, 'tools', 'game-collector', 'data', 'name-map.json'), '{}\n');
+  await fs.writeFile(path.join(cwd, 'tools', 'game-collector', 'data', 'game-list.json'), '{"games":[]}\n');
+  await fs.writeFile(path.join(cwd, 'tools', 'game-collector', 'data', 'coming-soon.json'), '{"games":[]}\n');
   git(cwd, ['add', '.']);
   git(cwd, ['-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '-qm', 'fixture']);
   return cwd;
@@ -67,6 +69,7 @@ test('采集工作流保留定时、dry-run、默认限额并在发布前运行�
   assert.match(text, /cron: '17 16 \* \* \*'/);
   assert.match(text, /COLLECTOR_LIST_PAGES: \$\{\{ vars\.COLLECTOR_LIST_PAGES \|\| '8' \}\}/);
   assert.match(text, /COLLECTOR_LIMIT: \$\{\{ inputs\.limit \|\| vars\.COLLECTOR_LIMIT \|\| '10' \}\}/);
+  assert.match(text, /COLLECTOR_MAPPING_PAGES: \$\{\{ vars\.COLLECTOR_MAPPING_PAGES \|\| '3' \}\}/);
   // 四个采集工作流的手动触发参数统一为 dry_run + limit。
   assert.match(text, /limit:\s*\n\s*description: '单轮最多发布或更新几条/);
   assert.match(text, /node src\/index\.js \$\{\{ inputs\.dry_run && '--dry-run' \|\| '' \}\}/);
@@ -108,6 +111,23 @@ test('PAT push 失败明确退出且不回退 GITHUB_TOKEN', async (t) => {
   assert.match(committed, /site\/src\/content\/articles\/game\.md/);
   assert.match(committed, /site\/src\/assets\/games\/game\/cover\.webp/);
   assert.match(committed, /tools\/game-collector\/data\/name-map\.json/);
+});
+
+test('映射文件有变化时随同一次提交推送', async (t) => {
+  const cwd = await repository(t);
+  await fs.writeFile(
+    path.join(cwd, 'tools/game-collector/data/game-list.json'),
+    '{"games":[{"appid":"1","nameEn":"One","nameCn":"一款"}]}\n',
+  );
+  await fs.writeFile(
+    path.join(cwd, 'tools/game-collector/data/coming-soon.json'),
+    '{"games":[{"nameEn":"","nameCn":"二款","matchStatus":"unmatched"}]}\n',
+  );
+  const result = await runScript(cwd, token, true);
+  assert.equal(result.status, 1);
+  const committed = git(cwd, ['show', '--pretty=format:', '--name-only', 'HEAD']).stdout;
+  assert.match(committed, /tools\/game-collector\/data\/game-list\.json/);
+  assert.match(committed, /tools\/game-collector\/data\/coming-soon\.json/);
 });
 
 test('无暂存变更时跳过提交且仍先创建文章与素材目录', async (t) => {

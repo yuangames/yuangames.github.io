@@ -67,6 +67,8 @@ jobs:
           COLLECTOR_LIST_PAGES: ${{ vars.COLLECTOR_LIST_PAGES || '8' }}
           # 手动触发的 limit 优先于仓库变量，最后回落到采集器默认。
           COLLECTOR_LIMIT: ${{ inputs.limit || vars.COLLECTOR_LIMIT || '10' }}
+          # 每日映射扫描的 Steam 发售列表页数；单页 100 条。
+          COLLECTOR_MAPPING_PAGES: ${{ vars.COLLECTOR_MAPPING_PAGES || '3' }}
           COLLECTOR_LLM_BASE_URL: ${{ secrets.COLLECTOR_LLM_BASE_URL }}
           COLLECTOR_LLM_API_KEY: ${{ secrets.COLLECTOR_LLM_API_KEY }}
           COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
