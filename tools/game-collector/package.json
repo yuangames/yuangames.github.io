@@ -11,6 +11,7 @@
     "collect": "node src/index.js",
     "refresh": "node src/refresh.js",
     "backfill": "node src/backfill.js",
+    "seed": "node src/seed.js",
     "check": "node --test \"test/*.test.js\""
   },
   "dependencies": {

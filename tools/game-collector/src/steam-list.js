@@ -106,7 +106,7 @@ function appDetailsUrl(appid, language) {
 }
 
 /** 中英文 appdetails 合成一条映射条目；中文名与英文名相同说明未本地化，不标 nameCnSource。 */
-function toEntry({ appid, cn, en, releaseDate, today }) {
+export function buildMappingEntry({ appid, cn, en, releaseDate = '', today }) {
   const nameEn = en.name || cn.name;
   const nameCn = cn.name || nameEn;
   return {
@@ -218,7 +218,7 @@ export async function collectNewReleases({
         continue;
       }
 
-      entries.push(toEntry({ appid: item.appid, cn, en, releaseDate, today }));
+      entries.push(buildMappingEntry({ appid: item.appid, cn, en, releaseDate, today }));
     }
     if (page.totalCount > 0 && start + page.items.length >= page.totalCount) break;
   }

@@ -405,6 +405,7 @@ test('toIsoDate 覆盖中/俄/英三种写法', () => {
   assert.equal(toIsoDate('18 мая 2015'), '2015-05-18');
   assert.equal(toIsoDate('19 нояб. 2027'), '2027-11-19');
   assert.equal(toIsoDate('May 18, 2015'), '2015-05-18');
+  assert.equal(toIsoDate('2015-05-18'), '2015-05-18');
   assert.equal(toIsoDate(' soon'), '');
 });
 

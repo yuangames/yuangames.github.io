@@ -142,6 +142,8 @@ const MONTHS = {
 /** "2015年5月18日" / "18 мая 2015" / "May 18, 2015" -> YYYY-MM-DD；解析不出返回空串。 */
 export function toIsoDate(text = '') {
   const value = text.trim().replace(/([A-Za-zА-Яа-я]+)\./g, '$1');
+  // Steam 偶尔直接返回 ISO 日期，原样保留。
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return value;
   let match = value.match(/(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日/);
   if (match) return `${match[1]}-${match[2].padStart(2, '0')}-${match[3].padStart(2, '0')}`;
 
