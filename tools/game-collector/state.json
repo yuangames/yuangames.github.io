@@ -3,11 +3,215 @@
   "seeded": true,
   "pool": [
     {
+      "sourceId": "1705",
+      "appid": "219990",
+      "title": "Grim Dawn",
+      "url": "https://byrutgame.org/1705-grim-dawn.html",
+      "downloads": 525063,
+      "topRank": null,
+      "maxDownloadGb": 20.62,
+      "releaseDate": "2016-02-25",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 3,
+      "reasonCodes": [
+        "download-size"
+      ],
+      "reasons": [
+        "任一下载规格达到 20.62GB，进入 8GB 候选"
+      ],
+      "year": 2016,
+      "sizeText": "20.62 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/a9b8fc2069_grim-dawn.webp",
+      "detail": {
+        "title": "Grim Dawn",
+        "url": "https://byrutgame.org/1705-grim-dawn.html",
+        "sourceVersion": "v 1.3.1.2 (95347) + DLC - Definitive Edition [Новая версия]",
+        "sourceUpdatedAt": "30 ноября 2026, 18:22",
+        "developer": "Crate Entertainment",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/a9b8fc2069_grim-dawn.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/grim-dawn-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/a9b8fc2069_grim-dawn.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/grim-dawn-logo.webp",
+        "descriptionParagraphs": [
+          "Мрачный рассвет в Grim Dawn показал, что ткани созданной вселенной слишком слабы, поэтому Каирн принял разбойников, бандитов, магов и кучу всякой твари и нежити в свои объятия. На территории Каирна наступили темные времена. Но после этого люди не бросили попытку атаковать врагов, и призвали в мир инопланетян. Они открыли для них порталы, и впустили несколько особей для получения эфира. Ясное дело, что для противников из другого мира были созданы специальные тюрьмы.",
+          "Под воздействием эфира люди становились на порядок сильнее, но полностью теряли контроль над собой. Их отправили вперед и с песней, лишь бы они убивали и грабили всё, на своём пути, постепенно освобождая мир от пришельцев и всякой нечисти. Однако люди перестали погибать под действием эфира, и прозвали себя расой Эфириалов. После этого часть наиболее способных людей поместили в специальную тюрьму созданную из Обелисков — единственных существ, на которых не распространяется повреждения от эфира. Здесь наш герой начинает своё путешествие.",
+          "Наша задача — уничтожить главный источник эфира, чтобы противники начали бороться с реальными врагами, а после этого в наших возможностях будет объединение с нежитью и тварями, лишь бы они забрали то, что им нужно, и ушли из Каирна навсегда. Внутри игрового процесса главным будет фарм и добыча ресурсов, которые выпадают из противников и редко валяются сами по себе. Это ролевая игра с примесью RPG от третьего лица, которая точно затянет вас надолго."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+        "downloadSizes": [
+          "20.62 ГБ",
+          "13.81 ГБ",
+          "10.34 ГБ",
+          "10.46 ГБ",
+          "8.95 ГБ",
+          "13.8 ГБ"
+        ],
+        "releaseText": "25 февр. 2016",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "Grim Dawn",
+      "nameEn": "Grim Dawn",
+      "developer": "Crate Entertainment",
+      "publisher": "Crate Entertainment",
+      "releaseText": "2016 年 2 月 25 日",
+      "releaseYear": 2016,
+      "criticRating": 83,
+      "steamRating": 89.8,
+      "steamReviewCount": 22625,
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "日语",
+          "俄语",
+          "简体中文",
+          "葡萄牙语 - 巴西",
+          "意大利语",
+          "韩语",
+          "越南语",
+          "波兰语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "日语",
+          "俄语",
+          "简体中文",
+          "葡萄牙语 - 巴西",
+          "意大利语",
+          "韩语",
+          "越南语",
+          "波兰语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "日语",
+          "俄语",
+          "简体中文",
+          "葡萄牙语 - 巴西",
+          "意大利语",
+          "韩语",
+          "越南语",
+          "波兰语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "Enter an apocalyptic fantasy world where humanity is on the brink of extinction, iron is valued above gold and trust is hard earned. This ARPG features complex character development, hundreds of unique items, crafting and quests with choice &amp; consequence.",
+      "platforms": [
+        "PC"
+      ],
+      "pcMinimum": {
+        "os": "Windows XP / Windows Vista / Windows 7 / Windows 8 / Windows 10",
+        "processor": "x86 compatible 2.3GHz or faster processor (Intel 2nd generation core i-series or equivalent)",
+        "memory": "2 GB RAM",
+        "graphics": "512MB NVIDIA GeForce 6800 series or ATI Radeon X800 series or better DirectX 版本: 9.0c",
+        "storage": "需要 5 GB 可用空间 声卡: DirectX 9.0c compatible 16-bit sound card",
+        "directx": "",
+        "notes": "4GB of memory is required to host multiplayer games",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 7 / Windows 10",
+        "processor": "x86 compatible 3.2GHz or faster processor (Intel 4th generation core i-series or better)",
+        "memory": "6 GB RAM",
+        "graphics": "1.5GB NVIDIA GeForce 500 series or ATI Radeon 6000 series or better DirectX 版本: 11 网络: 宽带互联网连接",
+        "storage": "需要 5 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/capsule_231x87.jpg?t=1791567021",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg?t=1791567021",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/219990/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/capsule_231x87.jpg?t=1791567021"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_163bf567dd0b246da53cf4d7d0724ac8d8a7e075.1920x1080.jpg?t=1791567021",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_7e12dbc4516313d3a89b83505be1de648e311bc7.1920x1080.jpg?t=1791567021",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_4ae08a6567d5595756cf62f51b234c06cb1a4f03.1920x1080.jpg?t=1791567021",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/ss_43dccbbb39253442ef98d9a7ef444ceff81780e8.1920x1080.jpg?t=1791567021"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/219990/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
+      "sourceVersion": "v 1.3.1.2 (95347) + DLC - Definitive Edition [Новая версия]",
+      "sourceUpdatedAt": "30 ноября 2026, 18:22",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-unavailable",
+      "tags": [
+        "动作",
+        "冒险",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "Crate Entertainment 开发、Crate Entertainment 发行，2016 年 2 月 25 日 发售的动作作品。",
+      "coverAlt": "Grim Dawn（Grim Dawn）官方封面图",
+      "reviewReasons": []
+    },
+    {
       "sourceId": "7848",
       "appid": "1332010",
       "title": "Stray",
       "url": "https://byrutgame.org/7848-stray.html",
-      "downloads": 1415988,
+      "downloads": 1416204,
       "topRank": 218,
       "maxDownloadGb": 6.2,
       "releaseDate": "2022-07-19",
@@ -81,7 +285,7 @@
       "releaseYear": 2022,
       "criticRating": 82,
       "steamRating": 93.7,
-      "steamReviewCount": 14164,
+      "steamReviewCount": 14166,
       "genres": [
         "冒险",
         "独立"
@@ -187,205 +391,11 @@
       "reviewReasons": []
     },
     {
-      "sourceId": "14439",
-      "appid": "1222670",
-      "title": "The Sims 4",
-      "url": "https://byrutgame.org/14439-the-sims-4.html",
-      "downloads": 1399562,
-      "topRank": 10,
-      "maxDownloadGb": 93.48,
-      "releaseDate": "2020-06-18",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250",
-        "download-size"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 10 名）",
-        "任一下载规格达到 93.48GB，进入 8GB 候选"
-      ],
-      "year": 2020,
-      "sizeText": "78.94 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-poster.webp",
-      "detail": {
-        "title": "The Sims 4",
-        "url": "https://byrutgame.org/14439-the-sims-4.html",
-        "sourceVersion": "v 1.129.39.1030 + DLC - Deluxe Edition [Новая версия]",
-        "sourceUpdatedAt": "8 ноября 2026, 22:46",
-        "developer": "Maxis",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-poster.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr5.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-poster.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr5.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-logo.webp",
-        "descriptionParagraphs": [
-          "The Sims 4 со всеми вышедшими дополнениями и обновлениями - это симулятор жизни, полная версия которого включает в себя официальные комплекты и наборы для 32-х и 64-х версий Windows. Игровой процесс Симс 4 нелинеен и не содержит четкого сюжета. Игроки создают своего персонажа, задавая не только параметры внешности, но и характеристики, такие как повадки, скиллы, характер и т.п.",
-          "Вместе с героем необходимо проживать будни, всецело принимая участие в его жизни. В The Sims 4 очень важно вовремя питаться, спать, справлять нужду, ходить на работу, развлекаться, развивать творческие навыки, повышать квалификацию на работе и т.д. Большое значение для симов имеет коммуникация. Знакомясь с другими персонажами, можно заводить дружбу, враждовать или же связать героев узами брака. У героев рождаются дети. Можно выстраивать целые поколения и генеалогические древа персонажей. Доступен обширный редактор строительства. Купив участок, позволяется построить дом с нуля. Редактор содержит огромное количество стройматериалов, мебели, техники, аксессуаров и многое другое. Каждый способен построить дом своей мечты. Зарабатывая деньги, необходимо вкладывать их в строительство дома или покупку более дорогих предметов. Единственное ограничение в строительстве - фантазия игрока.",
-          "Самые популярные дополнения уже доступны, среди них:",
-          "Нарядные нитки - добавлено хобби в виде вязания, а также появились новые предметы, такие как корзина с пряжей, кресло-качалка и интернет-магазин \"Продавито\";",
-          "Снежные просторы - включен горнолыжный курорт Коморэби, где можно кататься на санках, лыжах, сноуборде и заниматься скалолазанием;",
-          "Паранормальное - пакет дополнений, в котором герои сталкиваются с духами и призраками, а также добавляется возможность стать экзорцистом;",
-          "Ни пылинки - комплект, вводящий в игру пылесосы и различные приборы для уборки и чистки пыли;",
-          "Сельская кухня - аддон, добавляющий новые тумбы, столешницы, шкафчики и кухонные предметы;",
-          "Наряды из прошлого - комплекты одежды из 90-х, погружающие в прошлую эпоху широких штанов и спортивных костюмов.",
-          "Представлено одно сюжетное дополнение - Star Wars: Journey to Batuu. Этот кроссовер-пак позволяет окунуться в историю противостояния Первого ордена и Отряда сопротивления. Симс 4 Звездные Войны путешествие на Батуу познакомит как с новыми героями, так и уже знакомыми персонажами, среди которых Кайло Рен, Рэй, Финн, Хондо Онака и другими. Сюжет вращается вокруг кибер-кристаллов, которые необходимо отыскать главным героям. Игроки в роли джедая должны вступить в схватку с могущественными ситхами, чтобы противостоять силам зла и не дать им захватить всю галактику."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/14439-the-sims-4.html",
-        "downloadSizes": [
-          "78.94 ГБ",
-          "44.28 ГБ",
-          "29.51 ГБ",
-          "93.48 ГБ",
-          "78 ГБ"
-        ],
-        "releaseText": "18 июня 2020",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "The Sims™ 4",
-      "nameEn": "The Sims 4",
-      "developer": "Maxis",
-      "publisher": "Electronic Arts",
-      "releaseText": "2020 年 6 月 18 日",
-      "releaseYear": 2020,
-      "criticRating": null,
-      "steamRating": 72.6,
-      "steamReviewCount": 16834,
-      "genres": [
-        "冒险",
-        "休闲",
-        "模拟",
-        "免费开玩"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "丹麦语",
-          "荷兰语",
-          "日语",
-          "挪威语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "瑞典语",
-          "芬兰语",
-          "繁体中文",
-          "简体中文",
-          "韩语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "丹麦语",
-          "荷兰语",
-          "日语",
-          "挪威语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "瑞典语",
-          "芬兰语",
-          "繁体中文",
-          "简体中文",
-          "韩语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "在一个无拘无束的虚拟世界中，享受创造和控制人生的奇妙力量。 得到力量和自由，享受快乐，游戏人生！",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "需要 64 位。Windows 10",
-        "processor": "3.3 GHz Intel Core i3-3220（2 核、4 线程）、AMD Ryzen 3 1200 3.1 GHz （4 核）或更高版本",
-        "memory": "4 GB RAM",
-        "graphics": "128 MB 显存且支持 Pixel Shader 3.0。支持的显卡：NVIDIA GeForce 6600 或更高版本，ATI Radeon X1300 或更高版本，Intel GMA X4500 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接",
-        "storage": "需要 26 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "64 位 Windows 10",
-        "processor": "Intel core i5（4 核），AMD Ryzen 5 或更高版本",
-        "memory": "8 GB RAM",
-        "graphics": "1 GB 显存、NVIDIA GTX 650、AMD Radeon HD 7750 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接",
-        "storage": "需要 51 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_231x87.jpg?t=1793293287",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1793293287",
-      "isFree": true,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_231x87.jpg?t=1793293287"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_537683e5e29c2d6d02c64aa7321dcb26166f7d82.1920x1080.jpg?t=1793293287",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_2fc938d99a1e87893852cb2d2113478190607941.1920x1080.jpg?t=1793293287",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_b447d6436d2d00cd5e7c170e509b2246dfc879e8.1920x1080.jpg?t=1793293287",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_e1f0ce3ca2c9a538e382cc8b040944fe05af4bb2.1920x1080.jpg?t=1793293287"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/1222670/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/14439-the-sims-4.html",
-      "sourceVersion": "v 1.129.39.1030 + DLC - Deluxe Edition [Новая версия]",
-      "sourceUpdatedAt": "8 ноября 2026, 22:46",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
-      "tags": [
-        "冒险",
-        "休闲",
-        "模拟",
-        "游戏库"
-      ],
-      "deckLine": "Maxis 开发、Electronic Arts 发行，2020 年 6 月 18 日 发售的冒险作品。",
-      "coverAlt": "The Sims™ 4（The Sims 4）官方封面图",
-      "reviewReasons": []
-    },
-    {
       "sourceId": "6177",
       "appid": "12210",
       "title": "GTA 4",
       "url": "https://byrutgame.org/6177-gta-4.html",
-      "downloads": 1396553,
+      "downloads": 1398757,
       "topRank": 8,
       "maxDownloadGb": 22.43,
       "releaseDate": "2020-03-24",
@@ -409,7 +419,7 @@
       "detail": {
         "title": "GTA 4",
         "url": "https://byrutgame.org/6177-gta-4.html",
-        "sourceVersion": "v 1.2.0.59 / Build 14009960 [Новая версия]",
+        "sourceVersion": "v 1.2.0.59 / Build 14009960 - Complete Edition [Новая версия]",
         "sourceUpdatedAt": "15 октября 2023, 14:29",
         "developer": "Rockstar North, Rockstar Toronto",
         "publisher": "",
@@ -471,7 +481,7 @@
       "releaseYear": 2020,
       "criticRating": 90,
       "steamRating": 79.9,
-      "steamReviewCount": 15121,
+      "steamReviewCount": 15124,
       "genres": [
         "动作",
         "冒险"
@@ -526,7 +536,7 @@
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/6177-gta-4.html",
-      "sourceVersion": "v 1.2.0.59 / Build 14009960 [Новая версия]",
+      "sourceVersion": "v 1.2.0.59 / Build 14009960 - Complete Edition [Новая версия]",
       "sourceUpdatedAt": "15 октября 2023, 14:29",
       "descriptionStatus": "pending-review",
       "descriptionReviewReason": "translation-unavailable",
@@ -547,7 +557,7 @@
       "appid": "2000950",
       "title": "Call of Duty: Modern Warfare 2019",
       "url": "https://byrutgame.org/30-call-of-duty-modern-warfare-2019-pc.html",
-      "downloads": 1387510,
+      "downloads": 1388284,
       "topRank": 21,
       "maxDownloadGb": 210.94,
       "releaseDate": "2023-03-08",
@@ -629,7 +639,7 @@
       "releaseYear": 2023,
       "criticRating": null,
       "steamRating": 69.1,
-      "steamReviewCount": 10106,
+      "steamReviewCount": 10107,
       "genres": [
         "动作"
       ],
@@ -744,8 +754,8 @@
       "appid": "1196590",
       "title": "Resident Evil Village",
       "url": "https://byrutgame.org/8702-resident-evil-village.html",
-      "downloads": 1366219,
-      "topRank": 110,
+      "downloads": 1366639,
+      "topRank": 111,
       "maxDownloadGb": 38.44,
       "releaseDate": "2021-05-06",
       "detailError": "",
@@ -759,7 +769,7 @@
         "download-size"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 110 名）",
+        "进入来源站 TOP 250（第 111 名）",
         "任一下载规格达到 38.44GB，进入 8GB 候选"
       ],
       "year": 2021,
@@ -816,7 +826,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "《生化危机：村庄》",
+      "nameCn": "惡靈古堡 村莊",
       "nameEn": "Resident Evil Village",
       "developer": "CAPCOM Co., Ltd.",
       "publisher": "CAPCOM Co., Ltd.",
@@ -824,7 +834,7 @@
       "releaseYear": 2021,
       "criticRating": 83,
       "steamRating": 95.1,
-      "steamReviewCount": 16510,
+      "steamReviewCount": 16515,
       "genres": [
         "动作"
       ],
@@ -904,7 +914,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_363d9c05ee0a974b766938610a3352e7a89b9c92.1920x1080.jpg?t=1776927117"
       ],
       "storeUrl": "https://store.steampowered.com/app/1196590/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "wiki",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/8702-resident-evil-village.html",
@@ -917,7 +927,7 @@
         "游戏库"
       ],
       "deckLine": "CAPCOM Co., Ltd. 开发、CAPCOM Co., Ltd. 发行，2021 年 5 月 6 日 发售的动作作品。",
-      "coverAlt": "《生化危机：村庄》（Resident Evil Village）官方封面图",
+      "coverAlt": "惡靈古堡 村莊（Resident Evil Village）官方封面图",
       "reviewReasons": [
         "pc-minimum",
         "pc-recommended"
@@ -928,7 +938,7 @@
       "appid": "377160",
       "title": "Fallout 4",
       "url": "https://byrutgame.org/6176-fallout-4.html",
-      "downloads": 1360980,
+      "downloads": 1361658,
       "topRank": 72,
       "maxDownloadGb": 219.33,
       "releaseDate": "2015-11-09",
@@ -1019,7 +1029,7 @@
       "releaseYear": 2015,
       "criticRating": 84,
       "steamRating": 78.8,
-      "steamReviewCount": 23785,
+      "steamReviewCount": 23787,
       "genres": [
         "角色扮演"
       ],
@@ -1125,7 +1135,7 @@
       "appid": "1293830",
       "title": "Forza Horizon 4",
       "url": "https://byrutgame.org/3472-forza-horizon-4.html",
-      "downloads": 1351987,
+      "downloads": 1352299,
       "topRank": 168,
       "maxDownloadGb": 94.95,
       "releaseDate": "2021-03-09",
@@ -1211,7 +1221,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 90.7,
-      "steamReviewCount": 108664,
+      "steamReviewCount": 108665,
       "genres": [
         "竞速"
       ],
@@ -1335,7 +1345,7 @@
       "appid": "1259420",
       "title": "Days Gone",
       "url": "https://byrutgame.org/2507-days-gone-pc.html",
-      "downloads": 1316830,
+      "downloads": 1317502,
       "topRank": 76,
       "maxDownloadGb": 62.9,
       "releaseDate": "2021-05-17",
@@ -1422,7 +1432,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 85.8,
-      "steamReviewCount": 6063,
+      "steamReviewCount": 6064,
       "genres": [
         "动作",
         "冒险"
@@ -1559,6 +1569,228 @@
       ],
       "deckLine": "Bend Studio 开发、PlayStation Publishing LLC 发行，2021 年 5 月 17 日 发售的动作作品。",
       "coverAlt": "《往日不再》（Days Gone）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "6443",
+      "appid": "239140",
+      "title": "Dying Light",
+      "url": "https://byrutgame.org/6443-dying-light.html",
+      "downloads": 1310109,
+      "topRank": 122,
+      "maxDownloadGb": 44.48,
+      "releaseDate": "2015-01-26",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250",
+        "download-size"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 122 名）",
+        "任一下载规格达到 44.48GB，进入 8GB 候选"
+      ],
+      "year": 2015,
+      "sizeText": "44.48 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
+      "detail": {
+        "title": "Dying Light",
+        "url": "https://byrutgame.org/6443-dying-light.html",
+        "sourceVersion": "v 1.55.1 + DLC - Definitive Edition [Новая версия]",
+        "sourceUpdatedAt": "8 июля 2026, 14:27",
+        "developer": "Techland",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/fe187642bf702f05e552_logo-6443.webp",
+        "descriptionParagraphs": [
+          "Страшный вирус перерастает в проблему мирового масштаба в Dying Light. Начиная с города Харран, что в Латинской Америке, зараза косит весь мир, превращая заразившихся в ходящих мертвецов. Герой должен выживать в таких обстоятельствах и попробовать исправить ситуацию. Будучи оперативником под прикрытием, Кайл Крейн получает самое ответственное задание. Ему нужно отыскать парня по имени Сулейман, чтобы забрать у него важный файл, который тот украл. Это поможет спасти Землю от ужасной катастрофы. Отправившись выполнять задачу, Крейн цепляется парашютом за здание, упав на Землю. Здесь его поджидает пара бандитов, от которых спасает пистолет. Внезапно налетают зомби, убежать от которых Кайлу помогают парень и девушка.",
+          "Ролевая система разделена на уровни с отдельной веткой развития, сюда входит:",
+          "Выживаемость - нужно выполнять миссии, помогая остальным выжившим спасаться.",
+          "Ловкость - это карабканье по стенах и выполнение трюков.",
+          "Сила - истребление недругов.",
+          "Спустя время протагонист приходит чувства и видит незнакомую простую обстановку. Здесь он освоит навыки паркура и сможет крафтить предметы, найдя чертеж и собрав нужные элементы. Отправившись в город, герой сможет карабкаться по вертикальным поверхностям, оставаясь вне зоны доступа монстров. Их на улицах просто целые толпы. Для сражения с противником геймер будет преимущественно использовать подручные средства, например, трубы, хотя оружие здесь тоже есть.",
+          "В сумерках в городе становится еще опаснее, ведь в Харран приходят более страшные мутанты. Их местонахождение отмечается на мини-карте. Опыт, полученный за выживание днем, ночью удваивается, поэтому можно стараться обходить врагом. В городке есть две противоположные группы людей, которые также ведут войну между собой. Осторожность здесь не будет лишней."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/6443-dying-light.html",
+        "downloadSizes": [
+          "44.48 ГБ",
+          "27.53 ГБ",
+          "28.96 ГБ",
+          "18.22 ГБ",
+          "19 ГБ"
+        ],
+        "releaseText": "26 янв. 2015",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "灭明",
+      "nameEn": "Dying Light",
+      "developer": "Techland",
+      "publisher": "Techland",
+      "releaseText": "2015 年 1 月 26 日",
+      "releaseYear": 2015,
+      "criticRating": 87,
+      "steamRating": 94.3,
+      "steamReviewCount": 90847,
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "荷兰语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "日语",
+          "泰语",
+          "繁体中文",
+          "土耳其语",
+          "捷克语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "荷兰语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "日语",
+          "泰语",
+          "繁体中文",
+          "土耳其语",
+          "捷克语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "荷兰语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "日语",
+          "泰语",
+          "繁体中文",
+          "土耳其语",
+          "捷克语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "以丧尸横行的末世为背景的开放世界第一人称动作生存游戏。在一个被神秘病毒摧残过后的城市里漫游。收集物资，制作武器并迎战成群的感染者。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
+        "processor": "Intel® Core™ i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz",
+        "memory": "4 GB RAM DDR3",
+        "graphics": "NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
+        "storage": "40 GB free space",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
+        "processor": "Intel® Core™ i5-4670K @3.4 GHz / AMD FX-8350 @4.0 GHz",
+        "memory": "8 GB RAM DDR3",
+        "graphics": "NVIDIA® GeForce® GTX 780 / AMD Radeon™ R9 290 (2GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
+        "storage": "40 GB free space",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/034d83f36118d362162c6da74ea3f90b9a965d83/capsule_231x87_schinese.jpg?t=1793627304",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header_schinese.jpg?t=1793627304",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/034d83f36118d362162c6da74ea3f90b9a965d83/capsule_231x87_schinese.jpg?t=1793627304"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_1f0dc94f46fa1a953827188188887f6a12911ec2.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_e31d8536ca5c947c8cbf6486473f50c3c27ee255.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_37f8192f3bf85359ddee0b5c2e9a58eaaf6c4026.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg?t=1793627304"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/239140/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/6443-dying-light.html",
+      "sourceVersion": "v 1.55.1 + DLC - Definitive Edition [Новая версия]",
+      "sourceUpdatedAt": "8 июля 2026, 14:27",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-unavailable",
+      "tags": [
+        "动作",
+        "冒险",
+        "角色扮演",
+        "游戏库"
+      ],
+      "deckLine": "Techland 开发、Techland 发行，2015 年 1 月 26 日 发售的动作作品。",
+      "coverAlt": "灭明（Dying Light）官方封面图",
       "reviewReasons": []
     }
   ],
@@ -1700,6 +1932,7 @@
     "6157": "261550",
     "6176": "377160",
     "6177": "12210",
+    "6443": "239140",
     "6949": "1465360",
     "7425": "1127400",
     "7848": "1332010",
@@ -1718,27 +1951,32 @@
   },
   "retry": {
     "4789": {
-      "count": 1,
+      "count": 2,
       "title": "The Elder Scrolls 5 Skyrim Legendary Edition",
       "reason": "Steam 解析失败"
     },
     "12210": {
-      "count": 1,
+      "count": 2,
       "title": "GTA 4",
       "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable"
     },
-    "16624": {
-      "count": 2,
-      "title": "Diablo 2: Resurrected",
-      "reason": "Steam 解析失败"
+    "219990": {
+      "count": 1,
+      "title": "Grim Dawn",
+      "reason": "name-cn,description,简介待审：translation-unavailable"
+    },
+    "239140": {
+      "count": 1,
+      "title": "Dying Light",
+      "reason": "description,简介待审：translation-unavailable"
     },
     "377160": {
-      "count": 1,
+      "count": 2,
       "title": "Fallout 4",
       "reason": "description,简介待审：translation-unavailable"
     },
     "1196590": {
-      "count": 1,
+      "count": 2,
       "title": "Resident Evil Village",
       "reason": "pc-minimum,pc-recommended,description,简介待审：translation-unavailable"
     },
@@ -1748,22 +1986,17 @@
       "reason": "name-cn,description,简介待审：translation-unavailable"
     },
     "1259420": {
-      "count": 1,
+      "count": 2,
       "title": "Days Gone",
       "reason": "description,简介待审：translation-unavailable"
     },
     "1293830": {
-      "count": 1,
+      "count": 2,
       "title": "Forza Horizon 4",
       "reason": "description,简介待审：translation-unavailable"
     },
-    "1332010": {
-      "count": 2,
-      "title": "Stray",
-      "reason": "description,简介待审：translation-unavailable"
-    },
     "2000950": {
-      "count": 1,
+      "count": 2,
       "title": "Call of Duty: Modern Warfare 2019",
       "reason": "name-cn,description,简介待审：translation-unavailable"
     }
@@ -1774,6 +2007,12 @@
       "title": "ГТА 6",
       "reason": "Steam 解析失败",
       "abandonedAt": "2026-11-29"
+    },
+    "16624": {
+      "count": 3,
+      "title": "Diablo 2: Resurrected",
+      "reason": "Steam 解析失败",
+      "abandonedAt": "2026-11-30"
     },
     "28079": {
       "count": 3,
@@ -1870,6 +2109,12 @@
       "title": "Elden Ring",
       "reason": "description,简介待审：translation-unavailable",
       "abandonedAt": "2026-11-29"
+    },
+    "1332010": {
+      "count": 3,
+      "title": "Stray",
+      "reason": "description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
     },
     "1348661": {
       "count": 3,
