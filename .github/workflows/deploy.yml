@@ -6,6 +6,9 @@ on:
     branches: [main]
   # 允许在 Actions 页面手动触发
   workflow_dispatch:
+  # 反馈处理流程（feedback.yml）用 PAT 派发 feedback 事件，触发本工作流重建 /feedback
+  repository_dispatch:
+    types: [feedback]
 
 # 允许该任务创建仓库检出的页面部署
 permissions:
