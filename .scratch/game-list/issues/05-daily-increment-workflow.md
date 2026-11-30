@@ -4,16 +4,17 @@
 
 **Blocked by:** 02、03、04
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] 每日运行只新增或更新变化条目，重复运行不产生 diff
-- [ ] 已收录条目按周回补，回补窗口可配置
-- [ ] 映射抓取失败时保留旧文件并记录原因，不阻断现有游戏发布流程
-- [ ] 游民快照结构变化时显式失败并留下可复核日志
-- [ ] `Collect games` 的提交包含 `game-list.json`、`coming-soon.json` 与 `name-map.json`
-- [ ] 水位线、增量、回补有单测覆盖
-- [ ] 端到端：一次真实运行后 Pages 部署成功，两个 JSON 在仓库可见
+- [x] 每日运行只新增或更新变化条目，重复运行不产生 diff
+- [x] 已收录条目按周回补，回补窗口可配置
+- [x] 映射抓取失败时保留旧文件并记录原因，不阻断现有游戏发布流程
+- [x] 游民快照结构变化时显式失败并留下可复核日志
+- [x] `Collect games` 的提交包含 `game-list.json`、`coming-soon.json` 与 `name-map.json`
+- [x] 水位线、增量、回补有单测覆盖
+- [ ] 端到端：一次真实运行后 Pages 部署成功，两个 JSON 在仓库可见（待首次定时运行验证）
 
 ## Comments
 
 - 2026-11-30：按 `/grill-with-docs` 共识创建。Steam 没有可靠的发售日期区间过滤参数，只能排序 + 本地水位线，可能漏掉「补发售」的老游戏，由每周回补兜底。
+- 2026-11-30：已实现 `src/mapping.js`（`pnpm mapping`）+ `test/mapping.test.js`（5 项），接入 `index.js` 与 `commit-collection.sh`，提交 `fd9ae95`。内容无变化时不刷新 `updatedAt`，同一天重复运行零 diff。端到端需首次定时运行后核对。

@@ -4,15 +4,16 @@
 
 **Blocked by:** 01、02
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] `state.json` 全部 appid 进入主映射，字段由 `appdetails` 补齐
-- [ ] byrutgame TOP 250 解析结果按发售状态分流到主映射或 `coming-soon.json`
-- [ ] 幂等：重复运行不新增重复条目，不覆盖 `nameCnSource` 为可信来源的 `nameCn`
-- [ ] 支持 `--dry-run`，只演算不写文件
-- [ ] 运行报告列出新增、更新、跳过、失败与原因
-- [ ] 回填后 `game-list.json` 能通过 01 的校验
+- [x] `state.json` 全部 appid 进入主映射，字段由 `appdetails` 补齐
+- [x] byrutgame TOP 250 解析结果按发售状态分流到主映射或 `coming-soon.json`
+- [x] 幂等：重复运行不新增重复条目，不覆盖 `nameCnSource` 为可信来源的 `nameCn`
+- [x] 支持 `--dry-run`，只演算不写文件
+- [x] 运行报告列出新增、更新、跳过、失败与原因
+- [x] 回填后 `game-list.json` 能通过 01 的校验
 
 ## Comments
 
 - 2026-11-30：按 `/grill-with-docs` 共识创建。
+- 2026-11-30：已实现 `src/seed.js`（`pnpm seed`）+ `test/seed.test.js`（5 项），提交 `a536a54`。标题反查只接受归一化后完全相等的首条。

@@ -4,15 +4,16 @@
 
 **Blocked by:** 01
 
-**Status:** ready-for-agent
+**Status:** resolved
 
-- [ ] `search/results?sort_by=Released_DESC&category1=998&infinite=1` 前 2 页可解析出 appid、`l=schinese` 中文名、发售日期
-- [ ] 英文名取自 `appdetails?l=english`；中文名取自 `l=schinese`，缺失时回落英文并标记
-- [ ] `singlePlayer` 由 `categories` 是否含 `id: 2` 推导
-- [ ] 非 Windows、未发售、非游戏条目被排除；排除原因可追溯
-- [ ] 限速与退避有测试（mock fetch），失败重试不超过上限
-- [ ] 页面结构变化导致解析为空时显式失败，不静默产出空列表
+- [x] `search/results?sort_by=Released_DESC&category1=998&infinite=1` 前 2 页可解析出 appid、`l=schinese` 中文名、发售日期
+- [x] 英文名取自 `appdetails?l=english`；中文名取自 `l=schinese`，缺失时回落英文并标记
+- [x] `singlePlayer` 由 `categories` 是否含 `id: 2` 推导
+- [x] 非 Windows、未发售、非游戏条目被排除；排除原因可追溯
+- [x] 限速与退避有测试（mock fetch），失败重试不超过上限
+- [x] 页面结构变化导致解析为空时显式失败，不静默产出空列表
 
 ## Comments
 
 - 2026-11-30：按 `/grill-with-docs` 共识创建。注意 `appdetails` 不支持一次传多个 appid（实测只返回一个），需逐个请求。
+- 2026-11-30：已实现 `src/steam-list.js` + `test/steam-list.test.js`（19 项），提交 `0783d1a`。排除原因码：`not-a-game`、`not-windows`、`coming-soon`、`missing-release-date`、`unparseable-release-date`、`details-failed`、`no-data`、`missing-name`。
