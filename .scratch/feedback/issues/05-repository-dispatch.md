@@ -4,7 +4,7 @@
 
 **Blocked by:** None
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] `.github/workflows/deploy.yml` 增加 `on.repository_dispatch.types: [feedback]`
 - [ ] `.github/workflows/collect.yml`、`collect-guides.yml`、`collect-mods.yml`、`collect-modifiers.yml` 均增加 `on.repository_dispatch.types: [feedback]`
@@ -15,3 +15,4 @@
 ## Comments
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。工单 06 的反馈 workflow 将用 PAT 派发这些事件。
+- 2026-11-30：已实现，提交 `81575db`；五个 workflow 均加 `repository_dispatch`，YAML 校验通过。

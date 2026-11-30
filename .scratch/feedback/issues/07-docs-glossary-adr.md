@@ -4,7 +4,7 @@
 
 **Blocked by:** 02、03、04、05、06
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] `GLOSSARY.md` 新增：**反馈条目（Feedback Entry）**、**反馈结果（Feedback Result）**、**反馈入口（Feedback Widget）**，各带 `_Avoid_`
 - [ ] 新增 `docs/adr/0009-feedback-issue-backend.md`：反馈以 GitHub Issue 为唯一真相源，站点静态生成、Actions 回写结果；记录「预填 URL vs 无服务端代理」「issue 即列表 vs 仓库 JSON」「站点投影 vs 直接读 tools」的取舍
@@ -16,3 +16,4 @@
 ## Comments
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。
+- 2026-11-30：已实现，提交 `d37788f`；三条术语、ADR-0009 与相关文档落地。

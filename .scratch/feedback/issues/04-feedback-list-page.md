@@ -4,7 +4,7 @@
 
 **Blocked by:** 01
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] `site/src/pages/feedback.astro`：使用 `Base` + `PageHead`，标题/描述走 `site.config`
 - [ ] 构建期请求 `GET https://api.github.com/repos/yuangames/yuangames.github.io/issues?labels=feedback&state=all&sort=created&direction=desc&per_page=100`，带 `Authorization: Bearer <token>`（env `GITHUB_TOKEN` 或 `FEEDBACK_GITHUB_TOKEN`）
@@ -18,3 +18,4 @@
 ## Comments
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。结果前缀口径见工单 01 的 `RESULT_MARKER`。
+- 2026-11-30：已实现，提交 `ff6d698`；与工单 03 的 `lib/feedback.ts` 同名冲突已拆分为 `feedback-widget.ts` / `feedback-list.ts`（合并 `76441a7`）。

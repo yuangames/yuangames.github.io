@@ -4,7 +4,7 @@
 
 **Blocked by:** 02
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] `src/components/common/FeedbackWidget.astro`：右下角方形悬浮按钮，实底强调色、无阴影、`--radius: 0`、`z-30`（低于 header `z-40`）
 - [ ] 点击打开原生 `<dialog>`；Esc 关闭；关闭后焦点回到按钮
@@ -20,3 +20,4 @@
 ## Comments
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。端点 `/game-index.json` 由工单 02 提供。
+- 2026-11-30：已实现，提交 `bdbeb76`；site `pnpm check` 0 错误，feedback-widget 测试 9/9。

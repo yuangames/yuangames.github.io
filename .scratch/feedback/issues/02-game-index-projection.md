@@ -4,7 +4,7 @@
 
 **Blocked by:** None
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] `tools/game-collector/src/config.js` 增加 `paths.siteData.gameIndex = <repoRoot>/site/src/data/game-index.json`
 - [ ] 新增纯函数模块（如 `tools/game-collector/src/game-index.js`）：输入 `game-list.json` 条目与 `state.json`，输出 `[{ appid, slug, nameCn, nameEn, releaseDate }]`
@@ -19,3 +19,4 @@
 ## Comments
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。站点不读 `tools/`（ADR-0008），只消费本投影。
+- 2026-11-30：已实现，提交 `46cf628`；game-collector 193/193、site `pnpm check` 0 错误。

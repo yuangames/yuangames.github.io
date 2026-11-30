@@ -4,7 +4,7 @@
 
 **Blocked by:** 01、05
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] `tools/feedback/src/quota.js`：读写 `tools/feedback/state.json`，判定每日最多 3 次、30 分钟冷却；跨天重置；纯函数 + `node --test`
 - [ ] `tools/feedback/src/result.js`：给定快照与 `origin/main` 的页面文件/映射条目，输出 `page-updated` / `mapping-updated` / `none`；pending 写入函数把 `suggestedNameCn` 写进 `name-map.json` 的 `pending[nameKey(nameEn)]`
@@ -22,3 +22,4 @@
 ## Comments
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。解析契约来自工单 01，采集器接入来自工单 05。
+- 2026-11-30：已实现，提交 `d06a90f`；`tools/feedback` 40/40 通过。

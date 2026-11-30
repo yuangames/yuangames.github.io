@@ -4,7 +4,7 @@
 
 **Blocked by:** None
 
-**Status:** ready-for-agent
+**Status:** resolved
 
 - [ ] `.github/ISSUE_TEMPLATE/feedback.md`：首行 `<!-- feedback-form:v1 -->`，固定字段 `### 游戏 / 游戏 appid / 游戏页面 / 游戏英文名 / 反馈类型 / 建议中文名 / 建议英文名 / 反馈内容`，含 `labels: [feedback]` 的 frontmatter
 - [ ] `tools/feedback/src/parse.js`：`MARKER` / `RESULT_MARKER`、`hasMarker`、`parseFeedbackBody`、`TYPE_TO_WORKFLOW`、`buildIssueTitle`、`buildIssueBody`
@@ -18,3 +18,4 @@
 ## Comments
 
 - 2026-11-30：按 `/implement-spec` 从 handoff 设计创建。设计已定，不要重新 grill。
+- 2026-11-30：已实现，提交 `d9ebbf7`；`tools/feedback` 11/11 通过。
