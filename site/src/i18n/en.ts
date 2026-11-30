@@ -120,6 +120,21 @@ export default {
   searchResults: (n: number) => `${n} ${n === 1 ? 'result' : 'results'}`,
   searchEmpty: 'No results.',
 
+  // The feedback list: reader submissions read from GitHub at build time.
+  feedbackKicker: 'Feedback',
+  feedbackListTitle: 'Feedback',
+  feedbackLede:
+    'Suggestions and corrections from readers, and where they stand. Every entry is a GitHub issue; the result is written back here.',
+  feedbackEmpty: 'No feedback yet.',
+  feedbackListLoadFailed: 'The feedback list is unavailable right now. Please try again later.',
+  feedbackCount: (n: number) => `${n} ${n === 1 ? 'entry' : 'entries'}`,
+  feedbackStatusProcessing: 'Processing',
+  feedbackStatusDone: 'Done',
+  feedbackStatusFailed: 'Failed',
+  feedbackStatusSkipped: 'Skipped',
+  feedbackStatusPending: 'Pending',
+  feedbackViewIssue: 'View issue',
+
   // 404
   notFound: 'Page not found',
   notFoundLine: 'The page you asked for is not here.',

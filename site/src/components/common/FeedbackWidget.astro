@@ -4,7 +4,7 @@
 import { Icon } from 'astro-icon/components';
 import { site } from '../../config';
 import { t } from '../../i18n';
-import { FEEDBACK_TYPES } from '../../lib/feedback';
+import { FEEDBACK_TYPES } from '../../lib/feedback-widget';
 
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
@@ -167,8 +167,8 @@ const strings = {
 </div>
 
 <script>
-  import { buildFeedbackUrl, gameLabel, matchGames } from '../../lib/feedback';
-  import type { GameIndexEntry } from '../../lib/feedback';
+  import { buildFeedbackUrl, gameLabel, matchGames } from '../../lib/feedback-widget';
+  import type { GameIndexEntry } from '../../lib/feedback-widget';
 
   const widget = document.querySelector<HTMLElement>('[data-feedback-widget]');
   if (!widget) throw new Error('FeedbackWidget: root not found');

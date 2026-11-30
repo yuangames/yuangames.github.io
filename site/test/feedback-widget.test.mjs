@@ -10,7 +10,7 @@ import {
   buildIssueTitle,
   matchGames,
   normalizeForMatch,
-} from '../src/lib/feedback.ts';
+} from '../src/lib/feedback-widget.ts';
 import zhCN from '../src/i18n/zh-CN.ts';
 import en from '../src/i18n/en.ts';
 import ko from '../src/i18n/ko.ts';

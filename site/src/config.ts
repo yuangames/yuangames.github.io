@@ -28,7 +28,10 @@ export const nav = {
   footer: [
     {
       title: '更多',
-      links: [{ label: '关于本站', href: '/colophon' }],
+      links: [
+        { label: '关于本站', href: '/colophon' },
+        { label: '反馈', href: '/feedback' },
+      ],
     },
   ],
 } as const;
