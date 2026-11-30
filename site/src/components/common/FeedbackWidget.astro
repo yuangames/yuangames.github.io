@@ -4,19 +4,11 @@
 import { Icon } from 'astro-icon/components';
 import { site } from '../../config';
 import { t } from '../../i18n';
-import { FEEDBACK_TYPES } from '../../lib/feedback-widget';
+import { FEEDBACK_TYPE_OPTIONS } from '../../lib/feedback-widget';
 
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const listboxId = 'feedback-game-listbox';
-const typeOptions = [
-  { value: FEEDBACK_TYPES[0], label: ui.feedbackTypeGame },
-  { value: FEEDBACK_TYPES[1], label: ui.feedbackTypeMod },
-  { value: FEEDBACK_TYPES[2], label: ui.feedbackTypeTrainer },
-  { value: FEEDBACK_TYPES[3], label: ui.feedbackTypeGuide },
-  { value: FEEDBACK_TYPES[4], label: ui.feedbackTypeSite },
-  { value: FEEDBACK_TYPES[5], label: ui.feedbackTypeOther },
-];
 const strings = {
   loading: ui.feedbackLoading,
   loadFailed: ui.feedbackLoadFailed,
@@ -51,7 +43,7 @@ const strings = {
         aria-label={ui.feedbackClose}
         class="border-border text-muted hover:text-foreground font-mono shrink-0 border px-1.5 py-0.5 text-[0.625rem]"
       >
-        Esc
+        {ui.feedbackEsc}
       </button>
     </div>
 
@@ -105,8 +97,8 @@ const strings = {
           <option value="" disabled selected>
             {ui.feedbackTypePlaceholder}
           </option>
-          {typeOptions.map((option) => (
-            <option value={option.value}>{option.label}</option>
+          {FEEDBACK_TYPE_OPTIONS.map((option) => (
+            <option value={option.value}>{ui[option.labelKey]}</option>
           ))}
         </select>
       </div>
@@ -245,7 +237,7 @@ const strings = {
 
   const renderOptions = () => {
     listbox.innerHTML = '';
-    options = games ? matchGames(games, input.value, 50) : [];
+    options = games ? matchGames(games, input.value) : [];
     active = -1;
     input.removeAttribute('aria-activedescendant');
 

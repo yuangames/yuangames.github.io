@@ -41,6 +41,22 @@ export function compareOutcome({ before, after }) {
 }
 
 /**
+ * 从 origin/main 上的原始文本恢复 name-map；旧版只有 names 分区时视为 confirmed。
+ * 解析失败或没有该文件时返回 null，交给调用方回退到工作树版本。
+ * @param {string|null} raw
+ * @returns {{confirmed: object, pending: object}|null}
+ */
+export function parseNameMap(raw) {
+  if (typeof raw !== 'string') return null;
+  try {
+    const data = JSON.parse(raw);
+    return { confirmed: data.confirmed ?? data.names ?? {}, pending: data.pending ?? {} };
+  } catch {
+    return null;
+  }
+}
+
+/**
  * 把建议中文名写入 pending 待核对区；不触碰 confirmed。
  * @param {{confirmed?: object, pending?: object}} nameMap
  * @param {{nameEn?: string, suggestedNameCn?: string}} entry

@@ -2,7 +2,7 @@
 
 ## Context
 
-读者需要对游戏资料、模组、攻略与站点本身提交反馈。站点是纯静态的 Astro 站，构建期不读 `tools/`（见 [ADR-0008](0008-game-mapping-source-and-identity.md)），没有可承载写入的后端。反馈既要能让读者低门槛提交，又要能在 `/feedback` 页公开展示处理结果，还不能为反馈单独引入一套服务端与数据库。
+读者需要对游戏资料、模组、攻略与站点本身提交反馈。站点是纯静态的 Astro 站，构建期不读 `tools/`（见 [ADR-0008](0008-game-mapping-source-and-identity.md)），没有可承载写入的后端。反馈既要能让读者低门槛提交，又要能在 `/feedback` 页公开展示反馈结果，还不能为反馈单独引入一套服务端与数据库。
 
 GitHub 已提供预填 URL 建单、标签、评论与 Issues API，且仓库已有 Actions 与 `COLLECTOR_PUSH_TOKEN`；反馈处理又需要触发既有采集器并回写结论，天然适合放在仓库内的工作流里。
 

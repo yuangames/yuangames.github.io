@@ -115,7 +115,7 @@ export default {
   feedbackKicker: '反馈',
   feedbackListTitle: '反馈列表',
   feedbackLede:
-    '读者通过反馈入口提交的建议与更正，以及处理进展。每条反馈都是一条 GitHub Issue，处理结果会回写到这里。',
+    '读者通过反馈入口提交的建议与更正，以及处理进展。每条反馈都是一条 GitHub Issue，反馈结果会回写到这里。',
   feedbackEmpty: '还没有反馈。',
   feedbackListLoadFailed: '暂时读取不到反馈列表，请稍后再试。',
   feedbackCount: (n: number) => `${n} 条反馈`,
@@ -156,4 +156,5 @@ export default {
   feedbackContentPlaceholder: '说明问题或建议…',
   feedbackSubmit: '在 GitHub 上提交',
   feedbackClose: '关闭反馈',
+  feedbackEsc: 'Esc',
 };

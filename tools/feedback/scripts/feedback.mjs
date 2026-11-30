@@ -18,7 +18,7 @@ import {
   loadQuotaState,
   saveQuotaState,
 } from '../src/quota.js';
-import { compareOutcome, applyPendingName } from '../src/result.js';
+import { compareOutcome, applyPendingName, parseNameMap } from '../src/result.js';
 import { loadNameMap, saveNameMap } from '../../game-collector/src/namemap.js';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
@@ -29,7 +29,12 @@ const SNAPSHOT_FILE = 'feedback-snapshot.json';
 const OUTCOME_FILE = 'feedback-outcome.json';
 const COMMENT_FILE = 'feedback-comment.md';
 
-const TERMINAL_LABELS = ['feedback:done', 'feedback:failed', 'feedback:skipped'];
+const TERMINAL_LABELS = [
+  'feedback:done',
+  'feedback:failed',
+  'feedback:skipped',
+  'feedback:processing',
+];
 
 const OUTCOME_LABELS = {
   'page-updated': '游戏页面已更新',
@@ -224,7 +229,10 @@ async function outcome() {
 
   let pendingChanged = false;
   if (entry.suggestedNameCn && entry.nameEn) {
-    const nameMap = await loadNameMap();
+    // 以 origin/main 上的译名为基准：采集器刚推送的 pending 不应被工作树里的旧副本覆盖。
+    const nameMap =
+      parseNameMap(gitShow('tools/game-collector/data/name-map.json')) ??
+      (await loadNameMap());
     pendingChanged = applyPendingName(nameMap, entry);
     if (pendingChanged) await saveNameMap(nameMap);
   }

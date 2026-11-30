@@ -124,7 +124,7 @@ export default {
   feedbackKicker: 'Feedback',
   feedbackListTitle: 'Feedback',
   feedbackLede:
-    'Suggestions and corrections from readers, and where they stand. Every entry is a GitHub issue; the result is written back here.',
+    'Suggestions and corrections from readers, and where they stand. Every entry is a GitHub issue; the feedback result is written back here.',
   feedbackEmpty: 'No feedback yet.',
   feedbackListLoadFailed: 'The feedback list is unavailable right now. Please try again later.',
   feedbackCount: (n: number) => `${n} ${n === 1 ? 'entry' : 'entries'}`,
@@ -165,4 +165,5 @@ export default {
   feedbackContentPlaceholder: 'Describe the problem or suggestion…',
   feedbackSubmit: 'Submit on GitHub',
   feedbackClose: 'Close feedback',
+  feedbackEsc: 'Esc',
 };

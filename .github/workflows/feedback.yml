@@ -26,6 +26,13 @@ jobs:
           # 推送只允许显式 PAT，避免 checkout 注入 GITHUB_TOKEN 认证头
           persist-credentials: false
 
+      # 幂等建标签：gh label create --force 已存在时更新，不报错。
+      - name: Ensure feedback labels
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: bash tools/feedback/scripts/ensure-labels.sh
+
       - name: Setup Node
         uses: actions/setup-node@v7
         with:

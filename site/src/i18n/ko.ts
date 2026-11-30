@@ -114,7 +114,7 @@ const ko: Strings = {
   feedbackKicker: '피드백',
   feedbackListTitle: '피드백',
   feedbackLede:
-    '독자가 피드백 입구에서 보낸 제안과 정오표, 그리고 처리 현황입니다. 각 항목은 GitHub 이슈이며 결과는 이 페이지에 반영됩니다.',
+    '독자가 피드백 입구에서 보낸 제안과 정오표, 그리고 처리 현황입니다. 각 항목은 GitHub 이슈이며 피드백 결과는 이 페이지에 반영됩니다.',
   feedbackEmpty: '아직 피드백이 없습니다.',
   feedbackListLoadFailed: '지금은 피드백 목록을 읽을 수 없습니다. 나중에 다시 확인해 주세요.',
   feedbackCount: (n) => `피드백 ${n}건`,
@@ -154,5 +154,6 @@ const ko: Strings = {
   feedbackContentPlaceholder: '문제 또는 제안을 설명하세요…',
   feedbackSubmit: 'GitHub에 제출',
   feedbackClose: '피드백 닫기',
+  feedbackEsc: 'Esc',
 };
 export default ko;

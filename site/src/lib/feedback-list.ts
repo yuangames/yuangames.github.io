@@ -30,7 +30,7 @@ export interface GithubComment {
   created_at: string;
 }
 
-export interface FeedbackEntry {
+export interface FeedbackListEntry {
   number: number;
   title: string;
   url: string;
@@ -110,7 +110,10 @@ export function resultSummary(comments: GithubComment[]): string | null {
 }
 
 /** 把一条 issue 和它的评论合成列表项。 */
-export function toFeedbackEntry(issue: GithubIssue, comments: GithubComment[]): FeedbackEntry {
+export function toFeedbackEntry(
+  issue: GithubIssue,
+  comments: GithubComment[],
+): FeedbackListEntry {
   const { game, type } = parseFeedbackFields(issue.body);
   return {
     number: issue.number,
@@ -122,4 +125,14 @@ export function toFeedbackEntry(issue: GithubIssue, comments: GithubComment[]): 
     createdAt: issue.created_at,
     summary: resultSummary(comments),
   };
+}
+
+/**
+ * 按提交时间倒序排列；同一时间按 issue 号倒序，保证顺序确定，不随接口返回顺序漂移。
+ */
+export function sortFeedbackEntries(entries: FeedbackListEntry[]): FeedbackListEntry[] {
+  return [...entries].sort(
+    (left, right) =>
+      Date.parse(right.createdAt) - Date.parse(left.createdAt) || right.number - left.number,
+  );
 }
