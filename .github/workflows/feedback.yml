@@ -19,6 +19,9 @@ jobs:
     # 只处理带 feedback 标签的 issue
     if: contains(github.event.issue.labels.*.name, 'feedback')
     runs-on: ubuntu-latest
+    # gh CLI 在后续每个步骤里都要用（feedback.mjs 内部也调 gh api），统一注入令牌。
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
