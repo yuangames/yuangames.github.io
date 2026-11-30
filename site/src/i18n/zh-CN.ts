@@ -133,6 +133,7 @@ export default {
 
   // 站点反馈入口
   feedbackOpen: '打开反馈',
+  feedbackLabel: '反馈建议',
   feedbackTitle: '提交反馈',
   feedbackPublicNotice: '提交后内容会公开在 GitHub Issues 与本站。',
   feedbackGame: '游戏',

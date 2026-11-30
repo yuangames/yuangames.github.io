@@ -131,6 +131,7 @@ const ko: Strings = {
 
   // 사이트 피드백 입구
   feedbackOpen: '피드백 열기',
+  feedbackLabel: '피드백',
   feedbackTitle: '피드백 보내기',
   feedbackPublicNotice: '제출된 피드백은 GitHub Issues와 이 사이트에 공개됩니다.',
   feedbackGame: '게임',

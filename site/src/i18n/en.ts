@@ -142,6 +142,7 @@ export default {
 
   // Site feedback entry
   feedbackOpen: 'Open feedback',
+  feedbackLabel: 'Feedback',
   feedbackTitle: 'Send feedback',
   feedbackPublicNotice: 'Your feedback will be public on GitHub Issues and this site.',
   feedbackGame: 'Game',
