@@ -1,0 +1,146 @@
+---
+// Screen F: the feedback list. 读者从反馈入口提交的每一条反馈都是一条 GitHub Issue；构建时读取
+// `feedback` 标签的 issue 与最新结果评论，静态渲染状态、游戏、类型、时间与结果摘要。
+// Issue 是唯一真相源，读取失败（无 token / 网络 / 非 200）时渲染空列表 + 提示，不阻断构建。
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/common/PageHead.astro';
+import { site } from '../config';
+import { t } from '../i18n';
+import { formatDate } from '../lib/content';
+import {
+  toFeedbackEntry,
+  type FeedbackEntry,
+  type FeedbackStatus,
+  type GithubComment,
+  type GithubIssue,
+} from '../lib/feedback';
+
+const ui = t(Astro.currentLocale ?? site.locale);
+const locale = Astro.currentLocale ?? site.locale;
+
+const REPO = 'yuangames/yuangames.github.io';
+const token = process.env.FEEDBACK_GITHUB_TOKEN ?? process.env.GITHUB_TOKEN;
+
+const statusText: Record<FeedbackStatus, string> = {
+  processing: ui.feedbackStatusProcessing,
+  done: ui.feedbackStatusDone,
+  failed: ui.feedbackStatusFailed,
+  skipped: ui.feedbackStatusSkipped,
+  pending: ui.feedbackStatusPending,
+};
+
+const headers = {
+  Authorization: `Bearer ${token}`,
+  Accept: 'application/vnd.github+json',
+  'User-Agent': 'yuangames-site',
+  'X-GitHub-Api-Version': '2022-11-28',
+};
+
+async function fetchJson(url: string) {
+  const response = await fetch(url, { headers });
+  if (!response.ok) throw new Error(`GitHub ${response.status}: ${url}`);
+  return response.json();
+}
+
+async function fetchComments(issueNumber: number): Promise<GithubComment[]> {
+  const comments = await fetchJson(
+    `https://api.github.com/repos/${REPO}/issues/${issueNumber}/comments?per_page=100`,
+  );
+  return Array.isArray(comments) ? comments : [];
+}
+
+// 评论逐个 issue 取，限制并发：100 条 issue 同时打接口容易撞上 GitHub 的二级限流。
+async function fetchAllComments(issues: GithubIssue[]): Promise<GithubComment[][]> {
+  const results: GithubComment[][] = new Array(issues.length);
+  let next = 0;
+  const workers = Array.from({ length: Math.min(5, issues.length) }, async () => {
+    while (next < issues.length) {
+      const index = next;
+      next += 1;
+      results[index] = await fetchComments(issues[index].number);
+    }
+  });
+  await Promise.all(workers);
+  return results;
+}
+
+let entries: FeedbackEntry[] = [];
+let loadFailed = false;
+
+if (!token) {
+  loadFailed = true;
+} else {
+  try {
+    const issues = (await fetchJson(
+      `https://api.github.com/repos/${REPO}/issues?labels=feedback&state=all&sort=created&direction=desc&per_page=100`,
+    )) as GithubIssue[];
+    if (!Array.isArray(issues)) throw new Error('GitHub issues 不是数组');
+    // 标签过滤仍可能带回 PR，列表只收 issue。
+    const feedbackIssues = issues.filter((issue) => !issue.pull_request);
+    const comments = await fetchAllComments(feedbackIssues);
+    entries = feedbackIssues.map((issue, index) => toFeedbackEntry(issue, comments[index]));
+  } catch {
+    entries = [];
+    loadFailed = true;
+  }
+}
+
+function formatFeedbackDate(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return formatDate(date, locale);
+}
+---
+
+<Base title={ui.feedbackTitle} description={site.description}>
+  <div class="max-w-content mx-auto px-4 pt-10 sm:pt-16">
+    <PageHead
+      kicker={ui.feedbackKicker}
+      title={ui.feedbackTitle}
+      lede={ui.feedbackLede}
+      folio={entries.length > 0 ? ui.feedbackCount(entries.length) : undefined}
+    />
+  </div>
+
+  <div class="max-w-content mx-auto px-4">
+    {loadFailed ? (
+      <p class="text-muted mt-12 border-t-2 border-current pt-4 font-mono text-xs uppercase">
+        {ui.feedbackLoadFailed}
+      </p>
+    ) : entries.length === 0 ? (
+      <p class="text-muted mt-12 border-t-2 border-current pt-4 font-mono text-xs uppercase">
+        {ui.feedbackEmpty}
+      </p>
+    ) : (
+      <ol class="mt-8">
+        {entries.map((entry) => (
+          <li class="border-border border-b py-7 first:pt-0">
+            <div class="flex flex-wrap items-baseline gap-x-4 gap-y-2">
+              <span class="kicker kicker--spot">{statusText[entry.status]}</span>
+              <h2 class="font-ui text-xl font-extrabold tracking-tight">{entry.game}</h2>
+              {entry.type && (
+                <span class="text-muted font-mono text-xs">{entry.type}</span>
+              )}
+              <time class="text-muted ms-auto font-mono text-xs" datetime={entry.createdAt}>
+                {formatFeedbackDate(entry.createdAt)}
+              </time>
+            </div>
+
+            {entry.summary && (
+              <p class="article-body mt-3 max-w-[46rem]">{entry.summary}</p>
+            )}
+
+            <a
+              class="hover:text-primary font-mono text-xs underline"
+              href={entry.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {ui.feedbackViewIssue}
+            </a>
+          </li>
+        ))}
+      </ol>
+    )}
+  </div>
+</Base>

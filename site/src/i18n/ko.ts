@@ -110,6 +110,21 @@ const ko: Strings = {
   searchResults: (n) => `${n}개 결과`,
   searchEmpty: '결과가 없습니다.',
 
+  // 피드백 목록: 빌드 시 GitHub에서 읽어 온 독자 피드백.
+  feedbackKicker: '피드백',
+  feedbackTitle: '피드백',
+  feedbackLede:
+    '독자가 피드백 입구에서 보낸 제안과 정오표, 그리고 처리 현황입니다. 각 항목은 GitHub 이슈이며 결과는 이 페이지에 반영됩니다.',
+  feedbackEmpty: '아직 피드백이 없습니다.',
+  feedbackLoadFailed: '지금은 피드백 목록을 읽을 수 없습니다. 나중에 다시 확인해 주세요.',
+  feedbackCount: (n) => `피드백 ${n}건`,
+  feedbackStatusProcessing: '처리 중',
+  feedbackStatusDone: '완료',
+  feedbackStatusFailed: '실패',
+  feedbackStatusSkipped: '건너뜀',
+  feedbackStatusPending: '대기',
+  feedbackViewIssue: '이슈 보기',
+
   notFound: '페이지를 찾을 수 없습니다',
   notFoundLine: '찾으시는 페이지가 여기에 없습니다.',
   backHome: '첫 화면으로',
