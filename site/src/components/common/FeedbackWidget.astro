@@ -1,0 +1,409 @@
+---
+// 全站反馈入口：右下角悬浮按钮 + 原生 <dialog> 抽屉 + ARIA combobox 游戏选择器。
+// 索引在打开时懒加载 /game-index.json；失败时仍可自由输入。提交构造预填 URL 跳转 GitHub。
+import { Icon } from 'astro-icon/components';
+import { site } from '../../config';
+import { t } from '../../i18n';
+import { FEEDBACK_TYPES } from '../../lib/feedback';
+
+const locale = Astro.currentLocale ?? site.locale;
+const ui = t(locale);
+const listboxId = 'feedback-game-listbox';
+const typeOptions = [
+  { value: FEEDBACK_TYPES[0], label: ui.feedbackTypeGame },
+  { value: FEEDBACK_TYPES[1], label: ui.feedbackTypeMod },
+  { value: FEEDBACK_TYPES[2], label: ui.feedbackTypeTrainer },
+  { value: FEEDBACK_TYPES[3], label: ui.feedbackTypeGuide },
+  { value: FEEDBACK_TYPES[4], label: ui.feedbackTypeSite },
+  { value: FEEDBACK_TYPES[5], label: ui.feedbackTypeOther },
+];
+const strings = {
+  loading: ui.feedbackLoading,
+  loadFailed: ui.feedbackLoadFailed,
+  noMatches: ui.feedbackNoMatches,
+  hasPage: ui.feedbackHasPage,
+  noPage: ui.feedbackNoPage,
+};
+---
+
+<div data-feedback-widget data-strings={JSON.stringify(strings)}>
+  <button
+    type="button"
+    data-feedback-open
+    aria-label={ui.feedbackOpen}
+    class="bg-primary text-on-primary hover:bg-primary-hover fixed right-4 bottom-4 z-30 flex size-12 items-center justify-center rounded-none"
+  >
+    <Icon name="lucide:message-square-plus" class="size-6" />
+  </button>
+
+  <dialog
+    data-feedback-dialog
+    aria-labelledby="feedback-title"
+    class="bg-background text-foreground border-border fixed inset-0 m-auto max-h-[85vh] w-[min(34rem,92vw)] overflow-y-auto rounded-none border p-0 backdrop:bg-black/60"
+  >
+    <div class="border-border flex items-start justify-between gap-4 border-b px-4 py-3">
+      <h2 id="feedback-title" class="font-ui text-lg leading-tight font-bold">
+        {ui.feedbackTitle}
+      </h2>
+      <button
+        type="button"
+        data-feedback-close
+        aria-label={ui.feedbackClose}
+        class="border-border text-muted hover:text-foreground font-mono shrink-0 border px-1.5 py-0.5 text-[0.625rem]"
+      >
+        Esc
+      </button>
+    </div>
+
+    <form data-feedback-form class="space-y-4 px-4 py-4">
+      <div>
+        <div class="flex items-baseline justify-between gap-3">
+          <label for="feedback-game" class="font-ui text-sm font-bold">
+            {ui.feedbackGame}
+          </label>
+          <span id="feedback-game-status" data-feedback-status aria-live="polite" class="text-muted font-mono text-xs"></span>
+        </div>
+        <div class="relative mt-1.5">
+          <input
+            id="feedback-game"
+            data-feedback-input
+            type="text"
+            role="combobox"
+            aria-expanded="false"
+            aria-controls={listboxId}
+            aria-autocomplete="list"
+            aria-describedby="feedback-game-status"
+            required
+            autocomplete="off"
+            spellcheck="false"
+            placeholder={ui.feedbackGamePlaceholder}
+            class="border-border bg-background text-foreground placeholder:text-muted font-ui w-full border px-3 py-2 text-sm"
+          />
+          <ul
+            id={listboxId}
+            role="listbox"
+            hidden
+            data-feedback-list
+            class="border-border bg-background absolute z-10 mt-1 max-h-64 w-full overflow-y-auto border"
+          ></ul>
+        </div>
+        <input type="hidden" data-feedback-appid />
+        <input type="hidden" data-feedback-slug />
+        <input type="hidden" data-feedback-name-en />
+      </div>
+
+      <div>
+        <label for="feedback-type" class="font-ui text-sm font-bold">
+          {ui.feedbackType}
+        </label>
+        <select
+          id="feedback-type"
+          data-feedback-type
+          required
+          class="border-border bg-background text-foreground font-ui mt-1.5 w-full border px-3 py-2 text-sm"
+        >
+          <option value="" disabled selected>
+            {ui.feedbackTypePlaceholder}
+          </option>
+          {typeOptions.map((option) => (
+            <option value={option.value}>{option.label}</option>
+          ))}
+        </select>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="feedback-suggested-cn" class="font-ui text-sm font-bold">
+            {ui.feedbackSuggestedNameCn}
+          </label>
+          <input
+            id="feedback-suggested-cn"
+            data-feedback-suggested-cn
+            type="text"
+            autocomplete="off"
+            class="border-border bg-background text-foreground font-ui mt-1.5 w-full border px-3 py-2 text-sm"
+          />
+        </div>
+        <div>
+          <label for="feedback-suggested-en" class="font-ui text-sm font-bold">
+            {ui.feedbackSuggestedNameEn}
+          </label>
+          <input
+            id="feedback-suggested-en"
+            data-feedback-suggested-en
+            type="text"
+            autocomplete="off"
+            class="border-border bg-background text-foreground font-ui mt-1.5 w-full border px-3 py-2 text-sm"
+          />
+        </div>
+      </div>
+
+      <div>
+        <label for="feedback-content" class="font-ui text-sm font-bold">
+          {ui.feedbackContent}
+        </label>
+        <textarea
+          id="feedback-content"
+          data-feedback-content
+          required
+          rows="4"
+          placeholder={ui.feedbackContentPlaceholder}
+          class="border-border bg-background text-foreground placeholder:text-muted font-ui mt-1.5 w-full border px-3 py-2 text-sm"
+        ></textarea>
+      </div>
+
+      <p class="text-muted font-mono text-xs leading-relaxed">
+        {ui.feedbackPublicNotice}
+      </p>
+
+      <button
+        type="submit"
+        class="bg-primary text-on-primary hover:bg-primary-hover font-ui w-full px-4 py-2.5 text-sm font-bold rounded-none"
+      >
+        {ui.feedbackSubmit}
+      </button>
+    </form>
+  </dialog>
+</div>
+
+<script>
+  import { buildFeedbackUrl, gameLabel, matchGames } from '../../lib/feedback';
+  import type { GameIndexEntry } from '../../lib/feedback';
+
+  const widget = document.querySelector<HTMLElement>('[data-feedback-widget]');
+  if (!widget) throw new Error('FeedbackWidget: root not found');
+
+  const openButton = widget.querySelector<HTMLButtonElement>('[data-feedback-open]');
+  const dialog = widget.querySelector<HTMLDialogElement>('[data-feedback-dialog]');
+  const closeButton = widget.querySelector<HTMLButtonElement>('[data-feedback-close]');
+  const form = widget.querySelector<HTMLFormElement>('[data-feedback-form]');
+  const input = widget.querySelector<HTMLInputElement>('[data-feedback-input]');
+  const listbox = widget.querySelector<HTMLUListElement>('[data-feedback-list]');
+  const status = widget.querySelector<HTMLElement>('[data-feedback-status]');
+  const appidInput = widget.querySelector<HTMLInputElement>('[data-feedback-appid]');
+  const slugInput = widget.querySelector<HTMLInputElement>('[data-feedback-slug]');
+  const nameEnInput = widget.querySelector<HTMLInputElement>('[data-feedback-name-en]');
+  const typeSelect = widget.querySelector<HTMLSelectElement>('[data-feedback-type]');
+  const suggestedCn = widget.querySelector<HTMLInputElement>('[data-feedback-suggested-cn]');
+  const suggestedEn = widget.querySelector<HTMLInputElement>('[data-feedback-suggested-en]');
+  const content = widget.querySelector<HTMLTextAreaElement>('[data-feedback-content]');
+
+  if (
+    !openButton ||
+    !dialog ||
+    !closeButton ||
+    !form ||
+    !input ||
+    !listbox ||
+    !status ||
+    !appidInput ||
+    !slugInput ||
+    !nameEnInput ||
+    !typeSelect ||
+    !suggestedCn ||
+    !suggestedEn ||
+    !content
+  )
+    throw new Error('FeedbackWidget: missing controls');
+
+  const strings = JSON.parse(widget.getAttribute('data-strings') || '{}') as Record<string, string>;
+
+  let games: GameIndexEntry[] | null = null;
+  let indexPromise: Promise<GameIndexEntry[] | null> | null = null;
+  let options: GameIndexEntry[] = [];
+  let active = -1;
+
+  const loadGames = () => {
+    if (!indexPromise) {
+      indexPromise = fetch('/game-index.json')
+        .then((response) =>
+          response.ok ? response.json() : Promise.reject(new Error(String(response.status))),
+        )
+        .then((data: unknown) => (Array.isArray(data) ? (data as GameIndexEntry[]) : []))
+        .catch(() => {
+          indexPromise = null;
+          return null;
+        });
+    }
+    return indexPromise;
+  };
+
+  const setExpanded = (open: boolean) => {
+    input.setAttribute('aria-expanded', String(open));
+    listbox.hidden = !open;
+  };
+
+  const clearSelection = () => {
+    appidInput.value = '';
+    slugInput.value = '';
+    nameEnInput.value = '';
+  };
+
+  const setStatus = (message: string) => {
+    status.textContent = message;
+  };
+
+  const renderOptions = () => {
+    listbox.innerHTML = '';
+    options = games ? matchGames(games, input.value, 50) : [];
+    active = -1;
+    input.removeAttribute('aria-activedescendant');
+
+    if (!input.value.trim()) {
+      setExpanded(false);
+      setStatus(games ? '' : strings.loadFailed || '');
+      return;
+    }
+    if (!games) {
+      setExpanded(false);
+      setStatus(strings.loadFailed || '');
+      return;
+    }
+    if (!options.length) {
+      setExpanded(false);
+      setStatus(strings.noMatches || '');
+      return;
+    }
+
+    setStatus('');
+    options.forEach((game, index) => {
+      const item = document.createElement('li');
+      item.id = `feedback-game-option-${index}`;
+      item.setAttribute('role', 'option');
+      item.setAttribute('aria-selected', 'false');
+      item.className = 'cursor-pointer px-3 py-2';
+      item.dataset.appid = game.appid;
+      item.dataset.slug = game.slug;
+      item.dataset.nameEn = game.nameEn;
+
+      const title = document.createElement('span');
+      title.className = 'font-ui block text-sm leading-snug font-bold';
+      title.textContent = [game.nameCn, game.nameEn].filter(Boolean).join(' · ');
+
+      const meta = document.createElement('span');
+      meta.className = 'text-muted mt-0.5 block font-mono text-xs';
+      meta.textContent = `${game.appid} · ${game.slug ? strings.hasPage || '' : strings.noPage || ''}`;
+
+      item.append(title, meta);
+      item.addEventListener('mousedown', (event) => event.preventDefault());
+      item.addEventListener('click', () => select(game));
+      listbox.appendChild(item);
+    });
+    setExpanded(true);
+  };
+
+  const setActive = (index: number) => {
+    if (!options.length) return;
+    active = Math.max(0, Math.min(options.length - 1, index));
+    const items = Array.from(listbox.querySelectorAll<HTMLElement>('[role="option"]'));
+    items.forEach((item, i) => {
+      const on = i === active;
+      item.setAttribute('aria-selected', String(on));
+      item.style.background = on ? 'color-mix(in srgb, var(--primary) 12%, transparent)' : '';
+      if (on) item.scrollIntoView({ block: 'nearest' });
+    });
+    const current = items[active];
+    if (current) input.setAttribute('aria-activedescendant', current.id);
+    else input.removeAttribute('aria-activedescendant');
+  };
+
+  const select = (game: GameIndexEntry) => {
+    input.value = gameLabel(game);
+    appidInput.value = game.appid;
+    slugInput.value = game.slug;
+    nameEnInput.value = game.nameEn;
+    active = -1;
+    input.removeAttribute('aria-activedescendant');
+    setExpanded(false);
+    setStatus('');
+    input.focus();
+  };
+
+  const open = async () => {
+    if (dialog.open) return;
+    dialog.showModal();
+    clearSelection();
+    input.value = '';
+    active = -1;
+    setExpanded(false);
+    if (!games) {
+      setStatus(strings.loading || '');
+      const data = await loadGames();
+      games = data;
+      setStatus(data ? '' : strings.loadFailed || '');
+      renderOptions();
+    } else {
+      setStatus('');
+      renderOptions();
+    }
+    input.focus();
+  };
+
+  openButton.addEventListener('click', open);
+  closeButton.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => openButton.focus());
+  dialog.addEventListener('cancel', (event) => {
+    if (!listbox.hidden) {
+      event.preventDefault();
+      setExpanded(false);
+      active = -1;
+      input.removeAttribute('aria-activedescendant');
+    }
+  });
+
+  input.addEventListener('input', () => {
+    clearSelection();
+    renderOptions();
+  });
+
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowDown') {
+      event.preventDefault();
+      if (listbox.hidden) renderOptions();
+      setActive(active + 1);
+    } else if (event.key === 'ArrowUp') {
+      event.preventDefault();
+      setActive(active - 1);
+    } else if (event.key === 'Enter') {
+      if (!listbox.hidden && options.length) {
+        event.preventDefault();
+        select(options[active >= 0 ? active : 0]);
+      }
+    } else if (event.key === 'Escape') {
+      if (!listbox.hidden) {
+        event.preventDefault();
+        setExpanded(false);
+        active = -1;
+        input.removeAttribute('aria-activedescendant');
+      }
+    } else if (event.key === 'Home') {
+      if (!listbox.hidden) {
+        event.preventDefault();
+        setActive(0);
+      }
+    } else if (event.key === 'End') {
+      if (!listbox.hidden) {
+        event.preventDefault();
+        setActive(options.length - 1);
+      }
+    }
+  });
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const entry = {
+      game: input.value.trim(),
+      appid: appidInput.value,
+      slug: slugInput.value,
+      nameEn: nameEnInput.value,
+      type: typeSelect.value,
+      suggestedNameCn: suggestedCn.value.trim(),
+      suggestedNameEn: suggestedEn.value.trim(),
+      content: content.value.trim(),
+    };
+    window.location.href = buildFeedbackUrl(entry);
+  });
+</script>
