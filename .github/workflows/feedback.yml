@@ -1,0 +1,185 @@
+name: Process feedback
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  # 轮询采集器运行状态需要 actions: read
+  actions: read
+
+concurrency:
+  group: feedback
+  cancel-in-progress: false
+
+jobs:
+  process:
+    # 只处理带 feedback 标签的 issue
+    if: contains(github.event.issue.labels.*.name, 'feedback')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          # 推送只允许显式 PAT，避免 checkout 注入 GITHUB_TOKEN 认证头
+          persist-credentials: false
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      # 幂等：已有状态标签或结果评论直接退出；无 marker / 配额超限 / 无需采集分别处理
+      - name: Decide
+        id: decide
+        env:
+          ISSUE: ${{ github.event.issue.number }}
+        run: node tools/feedback/scripts/feedback.mjs decide "${ISSUE}"
+
+      - name: Skip without marker
+        if: steps.decide.outputs.action == 'skip-no-marker'
+        env:
+          ISSUE: ${{ steps.decide.outputs.issue }}
+        run: |
+          set -euo pipefail
+          gh issue edit "${ISSUE}" --add-label feedback:skipped
+          gh issue comment "${ISSUE}" --body '本条 issue 缺少反馈表单标记（<!-- feedback-form:v1 -->），无法自动解析，已标记为跳过。请通过站点反馈入口重新提交。'
+
+      - name: Skip over quota
+        if: steps.decide.outputs.action == 'skip-quota'
+        env:
+          ISSUE: ${{ steps.decide.outputs.issue }}
+        run: |
+          set -euo pipefail
+          gh issue edit "${ISSUE}" --add-label feedback:skipped
+          gh issue comment "${ISSUE}" --body '已登记，将在下一轮定时采集后更新。'
+
+      - name: Mark parse error
+        if: steps.decide.outputs.action == 'error'
+        env:
+          ISSUE: ${{ steps.decide.outputs.issue }}
+          REASON: ${{ steps.decide.outputs.reason }}
+        run: |
+          set -euo pipefail
+          gh issue edit "${ISSUE}" --add-label feedback:failed
+          gh issue comment "${ISSUE}" --body "反馈解析失败：${REASON}"
+
+      - name: Done without dispatch
+        if: steps.decide.outputs.action == 'done-no-dispatch'
+        env:
+          ISSUE: ${{ steps.decide.outputs.issue }}
+          TYPE: ${{ steps.decide.outputs.type }}
+        run: |
+          set -euo pipefail
+          gh issue edit "${ISSUE}" --add-label feedback:done
+          printf '%s\n' '<!-- feedback-result:v1 -->' '' "反馈类型「${TYPE}」不需要采集器处理，已记录。" > feedback-comment.md
+          gh issue comment "${ISSUE}" --body-file feedback-comment.md
+
+      - name: Mark processing
+        if: steps.decide.outputs.action == 'dispatch'
+        env:
+          ISSUE: ${{ steps.decide.outputs.issue }}
+        run: gh issue edit "${ISSUE}" --add-label feedback:processing
+
+      # 配额已在 Decide 中累加，这里把状态推上 main
+      - name: Record quota
+        if: steps.decide.outputs.action == 'dispatch'
+        env:
+          PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
+        run: bash tools/feedback/scripts/push-files.sh tools/feedback/state.json
+
+      - name: Snapshot
+        if: steps.decide.outputs.action == 'dispatch'
+        run: node tools/feedback/scripts/feedback.mjs snapshot
+
+      - name: Dispatch collector
+        id: dispatch
+        if: steps.decide.outputs.action == 'dispatch'
+        env:
+          TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
+          ISSUE: ${{ steps.decide.outputs.issue }}
+          APPID: ${{ steps.decide.outputs.appid }}
+          SLUG: ${{ steps.decide.outputs.slug }}
+          TYPE: ${{ steps.decide.outputs.type }}
+        run: |
+          set -euo pipefail
+          if [ -z "${TOKEN}" ]; then
+            echo '::error::COLLECTOR_PUSH_TOKEN 缺失，无法派发采集器' >&2
+            exit 1
+          fi
+          DISPATCH_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          echo "dispatch_at=${DISPATCH_AT}" >> "${GITHUB_OUTPUT}"
+          curl -fsS -X POST \
+            -H "Authorization: token ${TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Content-Type: application/json" \
+            --data "{\"event_type\":\"feedback\",\"client_payload\":{\"issue\":${ISSUE},\"appid\":\"${APPID}\",\"slug\":\"${SLUG}\",\"type\":\"${TYPE}\"}}" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/dispatches"
+
+      - name: Wait for collector
+        if: steps.decide.outputs.action == 'dispatch'
+        env:
+          WORKFLOW: ${{ steps.decide.outputs.workflow }}
+          DISPATCH_AT: ${{ steps.dispatch.outputs.dispatch_at }}
+        run: |
+          set -euo pipefail
+          RUN_ID=""
+          for _ in $(seq 1 30); do
+            RUN_ID="$(gh run list --workflow "${WORKFLOW}.yml" --event repository_dispatch --limit 5 \
+              --json databaseId,createdAt \
+              --jq "[.[] | select(.createdAt > \"${DISPATCH_AT}\")] | sort_by(.createdAt) | last | .databaseId")"
+            if [ -n "${RUN_ID}" ] && [ "${RUN_ID}" != "null" ]; then
+              break
+            fi
+            sleep 10
+          done
+          if [ -z "${RUN_ID}" ] || [ "${RUN_ID}" = "null" ]; then
+            echo '::error::派发后未找到对应采集器运行' >&2
+            exit 1
+          fi
+          echo "等待采集器运行 ${RUN_ID}"
+          timeout 3600 gh run watch "${RUN_ID}" --exit-status
+
+      - name: Write back result
+        if: steps.decide.outputs.action == 'dispatch' && success()
+        env:
+          PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
+          ISSUE: ${{ steps.decide.outputs.issue }}
+        run: |
+          set -euo pipefail
+          node tools/feedback/scripts/feedback.mjs outcome
+          bash tools/feedback/scripts/push-files.sh \
+            tools/feedback/state.json \
+            tools/game-collector/data/name-map.json
+          gh issue edit "${ISSUE}" --remove-label feedback:processing --add-label feedback:done
+          gh issue comment "${ISSUE}" --body-file feedback-comment.md
+
+      - name: Mark failed
+        if: steps.decide.outputs.action == 'dispatch' && failure()
+        env:
+          ISSUE: ${{ steps.decide.outputs.issue }}
+        run: |
+          set -euo pipefail
+          gh issue edit "${ISSUE}" --remove-label feedback:processing --add-label feedback:failed
+          gh issue comment "${ISSUE}" --body '反馈处理失败：采集器运行未成功，请查看 Actions 日志。'
+
+      # 让 /feedback 页按最新 issue 状态重建
+      - name: Trigger deploy
+        if: steps.decide.outputs.action == 'dispatch' && success()
+        env:
+          TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
+          ISSUE: ${{ steps.decide.outputs.issue }}
+        run: |
+          set -euo pipefail
+          if [ -z "${TOKEN}" ]; then
+            echo '::error::COLLECTOR_PUSH_TOKEN 缺失，无法触发部署' >&2
+            exit 1
+          fi
+          curl -fsS -X POST \
+            -H "Authorization: token ${TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Content-Type: application/json" \
+            --data "{\"event_type\":\"feedback\",\"client_payload\":{\"issue\":${ISSUE}}}" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/dispatches"
