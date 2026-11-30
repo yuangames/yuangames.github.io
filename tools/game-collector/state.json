@@ -3,402 +3,12 @@
   "seeded": true,
   "pool": [
     {
-      "sourceId": "608",
-      "appid": "1222670",
-      "title": "Симс 4",
-      "url": "https://byrutgame.org/608-sims-4.html",
-      "downloads": 2259865,
-      "topRank": 163,
-      "maxDownloadGb": 93.48,
-      "releaseDate": "2020-06-18",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250",
-        "download-size"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 163 名）",
-        "任一下载规格达到 93.48GB，进入 8GB 候选"
-      ],
-      "year": 2014,
-      "sizeText": "78.94 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/cae9cfdac1_sims-4.webp",
-      "detail": {
-        "title": "Симс 4",
-        "url": "https://byrutgame.org/608-sims-4.html",
-        "sourceVersion": "v 1.128.90.1030 + DLC - Deluxe Edition [Новая версия]",
-        "sourceUpdatedAt": "8 ноября 2026, 22:47",
-        "developer": "Maxis",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/cae9cfdac1_sims-4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/sims-4-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/sims-4-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/sims-4-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/sims-4-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/sims-4-scr5.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/cae9cfdac1_sims-4.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/sims-4-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/sims-4-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/sims-4-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/sims-4-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/sims-4-scr5.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/sims-4-logo.webp",
-        "descriptionParagraphs": [
-          "Симс 4 (Sims 4) – симулятор жизни, в котором вы возьмете управление над симом и будете контролировать его жизнь. Выберите одну из предоставленных разработчиками семей, либо создайте собственного персонажа или нескольких. Вы можете выбрать пол, цвет волос и кожи, изменить телосложение, мимику и многое другое, создав уникального героя. Если вы создаете одного персонажа, то важным аспектом будет зрелость. У ребенка и старика меньше возможностей, нежели у зрелого человека или подростка.",
-          "После создания сима в The Sims 4, вы сможете переехать в существующий дом, либо создать собственноручно, опираясь на количество средств, выданных для протагониста. Создайте фундамент, установите стены, двери и потолок. Наполните комнаты различными объектами: стулья, столы, тумбочки, бытовая техника, электроника, развлечения и многое другое. Для вас было предоставлено более 500 разнообразных объектов. Понадобиться рассчитать деньги, прежде чем устанавливать предметы. Например, некоторые спальни быстрее восстанавливают бодрость, но и стоят дороже.",
-          "Город живет своей жизнью. Все симы, существующие в окрестностях будут приходить к вам в гости. Знакомьтесь с ними, заводите новых друзей, приглашайте на вечеринки, ходите по магазинам или просто общайтесь. Каждый персонаж имеет свою шкалу счастья. Вы должны постоянно следить за питанием, бодростью и другими нуждами в жизни каждого человека. Устройтесь на работу, создайте собственную кампанию, займитесь бизнесом или найдите другие способы зарабатывать внутриигровые деньги."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/608-sims-4.html",
-        "downloadSizes": [
-          "78.94 ГБ",
-          "44.28 ГБ",
-          "29.51 ГБ",
-          "93.48 ГБ",
-          "78 ГБ"
-        ],
-        "releaseText": "2 сент. 2014",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "The Sims™ 4",
-      "nameEn": "Симс 4",
-      "developer": "Maxis",
-      "publisher": "Electronic Arts",
-      "releaseText": "2020 年 6 月 18 日",
-      "releaseYear": 2020,
-      "criticRating": null,
-      "steamRating": 72.6,
-      "steamReviewCount": 16830,
-      "genres": [
-        "冒险",
-        "休闲",
-        "模拟",
-        "免费开玩"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "丹麦语",
-          "荷兰语",
-          "日语",
-          "挪威语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "瑞典语",
-          "芬兰语",
-          "繁体中文",
-          "简体中文",
-          "韩语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "丹麦语",
-          "荷兰语",
-          "日语",
-          "挪威语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "瑞典语",
-          "芬兰语",
-          "繁体中文",
-          "简体中文",
-          "韩语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "在一个无拘无束的虚拟世界中，享受创造和控制人生的奇妙力量。 得到力量和自由，享受快乐，游戏人生！",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "需要 64 位。Windows 10",
-        "processor": "3.3 GHz Intel Core i3-3220（2 核、4 线程）、AMD Ryzen 3 1200 3.1 GHz （4 核）或更高版本",
-        "memory": "4 GB RAM",
-        "graphics": "128 MB 显存且支持 Pixel Shader 3.0。支持的显卡：NVIDIA GeForce 6600 或更高版本，ATI Radeon X1300 或更高版本，Intel GMA X4500 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接",
-        "storage": "需要 26 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "64 位 Windows 10",
-        "processor": "Intel core i5（4 核），AMD Ryzen 5 或更高版本",
-        "memory": "8 GB RAM",
-        "graphics": "1 GB 显存、NVIDIA GTX 650、AMD Radeon HD 7750 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接",
-        "storage": "需要 51 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_231x87.jpg?t=1793293287",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1793293287",
-      "isFree": true,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_231x87.jpg?t=1793293287"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_537683e5e29c2d6d02c64aa7321dcb26166f7d82.1920x1080.jpg?t=1793293287",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_2fc938d99a1e87893852cb2d2113478190607941.1920x1080.jpg?t=1793293287",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_b447d6436d2d00cd5e7c170e509b2246dfc879e8.1920x1080.jpg?t=1793293287",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_e1f0ce3ca2c9a538e382cc8b040944fe05af4bb2.1920x1080.jpg?t=1793293287"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/1222670/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/608-sims-4.html",
-      "sourceVersion": "v 1.128.90.1030 + DLC - Deluxe Edition [Новая версия]",
-      "sourceUpdatedAt": "8 ноября 2026, 22:47",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
-      "tags": [
-        "冒险",
-        "休闲",
-        "模拟",
-        "游戏库"
-      ],
-      "deckLine": "Maxis 开发、Electronic Arts 发行，2020 年 6 月 18 日 发售的冒险作品。",
-      "coverAlt": "The Sims™ 4（Симс 4）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "6157",
-      "appid": "261550",
-      "title": "Mount and Blade 2: Bannerlord",
-      "url": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-      "downloads": 2157844,
-      "topRank": 35,
-      "maxDownloadGb": 90,
-      "releaseDate": "2022-10-25",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250",
-        "download-size"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 35 名）",
-        "任一下载规格达到 90GB，进入 8GB 候选"
-      ],
-      "year": 2022,
-      "sizeText": "90 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/0cefc8db48_mount-and-blade-2-bannerlord.webp",
-      "detail": {
-        "title": "Mount and Blade 2: Bannerlord",
-        "url": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-        "sourceVersion": "v BL 1.5.7.125802 WS 1.3.7.125802 Build 26566465 [Новая версия]",
-        "sourceUpdatedAt": "12 ноября 2026, 12:59",
-        "developer": "TaleWorlds Entertainment",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/0cefc8db48_mount-and-blade-2-bannerlord.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/mount-and-blade-2-bannerlord-scr10.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/0cefc8db48_mount-and-blade-2-bannerlord.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-scr10.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/mount-and-blade-2-bannerlord-logo.webp",
-        "descriptionParagraphs": [
-          "Mount and Blade 2 Bannerlord – ролевая игра с элементами средневековых войн, действия которой разворачиваются за 200 лет до начала 1 части. В этом продолжении вы встретите улучшенную боевую систему и увеличенный игровой мир – Кальрадию. Сражайтесь, взяв под свое командование сотни войск, и принимайте прямое участие в битвах, будучи одним из солдат. Вы сможете штурмовать крепости врага и разрушать укрепления при помощи осадных оружий в Mount & Blade II: Bannerlord.",
-          "Выбор в Маунт Блейд 2 Баннерлорд только за вами! Вы способны создать собственную империю или добывать славу в битвах на ожесточенных аренах. Чтобы прогрессировать, вам понадобиться исследовать огромный мир Mount and Blade и покорять как нейтральные, так и уже занятые территории. Собирайте армию, нанимая новых воинов, и ведите ее за собой в реалистичные сражения. Вам доступны сотни юнитов уникальных классов, которым вы можете выдать любое оружие, броню и коня. Сразитесь в многопользовательских битвах, показывая свое мастерство в поединках, либо участвуя в осадах и обширных битвах с сотнями других участников. Овладейте и отточите свои навыки в простой боевой системе и исследуйте новые способности, доступные протагонисту. Наблюдайте за сражениями от первого лица или с высоты птичьего полета, в то время как ИИ сражается между собой, создавая эпичные картины.",
-          "Пользуйтесь хаосом, продавая зерно в осажденный замок, чтобы получать невообразимую прибыль. Следите за статистикой феодальной экономики, где любой предмет может стать дороже в десятки раз. Очищайте торговые пути от разбойников и перепродавайте вещи, чтобы зарабатывать внутриигровую валюту. Игра имеет бесконечное количество сценариев, которые будут развиваться в зависимости от выбора пользователей во время прохождения. Создавайте собственные миры, используя инструменты и технологии, которыми пользовались разработчики при создании игры. Сыграйте в дополнения, разработанные другими игроками, либо поделитесь своими творениями."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-        "downloadSizes": [
-          "90 ГБ",
-          "44.6 ГБ",
-          "59 ГБ",
-          "78.34 ГБ",
-          "51.24 ГБ",
-          "89.3 ГБ"
-        ],
-        "releaseText": "25 окт. 2022",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "Mount & Blade II: Bannerlord",
-      "nameEn": "Mount and Blade 2: Bannerlord",
-      "developer": "TaleWorlds Entertainment",
-      "publisher": "TaleWorlds Entertainment",
-      "releaseText": "2022 年 10 月 25 日",
-      "releaseYear": 2022,
-      "criticRating": 77,
-      "steamRating": 86,
-      "steamReviewCount": 44281,
-      "genres": [
-        "动作",
-        "独立",
-        "角色扮演",
-        "模拟",
-        "策略"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "简体中文",
-          "土耳其语",
-          "繁体中文",
-          "法语",
-          "意大利语",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "西班牙语 - 拉丁美洲",
-          "德语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "简体中文",
-          "土耳其语",
-          "繁体中文",
-          "法语",
-          "意大利语",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "西班牙语 - 拉丁美洲",
-          "德语"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "简体中文",
-          "土耳其语",
-          "繁体中文",
-          "法语",
-          "意大利语",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "西班牙语 - 拉丁美洲",
-          "德语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "一个策略/动作类角色扮演游戏。创建一个角色，投身中世纪战场，从事外交、锻造、贸易和征服新的土地。集结你的军团奔赴战场，在大规模实时战斗中体验深奥但又直观的基于技能的战斗系统，与你忠诚的战士们并肩作战、取得胜利。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows 7 (64-bit only)",
-        "processor": "Intel® Core™ i3-8100 / AMD Ryzen™ 3 1200",
-        "memory": "6 GB RAM",
-        "graphics": "Intel® UHD Graphics 630 / NVIDIA® GeForce® GTX 660 2GB / AMD Radeon™ HD 7850 2GB",
-        "storage": "需要 60 GB 可用空间",
-        "directx": "",
-        "notes": "集成显卡额外需要 2 GB 系统内存。以上仅为估算配置，可能会在游戏正式推出时发生变化。",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 10 (64-bit only)",
-        "processor": "Intel® Core™ i5-9600K / AMD Ryzen™ 5 3600X",
-        "memory": "8 GB RAM",
-        "graphics": "NVIDIA® GeForce® GTX 1060 3GB / AMD Radeon™ RX 580",
-        "storage": "需要 60 GB 可用空间",
-        "directx": "",
-        "notes": "以上仅为估算配置，可能会在游戏正式推出时发生变化。",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_231x87.jpg?t=1764252300",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/261550/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/261550/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/261550/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/capsule_231x87.jpg?t=1764252300"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/ss_569257e92fd31d58a6fe08053de637071b4518d3.1920x1080.jpg?t=1764252300",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/ss_9682cf43bf605e9c655c1dbb4b23d1aac73165dc.1920x1080.jpg?t=1764252300",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/ss_4c9270723717c633c9ec16fa394dab82a071f41c.1920x1080.jpg?t=1764252300",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/ss_1ab88f5c0198a16f75db23af8477811c0996b864.1920x1080.jpg?t=1764252300"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/261550/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-      "sourceVersion": "v BL 1.5.7.125802 WS 1.3.7.125802 Build 26566465 [Новая версия]",
-      "sourceUpdatedAt": "12 ноября 2026, 12:59",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
-      "tags": [
-        "动作",
-        "独立",
-        "角色扮演",
-        "游戏库"
-      ],
-      "deckLine": "TaleWorlds Entertainment 开发、TaleWorlds Entertainment 发行，2022 年 10 月 25 日 发售的动作作品。",
-      "coverAlt": "Mount & Blade II: Bannerlord（Mount and Blade 2: Bannerlord）官方封面图",
-      "reviewReasons": []
-    },
-    {
       "sourceId": "16598",
       "appid": "2369390",
       "title": "Far Cry 6",
       "url": "https://byrutgame.org/16598-far-kraj-6.html",
-      "downloads": 1982176,
-      "topRank": 104,
+      "downloads": 1982258,
+      "topRank": 103,
       "maxDownloadGb": 134.15,
       "releaseDate": "2023-05-11",
       "detailError": "",
@@ -412,7 +22,7 @@
         "download-size"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 104 名）",
+        "进入来源站 TOP 250（第 103 名）",
         "任一下载规格达到 134.15GB，进入 8GB 候选"
       ],
       "year": 2023,
@@ -586,7 +196,7 @@
       "appid": "227300",
       "title": "Euro Truck Simulator 2",
       "url": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
-      "downloads": 1972477,
+      "downloads": 1972600,
       "topRank": 14,
       "maxDownloadGb": 38.88,
       "releaseDate": "2012-10-12",
@@ -810,8 +420,8 @@
       "appid": "976310",
       "title": "Mortal Kombat 11: Ultimate Edition",
       "url": "https://byrutgame.org/4106-mortal-kombat-11-ultimate-edition.html",
-      "downloads": 1839040,
-      "topRank": 179,
+      "downloads": 1839067,
+      "topRank": 177,
       "maxDownloadGb": 145.85,
       "releaseDate": "2019-04-23",
       "detailError": "",
@@ -825,7 +435,7 @@
         "download-size"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 179 名）",
+        "进入来源站 TOP 250（第 177 名）",
         "任一下载规格达到 145.85GB，进入 8GB 候选"
       ],
       "year": 2019,
@@ -884,7 +494,7 @@
       "releaseYear": 2019,
       "criticRating": 82,
       "steamRating": 85.2,
-      "steamReviewCount": 11828,
+      "steamReviewCount": 11829,
       "genres": [
         "动作"
       ],
@@ -979,8 +589,8 @@
       "appid": "2208920",
       "title": "Assassins Creed Valhalla",
       "url": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
-      "downloads": 1807551,
-      "topRank": 172,
+      "downloads": 1807605,
+      "topRank": 171,
       "maxDownloadGb": 144.96,
       "releaseDate": "2022-12-06",
       "detailError": "",
@@ -994,7 +604,7 @@
         "download-size"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 172 名）",
+        "进入来源站 TOP 250（第 171 名）",
         "任一下载规格达到 144.96GB，进入 8GB 候选"
       ],
       "year": 2022,
@@ -1171,8 +781,8 @@
       "appid": "412020",
       "title": "Metro Exodus: Gold Edition",
       "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-      "downloads": 1736282,
-      "topRank": 103,
+      "downloads": 1736316,
+      "topRank": 104,
       "maxDownloadGb": 98.54,
       "releaseDate": "2020-02-14",
       "detailError": "",
@@ -1186,7 +796,7 @@
         "download-size"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 103 名）",
+        "进入来源站 TOP 250（第 104 名）",
         "任一下载规格达到 98.54GB，进入 8GB 候选"
       ],
       "year": 2019,
@@ -1253,7 +863,7 @@
       "releaseYear": 2020,
       "criticRating": 85,
       "steamRating": 84.8,
-      "steamReviewCount": 21503,
+      "steamReviewCount": 21505,
       "genres": [
         "动作"
       ],
@@ -1376,7 +986,7 @@
       "appid": "1643320",
       "title": "STALKER 2: Heart of Chornobyl",
       "url": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
-      "downloads": 1632546,
+      "downloads": 1632928,
       "topRank": 6,
       "maxDownloadGb": 201.87,
       "releaseDate": "2024-11-20",
@@ -1446,7 +1056,7 @@
           "179.93 ГБ",
           "154.37 ГБ",
           "151.23 ГБ",
-          "201 ГБ"
+          "193.03 ГБ"
         ],
         "releaseText": "20 нояб. 2024",
         "earlyAccess": false,
@@ -1594,7 +1204,7 @@
       "appid": "1465360",
       "title": "SnowRunner",
       "url": "https://byrutgame.org/6949-snowrunner.html",
-      "downloads": 1524858,
+      "downloads": 1524950,
       "topRank": 40,
       "maxDownloadGb": 70.85,
       "releaseDate": "2021-05-17",
@@ -1663,7 +1273,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "SnowRunner",
+      "nameCn": "《雪地奔驰》",
       "nameEn": "SnowRunner",
       "developer": "Saber Interactive",
       "publisher": "Focus Entertainment",
@@ -1767,7 +1377,7 @@
         "游戏库"
       ],
       "deckLine": "Saber Interactive 开发、Focus Entertainment 发行，2021 年 5 月 17 日 发售的冒险作品。",
-      "coverAlt": "SnowRunner（SnowRunner）官方封面图",
+      "coverAlt": "《雪地奔驰》（SnowRunner）官方封面图",
       "reviewReasons": []
     },
     {
@@ -1775,9 +1385,9 @@
       "appid": "1348661",
       "title": "Hearts of Iron 4",
       "url": "https://byrutgame.org/4129-hearts-of-iron-4.html",
-      "downloads": 1487445,
+      "downloads": 1487501,
       "topRank": 27,
-      "maxDownloadGb": 5.68,
+      "maxDownloadGb": 6.73,
       "releaseDate": "2021-11-23",
       "detailError": "",
       "isConfirmed3A": false,
@@ -1832,7 +1442,7 @@
           "4.61 ГБ",
           "5.05 ГБ",
           "4.3 ГБ",
-          "5 ГБ"
+          "6.73 ГБ"
         ],
         "releaseText": "6 июня 2016",
         "earlyAccess": false,
@@ -1938,6 +1548,190 @@
       ],
       "deckLine": "Paradox Development Studio 开发、Paradox Interactive 发行，2021 年 11 月 23 日 发售的模拟作品。",
       "coverAlt": "Expansion - Hearts of Iron IV: No Step Back（Hearts of Iron 4）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "7848",
+      "appid": "1332010",
+      "title": "Stray",
+      "url": "https://byrutgame.org/7848-stray.html",
+      "downloads": 1415988,
+      "topRank": 218,
+      "maxDownloadGb": 6.2,
+      "releaseDate": "2022-07-19",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 218 名）"
+      ],
+      "year": 2022,
+      "sizeText": "4.57 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+      "detail": {
+        "title": "Stray",
+        "url": "https://byrutgame.org/7848-stray.html",
+        "sourceVersion": "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]",
+        "sourceUpdatedAt": "16 августа 2023, 15:54",
+        "developer": "BlueTwelve Studio",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr8.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr8.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/stray-logo.webp",
+        "descriptionParagraphs": [
+          "Stray переносит игрока в далекое будущее, мир киберпанка. История рассказывает о приключениях потерявшегося кота, который ищет дорогу домой. Бродячее животное очутилось в городе-крепости Коулун, из которого не просто найти выход. Здесь давно не живут люди, и улицы заполнены роботами. Узнайте секреты давно покинутого поселения. Подружитесь с летающим дроном B12, который станет верным спутником и помощников в странствиях.",
+          "Вы станете исследовать город в кошачьем обличье, которое значительно повлияет на игровой процесс. Небольшой зверек может быть незаметным и проворным, чтобы избежать нежелательных встреч с опасными обитателями трущоб. Если нужно обратить внимание на себя, достаточно громко и протяжно мяукать, и тогда перед усатым путешественником откроют дверь.",
+          "Персонаж побывает в таких местах, куда проблематично добраться человеку. Прячьтесь под машинами, проникайте в подвалы, гуляйте по заборам и грациозно балансируйте на карнизах. Путешествуйте по улицам, которые завалены мусором и освещены неоновыми вывесками. Если взобраться повыше, откроется отличный вид на действия роботов, суетящихся внизу."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/7848-stray.html",
+        "downloadSizes": [
+          "4.57 ГБ",
+          "6.2 ГБ",
+          "4.68 ГБ",
+          "5.9 ГБ"
+        ],
+        "releaseText": "19 июля 2022",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "迷途",
+      "nameEn": "Stray",
+      "developer": "BlueTwelve Studio",
+      "publisher": "Annapurna Interactive",
+      "releaseText": "2022 年 7 月 19 日",
+      "releaseYear": 2022,
+      "criticRating": 82,
+      "steamRating": 93.7,
+      "steamReviewCount": 14164,
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "土耳其语",
+          "荷兰语",
+          "葡萄牙语 - 葡萄牙"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "土耳其语",
+          "荷兰语",
+          "葡萄牙语 - 葡萄牙"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "一只孤身离群的流浪猫迷失在了一座被遗忘的网络城市里，它必须解开一个古老的谜团才能逃离出去，找到回家的路。",
+      "platforms": [
+        "PC",
+        "macOS"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2300 | AMD FX-6350",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB DirectX 版本: 12",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-8400 | AMD Ryzen 5 2600",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB DirectX 版本: 12",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/01489897d641b7f2e734a436dfabdd74afd4c677/capsule_231x87.jpg?t=1785424330",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/01489897d641b7f2e734a436dfabdd74afd4c677/capsule_231x87.jpg?t=1785424330"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_88e209a90c2039fa76bca6fa08c641365be38d50.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_e8f0cbd5efdba352e89c4cfcee3fe991a1e1be8a.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_2221af260c64362fdc835a9dca65f6f1d1192b25.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_3fdd04a5418293864bf82d33c75f833121e63804.1920x1080.jpg?t=1785424330"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1332010/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/7848-stray.html",
+      "sourceVersion": "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]",
+      "sourceUpdatedAt": "16 августа 2023, 15:54",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-unavailable",
+      "tags": [
+        "冒险",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "BlueTwelve Studio 开发、Annapurna Interactive 发行，2022 年 7 月 19 日 发售的冒险作品。",
+      "coverAlt": "迷途（Stray）官方封面图",
       "reviewReasons": []
     }
   ],
@@ -2075,6 +1869,7 @@
     "6157": "261550",
     "6949": "1465360",
     "7425": "1127400",
+    "7848": "1332010",
     "8059": "1275890",
     "9129": "2208920",
     "9692": "1643320",
@@ -2082,49 +1877,20 @@
     "14450": "14450",
     "16598": "2369390",
     "16609": "1245620",
+    "16624": "16624",
     "25527": "1817070",
     "28079": "28079"
   },
   "retry": {
-    "227300": {
-      "count": 2,
-      "title": "Euro Truck Simulator 2",
+    "16624": {
+      "count": 1,
+      "title": "Diablo 2: Resurrected",
+      "reason": "Steam 解析失败"
+    },
+    "1332010": {
+      "count": 1,
+      "title": "Stray",
       "reason": "description,简介待审：translation-unavailable"
-    },
-    "412020": {
-      "count": 2,
-      "title": "Metro Exodus: Gold Edition",
-      "reason": "description,简介待审：translation-unavailable"
-    },
-    "976310": {
-      "count": 2,
-      "title": "Mortal Kombat 11: Ultimate Edition",
-      "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable"
-    },
-    "1348661": {
-      "count": 2,
-      "title": "Hearts of Iron 4",
-      "reason": "name-cn,description,简介待审：translation-unavailable"
-    },
-    "1465360": {
-      "count": 2,
-      "title": "SnowRunner",
-      "reason": "name-cn,description,简介待审：translation-unavailable"
-    },
-    "1643320": {
-      "count": 2,
-      "title": "STALKER 2: Heart of Chornobyl",
-      "reason": "description,简介待审：translation-unavailable"
-    },
-    "2208920": {
-      "count": 2,
-      "title": "Assassins Creed Valhalla",
-      "reason": "description,简介待审：translation-unavailable"
-    },
-    "2369390": {
-      "count": 2,
-      "title": "Far Cry 6",
-      "reason": "name-cn,description,简介待审：translation-unavailable"
     }
   },
   "abandoned": {
@@ -2139,6 +1905,12 @@
       "title": "PC Building Simulator 2",
       "reason": "Steam 解析失败",
       "abandonedAt": "2026-11-29"
+    },
+    "227300": {
+      "count": 3,
+      "title": "Euro Truck Simulator 2",
+      "reason": "description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
     },
     "261550": {
       "count": 3,
@@ -2170,6 +1942,12 @@
       "reason": "pc-recommended,description,简介待审：translation-unavailable",
       "abandonedAt": "2026-11-29"
     },
+    "412020": {
+      "count": 3,
+      "title": "Metro Exodus: Gold Edition",
+      "reason": "description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
+    },
     "427520": {
       "count": 3,
       "title": "Factorio",
@@ -2187,6 +1965,12 @@
       "title": "Dying Light 2: Stay Human",
       "reason": "description,简介待审：translation-unavailable",
       "abandonedAt": "2026-11-29"
+    },
+    "976310": {
+      "count": 3,
+      "title": "Mortal Kombat 11: Ultimate Edition",
+      "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
     },
     "1091500": {
       "count": 3,
@@ -2212,6 +1996,18 @@
       "reason": "description,简介待审：translation-unavailable",
       "abandonedAt": "2026-11-29"
     },
+    "1348661": {
+      "count": 3,
+      "title": "Hearts of Iron 4",
+      "reason": "name-cn,description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
+    },
+    "1465360": {
+      "count": 3,
+      "title": "SnowRunner",
+      "reason": "description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
+    },
     "1551360": {
       "count": 3,
       "title": "Forza Horizon 5",
@@ -2224,11 +2020,29 @@
       "reason": "name-cn,description,简介待审：translation-unavailable",
       "abandonedAt": "2026-11-29"
     },
+    "1643320": {
+      "count": 3,
+      "title": "STALKER 2: Heart of Chornobyl",
+      "reason": "description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
+    },
     "1817070": {
       "count": 3,
       "title": "Marvel's Spider-Man Remastered",
       "reason": "name-cn,description,简介待审：translation-unavailable",
       "abandonedAt": "2026-11-29"
+    },
+    "2208920": {
+      "count": 3,
+      "title": "Assassins Creed Valhalla",
+      "reason": "description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
+    },
+    "2369390": {
+      "count": 3,
+      "title": "Far Cry 6",
+      "reason": "name-cn,description,简介待审：translation-unavailable",
+      "abandonedAt": "2026-11-30"
     }
   }
 }
