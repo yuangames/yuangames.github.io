@@ -1,5 +1,231 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
   "updatedAt": "2026-11-30",
-  "games": []
+  "games": [
+    {
+      "appid": "1547540",
+      "nameEn": "",
+      "nameCn": "异星降临：外星人绑架事件",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/they-are-here/",
+      "updatedAt": "2026-11-30",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "2318330",
+      "nameEn": "",
+      "nameCn": "Neverway",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/neverway/",
+      "updatedAt": "2026-11-30",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3915840",
+      "nameEn": "",
+      "nameCn": "Steel Ark",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/steel-ark/",
+      "updatedAt": "2026-11-30",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "4084710",
+      "nameEn": "",
+      "nameCn": "雷曼：传奇再叙",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/rayman-legends-retold/",
+      "updatedAt": "2026-11-30",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "5245810",
+      "nameEn": "",
+      "nameCn": "ForgeTax",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/forgetax/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "动物园之星2",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/planet-zoo-2/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "恶魔城：诅咒",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/castlevania-belmonts-curse/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "海贼王：海洋盛宴",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/hzw-hzmwct/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "皇牌空战8：希孚之翼",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/ace-combat8/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "魔兽世界：无限",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/world-of-warcraft-forever/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "农场与盛宴",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/farm-feast/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "全面战争：幕府将军2 完全版",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/total-war-shogun-2-complete-edition/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "任天堂Switch运动度假胜地",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/nintendo-switch-sports-resort/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "塞尔达：时之笛RE",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/the-legend-of-zelda-ocarina-of-time-re/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "使命召唤23",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/call-of-duty-23/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "永恒传说复刻版",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/yhcq-re/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "勇敢者之试炼",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/invokyr/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "愚者不灭",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/stupid-never-dies/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "渊舟蚀影",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/dreadmoor/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "越过山丘",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/over-the-hill/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "战争机器：事变日",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/eday/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "真三国无双2猛将传复刻版",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/zsgws3-re/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "转运军团",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/slotbound/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "最终幻想：共鸣",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/final-fantasy-resonance/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "GTA6",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/gta6/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-11-30"
+    }
+  ]
 }

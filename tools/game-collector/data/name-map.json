@@ -1,5 +1,5 @@
 {
-  "comment": "中文译名表：confirmed 由 Steam 或维基自动写入，pending 需人工核对",
+  "comment": "中文译名待核对区：确认后写回 game-list.json",
   "confirmed": {
     "starker 2: heart of chornobyl": "潜行者2：切尔诺贝利之心",
     "stalker 2: heart of chornobyl": "潜行者2：切尔诺贝利之心",
