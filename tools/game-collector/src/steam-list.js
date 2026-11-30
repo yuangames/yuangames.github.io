@@ -1,0 +1,227 @@
+// Steam 新发售列表：Released_DESC 搜索接口负责发现，appdetails 逐条补齐字段，
+// 产出游戏基础映射可直接写入的条目。只做映射所需的最小采集，不改动现有 steam.js。
+import * as cheerio from 'cheerio';
+import { config } from './config.js';
+import { fetchJson } from './http.js';
+import { toIsoDate } from './steam.js';
+
+const SEARCH_URL = 'https://store.steampowered.com/search/results/';
+const DETAILS_URL = 'https://store.steampowered.com/api/appdetails';
+
+const cleanText = (text) => String(text ?? '').replace(/\s+/g, ' ').trim();
+
+/** 无限加载搜索接口：按发售日倒序、只取游戏（category1=998），中文区返回中文名。 */
+export function searchResultsUrl({ start = 0, count = config.mapping.steamPageSize } = {}) {
+  const url = new URL(SEARCH_URL);
+  url.searchParams.set('query', '');
+  url.searchParams.set('start', String(start));
+  url.searchParams.set('count', String(count));
+  url.searchParams.set('sort_by', 'Released_DESC');
+  url.searchParams.set('category1', '998');
+  url.searchParams.set('infinite', '1');
+  url.searchParams.set('l', 'schinese');
+  url.searchParams.set('cc', 'CN');
+  return url.href;
+}
+
+/**
+ * 解析搜索接口的 results_html。结构变化导致一条都解析不出时抛错，
+ * 不能把空数组当成「今天没有新游戏」静默通过。
+ */
+export function parseSearchPage(jsonTextOrObject) {
+  let payload = jsonTextOrObject;
+  if (typeof payload === 'string') {
+    try {
+      payload = JSON.parse(payload);
+    } catch (error) {
+      throw new Error(`Steam 搜索接口返回不是合法 JSON：${error.message}`, { cause: error });
+    }
+  }
+  const $ = cheerio.load(payload?.results_html ?? '');
+  const items = [];
+  $('a[data-ds-appid]').each((_, element) => {
+    // 合集行会给出逗号分隔的多个 appid，映射只认主 appid。
+    const appid = String($(element).attr('data-ds-appid') ?? '').split(',')[0].trim();
+    if (!/^\d+$/.test(appid)) return;
+    items.push({
+      appid,
+      name: cleanText($(element).find('.title').first().text()),
+      releaseText: cleanText($(element).find('.search_released').first().text()),
+    });
+  });
+  if (items.length === 0) {
+    throw new Error('Steam 搜索页解析为空：results_html 结构可能已变化');
+  }
+  return { totalCount: Number(payload?.total_count ?? 0), items };
+}
+
+/** 单条 appdetails：appid 键下 success 为 true 才有 data；失败与缺 data 一律返回 null。 */
+export function parseAppDetails(jsonTextOrObject, appid) {
+  let payload = jsonTextOrObject;
+  if (typeof payload === 'string') {
+    try {
+      payload = JSON.parse(payload);
+    } catch {
+      return null;
+    }
+  }
+  const node = payload?.[String(appid)];
+  if (!node || node.success === false || !node.data) return null;
+  const data = node.data;
+  const release = data.release_date ?? {};
+  return {
+    appid: String(data.steam_appid ?? appid),
+    name: cleanText(data.name ?? ''),
+    type: data.type ?? '',
+    releaseDate: {
+      date: cleanText(release.date ?? ''),
+      comingSoon: release.coming_soon === true,
+    },
+    platforms: {
+      windows: data.platforms?.windows === true,
+      mac: data.platforms?.mac === true,
+      linux: data.platforms?.linux === true,
+    },
+    genres: (data.genres ?? []).map((genre) => cleanText(genre?.description ?? '')).filter(Boolean),
+    categories: (data.categories ?? [])
+      .filter((category) => Number.isInteger(Number(category?.id)))
+      .map((category) => ({ id: Number(category.id), description: cleanText(category.description ?? '') })),
+  };
+}
+
+const MAX_RETRIES = 3;
+const PLATFORM_FIELDS = [['windows', 'Windows'], ['mac', 'macOS'], ['linux', 'Linux']];
+
+const defaultSleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const defaultNow = () => new Date().toISOString().slice(0, 10);
+// 退避统一由本模块负责，默认不再叠加 http.js 内部的重试。
+const defaultFetchJson = (url) => fetchJson(url, {}, 0);
+
+function appDetailsUrl(appid, language) {
+  const url = new URL(DETAILS_URL);
+  url.searchParams.set('appids', String(appid));
+  url.searchParams.set('l', language);
+  url.searchParams.set('cc', 'CN');
+  return url.href;
+}
+
+/** 中英文 appdetails 合成一条映射条目；中文名与英文名相同说明未本地化，不标 nameCnSource。 */
+function toEntry({ appid, cn, en, releaseDate, today }) {
+  const nameEn = en.name || cn.name;
+  const nameCn = cn.name || nameEn;
+  return {
+    appid,
+    nameEn,
+    nameCn,
+    ...(cn.name && cn.name !== en.name ? { nameCnSource: 'steam' } : {}),
+    releaseDate,
+    platforms: PLATFORM_FIELDS.filter(([key]) => cn.platforms[key] === true).map(([, label]) => label),
+    genres: cn.genres,
+    categories: cn.categories,
+    singlePlayer: cn.categories.some((category) => category.id === 2),
+    gamerskyUrl: '',
+    delisted: false,
+    updatedAt: today,
+  };
+}
+
+/**
+ * 抓 Released_DESC 前若干页，对不在映射里的 appid 逐条补 appdetails。
+ * 请求按 intervalMs 串行限速，失败指数退避至多 MAX_RETRIES 次；单条失败只记原因。
+ */
+export async function collectNewReleases({
+  pages = config.mapping.steamListPages,
+  knownAppids = [],
+  fetchJson: requestJson = defaultFetchJson,
+  sleep = defaultSleep,
+  now = defaultNow,
+  intervalMs = config.mapping.requestIntervalMs,
+  pageSize = config.mapping.steamPageSize,
+} = {}) {
+  const seen = new Set([...knownAppids].map(String));
+  const entries = [];
+  const excluded = [];
+  const today = now();
+  let firstRequest = true;
+
+  const request = async (url) => {
+    let wait = firstRequest ? 0 : intervalMs;
+    firstRequest = false;
+    for (let attempt = 0; ; attempt += 1) {
+      if (wait > 0) await sleep(wait);
+      try {
+        return await requestJson(url);
+      } catch (error) {
+        if (attempt >= MAX_RETRIES) throw error;
+        wait = intervalMs * 2 ** attempt;
+      }
+    }
+  };
+
+  for (let index = 0; index < pages; index += 1) {
+    const start = index * pageSize;
+    const page = parseSearchPage(await request(searchResultsUrl({ start, count: pageSize })));
+    for (const item of page.items) {
+      if (seen.has(item.appid)) continue;
+      seen.add(item.appid);
+      const exclude = (reason, detail) => {
+        excluded.push({ appid: item.appid, name: item.name, reason, ...(detail ? { detail } : {}) });
+      };
+
+      let cn;
+      try {
+        cn = parseAppDetails(await request(appDetailsUrl(item.appid, 'schinese')), item.appid);
+      } catch (error) {
+        exclude('details-failed', `schinese: ${error.message}`);
+        continue;
+      }
+      if (!cn) {
+        exclude('no-data', 'schinese');
+        continue;
+      }
+
+      let en;
+      try {
+        en = parseAppDetails(await request(appDetailsUrl(item.appid, 'english')), item.appid);
+      } catch (error) {
+        exclude('details-failed', `english: ${error.message}`);
+        continue;
+      }
+      if (!en) {
+        exclude('no-data', 'english');
+        continue;
+      }
+
+      if (cn.type && cn.type !== 'game') {
+        exclude('not-a-game', cn.type);
+        continue;
+      }
+      if (!cn.platforms.windows) {
+        exclude('not-windows');
+        continue;
+      }
+      if (cn.releaseDate.comingSoon) {
+        exclude('coming-soon');
+        continue;
+      }
+      if (!cn.releaseDate.date) {
+        exclude('missing-release-date');
+        continue;
+      }
+      const releaseDate = toIsoDate(cn.releaseDate.date);
+      if (!releaseDate) {
+        exclude('unparseable-release-date', cn.releaseDate.date);
+        continue;
+      }
+      if (!cn.name && !en.name) {
+        exclude('missing-name');
+        continue;
+      }
+
+      entries.push(toEntry({ appid: item.appid, cn, en, releaseDate, today }));
+    }
+    if (page.totalCount > 0 && start + page.items.length >= page.totalCount) break;
+  }
+
+  return { entries, excluded };
+}
