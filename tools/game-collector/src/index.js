@@ -14,6 +14,7 @@ import { hashGame, loadState, saveState } from './state.js';
 import { lookupWikiName } from './wiki.js';
 import { candidatesFromLlm, translateDescriptionParagraphs, translateFromService } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
+import { findByName as findMappingByName, isTrustedSource, loadGameList } from './game-list.js';
 import { gameReviewReasons, publicationReady, requiredGameReasons } from './quality.js';
 export { gameReviewReasons } from './quality.js';
 import { hasRequirements } from './requirements.js';
@@ -138,27 +139,50 @@ function pureChinese(name, nameEn) {
   return out || value;
 }
 
+/** 映射内同一英文名命中多条不同译名时视为歧义，不替调用方选。 */
+export function pickMappingName(mapping, nameEn) {
+  if (!mapping?.games?.length || !nameEn) return undefined;
+  const usable = findMappingByName(mapping.games, nameEn)
+    .filter((entry) => entry.delisted !== true && entry.nameCn && entry.nameCn !== nameEn);
+  if (!usable.length) return undefined;
+  const pick = (entries) => {
+    const names = new Set(entries.map((entry) => entry.nameCn));
+    return names.size === 1 ? entries[0] : undefined;
+  };
+  return {
+    trusted: pick(usable.filter((entry) => isTrustedSource(entry.nameCnSource))),
+    untrusted: pick(usable.filter((entry) => !isTrustedSource(entry.nameCnSource))),
+  };
+}
+
 /**
- * 中文译名解析：Steam 官方名优先，其次站内词表，再次维基检索，
- * 最后才交给机器翻译。返回 { nameCn, source }，source 用于落库与词表回写。
+ * 中文译名解析：Steam 官方名 → 映射可信名 → 已有条目 → 旧词表 → 映射待核对名
+ * → 维基 → 机器翻译。source 用于落库与待核对区回写。
  */
-async function chineseName(game, confirmedMap, existingNameCn) {
+export async function chineseName(game, confirmedMap = {}, existingNameCn, mapping, deps = {}) {
   const key = normalizeKey(game.nameEn);
   if (game.nameCn && game.nameCn !== game.nameEn) {
     return { nameCn: pureChinese(game.nameCn, game.nameEn), source: 'steam' };
+  }
+  const mapped = pickMappingName(mapping, game.nameEn);
+  if (mapped?.trusted) {
+    return { nameCn: pureChinese(mapped.trusted.nameCn, game.nameEn), source: mapped.trusted.nameCnSource };
   }
   if (existingNameCn && existingNameCn !== game.nameEn && /[一-鿿]/.test(existingNameCn)) {
     return { nameCn: pureChinese(existingNameCn, game.nameEn), source: 'existing-article' };
   }
   if (confirmedMap[key]) return { nameCn: pureChinese(confirmedMap[key], game.nameEn), source: 'map' };
+  if (mapped?.untrusted) {
+    return { nameCn: pureChinese(mapped.untrusted.nameCn, game.nameEn), source: mapped.untrusted.nameCnSource };
+  }
 
-  const wiki = await lookupWikiName(game.nameEn);
+  const wiki = await (deps.lookupWiki ?? lookupWikiName)(game.nameEn);
   if (wiki) return { nameCn: wiki, source: 'wiki' };
 
-  const candidates = await candidatesFromLlm(game.nameEn);
+  const candidates = await (deps.llmCandidates ?? candidatesFromLlm)(game.nameEn);
   if (candidates.length) return { nameCn: candidates[0], source: 'llm', candidates };
 
-  const translated = await translateFromService(game.nameEn);
+  const translated = await (deps.translateName ?? translateFromService)(game.nameEn);
   if (translated) return { nameCn: translated, source: 'translator' };
 
   // 五层全失败：不能把英文名当主标题，也不能拿占位串冒充译名。
@@ -188,7 +212,7 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
   }
 
   const genres = await toChineseGenres(raw.genres);
-  const resolved = await chineseName(raw, confirmedMap, options.existingNameCn);
+  const resolved = await chineseName(raw, confirmedMap, options.existingNameCn, options.mapping, options.nameDeps);
   if (!resolved) return null;
   const { nameCn, source: nameSource } = resolved;
   const detail = entry.detail ?? {};
@@ -465,7 +489,7 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
     if (retried) result.retried += 1;
     let game;
     try {
-      game = await resolve(entry, nameTable.confirmed ?? {});
+      game = await resolve(entry, nameTable.confirmed ?? {}, { ...options, mapping: options.mapping });
       if (game) {
         state.pool.push(game);
         if (!publicationReady(game)) {
@@ -540,6 +564,7 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
   const nameTable = await loadNameMap();
+  const mapping = await loadGameList();
   const whitelist = await loadWhitelist();
 
   // TOP 250 是硬性候选来源：抓取失败时整轮失败，不能静默用不完整候选继续发布。
@@ -555,7 +580,7 @@ async function main() {
   const files = await fs.readdir(config.paths.articles).catch(() => []);
   const taken = files.filter((name) => name.endsWith('.md')).map((name) => name.slice(0, -3));
   const result = await runDaily(report, entries, state, nameTable, {
-    dryRun, limit: config.perRunLimit, taken,
+    dryRun, limit: config.perRunLimit, taken, mapping,
   });
   state.seeded = true;
   console.log(`[run] ${JSON.stringify(result)}${dryRun ? '（dry-run）' : ''}`);

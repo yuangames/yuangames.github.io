@@ -302,8 +302,8 @@ test('apply 生成一篇新模板、六张本地图与完整 state，第二次 d
     assert.equal(state.games['123'].updatedAt, '2026-11-29');
     assert.equal(state.games['123'].file, oldFile);
     assert.equal(nameMapWrites.length, 1);
-    assert.equal(nameMapWrites[0].confirmed.example, '既有中文名');
-    assert.equal(nameMapWrites[0].pending.example, undefined);
+    assert.equal(nameMapWrites[0].pending.example, '既有中文名');
+    assert.equal(nameMapWrites[0].confirmed.example, undefined);
     assert.match(state.games['123'].hash, /^[a-f0-9]{64}$/);
     assert.equal(manifest.games[0].images.length, 6);
     assert.ok(manifest.games[0].images.every((image) => /^[a-f0-9]{64}$/.test(image.sha256)));

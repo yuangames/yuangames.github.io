@@ -1074,19 +1074,18 @@ test('游戏文章不生成通用正文或下载地址', () => {
   assert.match(markdown, /descriptionParagraphs/);
 });
 
-test('词表回写按来源分流，机翻只进待核对区', () => {
+test('词表回写只进待核对区，正式名以游戏基础映射为准', () => {
   const map = { confirmed: {}, pending: {} };
   assert.equal(absorbName(map, 'Some Game', '某游戏', 'steam'), true);
-  assert.equal(map.confirmed[nameKey('Some Game')], '某游戏');
+  assert.equal(map.pending[nameKey('Some Game')], '某游戏');
+  assert.equal(map.confirmed[nameKey('Some Game')], undefined);
   assert.equal(absorbName(map, 'Other Game', '另一款', 'llm'), true);
   assert.equal(map.pending[nameKey('Other Game')], '另一款');
-  // 机翻结果不得进入正式区，可信来源也不得落入待核对区。
-  assert.equal(Object.keys(map.confirmed).length, 1);
-  assert.equal(Object.keys(map.pending).length, 1);
-  // 同一词条重复吸收不覆盖既有值；已有正式词条时不再写入待核对区。
+  assert.equal(Object.keys(map.confirmed).length, 0);
+  assert.equal(Object.keys(map.pending).length, 2);
+  // 同一词条重复吸收不覆盖既有值。
   assert.equal(absorbName(map, 'Some Game', '错译', 'translator'), false);
-  assert.equal(map.confirmed[nameKey('Some Game')], '某游戏');
-  assert.equal(map.pending[nameKey('Some Game')], undefined);
+  assert.equal(map.pending[nameKey('Some Game')], '某游戏');
   // literal 不入表。
   assert.equal(absorbName(map, 'X Game', 'X Game（暂无通行译名）', 'literal'), false);
 });

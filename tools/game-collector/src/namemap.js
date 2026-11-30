@@ -20,7 +20,7 @@ export async function saveNameMap(map) {
   await fs.mkdir(path.dirname(config.paths.nameMap), { recursive: true });
   await fs.writeFile(
     config.paths.nameMap,
-    `${JSON.stringify({ comment: '中文译名表：confirmed 由 Steam 或维基自动写入，pending 需人工核对', ...map }, null, 2)}\n`,
+    `${JSON.stringify({ comment: '中文译名待核对区：确认后写回 game-list.json', ...map }, null, 2)}\n`,
     'utf8',
   );
 }
@@ -29,22 +29,14 @@ export async function saveNameMap(map) {
 export const nameKey = (nameEn) => normalizeKey(nameEn);
 
 /**
- * 按来源决定落哪个分区。只有 steam 与 wiki 视为可信；
- * llm 与 translator 只进待核对区，literal 不入表。
+ * 只写待核对区。正式中文名以游戏基础映射为准，name-map 不再沉淀 confirmed；
+ * 人工核对后把结论写回 game-list.json。
  */
 export function absorbName(map, nameEn, nameCn, source) {
   if (!nameCn || !nameEn || nameCn === nameEn) return false;
-  const key = nameKey(nameEn);
-  map.confirmed ??= {};
-  map.pending ??= {};
-  // 已有正式词条时不再记录机翻结果，避免待核对区与正式结论互相矛盾。
-  if (map.confirmed[key]) return false;
-  if (source === 'steam' || source === 'wiki' || source === 'existing-article') {
-    map.confirmed[key] = nameCn;
-    delete map.pending[key];
-    return true;
-  }
   if (source === 'literal') return false;
+  map.pending ??= {};
+  const key = nameKey(nameEn);
   if (map.pending[key]) return false;
   map.pending[key] = nameCn;
   return true;
