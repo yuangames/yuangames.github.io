@@ -3,10 +3,9 @@
 import { pathToFileURL } from 'node:url';
 import { config } from './config.js';
 import { fetchJson, fetchText } from './http.js';
-import { appDetailsUrl, buildMappingEntry, collectNewReleases, parseAppDetails } from './steam-list.js';
+import { appDetailsUrl, buildMappingEntry, classifyDetails, collectNewReleases, parseAppDetails } from './steam-list.js';
 import { collectGamersky } from './gamersky.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
-import { toIsoDate } from './steam.js';
 import {
   entryKey,
   loadComingSoon,
@@ -50,16 +49,18 @@ async function withEnglishName(entries, { fetchDetails, wait, limit, intervalMs 
   return result;
 }
 
-/** 回补单条已收录游戏；已下架或取不到资料时返回 null，保留旧条目。 */
+/** 回补单条已收录游戏；两次都无有效数据视为已下架，其余失败保留旧条目。 */
 async function refreshEntry(entry, { fetchDetails, wait, today, intervalMs }) {
   const cn = await fetchDetails(entry.appid, 'schinese');
   await wait(intervalMs);
   const en = await fetchDetails(entry.appid, 'english');
-  if (!cn || !en || cn.releaseDate.comingSoon) return null;
-  const releaseDate = toIsoDate(cn.releaseDate.date);
-  if (!releaseDate) return null;
+  // 网络错误会抛出，走到这里说明接口成功返回但没有数据。
+  if (!cn && !en) return { appid: entry.appid, delisted: true, updatedAt: today };
+  if (!cn || !en) return null;
+  const classified = classifyDetails(cn);
+  if (classified.status !== 'released') return null;
   return {
-    ...buildMappingEntry({ appid: entry.appid, cn, en, releaseDate, today }),
+    ...buildMappingEntry({ appid: entry.appid, cn, en, releaseDate: classified.releaseDate, today }),
     gamerskyUrl: entry.gamerskyUrl ?? '',
     delisted: entry.delisted === true,
     ...(entry.matchStatus ? { matchStatus: entry.matchStatus } : {}),

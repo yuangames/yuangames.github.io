@@ -99,11 +99,11 @@ test('回填沿用基线中文名作为证据，但 Steam 官方中文名仍优�
     translateDescription: async () => ({ paragraphs: translation.paragraphs }),
     existingNameCn: '既有中文名',
   };
-  const existing = await resolveGame(entry, { example: '词表中文名' }, options);
+  const existing = await resolveGame(entry, options);
   assert.equal(existing.nameCn, '既有中文名');
   assert.equal(existing.nameSource, 'existing-article');
 
-  const official = await resolveGame(entry, { example: '词表中文名' }, {
+  const official = await resolveGame(entry, {
     ...options, resolveSteam: async () => ({ ...raw, nameCn: 'Steam 官方中文名' }),
   });
   assert.equal(official.nameCn, 'Steam 官方中文名');
@@ -338,7 +338,7 @@ test('回填解析以旧英文副标题作为 Steam 名称输入，同时保留�
     await runBackfill({
       ...fixture.dependencies,
       mode: 'dry-run',
-      resolveGame: async (entry, nameTable, options) => {
+      resolveGame: async (entry, options) => {
         resolverEntry = entry;
         resolverOptions = options;
         return fixture.game;

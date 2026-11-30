@@ -284,7 +284,7 @@ export async function runBackfill(options = {}) {
       const sourceId = sourceIdFromUrl(translation.sourceUrl);
       const resolved = await (options.resolveGame ?? defaultResolveGame)({
         ...entry, title: entry.subtitle || entry.title, sourceId, detail,
-      }, options.nameTable?.confirmed ?? {}, {
+      }, {
         existingNameCn: entry.title,
         resolveSteam: options.resolveSteam ?? ((candidate) => resolveSteam(candidate, { strictAppid: true })),
         translateDescription: async () => ({ paragraphs: translation.paragraphs }),

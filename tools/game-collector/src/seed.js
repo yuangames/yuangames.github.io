@@ -5,8 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { config } from './config.js';
 import { fetchJson } from './http.js';
 import { collectTopCandidates } from './source.js';
-import { buildMappingEntry, parseAppDetails } from './steam-list.js';
-import { toIsoDate } from './steam.js';
+import { appDetailsUrl, buildMappingEntry, classifyDetails, parseAppDetails } from './steam-list.js';
 import { nameKey } from './namemap.js';
 import {
   loadComingSoon,
@@ -18,14 +17,6 @@ import {
 
 const defaultSleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const defaultToday = () => new Date().toISOString().slice(0, 10);
-
-const detailsUrl = (appid, language) => {
-  const url = new URL('https://store.steampowered.com/api/appdetails');
-  url.searchParams.set('appids', String(appid));
-  url.searchParams.set('l', language);
-  url.searchParams.set('cc', 'CN');
-  return url.href;
-};
 
 const searchUrl = (term) => {
   const url = new URL('https://store.steampowered.com/api/storesearch/');
@@ -44,7 +35,7 @@ export async function findAppIdByTitle(title, { fetchJson: requestJson = fetchJs
 }
 
 const defaultFetchDetails = async (appid, language) =>
-  parseAppDetails(await fetchJson(detailsUrl(appid, language)), appid);
+  parseAppDetails(await fetchJson(appDetailsUrl(appid, language)), appid);
 
 /**
  * 回填种子。`topEntries` 缺 appid 时按标题反查 Steam；后续逐条补中英文资料。
@@ -114,27 +105,19 @@ export async function seedMapping({
       failed.push({ appid, reason: 'no-data' });
       continue;
     }
-    if (cn.type && cn.type !== 'game') {
-      failed.push({ appid, reason: 'not-a-game', detail: cn.type });
+    const classified = classifyDetails(cn);
+    if (classified.status === 'excluded') {
+      failed.push({ appid, reason: classified.reason, ...(classified.detail ? { detail: classified.detail } : {}) });
       continue;
     }
-    if (cn.releaseDate.comingSoon) {
+    if (classified.status === 'coming-soon') {
       soonIncoming.push({
         ...buildMappingEntry({ appid, cn, en, releaseDate: '', today }),
         matchStatus: 'matched',
       });
       continue;
     }
-    if (!cn.platforms.windows) {
-      failed.push({ appid, reason: 'not-windows' });
-      continue;
-    }
-    const releaseDate = toIsoDate(cn.releaseDate.date);
-    if (!releaseDate) {
-      failed.push({ appid, reason: 'missing-release-date', detail: cn.releaseDate.date });
-      continue;
-    }
-    mainIncoming.push(buildMappingEntry({ appid, cn, en, releaseDate, today }));
+    mainIncoming.push(buildMappingEntry({ appid, cn, en, releaseDate: classified.releaseDate, today }));
   }
 
   if (!dryRun) {

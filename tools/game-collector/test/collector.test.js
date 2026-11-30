@@ -1370,7 +1370,7 @@ test('候选经报告与 Steam 解析后保留基础资料及来源口径', asyn
   });
   const candidate = report.candidates[0];
   assert.equal(candidate.decision, 'confirmed');
-  const game = await resolveGame({ ...entries[0], ...candidate }, {}, {
+  const game = await resolveGame({ ...entries[0], ...candidate }, {
     currentDate: '2026-11-28',
     resolveSteam: async () => ({
       appid: '292030', nameCn: '巫师3：狂猎 — 重制版',
@@ -1421,7 +1421,7 @@ test('简介翻译失败或缺块时保留待审状态且不写入俄文', async
       genres: ['角色扮演'], platforms: ['Windows'], storeUrl: 'https://store.steampowered.com/app/292030/',
     }),
   };
-  const failed = await resolveGame(entry, {}, {
+  const failed = await resolveGame(entry, {
     ...options,
     translateDescription: async () => { throw Object.assign(new Error('offline'), { code: 'translation-request-failed' }); },
   });
@@ -1430,7 +1430,7 @@ test('简介翻译失败或缺块时保留待审状态且不写入俄文', async
   assert.equal(failed.descriptionParagraphs, undefined);
   assert.equal(failed.descriptionSourceUrl, undefined);
 
-  const missing = await resolveGame({ ...entry, detail: { ...entry.detail, descriptionParagraphs: [] } }, {}, {
+  const missing = await resolveGame({ ...entry, detail: { ...entry.detail, descriptionParagraphs: [] } }, {
     ...options,
     translateDescription: async () => { throw new Error('不应调用翻译'); },
   });
@@ -1445,7 +1445,7 @@ test('简介翻译失败或缺块时保留待审状态且不写入俄文', async
     const incomplete = await resolveGame({
       ...entry,
       detail: { ...entry.detail, descriptionParagraphs: ['第一段俄文。', '第二段俄文。'] },
-    }, {}, {
+    }, {
       ...options,
       translateDescription: async () => ({ paragraphs }),
     });
@@ -1462,7 +1462,7 @@ test('简介来源不是 byrutgame 时进入待审且不调用翻译', async () 
       url: 'https://example.com/description',
       descriptionParagraphs: ['Игрок исследует открытый мир.'],
     },
-  }, {}, {
+  }, {
     resolveSteam: async () => ({
       appid: '292030', nameCn: '巫师3：狂猎', nameEn: 'The Witcher 3',
       releaseDate: '2015-05-18', releaseText: '2015年5月18日',
@@ -1483,7 +1483,7 @@ test('免费但已正式发售的 PC 游戏仍按候选规则处理，不自动�
       url: 'https://byrutgame.org/1-free-game.html', releaseText: '1 января 2020',
       descriptionParagraphs: ['Игрок исследует открытый мир.'],
     },
-  }, {}, {
+  }, {
     resolveSteam: async () => ({
       appid: '1', nameCn: '免费游戏', nameEn: 'Free Game', isFree: true,
       developer: 'Studio', publisher: 'Studio', releaseDate: '2020-01-01', releaseText: '1 января 2020',
@@ -1508,7 +1508,7 @@ test('语言与配置以 Steam 为先，仅缺失类别用来源站并保留逐�
       pcMinimum: { os: 'Windows 7', processor: 'old', memory: '4 GB', graphics: 'old GPU', storage: '20 GB', source: 'byrutgame' },
       pcRecommended: { os: 'Windows 7', processor: 'old', memory: '4 GB', graphics: 'old GPU', storage: '20 GB', source: 'byrutgame' },
     },
-  }, {}, {
+  }, {
     resolveSteam: async () => ({
       appid: '1', nameCn: '游戏', nameEn: 'Game', releaseDate: '2020-01-01', releaseText: '2020-01-01',
       platforms: ['Windows'], genres: ['动作'], criticRating: 0,
@@ -1538,7 +1538,7 @@ test('Steam 好评率或评价数缺失进入待审，Metacritic 缺失不进入
     pcMinimum: { os: 'Windows 11', processor: 'i5', memory: '8 GB', graphics: 'GTX', storage: '40 GB', source: 'steam' },
     pcRecommended: { os: 'Windows 11', processor: 'i7', memory: '16 GB', graphics: 'RTX', storage: '40 GB', source: 'steam' },
   };
-  const resolveWith = (resolveSteam) => resolveGame({ sourceId: '1', title: 'Game', detail: {} }, {}, { resolveSteam });
+  const resolveWith = (resolveSteam) => resolveGame({ sourceId: '1', title: 'Game', detail: {} }, { resolveSteam });
   const missing = await resolveWith(async () => ({ ...base, steamRating: 90 }));
   assert.equal(missing.needsReview, true);
   assert.deepEqual(missing.reviewReasons, ['steam-review-count']);

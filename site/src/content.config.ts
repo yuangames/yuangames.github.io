@@ -115,8 +115,9 @@ const articles = defineCollection({
       // The structured half of a mod or trainer entry; field semantics in docs/mods-template.md
       // and docs/trainers-template.md. All optional as on a game entry: news, reviews and guides
       // carry none of it, and ModMeta prints only what is present. On `mods`, `game` is the game
-      // entry's slug text and the collector validates that it exists. On `trainers`, `game` is the
-      // game's display name and may not exist in this site; rendering links only when it does.
+      // entry's slug text and the collector validates that it exists. On `trainers`, `game` is
+      // the game entry's slug when the collector resolves one, otherwise the display name; the
+      // page renders a link only when a matching entry exists.
       game: z.string().optional(),
       modAuthor: z.string().optional(),
       modVersion: z.string().optional(), // raw version string from the source page

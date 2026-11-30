@@ -116,9 +116,6 @@ function resolutionFailureReason(game, fallback) {
   return reasons.join(',') || fallback;
 }
 
-const normalizeKey = (text) =>
-  (text ?? '').trim().toLowerCase().replace(/[\s:：\-–—]+/g, ' ');
-
 /**
  * 源站常把中英文名拼在一起（`No Man's Sky 无人深空`）。标题只留中文，
  * 英文原名交给 subtitle；整名没有中文时原样返回，由调用方记日志。
@@ -160,19 +157,20 @@ export function pickMappingName(mapping, nameEn) {
  * 中文译名解析：Steam 官方名 → 映射可信名 → 已有条目 → 旧词表 → 映射待核对名
  * → 维基 → 机器翻译。source 用于落库与待核对区回写。
  */
-export async function chineseName(game, confirmedMap = {}, existingNameCn, mapping, deps = {}) {
-  const key = normalizeKey(game.nameEn);
+export async function chineseName(game, existingNameCn, mapping, deps = {}) {
   if (game.nameCn && game.nameCn !== game.nameEn) {
     return { nameCn: pureChinese(game.nameCn, game.nameEn), source: 'steam' };
   }
   const mapped = pickMappingName(mapping, game.nameEn);
   if (mapped?.trusted) {
+    if (existingNameCn && existingNameCn !== game.nameEn && existingNameCn !== mapped.trusted.nameCn) {
+      console.warn(`[name] 映射与已有条目名冲突：${game.nameEn} -> ${mapped.trusted.nameCn} / ${existingNameCn}，按映射优先`);
+    }
     return { nameCn: pureChinese(mapped.trusted.nameCn, game.nameEn), source: mapped.trusted.nameCnSource };
   }
   if (existingNameCn && existingNameCn !== game.nameEn && /[一-鿿]/.test(existingNameCn)) {
     return { nameCn: pureChinese(existingNameCn, game.nameEn), source: 'existing-article' };
   }
-  if (confirmedMap[key]) return { nameCn: pureChinese(confirmedMap[key], game.nameEn), source: 'map' };
   if (mapped?.untrusted) {
     return { nameCn: pureChinese(mapped.untrusted.nameCn, game.nameEn), source: mapped.untrusted.nameCnSource };
   }
@@ -201,7 +199,7 @@ function isByrutgameUrl(value) {
   }
 }
 
-export async function resolveGame(entry, confirmedMap, options = {}) {
+export async function resolveGame(entry, options = {}) {
   const resolve = options.resolveSteam ?? resolveSteam;
   const translateDescription = options.translateDescription ?? translateDescriptionParagraphs;
   const raw = await resolve(entry);
@@ -213,7 +211,7 @@ export async function resolveGame(entry, confirmedMap, options = {}) {
   }
 
   const genres = await toChineseGenres(raw.genres);
-  const resolved = await chineseName(raw, confirmedMap, options.existingNameCn, options.mapping, options.nameDeps);
+  const resolved = await chineseName(raw, options.existingNameCn, options.mapping, options.nameDeps);
   if (!resolved) return null;
   const { nameCn, source: nameSource } = resolved;
   const detail = entry.detail ?? {};
@@ -490,7 +488,7 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
     if (retried) result.retried += 1;
     let game;
     try {
-      game = await resolve(entry, nameTable.confirmed ?? {}, { ...options, mapping: options.mapping });
+      game = await resolve(entry, options);
       if (game) {
         state.pool.push(game);
         if (!publicationReady(game)) {

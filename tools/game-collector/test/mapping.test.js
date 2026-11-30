@@ -144,6 +144,30 @@ test('dry-run 只演算不保存', async () => {
   assert.equal(saves, 0);
 });
 
+test('回补时两次都无有效数据视为已下架', async () => {
+  const saved = {};
+  const report = await updateMapping({
+    mapping: {
+      comment: '',
+      updatedAt: '2026-11-01',
+      games: [entry({ appid: '1', updatedAt: '2026-11-01' })],
+    },
+    comingSoon: emptyList(),
+    nameTable: { pending: {} },
+    today: '2026-11-30',
+    sleep: noSleep,
+    fetchText: async () => '<html/>',
+    fetchDetails: async () => null,
+    steamCollector: emptySteam,
+    gamerskyCollector: emptyGamersky,
+    saveMain: async (data) => { saved.main = data; },
+    saveSoon: async () => {},
+  });
+  assert.equal(report.refreshed, 1);
+  assert.equal(saved.main.games[0].delisted, true);
+  assert.equal(saved.main.games[0].nameEn, 'One');
+});
+
 test('同一天重复运行不产生 diff', async () => {
   const steamCollector = async () => ({ entries: [entry({ appid: '2', nameEn: 'Two', nameCn: '二款' })], excluded: [] });
   const run = async (mapping) => {

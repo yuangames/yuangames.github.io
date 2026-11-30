@@ -126,6 +126,20 @@ export function buildMappingEntry({ appid, cn, en, releaseDate = '', today }) {
 }
 
 /**
+ * 统一的资格判定：released 进主映射，coming-soon 进观察名单，
+ * excluded 带原因码便于报告复核。PC 优先，非 Windows 一律排除。
+ */
+export function classifyDetails(cn) {
+  if (cn.type && cn.type !== 'game') return { status: 'excluded', reason: 'not-a-game', detail: cn.type };
+  if (!cn.platforms.windows) return { status: 'excluded', reason: 'not-windows' };
+  if (cn.releaseDate.comingSoon) return { status: 'coming-soon' };
+  if (!cn.releaseDate.date) return { status: 'excluded', reason: 'missing-release-date' };
+  const releaseDate = toIsoDate(cn.releaseDate.date);
+  if (!releaseDate) return { status: 'excluded', reason: 'unparseable-release-date', detail: cn.releaseDate.date };
+  return { status: 'released', releaseDate };
+}
+
+/**
  * 抓 Released_DESC 前若干页，对不在映射里的 appid 逐条补 appdetails。
  * 请求按 intervalMs 串行限速，失败指数退避至多 MAX_RETRIES 次；单条失败只记原因。
  */
@@ -192,25 +206,13 @@ export async function collectNewReleases({
         continue;
       }
 
-      if (cn.type && cn.type !== 'game') {
-        exclude('not-a-game', cn.type);
+      const classified = classifyDetails(cn);
+      if (classified.status === 'excluded') {
+        exclude(classified.reason, classified.detail);
         continue;
       }
-      if (!cn.platforms.windows) {
-        exclude('not-windows');
-        continue;
-      }
-      if (cn.releaseDate.comingSoon) {
+      if (classified.status === 'coming-soon') {
         exclude('coming-soon');
-        continue;
-      }
-      if (!cn.releaseDate.date) {
-        exclude('missing-release-date');
-        continue;
-      }
-      const releaseDate = toIsoDate(cn.releaseDate.date);
-      if (!releaseDate) {
-        exclude('unparseable-release-date', cn.releaseDate.date);
         continue;
       }
       if (!cn.name && !en.name) {
@@ -218,7 +220,7 @@ export async function collectNewReleases({
         continue;
       }
 
-      entries.push(buildMappingEntry({ appid: item.appid, cn, en, releaseDate, today }));
+      entries.push(buildMappingEntry({ appid: item.appid, cn, en, releaseDate: classified.releaseDate, today }));
     }
     if (page.totalCount > 0 && start + page.items.length >= page.totalCount) break;
   }

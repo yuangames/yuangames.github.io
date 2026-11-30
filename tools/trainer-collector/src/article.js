@@ -20,6 +20,8 @@ const imagePath = (slug, file) => `../../assets/trainers/${slug}/${file}`;
 export function renderTrainerArticle({ trainer, slug, date }) {
   const deck = trainer.deck || trainer.descriptionParagraphs?.[0] || trainer.title;
   const heroAlt = trainer.coverAlt || `${trainer.gameName}修改器《${trainer.title}》封面图`;
+  // 站内有对应游戏条目时写 slug 供页面链接，否则保留展示名。
+  const gameRef = trainer.gameSlug || trainer.gameName;
   const lines = [
     '---',
     `title: ${scalar(trainer.title)}`,
@@ -34,7 +36,6 @@ export function renderTrainerArticle({ trainer, slug, date }) {
     `heroFocus: 'center'`,
     `format: 'brief'`,
     'featured: false',
-    const gameRef = trainer.gameSlug || trainer.gameName;
     gameRef ? `game: ${scalar(gameRef)}` : null,
     trainer.modAuthor ? `modAuthor: ${scalar(trainer.modAuthor)}` : null,
     trainer.sourceName ? `sourceName: ${scalar(trainer.sourceName)}` : null,

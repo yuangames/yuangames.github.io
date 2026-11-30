@@ -158,6 +158,9 @@ export function upsertGames(list, incoming, { today = new Date().toISOString().s
     const merged = { ...previous, ...entry };
     // 下架是历史事实，后续刷新不得自动恢复。
     if (previous?.delisted === true) merged.delisted = true;
+    // 空名不得覆盖已有的中英文名（游民条目常缺英文名）。
+    if (!merged.nameEn && previous?.nameEn) merged.nameEn = previous.nameEn;
+    if (!merged.nameCn && previous?.nameCn) merged.nameCn = previous.nameCn;
     if (previous && isTrustedSource(previous.nameCnSource) && !isTrustedSource(entry.nameCnSource)) {
       merged.nameCn = previous.nameCn;
       merged.nameCnSource = previous.nameCnSource;

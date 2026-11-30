@@ -17,3 +17,4 @@
 
 - 2026-11-30：按 `/grill-with-docs` 共识创建。
 - 2026-11-30：已实现 `src/seed.js`（`pnpm seed`）+ `test/seed.test.js`（5 项），提交 `a536a54`。标题反查只接受归一化后完全相等的首条。
+- 2026-11-30：代码审查后已实际回填 `state.json` 的 12 款游戏到 `data/game-list.json`（12 条，0 失败），映射不再是空表。

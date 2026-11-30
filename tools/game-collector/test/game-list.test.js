@@ -131,6 +131,13 @@ test('内容无变化时重复合并不产生 diff', () => {
   assert.equal(JSON.stringify(second), JSON.stringify(first));
 });
 
+test('游民空英文名不覆盖 Steam 英文名', () => {
+  const first = upsertGames({ updatedAt: '', games: [] }, [game({ nameEn: 'Cyberpunk 2077' })], { today: '2026-11-30' });
+  const second = upsertGames(first, [game({ nameEn: '', nameCnSource: 'gamersky' })], { today: '2026-12-01' });
+  assert.equal(second.games[0].nameEn, 'Cyberpunk 2077');
+  assert.equal(second.games[0].nameCn, '赛博朋克 2077');
+});
+
 test('来源可信度判定与主键口径', () => {
   assert.equal(isTrustedSource('steam'), true);
   assert.equal(isTrustedSource('gamersky'), false);

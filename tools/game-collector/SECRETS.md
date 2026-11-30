@@ -22,6 +22,8 @@ Steam 公开商店接口与官方素材不需要 API 密钥。
 | --- | --- | --- |
 | `COLLECTOR_LIMIT` | `10` | 单轮最多新增或更新篇数；正整数。每日仍扫描 TOP 250 与配置窗口内全部列表页；已发布条目每轮刷新，未发布候选的深度解析不超过剩余额度。 |
 | `COLLECTOR_MAPPING_PAGES` | `3` | 每日映射扫描 Steam 发售列表的页数（单页 100 条）。 |
+| `COLLECTOR_MAPPING_REFRESH_LIMIT` | `200` | 单周回补条目上限。 |
+| `COLLECTOR_MAPPING_ENRICH_LIMIT` | `20` | 单轮补齐游民条目英文名的上限。 |
 
 `COLLECTOR_LIST_PAGES`（默认 `8`）控制每轮列表页扫描深度，可在本地或作为同名 Actions 仓库变量设置；它不是 Secret。
 
