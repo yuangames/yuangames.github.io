@@ -142,6 +142,7 @@ test('空查询不返回选项，结果最多 50 条', () => {
 test('三种语言的反馈键齐全且一致', () => {
   const required = [
     'feedbackOpen',
+    'feedbackLabel',
     'feedbackTitle',
     'feedbackPublicNotice',
     'feedbackGame',
