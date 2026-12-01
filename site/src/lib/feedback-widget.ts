@@ -1,7 +1,7 @@
 // 反馈入口的纯逻辑：预填 URL 口径与游戏匹配。浏览器脚本与 node 测试共用这一份，
 // 不读 tools/（ADR-0008）。字段与对齐口径与 tools/feedback/src/parse.js 保持一致。
 
-import { FEEDBACK_REPO } from './site-meta';
+import { FEEDBACK_REPO } from './site-meta.js';
 
 export const FEEDBACK_MARKER = '<!-- feedback-form:v1 -->';
 export const FEEDBACK_ISSUE_REPO = FEEDBACK_REPO;
