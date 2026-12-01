@@ -140,7 +140,7 @@ images: ${JSON.stringify(images)}
   const articleHtml = html.split(/<section[^>]*aria-labelledby="reading"/)[0];
 
   // 所属游戏链接到游戏条目，作者与来源站名可见。
-  assert.match(articleHtml, /<a[^>]*href="\/games\/game-factorio"[^>]*>异星工厂<\/a>/);
+  assert.match(articleHtml, /<a[^>]*href="\/games\/game-factorio\/"[^>]*>异星工厂<\/a>/);
   assert.match(articleHtml, /测试作者/);
   assert.match(articleHtml, /3DM MOD 站/);
 
