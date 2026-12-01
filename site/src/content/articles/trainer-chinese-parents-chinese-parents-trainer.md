@@ -1,6 +1,6 @@
 ---
 title: "Chinese Parents 修改器"
-deck: "FLiNG 制作的《Chinese Parents》修改器，版本 v2.1.x+，来源更新于 2026-10-19。"
+deck: "FLiNG 制作的《Chinese Parents》修改器，21 项功能，版本 v2.1.x+，来源更新于 2026-10-19。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

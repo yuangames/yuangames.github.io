@@ -1,6 +1,6 @@
 ---
 title: "World War Z/World War Z: Aftermath 修改器"
-deck: "FLiNG 制作的《World War Z/World War Z: Aftermath》修改器，版本 2.0-v20261005+，来源更新于 2026-10-10。"
+deck: "FLiNG 制作的《World War Z/World War Z: Aftermath》修改器，8 项功能，版本 2.0-v20261005+，来源更新于 2026-10-10。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

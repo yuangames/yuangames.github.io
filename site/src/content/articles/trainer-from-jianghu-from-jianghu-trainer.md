@@ -1,6 +1,6 @@
 ---
 title: "From Jianghu 修改器"
-deck: "FLiNG 制作的《From Jianghu》修改器，版本 Early Access+，来源更新于 2026-06-26。"
+deck: "FLiNG 制作的《From Jianghu》修改器，24 项功能，版本 Early Access+，来源更新于 2026-06-26。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

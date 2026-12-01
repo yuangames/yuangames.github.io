@@ -1,6 +1,6 @@
 ---
 title: "Dying Light 2 Stay Human 修改器"
-deck: "FLiNG 制作的《Dying Light 2 Stay Human》修改器，版本 v1.0-v1.3x+，来源更新于 2026-10-22。"
+deck: "FLiNG 制作的《Dying Light 2 Stay Human》修改器，33 项功能，版本 v1.0-v1.3x+，来源更新于 2026-10-22。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

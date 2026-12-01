@@ -1,6 +1,6 @@
 ---
 title: "PC Building Simulator 2 修改器"
-deck: "FLiNG 制作的《PC Building Simulator 2》修改器，版本 v1.0-v1.17+，来源更新于 2026-08-10。"
+deck: "FLiNG 制作的《PC Building Simulator 2》修改器，9 项功能，版本 v1.0-v1.17+，来源更新于 2026-08-10。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

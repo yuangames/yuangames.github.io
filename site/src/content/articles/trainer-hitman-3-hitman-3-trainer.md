@@ -1,6 +1,6 @@
 ---
 title: "HITMAN 3 修改器"
-deck: "FLiNG 制作的《HITMAN 3》修改器，版本 v3.x+，来源更新于 2026-11-07。"
+deck: "FLiNG 制作的《HITMAN 3》修改器，13 项功能，版本 v3.x+，来源更新于 2026-11-07。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

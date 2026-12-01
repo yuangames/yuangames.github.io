@@ -1,6 +1,6 @@
 ---
 title: "Dream Rivakes 修改器"
-deck: "FLiNG 制作的《Dream Rivakes》修改器，版本 v1.0-v20260924+，来源更新于 2026-09-26。"
+deck: "FLiNG 制作的《Dream Rivakes》修改器，31 项功能，版本 v1.0-v20260924+，来源更新于 2026-09-26。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

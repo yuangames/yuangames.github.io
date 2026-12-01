@@ -1,6 +1,6 @@
 ---
 title: "Mr. Prepper 修改器"
-deck: "FLiNG 制作的《Mr. Prepper》修改器，版本 v1.0-v1.43+，来源更新于 2026-08-17。"
+deck: "FLiNG 制作的《Mr. Prepper》修改器，17 项功能，版本 v1.0-v1.43+，来源更新于 2026-08-17。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

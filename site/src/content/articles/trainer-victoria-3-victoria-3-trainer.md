@@ -1,6 +1,6 @@
 ---
 title: "Victoria 3 修改器"
-deck: "FLiNG 制作的《Victoria 3》修改器，版本 v1.0-v1.15.x+，来源更新于 2026-11-10。"
+deck: "FLiNG 制作的《Victoria 3》修改器，3 项功能，版本 v1.0-v1.15.x+，来源更新于 2026-11-10。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

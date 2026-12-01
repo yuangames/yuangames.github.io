@@ -1,6 +1,6 @@
 ---
 title: "Sunkenland 修改器"
-deck: "FLiNG 制作的《Sunkenland》修改器，版本 Early Access+，来源更新于 2026-09-26。"
+deck: "FLiNG 制作的《Sunkenland》修改器，23 项功能，版本 Early Access+，来源更新于 2026-09-26。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

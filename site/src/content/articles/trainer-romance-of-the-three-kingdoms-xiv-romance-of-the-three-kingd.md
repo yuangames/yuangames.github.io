@@ -1,6 +1,6 @@
 ---
 title: "Romance of the Three Kingdoms XIV 修改器"
-deck: "FLiNG 制作的《Romance of the Three Kingdoms XIV》修改器，版本 v1.0-v20260910+，来源更新于 2026-09-16。"
+deck: "FLiNG 制作的《Romance of the Three Kingdoms XIV》修改器，43 项功能，版本 v1.0-v20260910+，来源更新于 2026-09-16。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

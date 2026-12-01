@@ -1,6 +1,6 @@
 ---
 title: "Warhammer 40,000: Rogue Trader 修改器"
-deck: "FLiNG 制作的《Warhammer 40,000: Rogue Trader》修改器，版本 v1.0-v1.6+，来源更新于 2026-06-13。"
+deck: "FLiNG 制作的《Warhammer 40,000: Rogue Trader》修改器，17 项功能，版本 v1.0-v1.6+，来源更新于 2026-06-13。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

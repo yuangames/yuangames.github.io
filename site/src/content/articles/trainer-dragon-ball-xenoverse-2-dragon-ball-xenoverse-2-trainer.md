@@ -1,6 +1,6 @@
 ---
 title: "Dragon Ball Xenoverse 2 修改器"
-deck: "FLiNG 制作的《Dragon Ball Xenoverse 2》修改器，版本 v1.08-v1.26+，来源更新于 2026-07-13。"
+deck: "FLiNG 制作的《Dragon Ball Xenoverse 2》修改器，14 项功能，版本 v1.08-v1.26+，来源更新于 2026-07-13。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

@@ -1,6 +1,6 @@
 ---
 title: "Dave The Diver 修改器"
-deck: "FLiNG 制作的《Dave The Diver》修改器，版本 v1.0-v1.0.6+，来源更新于 2026-06-25。"
+deck: "FLiNG 制作的《Dave The Diver》修改器，35 项功能，版本 v1.0-v1.0.6+，来源更新于 2026-06-25。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

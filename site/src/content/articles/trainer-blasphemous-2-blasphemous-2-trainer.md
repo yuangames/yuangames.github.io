@@ -1,6 +1,6 @@
 ---
 title: "Blasphemous 2 修改器"
-deck: "FLiNG 制作的《Blasphemous 2》修改器，版本 v1.0-v3.0+，来源更新于 2026-06-13。"
+deck: "FLiNG 制作的《Blasphemous 2》修改器，13 项功能，版本 v1.0-v3.0+，来源更新于 2026-06-13。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

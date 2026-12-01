@@ -1,6 +1,6 @@
 ---
 title: "Satisfactory 修改器"
-deck: "FLiNG 制作的《Satisfactory》修改器，版本 v1.0-v1.2+，来源更新于 2026-06-07。"
+deck: "FLiNG 制作的《Satisfactory》修改器，10 项功能，版本 v1.0-v1.2+，来源更新于 2026-06-07。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
@@ -18,6 +18,6 @@ sourceUrl: "https://flingtrainer.com/trainer/satisfactory-trainer/"
 modVersion: "v1.0-v1.2+"
 sourceUpdatedAt: "2026-06-07"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/satisfactory-trainer/"}]
-descriptionParagraphs: ["Num 2 – Edit Items Quantity","Requires at least unlocking an inventory slot once \\(upgrade base to level 1 or higher\\) in order for it to work\\.'); });"]
+descriptionParagraphs: ["Num 2 – Edit Items Quantity","Requires at least unlocking an inventory slot once \\(upgrade base to level 1 or higher\\) in order for it to work\\.'); });","Num 4 – Ignore Crafting Requirements"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/satisfactory-trainer/"
 ---

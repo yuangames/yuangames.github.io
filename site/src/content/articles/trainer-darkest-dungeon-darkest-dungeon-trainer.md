@@ -1,6 +1,6 @@
 ---
 title: "Darkest Dungeon 修改器"
-deck: "FLiNG 制作的《Darkest Dungeon》修改器，版本 v13287-v27868+，来源更新于 2026-08-25。"
+deck: "FLiNG 制作的《Darkest Dungeon》修改器，14 项功能，版本 v13287-v27868+，来源更新于 2026-08-25。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

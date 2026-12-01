@@ -1,6 +1,6 @@
 ---
 title: "Forever Skies 修改器"
-deck: "FLiNG 制作的《Forever Skies》修改器，版本 v1.0-v1.3.0+，来源更新于 2026-07-31。"
+deck: "FLiNG 制作的《Forever Skies》修改器，22 项功能，版本 v1.0-v1.3.0+，来源更新于 2026-07-31。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

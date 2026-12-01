@@ -1,6 +1,6 @@
 ---
 title: "Icarus 修改器"
-deck: "FLiNG 制作的《Icarus》修改器，版本 v1.1.0-v3.0.15+，来源更新于 2026-06-17。"
+deck: "FLiNG 制作的《Icarus》修改器，27 项功能，版本 v1.1.0-v3.0.15+，来源更新于 2026-06-17。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

@@ -1,6 +1,6 @@
 ---
 title: "Crusader Kings III 修改器"
-deck: "FLiNG 制作的《Crusader Kings III》修改器，版本 v1.0-v1.21+，来源更新于 2026-11-26。"
+deck: "FLiNG 制作的《Crusader Kings III》修改器，23 项功能，版本 v1.0-v1.21+，来源更新于 2026-11-26。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

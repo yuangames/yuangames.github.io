@@ -1,6 +1,6 @@
 ---
 title: "The Legend of Heroes: Trails Through Daybreak II 修改器"
-deck: "FLiNG 制作的《The Legend of Heroes: Trails Through Daybreak II》修改器，版本 v1.12-v1.2.x+，来源更新于 2026-11-22。"
+deck: "FLiNG 制作的《The Legend of Heroes: Trails Through Daybreak II》修改器，62 项功能，版本 v1.12-v1.2.x+，来源更新于 2026-11-22。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

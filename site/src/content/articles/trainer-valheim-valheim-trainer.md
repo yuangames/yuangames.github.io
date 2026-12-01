@@ -1,6 +1,6 @@
 ---
 title: "Valheim 修改器"
-deck: "FLiNG 制作的《Valheim》修改器，版本 v1.0.x+，来源更新于 2026-09-23。"
+deck: "FLiNG 制作的《Valheim》修改器，21 项功能，版本 v1.0.x+，来源更新于 2026-09-23。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

@@ -1,6 +1,6 @@
 ---
 title: "Wartales 修改器"
-deck: "FLiNG 制作的《Wartales》修改器，版本 v1.0+，来源更新于 2026-09-09。"
+deck: "FLiNG 制作的《Wartales》修改器，16 项功能，版本 v1.0+，来源更新于 2026-09-09。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

@@ -1,6 +1,6 @@
 ---
 title: "Total War: Warhammer III 修改器"
-deck: "FLiNG 制作的《Total War: Warhammer III》修改器，版本 v1.0-v9.0.x+，来源更新于 2026-09-29。"
+deck: "FLiNG 制作的《Total War: Warhammer III》修改器，41 项功能，版本 v1.0-v9.0.x+，来源更新于 2026-09-29。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

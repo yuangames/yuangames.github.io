@@ -1,6 +1,6 @@
 ---
 title: "Dragon Ball Z: Kakarot 修改器"
-deck: "FLiNG 制作的《Dragon Ball Z: Kakarot》修改器，版本 v1.03-v2.30+，来源更新于 2026-08-17。"
+deck: "FLiNG 制作的《Dragon Ball Z: Kakarot》修改器，32 项功能，版本 v1.03-v2.30+，来源更新于 2026-08-17。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

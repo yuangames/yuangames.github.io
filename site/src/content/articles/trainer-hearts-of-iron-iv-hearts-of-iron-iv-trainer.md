@@ -1,6 +1,6 @@
 ---
 title: "Hearts of Iron IV 修改器"
-deck: "FLiNG 制作的《Hearts of Iron IV》修改器，版本 v1.10.3-v1.19+，来源更新于 2026-06-14。"
+deck: "FLiNG 制作的《Hearts of Iron IV》修改器，12 项功能，版本 v1.10.3-v1.19+，来源更新于 2026-06-14。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

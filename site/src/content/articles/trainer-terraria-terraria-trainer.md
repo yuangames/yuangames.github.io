@@ -1,6 +1,6 @@
 ---
 title: "Terraria 修改器"
-deck: "FLiNG 制作的《Terraria》修改器，版本 v1.4-v1.4.5.x+，来源更新于 2026-09-16。"
+deck: "FLiNG 制作的《Terraria》修改器，12 项功能，版本 v1.4-v1.4.5.x+，来源更新于 2026-09-16。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

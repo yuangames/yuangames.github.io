@@ -1,6 +1,6 @@
 ---
 title: "Craftopia 修改器"
-deck: "FLiNG 制作的《Craftopia》修改器，版本 Early Access+，来源更新于 2026-07-14。"
+deck: "FLiNG 制作的《Craftopia》修改器，21 项功能，版本 Early Access+，来源更新于 2026-07-14。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']

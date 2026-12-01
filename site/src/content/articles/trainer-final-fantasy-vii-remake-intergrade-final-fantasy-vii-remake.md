@@ -1,6 +1,6 @@
 ---
 title: "Final Fantasy VII Remake Intergrade 修改器"
-deck: "FLiNG 制作的《Final Fantasy VII Remake Intergrade》修改器，版本 v1.0-v20261117+，来源更新于 2026-11-22。"
+deck: "FLiNG 制作的《Final Fantasy VII Remake Intergrade》修改器，25 项功能，版本 v1.0-v20261117+，来源更新于 2026-11-22。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
