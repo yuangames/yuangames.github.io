@@ -3,6 +3,14 @@ name: Process feedback
 on:
   issues:
     types: [opened, labeled]
+  schedule:
+    # 每日补跑一条因配额排队的反馈（UTC 01:37 / 北京 09:37）。
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: '反馈 issue 编号（补跑排队条目）'
+        required: true
 
 permissions:
   contents: write
@@ -15,9 +23,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  sweep:
+    # 每日把一条排队中的反馈重新派发；配额已在昨天重置，至少能处理一条。
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      issues: write
+    steps:
+      - name: Requeue oldest queued feedback
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          ISSUE="$(gh issue list --label feedback:queued --state open --limit 50 \
+            --json number,createdAt --jq 'sort_by(.createdAt) | .[0].number // empty')"
+          if [ -z "${ISSUE}" ]; then
+            echo '没有排队中的反馈'
+            exit 0
+          fi
+          gh issue edit "${ISSUE}" --remove-label feedback:queued
+          gh workflow run feedback.yml -f issue="${ISSUE}"
+          echo "已重新派发 #${ISSUE}"
+
   process:
-    # 只处理带 feedback 标签的 issue
-    if: contains(github.event.issue.labels.*.name, 'feedback')
+    if: |
+      (github.event_name == 'issues'
+        && github.actor != 'github-actions[bot]'
+        && contains(github.event.issue.labels.*.name, 'feedback'))
+      || (github.event_name == 'workflow_dispatch' && inputs.issue != '')
     runs-on: ubuntu-latest
     # gh CLI 在后续每个步骤里都要用（feedback.mjs 内部也调 gh api），统一注入令牌。
     env:
@@ -45,7 +80,7 @@ jobs:
       - name: Decide
         id: decide
         env:
-          ISSUE: ${{ github.event.issue.number }}
+          ISSUE: ${{ github.event.issue.number || inputs.issue }}
         run: node tools/feedback/scripts/feedback.mjs decide "${ISSUE}"
 
       - name: Skip without marker
@@ -57,14 +92,14 @@ jobs:
           gh issue edit "${ISSUE}" --add-label feedback:skipped
           gh issue comment "${ISSUE}" --body '本条 issue 缺少反馈表单标记（<!-- feedback-form:v1 -->），无法自动解析，已标记为跳过。请通过站点反馈入口重新提交。'
 
-      - name: Skip over quota
+      - name: Queue over quota
         if: steps.decide.outputs.action == 'skip-quota'
         env:
           ISSUE: ${{ steps.decide.outputs.issue }}
         run: |
           set -euo pipefail
-          gh issue edit "${ISSUE}" --add-label feedback:skipped
-          gh issue comment "${ISSUE}" --body '已登记，将在下一轮定时采集后更新。'
+          gh issue edit "${ISSUE}" --add-label feedback:queued
+          gh issue comment "${ISSUE}" --body '已登记排队：今日采集配额已满，每日补跑会重新派发本条反馈。'
 
       - name: Mark parse error
         if: steps.decide.outputs.action == 'error'
@@ -93,13 +128,7 @@ jobs:
           ISSUE: ${{ steps.decide.outputs.issue }}
         run: gh issue edit "${ISSUE}" --add-label feedback:processing
 
-      # 配额已在 Decide 中累加，这里把状态推上 main
-      - name: Record quota
-        if: steps.decide.outputs.action == 'dispatch'
-        env:
-          PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
-        run: bash tools/feedback/scripts/push-files.sh tools/feedback/state.json
-
+      # 配额只在采集成功后的 Write back 中随 state.json 落盘；派发失败不消耗额度。
       - name: Snapshot
         if: steps.decide.outputs.action == 'dispatch'
         run: node tools/feedback/scripts/feedback.mjs snapshot
