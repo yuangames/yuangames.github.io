@@ -119,15 +119,28 @@ test('重复运行不重复发布，已发布且内容未变时记为 unchanged'
   assert.equal(await fs.readFile(path.join(dirs.articlesDir, articles[0]), 'utf8'), before);
 });
 
-test('无可用封面的 mod 被跳过，不落盘半成品', async (t) => {
+test('封面与截图都缺失的 mod 被跳过，不落盘半成品', async (t) => {
   const detail = await fixture('detail.json');
   detail.data.mods_image_url = '';
+  detail.data.mods_images_url = [];
   const { dirs, deps } = await setup(t, { detail });
   const { result } = await run(deps);
   assert.equal(result.added, 0);
   assert.equal(result.failed, 1);
   assert.deepEqual(await publishedArticles(dirs), []);
   await assert.rejects(fs.access(path.join(dirs.assetsDir, 'mod-x')), /ENOENT/);
+});
+
+test('封面缺失但有截图时，用最清晰截图当头图发布', async (t) => {
+  const detail = await fixture('detail.json');
+  detail.data.mods_image_url = '';
+  const { dirs, deps } = await setup(t, { detail });
+  const { result } = await run(deps);
+  assert.equal(result.added, 1);
+  const articles = await publishedArticles(dirs);
+  assert.equal(articles.length, 1);
+  const markdown = await fs.readFile(path.join(dirs.articlesDir, articles[0]), 'utf8');
+  assert.match(markdown, /hero: '\.\.\/\.\.\/assets\/[^']+\/cover\.webp'/);
 });
 
 test('只有磁力入口的 mod 不收录，并记录重试', async (t) => {

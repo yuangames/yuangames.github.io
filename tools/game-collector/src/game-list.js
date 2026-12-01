@@ -149,15 +149,15 @@ const sameContent = (left, right) =>
  * 合并写入：按主键只增不删，下架标记保留；
  * 已有可信中文名不会被游民或机翻来源覆盖；内容无变化时不刷新 updatedAt，重复运行不产生 diff。
  */
-export function upsertGames(list, incoming, { today = new Date().toISOString().slice(0, 10), touchUpdatedAt = false } = {}) {
+export function upsertGames(list, incoming, { today = new Date().toISOString().slice(0, 10), touchUpdatedAt = false, allowUndelist = false } = {}) {
   const byKey = new Map(list.games.map((entry) => [entryKey(entry), entry]));
   let changed = false;
   for (const entry of incoming) {
     const key = entryKey(entry);
     const previous = byKey.get(key);
     const merged = { ...previous, ...entry };
-    // 下架是历史事实，后续刷新不得自动恢复。
-    if (previous?.delisted === true) merged.delisted = true;
+    // 下架默认保留；只有 refreshEntry 这类确认过接口可用的写入才允许恢复上架。
+    if (previous?.delisted === true && !allowUndelist) merged.delisted = true;
     // 空名不得覆盖已有的中英文名（游民条目常缺英文名）。
     if (!merged.nameEn && previous?.nameEn) merged.nameEn = previous.nameEn;
     if (!merged.nameCn && previous?.nameCn) merged.nameCn = previous.nameCn;

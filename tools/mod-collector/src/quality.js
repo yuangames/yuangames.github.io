@@ -39,7 +39,10 @@ export function modQualityReasons(mod, { gameSlugs = [] } = {}) {
   const links = Array.isArray(mod?.downloadLinks) ? mod.downloadLinks : [];
   if (links.length === 0 || !links.every(isCompliantDownloadLink)) reasons.push('download-links');
 
-  if (!present(mod?.cover) || (mod?.coverFile !== undefined && !present(mod.coverFile))) {
+  // 封面可以来自截图池：没有独立封面但有截图时，图片池会挑最清晰的一张当头图。
+  const hasCoverSource =
+    present(mod?.cover) || (Array.isArray(mod?.screenshots) && mod.screenshots.length > 0);
+  if (!hasCoverSource || (mod?.coverFile !== undefined && !present(mod.coverFile))) {
     reasons.push('cover-missing');
   }
   if (!present(mod?.descriptionParagraphs)) reasons.push('description-empty');

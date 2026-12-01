@@ -62,7 +62,8 @@ async function refreshEntry(entry, { fetchDetails, wait, today, intervalMs }) {
   return {
     ...buildMappingEntry({ appid: entry.appid, cn, en, releaseDate: classified.releaseDate, today }),
     gamerskyUrl: entry.gamerskyUrl ?? '',
-    delisted: entry.delisted === true,
+    // 刷新成功即恢复上架状态；下架只在两次请求都无数据时标记。
+    delisted: false,
     ...(entry.matchStatus ? { matchStatus: entry.matchStatus } : {}),
   };
 }
@@ -83,6 +84,7 @@ export async function updateMapping({
   pages = config.mapping.steamListPages,
   refreshAfterDays = config.mapping.refreshAfterDays,
   refreshLimit = config.mapping.refreshLimit,
+  promoteLimit = config.mapping.promoteLimit ?? 10,
   enrichLimit = config.mapping.enrichLimit,
   intervalMs = config.mapping.requestIntervalMs,
   fetchDetails = defaultFetchDetails,
@@ -140,6 +142,8 @@ export async function updateMapping({
 
   const stale = nextMain.games
     .filter((entry) => daysSince(entry.updatedAt, today) >= refreshAfterDays)
+    // 先刷新最久未更新的条目，避免 appid 排序让后段条目永远轮不到。
+    .sort((a, b) => String(a.updatedAt).localeCompare(String(b.updatedAt)))
     .slice(0, refreshLimit);
   const refreshed = [];
   for (const entry of stale) {
@@ -151,7 +155,30 @@ export async function updateMapping({
     }
   }
   if (refreshed.length) {
-    nextMain = upsertGames(nextMain, refreshed, { today, touchUpdatedAt: true });
+    nextMain = upsertGames(nextMain, refreshed, { today, touchUpdatedAt: true, allowUndelist: true });
+  }
+
+  // 观察名单晋升：已正式发售的条目移出 coming-soon，进入主映射。
+  const promoteCandidates = nextSoon.games
+    .filter((entry) => entry.appid != null)
+    .sort((a, b) => String(a.updatedAt).localeCompare(String(b.updatedAt)))
+    .slice(0, promoteLimit);
+  const promoted = [];
+  for (const entry of promoteCandidates) {
+    try {
+      const updated = await refreshEntry(entry, { fetchDetails, wait, today, intervalMs });
+      if (updated && updated.delisted !== true) promoted.push(updated);
+    } catch (error) {
+      errors.push({ stage: 'promote', appid: entry.appid, reason: error.message });
+    }
+  }
+  const promotedKeys = new Set(promoted.map(entryKey));
+  if (promoted.length) {
+    nextMain = upsertGames(nextMain, promoted, { today, touchUpdatedAt: true, allowUndelist: true });
+    nextSoon = {
+      ...nextSoon,
+      games: nextSoon.games.filter((entry) => !promotedKeys.has(entryKey(entry))),
+    };
   }
 
   let pendingAdded = 0;
@@ -166,9 +193,10 @@ export async function updateMapping({
 
   return {
     ok: errors.length === 0,
-    added: nextMain.games.filter((entry) => !beforeMain.has(entryKey(entry))).length,
+    added: nextMain.games.filter((entry) => !beforeMain.has(entryKey(entry)) && !promotedKeys.has(entryKey(entry))).length,
     soonAdded: nextSoon.games.filter((entry) => !beforeSoon.has(entryKey(entry))).length,
     refreshed: refreshed.length,
+    promoted: promoted.length,
     pendingAdded,
     unmatched: gamersky.unmatched?.length ?? 0,
     errors,

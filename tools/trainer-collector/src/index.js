@@ -10,6 +10,15 @@ import { trainerQualityReasons } from './quality.js';
 import { hashTrainer, loadState, saveState, trainerKey } from './state.js';
 import { loadGameContext, resolveGameSlug } from './games.js';
 
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const FETCH_INTERVAL_MS = 500;
+/** 详情页抓取之间留间隔，避免对来源站连发请求；单条失败不拖垮整轮。 */
+const fetchPaced = async (url) => {
+  const html = await fetchText(url);
+  await wait(FETCH_INTERVAL_MS);
+  return html;
+};
+
 const HELP_TEXT = `用法：node src/index.js [--dry-run] [--limit <n>] [--pages <n>] [--json]
   --dry-run   只输出报告，不写文章、图片与 state
   --limit     单轮最多发布或更新几条，默认 10
@@ -98,8 +107,14 @@ async function main() {
   const taken = new Set(await fs.readdir(config.paths.articles).then((files) => files.filter((file) => file.startsWith('trainer-'))).catch(() => []));
   const resolved = [];
   for (const candidate of pending) {
-    const html = await fetchText(candidate.url);
-    const detail = parseDetail(html, candidate.url);
+    let detail;
+    try {
+      const html = await fetchPaced(candidate.url);
+      detail = parseDetail(html, candidate.url);
+    } catch (error) {
+      report.skipped.push({ sourceId: candidate.sourceId, reasons: [`fetch-error:${error.message}`] });
+      continue;
+    }
     if (!detail.title || !detail.gameName || !detail.publishedAt) {
       state.abandoned[trainerKey(candidate.sourceId)] = { reason: 'missing:fields', at: today() };
       report.skipped.push({ sourceId: candidate.sourceId, reasons: ['missing:fields'] });
@@ -157,8 +172,14 @@ async function main() {
   for (const candidate of candidates) {
     const record = published.get(candidate.sourceId);
     if (!record?.slug) continue;
-    const html = await fetchText(candidate.url);
-    const detail = parseDetail(html, candidate.url);
+    let detail;
+    try {
+      const html = await fetchPaced(candidate.url);
+      detail = parseDetail(html, candidate.url);
+    } catch (error) {
+      report.skipped.push({ sourceId: candidate.sourceId, reasons: [`refresh-error:${error.message}`] });
+      continue;
+    }
     if (!detail.title || !detail.gameName || !detail.publishedAt) continue;
     const trainer = buildTrainer(
       detail,

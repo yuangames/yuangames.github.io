@@ -1800,7 +1800,7 @@
       "hash": "d5126145535b1796648dcf125ac2ded30ef4932070928bce4c3627ca4d6c3bf0",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\workbuddy\\src\\content\\articles\\game-grim-dawn.md",
+      "file": "site/src/content/articles/game-grim-dawn.md",
       "sourceId": "1705",
       "appid": "219990"
     },
@@ -1809,7 +1809,7 @@
       "hash": "72b2810419b2da196d3ae4a64aee799776d90fab2576cd05ffcd26a2f43f4766",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-no-mans-sky.md",
+      "file": "site/src/content/articles/game-no-mans-sky.md",
       "appid": "275850",
       "sourceId": "997"
     },
@@ -1818,7 +1818,7 @@
       "hash": "ac157ea6e5c61aff923b7f523ae062d2612a119f67dfcb5a228a783e5afadca4",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\workbuddy\\src\\content\\articles\\game-the-witcher-3-wild-hunt-remastered.md",
+      "file": "site/src/content/articles/game-the-witcher-3-wild-hunt-remastered.md",
       "sourceId": "4483",
       "appid": "292030"
     },
@@ -1827,7 +1827,7 @@
       "hash": "75724c860259614f65d56145ea003197e65c0a259dd3474f102390d8dac7afce",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-rimworld.md",
+      "file": "site/src/content/articles/game-rimworld.md",
       "appid": "294100",
       "sourceId": "4659"
     },
@@ -1836,7 +1836,7 @@
       "hash": "8fb0ca385924049062e0b011f417eeda8823691cd73997ef7293a7e84d7418ba",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-undertale.md",
+      "file": "site/src/content/articles/game-undertale.md",
       "sourceId": "3426",
       "appid": "391540"
     },
@@ -1845,7 +1845,7 @@
       "hash": "0bf48afacde88f51c62efd9e2f6f6758782240b238e1ae58e5c63bbdedb5123d",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\workbuddy\\src\\content\\articles\\game-factorio.md",
+      "file": "site/src/content/articles/game-factorio.md",
       "sourceId": "1946",
       "appid": "427520"
     },
@@ -1854,7 +1854,7 @@
       "hash": "e7f049ea9c1a7dbf4d1e77d0760c1740637a0f6d928641010254c05451bec177",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-gold-mining-simulator.md",
+      "file": "site/src/content/articles/game-gold-mining-simulator.md",
       "sourceId": "518",
       "appid": "451340"
     },
@@ -1863,7 +1863,7 @@
       "hash": "dc85dfb0ebcbb1b11681fb96a094659827f1d3235f4c84739ad9dcd86bb4210a",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\workbuddy\\src\\content\\articles\\game-oxygen-not-included.md",
+      "file": "site/src/content/articles/game-oxygen-not-included.md",
       "sourceId": "1290",
       "appid": "457140"
     },
@@ -1872,7 +1872,7 @@
       "hash": "91740f5a7b6a2d9c8b87c9df011ae4adc52c42f80f9ef3246ae10d9bfe690a96",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\workbuddy\\src\\content\\articles\\game-pillars-of-eternity-2-deadfire.md",
+      "file": "site/src/content/articles/game-pillars-of-eternity-2-deadfire.md",
       "sourceId": "2474",
       "appid": "560130"
     },
@@ -1881,7 +1881,7 @@
       "hash": "c02a8807cebf61557567478e6e2089df02f8960c23143e2c2568860ac26418d9",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "E:\\code\\yuangames.github.io\\.qoder\\worktrees\\agent-general-purpose-22cb9750\\workbuddy\\src\\content\\articles\\game-kingdoms-and-castles.md",
+      "file": "site/src/content/articles/game-kingdoms-and-castles.md",
       "sourceId": "1545",
       "appid": "569480"
     },
@@ -1890,7 +1890,7 @@
       "hash": "7f3ce3b6ac4ef09325758657780a6934a1c76187bbb16dd58f1ce4ec92b6d9ba",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-mindustry.md",
+      "file": "site/src/content/articles/game-mindustry.md",
       "appid": "1127400",
       "sourceId": "7425"
     },
@@ -1899,7 +1899,7 @@
       "hash": "2391c60ca90668611cab20389c8dde26f1f51201e912684dffeb365d2bfc8de1",
       "postedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
-      "file": "/home/runner/work/yuangames.github.io/yuangames.github.io/workbuddy/src/content/articles/game-baldis-basics-plus.md",
+      "file": "site/src/content/articles/game-baldis-basics-plus.md",
       "appid": "1275890",
       "sourceId": "8059"
     }

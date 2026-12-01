@@ -110,6 +110,15 @@ test('下架标记不会因后续刷新丢失', () => {
   assert.equal(second.games[0].delisted, true);
 });
 
+test('确认可用的刷新允许恢复上架', () => {
+  const first = upsertGames({ updatedAt: '', games: [] }, [game({ delisted: true })], { today: '2026-11-30' });
+  const second = upsertGames(first, [game({ delisted: false })], {
+    today: '2026-12-01',
+    allowUndelist: true,
+  });
+  assert.equal(second.games[0].delisted, false);
+});
+
 test('可信中文名不会被游民或机翻来源覆盖', () => {
   const first = upsertGames({ updatedAt: '', games: [] }, [game()], { today: '2026-11-30' });
   const second = upsertGames(first, [

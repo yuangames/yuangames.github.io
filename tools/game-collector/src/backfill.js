@@ -372,9 +372,11 @@ export async function runBackfill(options = {}) {
         });
         if (!written) throw translationError('publication-failed', '发布质量门未通过，旧文章保持不变');
         const file = state.games[record.appid].file;
-        const markdown = await fs.readFile(file, 'utf8');
+        // state 里存仓库相对路径；读取时补回仓库根。
+        const absoluteFile = path.isAbsolute(file) ? file : path.join(repoRoot, file);
+        const markdown = await fs.readFile(absoluteFile, 'utf8');
         record.status = 'applied';
-        record.file = auditPath(file);
+        record.file = auditPath(absoluteFile);
         record.afterArticleSha256 = sha256Text(markdown);
         record.hash = state.games[record.appid].hash;
         record.images = await Promise.all(fetched.get(record.slug).map(async (image) => ({

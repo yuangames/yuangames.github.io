@@ -60,12 +60,15 @@ test('每日合并 Steam 与游民，补英文名并把游民名写入待核对�
 
   assert.equal(report.ok, true);
   assert.equal(report.added, 2);
-  assert.equal(report.soonAdded, 1);
+  assert.equal(report.soonAdded, 0);
   assert.equal(report.pendingAdded, 1);
   assert.equal(report.unmatched, 1);
   assert.equal(saved.main.games.find((game) => game.appid === '3').nameEn, 'Three');
   assert.equal(nameTable.pending[nameKey('Three')], '三款');
-  assert.equal(saved.soon.games[0].matchStatus, 'matched');
+  // 观察名单里的已发售条目会晋升进主映射，并从 coming-soon 移除。
+  assert.equal(report.promoted, 1);
+  assert.ok(saved.main.games.some((game) => game.appid === '4'));
+  assert.equal(saved.soon.games.length, 0);
 });
 
 test('游民快照失败时记录原因，Steam 结果照常写入', async () => {

@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { config } from './config.js';
+import { config, repoRoot } from './config.js';
 import { collectCandidates, collectTopCandidates, fetchDetail } from './source.js';
 import { buildCandidateReport, loadWhitelist, renderCandidateReport } from './selection.js';
 import { isReleasedPcGame, resolve as resolveSteam } from './steam.js';
@@ -433,12 +433,18 @@ export async function publish(game, state, taken, dryRun, nameTable, options = {
     console.log(`[namemap] 已收录 ${game.nameEn} <- ${game.nameCn}（${game.nameSource}）`);
   }
   // appid 为主键：同一款游戏只占一条；资料变化时原地更新，发布日期不变。
+  // 存在仓库内时写相对路径（state 是公开仓库的一部分）；测试等仓外路径保持原样。
+  const relativeFile = path.isAbsolute(file) ? path.relative(repoRoot, file) : file;
+  const portableFile =
+    relativeFile && !path.isAbsolute(relativeFile) && !relativeFile.startsWith('..')
+      ? relativeFile.replace(/\\/g, '/')
+      : file;
   state.games[key] = {
     slug,
     hash: hashGame(game),
     postedAt: previous?.postedAt ?? options.postedAt ?? (options.today ?? today)(),
     updatedAt: (options.today ?? today)(),
-    file,
+    file: portableFile,
     sourceId: game.sourceId ?? null,
   };
   clearRetry(state, game);

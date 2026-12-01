@@ -64,6 +64,7 @@ jobs:
     needs: guard
     if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -191,9 +192,8 @@ jobs:
           # 从网页复制 PAT 常带入尾部换行/空白，会使 git 报 URL malformed；这里统一剔除所有空白。
           TOKEN="$(printf '%s' "${PUSH_TOKEN}" | tr -d '[:space:]')"
           if [ -z "${TOKEN}" ]; then
-            echo '::warning::COLLECTOR_PUSH_TOKEN 为空：本次推送不会自动触发 deploy.yml，需手动推一次或点一次部署'
-            git push origin HEAD:main
-            exit 0
+            echo '::error::COLLECTOR_PUSH_TOKEN 为空：无法触发部署，本轮不推送' >&2
+            exit 1
           fi
           # 只打印长度与前 4 位用于排查，绝不回显完整令牌
           echo "PAT 校验：长度 ${#TOKEN}，前缀 ${TOKEN:0:4}"
@@ -204,6 +204,6 @@ jobs:
           # 用 Authorization 头而非把令牌拼进 URL：彻底绕开 URL 解析，且不落盘任何凭据文件。
           AUTH="$(printf 'x-access-token:%s' "${TOKEN}" | base64 | tr -d '\n')"
           if ! git -c http.extraHeader="Authorization: Basic ${AUTH}" push origin HEAD:main; then
-            echo '::warning::PAT 推送失败，回退用 GITHUB_TOKEN 推送：内容会入库，但本轮不会自动触发 deploy.yml'
-            git push origin HEAD:main
+            echo '::error::PAT 推送失败：本轮攻略未发布，请重跑工作流' >&2
+            exit 1
           fi
