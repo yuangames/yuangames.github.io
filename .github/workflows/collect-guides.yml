@@ -2,8 +2,11 @@ name: Collect guides
 
 on:
   schedule:
-    # 每日一次（UTC 17:03，北京时间次日 01:03）。错开游戏库的 UTC 16:17，也避开整点高峰。
-    - cron: '3 17 * * *'
+    # 每周四 01:03（北京时间）= UTC 周三 17:03。错开其它采集器，避开整点高峰。
+    # 周排期：周一游戏库、周二 MOD、周三修改器、周四攻略，周五至周日预留给后续栏目。
+    - cron: '3 17 * * 3'
+    # 补跑槽：每周五 01:03（北京时间）。仅当周四运行失败或缺失时才真正采集（guard 判定）。
+    - cron: '3 17 * * 4'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -26,7 +29,40 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  guard:
+    # 补跑槽的守卫：30 小时内已有成功定时运行就跳过，覆盖「周四失败」与「周四根本没跑」两种情况。
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.decide.outputs.skip }}
+    steps:
+      - name: Check last run
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          SKIP=false
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "3 17 * * 4" ]; then
+            AGE_HOURS="$(gh run list --workflow collect-guides.yml --event schedule --limit 20 \
+              --json databaseId,conclusion,createdAt \
+              --jq "[.[] | select(.databaseId != ${RUN_ID})] | .[0] | select(.conclusion == \"success\") | ((now - (.createdAt | fromdateiso8601)) / 3600 | floor)" \
+              2>/dev/null || true)"
+            if [ -n "${AGE_HOURS}" ] && [ "${AGE_HOURS}" -lt 30 ]; then
+              SKIP=true
+              echo "上一轮定时运行 ${AGE_HOURS} 小时前已成功，跳过补跑"
+            else
+              echo '未找到 30 小时内的成功定时运行，执行补跑'
+            fi
+          fi
+          echo "skip=${SKIP}" >> "${GITHUB_OUTPUT}"
+
   collect:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

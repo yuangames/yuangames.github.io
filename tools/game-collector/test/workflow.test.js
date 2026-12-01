@@ -66,9 +66,11 @@ exec "${realGit}" "$@"
   return { ...result, calls };
 }
 
-test('采集工作流保留定时、dry-run、默认限额并在发布前运行两套测试与站点检查构建', async () => {
+test('采集工作流保留每周定时与次日补跑、dry-run、默认限额并在发布前运行两套测试与站点检查构建', async () => {
   const text = await fs.readFile(workflow, 'utf8');
-  assert.match(text, /cron: '17 16 \* \* \*'/);
+  assert.match(text, /cron: '17 16 \* \* 0'/);
+  assert.match(text, /cron: '17 16 \* \* 1'/);
+  assert.match(text, /event\.schedule.*17 16 \* \* 1/);
   assert.match(text, /COLLECTOR_LIST_PAGES: \$\{\{ vars\.COLLECTOR_LIST_PAGES \|\| '8' \}\}/);
   assert.match(text, /COLLECTOR_LIMIT: \$\{\{ inputs\.limit \|\| vars\.COLLECTOR_LIMIT \|\| '10' \}\}/);
   assert.match(text, /COLLECTOR_MAPPING_PAGES: \$\{\{ vars\.COLLECTOR_MAPPING_PAGES \|\| '3' \}\}/);

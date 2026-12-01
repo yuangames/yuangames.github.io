@@ -106,7 +106,7 @@ pnpm collect                 # 正式运行，写入文章与图片并更新 sta
 pnpm collect -- --dry-run    # 只演算，不落盘
 ```
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17），也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用仓库变量 `COLLECTOR_LIST_PAGES` 调整），默认最多**发布或更新 10 篇**；限额不缩小扫描范围，但未发布候选的深度解析只按剩余额度进行。流水线为：
+GitHub Actions 每周一自动执行一次（`.github/workflows/collect.yml`，UTC 周日 16:17 / 北京周一 00:17），周二同一时间自动补跑（仅当周一运行失败或缺失时）；也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用仓库变量 `COLLECTOR_LIST_PAGES` 调整），默认最多**发布或更新 10 篇**；限额不缩小扫描范围，但未发布候选的深度解析只按剩余额度进行。流水线为：
 
 ```
 TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC 与候选分类 → Steam 元数据
@@ -141,9 +141,9 @@ pnpm collect                 # 正式运行，写入多页稿件与图片并更�
 pnpm collect -- --dry-run    # 只演算，不落盘
 ```
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect-guides.yml`，UTC 17:03 / 北京次日 01:03，错开游戏库的 16:17），也支持手动触发与 dry-run。
+GitHub Actions 每周四自动执行一次（`.github/workflows/collect-guides.yml`，UTC 周三 17:03 / 北京周四 01:03），周五同一时间自动补跑（仅当周四运行失败或缺失时）；也支持手动触发与 dry-run。
 
-节奏回落由 workflow 决定、不靠脚本自判：`collect-guides.yml` 的 `Plan cadence` 步骤先统计 `state.json` 里已有 `publishedAt` 的系列数，**库存 < 30（补库期）**用 `GUIDES_LIMIT=3`（每日 3 篇），**库存 ≥ 30（维持期）**在采集命令追加 `--limit 1`（每日 1 篇）。可用环境变量：`GUIDES_LIMIT`（默认上限 3）、`COLLECTOR_LIMIT` 与 `COLLECTOR_BACKLOG_THRESHOLD`，以及复用的 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`。
+节奏回落由 workflow 决定、不靠脚本自判：`collect-guides.yml` 的 `Plan cadence` 步骤先统计 `state.json` 里已有 `publishedAt` 的系列数，**库存 < 30（补库期）**用 `GUIDES_LIMIT=3`（每轮 3 篇），**库存 ≥ 30（维持期）**在采集命令追加 `--limit 1`（每轮 1 篇）。可用环境变量：`GUIDES_LIMIT`（默认上限 3）、`COLLECTOR_LIMIT` 与 `COLLECTOR_BACKLOG_THRESHOLD`，以及复用的 LLM 三项 `COLLECTOR_LLM_BASE_URL` / `_API_KEY` / `_MODEL`。
 
 > 质量门硬指标：全系列合计 ≥3000 字且单页 ≥400 字（过短分页章节先并入相邻页，合并后仍不足才拒发）、h2 分节 ≥5、配图 ≥8 张且第 1 页必有封面、正文无残留站名/外链/水印、frontmatter 通过 schema。命中任一项即跳过该系列；`--force <series>` 可绕过全部门槛与幂等去重发布指定游戏，官方素材不可用时以占位图降级发布，并在提交信息中标注 forced。采集器本体随工单 02–04 落地，命令路径以上述为准。
 
@@ -163,7 +163,7 @@ pnpm --dir tools/mod-collector collect -- --source 3dmgame --limit 5
 pnpm --dir tools/mod-collector check          # 采集器测试（node --test）
 ```
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect-mods.yml`，UTC 18:17 / 北京次日 02:17，错开游戏库 16:17 与攻略 17:03），也支持手动触发（`dry_run` 布尔与可选 `limit`）。流水线为：
+GitHub Actions 每周二自动执行一次（`.github/workflows/collect-mods.yml`，UTC 周一 18:17 / 北京周二 02:17），周三同一时间自动补跑（仅当周二运行失败或缺失时）；也支持手动触发（`dry_run` 布尔与可选 `limit`）。流水线为：
 
 ```
 三级源候选扫描（列表窗口 + 3DM 逐游戏补候选）→ 关联已收录游戏 → 详情字段提取
@@ -196,7 +196,7 @@ GitHub Actions 每日自动执行一次（`.github/workflows/collect-mods.yml`�
 
 修改器采集器位于 `tools/trainer-collector/`，从 flingtrainer.com 采集修改器，写入 `desk: trainers`，路由 `/trainers/<slug>`。内容边界见 [ADR-0007](docs/adr/0007-trainer-content-boundary.md)，模板见 [docs/trainers-template.md](docs/trainers-template.md)。
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect-modifiers.yml`，UTC 19:23 / 北京次日 03:23），支持手动触发与 dry-run。每轮最多发布 10 条；按发布日期从旧到新补库，发满后追新。`game` 字段是游戏名文本，不强制匹配站内游戏条目。
+GitHub Actions 每周三自动执行一次（`.github/workflows/collect-modifiers.yml`，UTC 周二 19:23 / 北京周三 03:23），周四同一时间自动补跑（仅当周三运行失败或缺失时）；支持手动触发与 dry-run。每轮最多发布 10 条；按发布日期从旧到新补库，发满后追新。`game` 字段是游戏名文本，不强制匹配站内游戏条目。
 
 可用环境变量：`COLLECTOR_LIMIT`（单轮最多发布几条，默认 10）、`COLLECTOR_TRAINER_LIST_PAGES`（最多扫描列表页数，默认 10）、`COLLECTOR_TRAINER_BASE`（来源站 base，默认 `https://flingtrainer.com`）。每轮还会刷新已发布条目。
 

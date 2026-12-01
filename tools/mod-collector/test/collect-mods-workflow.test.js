@@ -9,9 +9,10 @@ const workflowPath = path.join(root, '.github', 'workflows', 'collect-mods.yml')
 
 const readWorkflow = () => fs.readFile(workflowPath, 'utf8');
 
-test('collect-mods.yml 存在且启用每日定时与手动触发', async () => {
+test('collect-mods.yml 存在且启用每周定时、次日补跑与手动触发', async () => {
   const source = await readWorkflow();
-  assert.match(source, /cron:\s*'17 18 \* \* \*'/);
+  assert.match(source, /cron:\s*'17 18 \* \* 1'/);
+  assert.match(source, /cron:\s*'17 18 \* \* 2'/);
   assert.match(source, /workflow_dispatch:/);
 });
 
