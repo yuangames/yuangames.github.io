@@ -185,7 +185,7 @@
       "forced": false,
       "fetchedAt": "2026-11-29T06:16:42.700Z",
       "authorization": "manual-review",
-      "skippedReason": null
+      "skippedReason": "duplicate"
     },
     "cyberpunk-2077": {
       "sourceUrl": "https://gamersky.com/handbook/202012/1344539.shtml",
@@ -641,7 +641,7 @@
       "forced": false,
       "fetchedAt": "2026-11-29T06:17:48.943Z",
       "authorization": "manual-review",
-      "skippedReason": null
+      "skippedReason": "duplicate"
     },
     "red-dead-redemption-2": {
       "sourceUrl": "",
