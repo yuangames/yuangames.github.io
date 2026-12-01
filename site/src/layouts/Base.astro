@@ -20,6 +20,7 @@ const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const year = new Date().getFullYear();
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const navPath = (href: string) => href.replace(/\/+$/, '') || '/';
 const themeCredit = 'https://ondelva.com/themes/halftone';
 ---
 
@@ -84,7 +85,7 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
                    nothing to give. design-tells-ignore */
                 class="hover:text-primary aria-[current=page]:text-primary aria-[current=page]:border-current border-b-2 border-transparent no-underline"
                 href={item.href}
-                aria-current={path === (item.href.replace(/\/+$/, '') || '/') ? 'page' : undefined}
+                aria-current={path === navPath(item.href) ? 'page' : undefined}
               >
                 {item.label}
               </a>
