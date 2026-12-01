@@ -12,7 +12,7 @@
     "check:plates": "node scripts/check-plate-resolution.mjs",
     "preview": "astro preview",
     "check": "astro check",
-    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "test": "node --test --test-concurrency=1 --test-timeout=600000 test/*.test.mjs",
     "check:contrast": "node scripts/check-contrast.mjs",
     "lint": "eslint .",
     "format": "prettier --write ."
