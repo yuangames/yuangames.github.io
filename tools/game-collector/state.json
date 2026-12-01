@@ -7,7 +7,7 @@
       "appid": "292030",
       "title": "The Witcher 3: Wild Hunt - Remastered",
       "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
-      "downloads": 2122151,
+      "downloads": 2122280,
       "topRank": 17,
       "maxDownloadGb": 132.28,
       "releaseDate": "2015-05-18",
@@ -214,8 +214,21 @@
       "sourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
       "sourceVersion": "v 5.02 + DLC [Новая версия]",
       "sourceUpdatedAt": "27 ноября 2026, 15:12",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "巫师3：狂猎 重制版——这部 cult 级角色扮演传奇的焕新版本，融合了画面提升与基础系统重构。开发团队对虚拟世界的视觉呈现进行了大幅重新构思，加入先进的光线追踪算法、改进的光照效果以及更精细的环境纹理。该项目为玩家带来的并非仅仅是表面修饰，而是在当前硬件平台上的游戏体验深度重建。",
+        "战斗系统与角色移动经过了大幅优化，操作响应更为灵敏。在穿越阴暗大地时，玩家可使用调整后的技能树、幻化系统以及扩展拍照模式，记录史诗瞬间。值得注意的是，在支持平台上拥有原版游戏的玩家可免费获得石之心与血与酒扩展内容，这使得巫师3：狂猎 重制版成为所有黑暗奇幻爱好者的完整合集。",
+        "除基础冒险外，创作者还准备了一个名为往昔之歌的全新剧情分支。该扩展将把主角带往田园般却暗藏黑暗秘密的莱滕地区，在那里将遭遇前所未见的怪物，并使用新装备化解致命危机。",
+        "巫师3 重制版世界的重要更新与改进：",
+        "改进画面——先进的植被着色器与光线追踪。",
+        "战斗——重制的攻击与法印动画。",
+        "成长系统——完全更新的角色技能树。",
+        "装备定制——装备外观幻化功能。",
+        "新武器——扩展近战手段的锁链。",
+        "平台集成——支持现代图形技术与云服务。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
       "tags": [
         "角色扮演",
         "游戏库"
@@ -229,7 +242,7 @@
       "appid": "275850",
       "title": "No Man's Sky",
       "url": "https://byrutgame.org/997-no-mans-sky.html",
-      "downloads": 867717,
+      "downloads": 867734,
       "topRank": 174,
       "maxDownloadGb": 31.48,
       "releaseDate": "2016-08-12",
@@ -259,33 +272,33 @@
         "publisher": "",
         "images": [
           "https://img.byrutgame.org/uploads/posts/2026-09/179f269d3a_no-mans-sky.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/no-mans-sky-scr12.webp"
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/0836132387_no-mans-sky-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/62d9ff1843_no-mans-sky-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/62529e23ac_no-mans-sky-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/63f7d034e3_no-mans-sky-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/29e7b57c4d_no-mans-sky-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/77886bac38_no-mans-sky-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/613b1a2e4e_no-mans-sky-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/c2b71abe7b_no-mans-sky-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/9d84ce3c7f_no-mans-sky-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/0b64bde499_no-mans-sky-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/37c62b2f8b_no-mans-sky-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/6e587e6eb6_no-mans-sky-scr12.webp"
         ],
         "cover": "https://img.byrutgame.org/uploads/posts/2026-09/179f269d3a_no-mans-sky.webp",
         "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-scr12.webp"
+          "https://img.byrutgame.org/uploads/posts/2026-12/0836132387_no-mans-sky-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/62d9ff1843_no-mans-sky-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/62529e23ac_no-mans-sky-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/63f7d034e3_no-mans-sky-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/29e7b57c4d_no-mans-sky-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/77886bac38_no-mans-sky-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/613b1a2e4e_no-mans-sky-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/c2b71abe7b_no-mans-sky-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/9d84ce3c7f_no-mans-sky-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/0b64bde499_no-mans-sky-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/37c62b2f8b_no-mans-sky-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/6e587e6eb6_no-mans-sky-scr12.webp"
         ],
         "logo": "https://img.byrutgame.org/uploads/posts/2026-09/no-mans-sky-logo.webp",
         "descriptionParagraphs": [
@@ -416,8 +429,21 @@
       "sourceUrl": "https://byrutgame.org/997-no-mans-sky.html",
       "sourceVersion": "v 7.15.1 (95559) (VR supported) [Новая версия]",
       "sourceUpdatedAt": "27 ноября 2026, 13:46",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "无人深空是一款宏大的开拓者模拟器，算法计算生成1800亿亿颗拥有独特生态系统的天体。玩法要求玩家在轨道空间与星球表面之间无缝穿梭，免去等待场景加载的麻烦。70年代经典科幻美学渗透到视觉风格的每个方面，让矿物研究变成一场艺术之旅。剧情线逐步推动玩家揭开银河系中心的奥秘，同时保留完全自由选择个人发展路线的权利。",
+        "多层面的成长系统允许改造防护服的防御属性，并拓展私人星舰的能力。在无人深空中，成功取决于能否找到稀有同位素，并在星际市场上高价出售。经济要素与风险紧密交织，因为运输贵重货物必然会引起太空海盗的注意。通过安装先进武器模块来提升战斗力，可确保舰队在太空遭遇战中受到保护。",
+        "社交互动不再局限于单纯观赏他人的基地，还允许组织联合远征并建造大型定居点。完整的虚拟现实模式和跨平台存档支持，让任何设备的拥有者都能最大程度地体验游戏。内容的持续丰富带来了深度机制，涵盖钓鱼、中队指挥，甚至对宠物进行基因实验。",
+        "扩展功能视野：",
+        "打造活体飞船——通过完成一系列任务培育有机飞船。",
+        "建造地面前哨站——使用250个部件设计独特建筑。",
+        "动物驯养——驯服外星生物以协助移动。",
+        "指挥货运舰队——操控巨型航母并派遣护卫舰执行任务。",
+        "探索废弃空间站——清理空荡走廊中的危险生物感染。",
+        "水下殖民——建造密封实验室并使用潜水艇下潜。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/997-no-mans-sky.html",
       "tags": [
         "动作",
         "冒险",
@@ -434,7 +460,7 @@
       "appid": "294100",
       "title": "RimWorld",
       "url": "https://byrutgame.org/4659-rimworld.html",
-      "downloads": 814224,
+      "downloads": 814274,
       "topRank": 42,
       "maxDownloadGb": 0.849609375,
       "releaseDate": "2018-10-17",
@@ -616,8 +642,13 @@
       "sourceUrl": "https://byrutgame.org/4659-rimworld.html",
       "sourceVersion": "v 1.7.5014 + DLC [Новая версия]",
       "sourceUpdatedAt": "28 ноября 2026, 19:05",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "RimWorld玩家必须建造一座基地，人类最后的力量集中于此。生存、获取食物、完成科技树研究并弄明白这颗星球想从你这里得到什么——这是玩家的主要任务。该项目以所构建机制的极大深度为特点，你可以将这些机制应用到你的建筑和整个基地上。如果你能在殖民星球上生存下来，游戏会给你一个新目标：离开这个地方。",
+        "每项任务的剧情都以随机方式构建。在随机生成的地图基础上，玩家将完成短任务：采集资源、建造特定设施、消除人们的恐慌，并实现对恐惧的精神优势。科技树研究也同样存在。对玩家而言，初始地图是一张由玩家生成的地图，资源与物体数量随机。气候条件自然也由你自己设定。否则，RimWorld的人工智能会替你完成一切。地图上会有海洋、河流、山脉、大海、种植园、定居点以及许多其他可供探索的物体。开始时，你选择一个格子作为建立殖民地的起点，随后游戏开始。游戏包含所选剧情的发展、角色、角色对职业的掌握、社会关系、重要设施的建造以及许多其他内容。那么，你能在一颗完全不欢迎你的星球上生存下来吗？"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/4659-rimworld.html",
       "tags": [
         "独立",
         "模拟",
@@ -635,7 +666,7 @@
       "appid": "427520",
       "title": "Factorio",
       "url": "https://byrutgame.org/1946-factorio.html",
-      "downloads": 519134,
+      "downloads": 519156,
       "topRank": 93,
       "maxDownloadGb": 8.56,
       "releaseDate": "2020-08-14",
@@ -849,8 +880,17 @@
       "sourceUrl": "https://byrutgame.org/1946-factorio.html",
       "sourceVersion": "v 2.1.25b Build 26700955 + DLC [Новая версия]",
       "sourceUpdatedAt": "27 ноября 2026, 13:05",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "在新星球上必须拥有一切，以保障人们舒适、平静的生活。Factorio是一款2D图形沙盒游戏，在这里必须为人类未来的生活完全建设好新星球。刚到新地方，我们需要开采资源，用它们组合成部件，建造设施，以便人们未来能够定居并安稳生存。别忘了，星球会对殖民者做出攻击性反应。",
+        "自由游戏模式——也就是剧情模式——让你为自己的需要来操控角色。角色可以在你事先设定大小的地图上畅通无阻地移动。所探索的星球富含自然资源——水、植被、矿产和建筑材料，但为此必须乘坐特殊载具到达这些资源处，而特殊载具不会立刻出现。你可以徒手采集，也可以借助特殊设备开采。未来无论如何，你都必须放置开采设施，并额外为它们配备加工站。当你的角色无法同时处理所有事情——也就是无法同时加工产品时，游戏本身会让你明白，是时候安装新的加工站了。在Factorio中，你将需要建立加工链，记录结果，并不断升级自己的流程。",
+        "建造能够加工资源的功能性建筑；",
+        "建立将这些材料运送到基地的路线；",
+        "不要忘记节肢动物，它们因为星球污染而试图摧毁你的生产。必须用石墙、炮塔和地雷击退它们的攻击。可以用坦克、重型火炮和其他武器摧毁它们的巢穴。",
+        "简短的剧情讲述的是，我们是一名在这颗星球上坠毁的宇航员。好在他是一名工程领域的专家，能够建造外骨骼、输电线路、炼油厂……他能应付吗？可以合作模式游玩，也可以在编辑器中创建地图和场景。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
       "tags": [
         "休闲",
         "独立",
@@ -866,7 +906,7 @@
       "appid": "219990",
       "title": "Grim Dawn",
       "url": "https://byrutgame.org/1705-grim-dawn.html",
-      "downloads": 525380,
+      "downloads": 525421,
       "topRank": null,
       "maxDownloadGb": 20.62,
       "releaseDate": "2016-02-25",
@@ -1053,8 +1093,14 @@
       "sourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
       "sourceVersion": "v 1.3.1.2 (95347) + DLC - Definitive Edition [Новая версия]",
       "sourceUpdatedAt": "30 ноября 2026, 18:22",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "恐怖黎明中的阴暗黎明表明，这个被创造出来的宇宙的构造太过脆弱，因此凯恩将劫匪、强盗、法师以及一大群各类怪物和不死生物拥入怀抱。凯恩的领土上进入了黑暗时期。但在这之后，人们并未放弃攻击敌人的尝试，还将异界生物召唤到了这个世界。他们为它们打开了传送门，并放入了几个个体以获取以太。显然，人们为来自另一个世界的敌人建造了特殊监狱。",
+        "在以太的影响下，人们强了一个数量级，但完全失去了对自身的控制。他们被欢送上前，只要他们一路杀戮和掠夺一切，逐步把世界从外来者和各种邪秽中解放出来。然而，人们不再因以太的作用而死亡，并自称以太族。此后，一部分最有能力的人被关进了一座由方尖碑建成的特殊监狱——方尖碑是唯一不受以太伤害影响的实体。我们的英雄就在这里开始自己的旅程。",
+        "我们的任务是摧毁主要的以太源头，让敌人开始与真正的敌人战斗；而在这之后，我们就有可能同不死生物和怪物联合，只要它们拿走自己需要的东西并永远离开凯恩。在游戏流程中，最主要的是刷取和采集资源，这些资源会从敌人身上掉落，很少会自己散落在地上。这是一款带有第三人称RPG成分的角色扮演游戏，一定会让你长久沉迷。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/1705-grim-dawn.html",
       "tags": [
         "动作",
         "冒险",
@@ -1070,7 +1116,7 @@
       "appid": "1245620",
       "title": "Elden Ring",
       "url": "https://byrutgame.org/16609-elden-ring.html",
-      "downloads": 5109763,
+      "downloads": 5109853,
       "topRank": 20,
       "maxDownloadGb": 68.17,
       "releaseDate": "2022-02-24",
@@ -1150,7 +1196,7 @@
       "releaseYear": 2022,
       "criticRating": 94,
       "steamRating": 90.6,
-      "steamReviewCount": 183979,
+      "steamReviewCount": 183980,
       "genres": [
         "动作",
         "角色扮演"
@@ -1257,8 +1303,13 @@
       "sourceUrl": "https://byrutgame.org/16609-elden-ring.html",
       "sourceVersion": "v 1.17.2 Build 25827938 + DLC | Deluxe Edition [Новая версия]",
       "sourceUpdatedAt": "26 октября 2026, 17:10",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "艾尔登法环是由黑暗之魂和血源诅咒的创作者与作家乔治·R·R·马丁合作打造的一款开放世界角色扮演游戏。玩法为第三人称动作RPG，你将探索奇幻世界的广阔区域，装备各种武器，并与强大的敌人战斗。在游戏中，哪怕只有一个对手也会构成严重威胁。战斗以时机把握和招架为基础。仔细研究怪物的攻击模式，才能有效反击它们的突刺。游戏以激烈的战斗和硬核难度为特色。可使用多种攻击方式、格挡和翻滚。角色的耐力尤其受到重视。",
+        "艾尔登法环极为重视RPG机制。游戏开始时可以创建自己的角色。你可以徒步或骑着忠实的坐骑探索开放世界。世界划分为多个区域，每个区域都有独特的布局、外观和敌人。每个区域都由一位强大的首领代表。击败怪物后，你将获得新能力，并能进入此前封闭的地点。与许多角色扮演游戏不同，这里没有和平的NPC，也没有可供喘息或整备的枢纽聚落。艾尔登法环的世界是一个充满痛苦与悲伤的地方。在这里等待你的只有古老城堡的废墟、众多具有攻击性的怪物，以及只有最勇敢的旅人才能通过的艰难考验。视觉方面则呈现为哥特式风格与黑暗奇幻设定。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/16609-elden-ring.html",
       "tags": [
         "动作",
         "角色扮演",
@@ -1273,7 +1324,7 @@
       "appid": "1174180",
       "title": "Red Dead Redemption 2",
       "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
-      "downloads": 3717806,
+      "downloads": 3718083,
       "topRank": 7,
       "maxDownloadGb": 119.25,
       "releaseDate": "2019-12-05",
@@ -1339,7 +1390,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "《荒野大镖客：救赎 2》(Red Dead Redemption 2)",
+      "nameCn": "荒野大镖客：救赎2",
       "nameEn": "Red Dead Redemption 2",
       "developer": "Rockstar Games",
       "publisher": "Rockstar Games",
@@ -1347,7 +1398,7 @@
       "releaseYear": 2019,
       "criticRating": 93,
       "steamRating": 90.6,
-      "steamReviewCount": 245068,
+      "steamReviewCount": 245073,
       "genres": [
         "动作",
         "冒险"
@@ -1442,21 +1493,30 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
       ],
       "storeUrl": "https://store.steampowered.com/app/1174180/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "llm",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
       "sourceVersion": "v 1491.50 | Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "2 мая 2024, 17:19",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "荒野大镖客：救赎2是一款第三人称冒险射击游戏，故事发生在1899年的狂野西部。剧情围绕达奇·范德林德帮展开，他们在一次失败的渡轮抢劫后遭到执法者追捕。玩家将操控帮派成员之一亚瑟·摩根。",
+        "那次失败行动过后一段时间，帮派决定是时候退隐，像普通人而不是匪徒那样度过余生。无法无天的时代即将结束，所有成员都明白这一点。主要任务之一是筹集大量钱财，足以搬到新地方开始新生活。亚瑟必须抢劫、杀人并执行残酷任务，以筹集足够资金。",
+        "荣誉值量表是游玩过程中的重要方面。主角做出的善举越多：帮助次要角色、自我牺牲等，荣誉值就越高。如果主角经常杀人、闹事或残忍对待陌生人，量表就会下降。由于良好的声誉，人们会善待你，商店会给你折扣或提供独特任务。如果你拥有匪徒的声誉，可能会有人追捕、通缉你，而某些任务会消失不见。",
+        "游戏流程提供完全的行动自由、巨大的开放世界，包含超过15座城市，以及冬季、热带和温带气候的大片区域。在这片土地上旅行，进行研究或狩猎动物、采集植物，或寻找稀有独特的动物。从每只被杀死的野兽身上，可以获得不同品质等级的毛皮和肉。",
+        "第一章之后，你将可以使用帮派营地，可以向其中投入资金、食物，或建造开放更多可能性的新建筑。主角能够更换衣服、刮胡子、理发和洗澡。在城市及周边地区，亚瑟经常会遇到需要帮助的人。如果他帮助陌生人，就会获得声誉加成；如果拒绝，则会失去声誉。",
+        "游戏玩法拥有令人惊叹的图形视觉效果、选择自由和大量可能性。执行剧情和支线任务，玩扑克或多米诺骨牌，参加赛马、决斗或下注。摩根可以做生意，购买必要物品并出售多余物品。探索规模惊人的世界，并在游戏过程中发现越来越多独特的事物！"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
       "tags": [
         "动作",
         "冒险",
         "游戏库"
       ],
       "deckLine": "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。",
-      "coverAlt": "《荒野大镖客：救赎 2》(Red Dead Redemption 2)（Red Dead Redemption 2）官方封面图",
+      "coverAlt": "荒野大镖客：救赎2（Red Dead Redemption 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -1464,7 +1524,7 @@
       "appid": "1091500",
       "title": "Cyberpunk 2077",
       "url": "https://byrutgame.org/3713-cyberpunk-2077.html",
-      "downloads": 3698746,
+      "downloads": 3698919,
       "topRank": 4,
       "maxDownloadGb": 263.98,
       "releaseDate": "2020-12-09",
@@ -1550,7 +1610,7 @@
       "releaseYear": 2020,
       "criticRating": 86,
       "steamRating": 80.9,
-      "steamReviewCount": 204923,
+      "steamReviewCount": 204925,
       "genres": [
         "角色扮演"
       ],
@@ -1670,7 +1730,7 @@
       "sourceVersion": "v 2.5 / Build 26161058 + DLC | Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "23 октября 2026, 09:11",
       "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionReviewReason": "forbidden-content",
       "tags": [
         "角色扮演",
         "游戏库"
@@ -1684,7 +1744,7 @@
       "appid": "271590",
       "title": "Grand Theft Auto 5",
       "url": "https://byrutgame.org/2363-grand-theft-auto-5.html",
-      "downloads": 3245214,
+      "downloads": 3245619,
       "topRank": 2,
       "maxDownloadGb": 120.21,
       "releaseDate": "2015-04-13",
@@ -1768,7 +1828,7 @@
       "releaseYear": 2015,
       "criticRating": 96,
       "steamRating": 87.2,
-      "steamReviewCount": 483326,
+      "steamReviewCount": 483325,
       "genres": [
         "动作",
         "冒险"
@@ -1869,8 +1929,13 @@
       "sourceUrl": "https://byrutgame.org/2363-grand-theft-auto-5.html",
       "sourceVersion": "v 1.0.3889.0 / Build 24129523 | Premium Edition [Новая версия]",
       "sourceUpdatedAt": "25 июля 2026, 11:24",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "GTA 5 因开放世界获得了数十项奖项，并且几乎是历史上最昂贵的多平台项目——Grand Theft Auto V。故事在同一个虚构州——圣安地列斯展开，它被一比一还原成南加州。我们扮演三名劫匪朋友，他们整个成年生活都在偷车、抢劫小商店和街上的人。某一天，有人决定涉足有组织犯罪，而过去5年他们一直与之对抗。剧情图景通过三位主角同时展开。叙述也从他们出发。在三位惯犯相遇之前，我们看不到特别的情节安排，但相遇之后真正的混乱开始了。另外想谈谈游戏的可能性和它的宝贵之处。第一，GTA 5 出色实现了水下世界。角色可以潜水、下潜、游泳，并用自己的身材吸引女孩。",
+        "第二，游戏因开放世界获得不少奖项，而它确实如此。不过，也少不了角色的特殊之处。其中一人可以减慢驾驶时的时间，但只能在行动槽填满后使用。当他以最高速度逆行且不撞车时，槽会填充。第二人可以在射击时减慢时间，但槽只有在爆头和高速驾驶后才会积满。第三人会进入“狂暴”状态，此时受到的伤害更少，造成的伤害更多。这取决于爆头。在游戏的新世界里，可以游泳、等公交、举办派对、改装汽车、锻炼身体、在证券交易所交易股票、买卖武器和毒品、抢劫和杀害他人，并躲避警察。剧情方面也不会让你无动于衷，只是需要正确选择它。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/2363-grand-theft-auto-5.html",
       "tags": [
         "动作",
         "冒险",
@@ -1885,7 +1950,7 @@
       "appid": "1593500",
       "title": "God of War (2022)",
       "url": "https://byrutgame.org/4476-god-of-war-2022-pc.html",
-      "downloads": 3018002,
+      "downloads": 3018036,
       "topRank": 99,
       "maxDownloadGb": 40.03,
       "releaseDate": "2022-01-14",
@@ -2081,8 +2146,13 @@
       "sourceUrl": "https://byrutgame.org/4476-god-of-war-2022-pc.html",
       "sourceVersion": "v 1.0.13 [Новая версия]",
       "sourceUpdatedAt": "30 мая 2023, 13:31",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "战神 2022是一款第三人称视角的动作冒险游戏。本项目既是前一部的续作，也是对整个著名、标志性砍杀游戏宇宙的重启，讲述斯巴达战士奎托斯的冒险——他是战神系列全部 8 部游戏的主角，在愤怒与复仇的驱使下与各种神祇和神话生物战斗。之所以称本作为重启，是因为故事发生地转移，并且作为首要素材来源的主要神话体系发生改变。如果说该系列此前作品以希腊神话和传说为基础，那么现在则以北欧神话为基础。前作中的一些角色会在流程推进中以客串身份出现。故事中经常提及诸神黄昏，并出现维京人所信仰的各种神祇。",
+        "游戏流程从奎托斯和他名叫阿特柔斯的儿子踏上旅程开始。他们冒险的目的是撒播主角妻子的骨灰，她不久前刚去世。她希望他们能在所有世界和维度的最高点完成这件事。单人剧情战役中的反派是巴德尔——春与光明之神。该系列固有的砍杀机制经过了改动，整个玩法开始类似角色扮演冒险。作为主要武器，奎托斯使用魔法利维坦之斧，而不是在战神 3结尾遗失的双刃。阿特柔斯也用自己的弓参与战斗。得益于两名主角的技能升级分支，可以构建不同的配装，并组合父子的能力。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/4476-god-of-war-2022-pc.html",
       "tags": [
         "动作",
         "冒险",
@@ -2098,7 +2168,7 @@
       "appid": "1551360",
       "title": "Forza Horizon 5",
       "url": "https://byrutgame.org/11763-forza-horizon-5.html",
-      "downloads": 2922611,
+      "downloads": 2922654,
       "topRank": 90,
       "maxDownloadGb": 176.96,
       "releaseDate": "2021-11-08",
@@ -2183,7 +2253,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 86.6,
-      "steamReviewCount": 66780,
+      "steamReviewCount": 66783,
       "genres": [
         "动作",
         "冒险",
@@ -2296,8 +2366,14 @@
       "sourceUrl": "https://byrutgame.org/11763-forza-horizon-5.html",
       "sourceVersion": "v 1.688.109 + DLC - Premium Edition [Новая версия]",
       "sourceUpdatedAt": "19 февраля 2026, 13:59",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "极限竞速：地平线5是一款专注于多人在线竞速和开放世界自由旅行的赛车游戏。该项目包含极限竞速系列前作的许多要素。游戏提供了超过200辆来自现实中真实存在公司的原创汽车，以及逼真的驾驶与抓地物理。游戏具备高质量画面、特效及其他元素，让用户完全沉浸于可信的环境中。",
+        "在世界上驾驶时，玩家会遇到其他玩家或由人工智能控制的普通车辆。整个区域内散布着大量独特比赛，例如漂移、驾驶越野车、参加Monster Truck表演以及许多其他比赛。用户能够参与搜索，以便瞬间转移到赛道并与车手竞争。极限竞速：地平线5的游戏特色之一是直接影响玩法的动态季节更替。汽车可以在春、秋、夏、冬驾驶，这会影响抓地力、能见度和比赛类型。",
+        "世界上散布着许多带有支线任务的地点，玩家可以在那里创造纪录。这些是小跳台或漂移地点，需要获得最高分数才能进入排行榜。例如，在跳台上跳跃时，必须飞出最远米数。用户可以长时间挑选正确的角度和加速位置，以打破纪录。游戏支持4K分辨率和每秒60帧。玩家可以使用方向盘、游戏手柄或摇杆参加比赛。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/11763-forza-horizon-5.html",
       "tags": [
         "动作",
         "冒险",
@@ -2313,7 +2389,7 @@
       "appid": "534380",
       "title": "Dying Light 2: Stay Human",
       "url": "https://byrutgame.org/2566-dying-light-2-stay-human.html",
-      "downloads": 2671593,
+      "downloads": 2671618,
       "topRank": 140,
       "maxDownloadGb": 121.29,
       "releaseDate": "2022-02-03",
@@ -2508,8 +2584,14 @@
       "sourceUrl": "https://byrutgame.org/2566-dying-light-2-stay-human.html",
       "sourceVersion": "v 1.30.2 Build 26404378 + DLC - Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "8 ноября 2026, 20:20",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "消逝的光芒2：人与仁之战的故事始于人类感染可怕病毒15年之后。许多人变成了僵尸，四处游荡寻找活人的血肉，而为数不多的幸存者每天都在为生存而挣扎。人们分裂成几个敌对的派系，白天从避难所外出寻找资源，夜晚则躲避嗜血的怪物。世界已回到原始状态，每个人都只为自己的生命而战。",
+        "玩家将扮演幸存者艾登·考德威尔，他拥有敏捷的身手和强大的力量，这使他成为任何对立组织都渴望拉拢的重要盟友。游戏玩法围绕抉择系统展开，而这一系统将直接影响到城市的状态。玩家可以接受许多怀有各自目的的阵营所发布的任务。根据帮助哪个派系，许多角色和区域的命运将完全取决于玩家的选择。",
+        "消逝的光芒2：人与仁之战的游戏过程以开放世界呈现，玩家可以借助跑酷在其中自由移动。可以攀爬建筑、跳过围栏和各种障碍，同时收集始终紧缺的资源。还要与活死人战斗，使用各种武器击退它们，或尽量不引起怪物群的注意，在屋顶上灵巧地辗转腾挪以避开它们。合作模式支持最多4人游玩。玩家可以加入其他人的游戏，看看他们的选择如何影响了城市的命运，并改变了城市的面貌。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/2566-dying-light-2-stay-human.html",
       "tags": [
         "动作",
         "冒险",
@@ -2525,7 +2607,7 @@
       "appid": "1817070",
       "title": "Marvel's Spider-Man Remastered",
       "url": "https://byrutgame.org/25527-marvels-spider-man-remastered-pc.html",
-      "downloads": 2636073,
+      "downloads": 2636120,
       "topRank": 50,
       "maxDownloadGb": 78.9,
       "releaseDate": "2022-08-12",
@@ -2734,8 +2816,14 @@
       "sourceUrl": "https://byrutgame.org/25527-marvels-spider-man-remastered-pc.html",
       "sourceVersion": "v 4.630.0.0 + DLC [Новая версия]",
       "sourceUpdatedAt": "9 июля 2026, 13:22",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "漫威蜘蛛侠：重制版是一款开放世界冒险动作游戏，故事发生在纽约。以底片先生、犀牛人、蝎子、秃鹫和电光人等角色为代表的超级反派越狱而出。但在追踪他们之前，彼得·帕克先找上了威廉·菲斯克。在他逮捕这名商人后，帮派战争爆发。如今只有蜘蛛侠有能力阻止城中愈演愈烈的犯罪。漫威蜘蛛侠：重制版包含大型扩展内容“不夜城”。",
+        "游戏玩法允许玩家自由探索由整座大都市构成的开放世界。这场冒险的主要特色是垂直性。玩家可以借助蛛丝在摩天大楼之间飞荡。主角能够攀爬墙壁和建筑。借助蛛丝可以粘附到各种物体上，或利用环境达到自己的目的。战斗系统由攻击和反击组成。在把握时机时，主角会格挡敌人的攻击，并对敌人造成毁灭性伤害。可以施展连招，使用蜘蛛侠的各种超能力，并利用可互动的环境。",
+        "游戏包含角色扮演元素。通过击败敌人并完成主线与支线任务，彼得会获得经验值，必须将其用于学习新技能。借助新动作，连招列表会大幅增加，从而让战斗更加精彩。武器库由各种蜘蛛侠小工具组成。可使用不同种类的蛛丝、各种无人机、炸弹等。随着流程推进，会解锁新战衣。其中一些拥有额外属性。剧情战役由三个章节组成：抢劫、帮派战争和银色光束。故事中有许多熟悉的角色登场，包括梅姨、诺曼·奥斯本、奥托·奥克塔维乌斯、银貂和迈尔斯·莫拉莱斯。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/25527-marvels-spider-man-remastered-pc.html",
       "tags": [
         "动作",
         "冒险",
@@ -2751,7 +2839,7 @@
       "appid": "1222670",
       "title": "Симс 4",
       "url": "https://byrutgame.org/608-sims-4.html",
-      "downloads": 2260268,
+      "downloads": 2260276,
       "topRank": 163,
       "maxDownloadGb": 93.48,
       "releaseDate": "2020-06-18",
@@ -2921,8 +3009,14 @@
       "sourceUrl": "https://byrutgame.org/608-sims-4.html",
       "sourceVersion": "v 1.128.90.1030 + DLC - Deluxe Edition [Новая версия]",
       "sourceUpdatedAt": "8 ноября 2026, 22:47",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "模拟人生4（Sims 4）是一款生活模拟器，你将接管一名模拟市民并掌控其生活。你可以从开发者提供的家庭中选择一个，也可以创建一个或多名自己的角色。你可以选择性别、发色和肤色，改变体型、面部表情以及更多内容，从而创造独一无二的英雄。如果你只创建一个角色，那么成熟度将是一个重要方面。儿童和老人的机会比成年人或青少年更少。",
+        "在模拟人生4中创建模拟市民后，你可以搬进现有的房子，也可以根据分配给主角的资金数量自行建造。创建地基，建造墙壁、门和天花板。用各种物品填满房间：椅子、桌子、床头柜、家用电器、电子产品、娱乐设施以及更多内容。游戏为你提供了500多种不同物品。在放置物品之前，你需要计算好资金。例如，有些卧室能更快恢复精力，但价格也更贵。",
+        "城市有自己的生活。附近所有的模拟市民都会来拜访你。认识他们，结交新朋友，邀请他们参加派对，去购物，或者只是交流。每个角色都有自己的幸福度条。你必须持续关注每个人的饮食、精力和其他生活需求。找一份工作，创建自己的公司，从事商业活动，或者寻找其他赚取游戏内金钱的方式。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/608-sims-4.html",
       "tags": [
         "冒险",
         "休闲",
@@ -2938,7 +3032,7 @@
       "appid": "261550",
       "title": "Mount and Blade 2: Bannerlord",
       "url": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-      "downloads": 2159380,
+      "downloads": 2159444,
       "topRank": 35,
       "maxDownloadGb": 90,
       "releaseDate": "2022-10-25",
@@ -3124,8 +3218,14 @@
       "sourceUrl": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
       "sourceVersion": "v BL 1.5.7.125802 WS 1.3.7.125802 Build 26566465 [Новая версия]",
       "sourceUpdatedAt": "12 ноября 2026, 12:59",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "骑马与砍杀2：霸主是一款带有中世纪战争元素的角色扮演游戏，故事发生在第一部开始前200年。在这部续作中，您将见到改进的战斗系统和扩展的游戏世界——卡拉迪亚。战斗吧，将数百支部队置于您的指挥之下，并作为其中一名士兵直接参与战斗。您将能在骑马与砍杀II：霸主中强攻敌人的堡垒，并使用攻城武器摧毁防御工事。",
+        "在骑马与砍杀2：霸主中，选择完全由您决定！您能够建立自己的帝国，或在激烈竞技场的战斗中赢得荣耀。为了取得进展，您需要探索广阔的骑马与砍杀世界，并征服中立领土以及已被占领的领土。通过招募新战士来集结军队，并带领他们投入逼真的战斗。您可以使用数百个独特兵种单位，并为他们配备任何武器、盔甲和马匹。在多人在线战斗中一展身手：既可在决斗中展示技艺，也可参加攻城战以及与数百名其他参与者共同进行的大规模战斗。掌握并磨练您在简单战斗系统中的技能，探索主角可用的新能力。您可以以第一人称或鸟瞰视角观看战斗，同时AI互相厮杀，创造出史诗般的画面。",
+        "利用混乱，把谷物卖给被围困的城堡，以获取难以想象的利润。关注封建经济的统计数据，其中任何物品的价格都可能上涨数十倍。清除贸易路线上的强盗，并转售物品来赚取游戏内货币。游戏拥有无限数量的剧情场景，这些场景将根据用户在游玩过程中的选择而发展。使用开发者在制作游戏时使用的工具和技术，创造您自己的世界。游玩其他玩家开发的扩展内容，或者分享您的创作。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
       "tags": [
         "动作",
         "独立",
@@ -3141,7 +3241,7 @@
       "appid": "2369390",
       "title": "Far Cry 6",
       "url": "https://byrutgame.org/16598-far-kraj-6.html",
-      "downloads": 1983290,
+      "downloads": 1983329,
       "topRank": 103,
       "maxDownloadGb": 134.15,
       "releaseDate": "2023-05-11",
@@ -3314,8 +3414,14 @@
       "sourceUrl": "https://byrutgame.org/16598-far-kraj-6.html",
       "sourceVersion": "v 1.5.0 + DLC - Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "4 марта 2021, 16:14",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "孤岛惊魂6是一款第一人称射击游戏，故事发生在虚构国家雅拉。这是一片热带大陆，名叫丹尼·罗哈斯的主角与邪恶独裁者安东·卡斯蒂略在此展开对抗，后者由著名演员吉安卡洛·埃斯波西托饰演。他有一个名叫迭戈的儿子，并试图将自己的遗产传给他。玩家将需要完成许多主线任务，还要执行大量支线任务。",
+        "与系列前作一样，你需要率领抵抗组织，将自己的同胞从暴政压迫中拯救出来。游戏提供了一片可供探索的辽阔大陆。就目前而言，孤岛惊魂6的地图是系列中最大的。穿过茂密的丛林，造访阳光明媚的海滩，并在雅拉首都埃斯佩兰萨的城墙内展开战斗。值得注意的是，孤岛惊魂6可以选择主角，既可以是女性，也可以是男性。",
+        "为了推翻暴君，你需要大量武器，而且部分装备得由你自己制作。借助受训动物的帮助，并搭乘交通工具来跨越辽阔的距离。你可以骑马，也可以劫走一辆装甲坦克。沉浸在革命氛围中，为光明的未来而战。摧毁罪恶政权，让你的国家重拾昔日荣光！"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/16598-far-kraj-6.html",
       "tags": [
         "动作",
         "冒险",
@@ -3330,7 +3436,7 @@
       "appid": "227300",
       "title": "Euro Truck Simulator 2",
       "url": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
-      "downloads": 1974636,
+      "downloads": 1974701,
       "topRank": 14,
       "maxDownloadGb": 38.88,
       "releaseDate": "2012-10-12",
@@ -3407,7 +3513,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "《欧洲卡车模拟 2》",
+      "nameCn": "欧洲卡车模拟2",
       "nameEn": "Euro Truck Simulator 2",
       "developer": "SCS Software",
       "publisher": "SCS Software",
@@ -3532,21 +3638,27 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/a944c7f801629bfa0cfb91fa7b23b4ff95e11753/ss_a944c7f801629bfa0cfb91fa7b23b4ff95e11753.1920x1080.jpg?t=1794502925"
       ],
       "storeUrl": "https://store.steampowered.com/app/227300/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "llm",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
       "sourceVersion": "v 1.62.3.3s Build 26644872 + DLC | Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "14 ноября 2026, 20:10",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "欧洲卡车模拟2的基础是长期合同，这些合同会被由人工智能控制的更有经验的玩家从你鼻子底下抢走。前往德国、荷兰、英国、法国和比利时首都的长途路线——这是你在运送危险或只是昂贵货物时的主要道路。司机的主要任务是按时送达、以良好状态送达，并且不要吃罚单。",
+        "道路并不像你想象的那么简单。驾驶轿车时，在冰面或雨天很容易出事。当你驾驶带挂车的巨型卡车时，道路困难对你来说会成百倍地放大。不要忘记，不同国家和城市可能有不同的交通规则。驶出波兰时，可能适用一种限制；进入德国时，则是另一种限制。你的旅程只在工业道路上开放，因此卡车的改装会很困难——不得不在合同之间休息并进城。你可以不同国家购买自己卡车的零件。你会立刻注意到英国或德国组别的差异。",
+        "玩家能够在 ETS 2 中建立自己的生意。在整个西欧运送货物并不只有你能做。你可以雇佣司机，他们会像你一样工作，但他们的一部分利润会归你：数量少得多，不过被动收入是有的。而且这会让你有点费心：要为其他玩家购买车辆、支付他们的维修、柴油等费用。卡车驾驶模拟器 ETS 是一款关于真正长途司机的策略和经济模拟器，他在路边汽车旅馆过夜，在路边咖啡馆吃饭，然后把钱带回家。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
       "tags": [
         "独立",
         "模拟",
         "游戏库"
       ],
       "deckLine": "SCS Software 开发、SCS Software 发行，2012 年 10 月 12 日 发售的独立作品。",
-      "coverAlt": "《欧洲卡车模拟 2》（Euro Truck Simulator 2）官方封面图",
+      "coverAlt": "欧洲卡车模拟2（Euro Truck Simulator 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -3554,8 +3666,8 @@
       "appid": "976310",
       "title": "Mortal Kombat 11: Ultimate Edition",
       "url": "https://byrutgame.org/4106-mortal-kombat-11-ultimate-edition.html",
-      "downloads": 1839528,
-      "topRank": 177,
+      "downloads": 1839536,
+      "topRank": 178,
       "maxDownloadGb": 145.85,
       "releaseDate": "2019-04-23",
       "detailError": "",
@@ -3569,7 +3681,7 @@
         "download-size"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 177 名）",
+        "进入来源站 TOP 250（第 178 名）",
         "任一下载规格达到 145.85GB，进入 8GB 候选"
       ],
       "year": 2019,
@@ -3705,8 +3817,15 @@
       "sourceUrl": "https://byrutgame.org/4106-mortal-kombat-11-ultimate-edition.html",
       "sourceVersion": "v 0.384-34-CL237394 Build 22112346 + DLC - Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "4 марта 2026, 14:22",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "真人快打11成为故事的延续，而开发者努力改正，并为玩家添加许多新内容，尽管该系列第10部作品评价平平。作为真人快打宇宙中的第十一部格斗游戏，它带来新的玩法、剧情、画面、角色关系，并在通关过程中揭示故事。我们来到的是辛诺克被卡西·凯奇击败后的世界。出现在我们面前的是唯一形态的黑暗雷电。他计划保卫地球界，让所有对手逃亡或死亡。然而，克罗妮卡出现在地平线上。",
+        "时间守护者决定整顿整个宇宙，为此她必须除掉雷电。后者干预了过去，从而破坏了善恶之间的力量平衡。2011年游戏的最后画面完美展示了这些事件，而我们继续修正后果。与第10部不同，我们不必通过消灭沿途的叛徒和所有无法最终选边站的人，来消除角色之间的冲突。真人快打11的剧情简单明了：修正世界局势并达到最终的和谐，但做到这一点极其困难。角色身上的致命变化在雷电身上尤其明显。当他净化地球界的能量源时，黑暗能量渗入了他的本质，如今我们看不到他维护和平的观点，只看到他在净化大地方面的侵略政策。",
+        "真人快打11的玩法没有太大变化。这是一款2.5D格斗游戏，其中终结技和残暴技依然保留，但由于新画面而发生了变化。游戏还加入了致命打击——Fatal Blow和Krushing Blow。致命打击是一种特殊招式，在对手生命值低于30%时会对敌人造成大量伤害。它实际上是X-Ray的替代品。Krushing Blow是一种电影化打击，在完成若干连招后会在我们面前播放打击的过场动画。项目还加入了装备，但它只影响角色的外观。",
+        "开发者更进一步，制作了真人快打宇宙的专门锦标赛。锦标赛内部引入了用于竞技对战的评级。一届锦标赛持续4周，最终你将获得9个段位之一，每个段位都会发放独特奖励。对手匹配系统的设计目标是让你匹配到与自己水平相当的玩家。除此之外，还开发了特殊编辑器，你可以在其中按自己喜欢的方式调整角色外观。这一切都加入到经过改进、让游戏充满真实感的图形引擎之上。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/4106-mortal-kombat-11-ultimate-edition.html",
       "tags": [
         "动作",
         "游戏库"
@@ -3723,7 +3842,7 @@
       "appid": "2208920",
       "title": "Assassins Creed Valhalla",
       "url": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
-      "downloads": 1808323,
+      "downloads": 1808345,
       "topRank": 171,
       "maxDownloadGb": 144.96,
       "releaseDate": "2022-12-06",
@@ -3898,8 +4017,15 @@
       "sourceUrl": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
       "sourceVersion": "v 1.7.0 + DLC [Новая версия]",
       "sourceUpdatedAt": "14 апреля 2023, 10:27",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "刺客信条：英灵殿是大型公司育碧的开发团队为著名系列推出的又一部续作。英灵殿成为该系列的第12部作品，扩展了世界观，并延续了两条故事线的发展：一条是现代中接入Animus的名为蕾拉·哈桑的女子的故事，另一条是过去刺客与圣殿骑士团之间延续数百年的战争。",
+        "类型归属为剧情向角色扮演冒险，包含主角及其装备的大型升级分支，并有大量动作与潜行内容。大多数游戏机制保持不变，仅做了若干改进。创作者的主要注意力再次放在任务、委托以及地图上的其他活动上。提供给玩家的所有活动类型都变得更加多样和精细，以免玩家因单调而疲劳。",
+        "该系列新作的故事地点是9世纪的古代英格兰，其领土被各个王国以及为自身需要而进行土地征服的维京人相互撕扯。单人战役始于873年，更具体地说，从名为艾沃尔的战士的旅程开始。他的目标是带着自己的亲族和熟练士兵离开挪威边境，为这场冒险的所有参与者寻找比被严酷严寒笼罩的斯堪的纳维亚更好的居所。",
+        "在整个剧情中，玩家将面对位于当今大不列颠领土上的四个王国——威塞克斯、东盎格利亚、麦西亚和诺森布里亚——的军队与高层人物。随着推进至最终字幕，玩家将结识历史人物并与他们互动，这一点自初代游戏刺客信条以来始终未变。英灵殿包含陆上以及水域中的战斗，并使用维京船只。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
       "tags": [
         "动作",
         "冒险",
@@ -3915,7 +4041,7 @@
       "appid": "412020",
       "title": "Metro Exodus: Gold Edition",
       "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-      "downloads": 1737121,
+      "downloads": 1737144,
       "topRank": 104,
       "maxDownloadGb": 98.54,
       "releaseDate": "2020-02-14",
@@ -4105,8 +4231,13 @@
       "sourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
       "sourceVersion": "v 1.0.8.39 (62346) [Новая версия]",
       "sourceUpdatedAt": "9 марта 2023, 21:21",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "地铁：离去——一款带有潜行与恐怖元素的第一人称射击游戏——的事件发生在与之前几部作品相同的地区。俄罗斯联邦和哈萨克斯坦共和国至今仍在其境内、在地下区域，与敌对氏族和集团的代表以及吞噬而非直接杀死猎物的怪物进行着激烈的求生战争。阿尔乔姆在D6之战后离开秩序团。地铁中人们的生活变得多少有些平淡，杀戮与压抑的日常变成某种简单而标准、如此习以为常的事情，以至于主角都来得及与安娜结婚。与此同时，梅尔尼克没有放弃原则，并准备重建秩序团。",
+        "阿尔乔姆始终没有放弃莫斯科之外也有人幸存下来的希望。上一次他爬上奥斯坦金诺电视塔时，他听到了其他氏族的说话声和谈判声。正是在他向黑怪巢穴发射火箭的那一刻。秩序团中没有人，尤其是梅尔尼科夫和阿尔乔姆的妻子，赞成这个想法，迫使他忘掉它，过惯常的生活，击退变异体并升级武器。地铁：离去的制造系统完善程度并不比画面更好，而画面则达到了最高水平的写实。可以给武器添加新瞄准镜，更换机匣、弹匣，甚至口径也能改变。子弹类型也不只限于原有系列。还新增了新的类型。按照剧情，我们继续前往塔楼执行突袭，以捕捉同样的信号。阿尔乔姆没有放弃希望，但某一刻，一整支守卫小队袭击了他。主角受了如此严重的伤，以至于“斯巴达”小队发现了他。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
       "tags": [
         "动作",
         "游戏库"
@@ -4120,7 +4251,7 @@
       "appid": "1643320",
       "title": "STALKER 2: Heart of Chornobyl",
       "url": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
-      "downloads": 1638483,
+      "downloads": 1638707,
       "topRank": 6,
       "maxDownloadGb": 201.87,
       "releaseDate": "2024-11-20",
@@ -4321,8 +4452,16 @@
       "sourceUrl": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
       "sourceVersion": "v 2.1 Build 26123434 + DLC | Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "27 октября 2026, 13:11",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "潜行者2：切尔诺贝利之心是一款后末日世界的第一人称射击游戏。游戏事件发生在因切尔诺贝利核电站事故而形成的隔离区。2006年发生了新一场灾难，引发了各种物理、化学和生物过程，形成了大量异常现象、神器，并催生了大量变异体。自那以后，潜行者、雇佣兵和科学家不断涌入禁区，主角“斯基夫”也随之前来。",
+        "游戏玩法是经典FPS，融合角色扮演、沉浸式模拟和恐怖元素。可探索的广阔区域对外开放。你可以与其他潜行者以及许多其他角色交流。需要完成大量主线与支线任务。在S.T.A.L.K.E.R. 2：切尔诺贝利之心中有种类繁多的武器和辅助装备。",
+        "禁区里有各种各样的神器猎人、雇佣兵以及由异常现象产生的各种怪物。玩家在游历期间造访的许多地点，都是普里皮亚季或红森林真实存在的地方。在流程中，玩家会遇到物理定律被扭曲的现象、能赋予从减缓时间到治愈伤口等各种能力的神器，不过有些也可能造成伤害。游戏灵感来自斯特鲁加茨基兄弟和安德烈·塔可夫斯基的作品。",
+        "潜行者2：切尔诺贝利之心的剧情以非线性为特色。随着战役推进，主角“斯基夫”可以做出影响故事整体走向的决定。非玩家角色和隔离区的命运都取决于主角的行动。可探索的地点包括普里皮亚季、切尔诺贝利-2、杜加雷达站等城市与区域。与主角一同，还将造访阴暗的实验室以及一些来自第一部冒险的旧区域，例如沼泽或警戒线。敌人既有系列中此前未出现的新变异体，也需要与熟悉的怪物对抗。",
+        "更新 2.0 是游戏发售以来规模最大的一次更新，同时推出了剧情资料片希望的代价（Cost of Hope）。该资料片以新任务、新角色和新地点延续禁区的故事，需要本体游戏版本 2.0 或更高。Ultimate Edition 包含所有已发布的资料片，包括希望的代价。发售后的补丁单独推出，因此可以从先前的版本进行更新。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
       "tags": [
         "动作",
         "冒险",
@@ -4338,7 +4477,7 @@
       "appid": "1465360",
       "title": "SnowRunner",
       "url": "https://byrutgame.org/6949-snowrunner.html",
-      "downloads": 1526167,
+      "downloads": 1526212,
       "topRank": 39,
       "maxDownloadGb": 70.85,
       "releaseDate": "2021-05-17",
@@ -4503,8 +4642,14 @@
       "sourceUrl": "https://byrutgame.org/6949-snowrunner.html",
       "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
       "sourceUpdatedAt": "3 ноября 2026, 13:54",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "SnowRunner 与众多其他货运模拟器的主要区别在于，这里没有平坦的道路、高速公路和汽车专用道。只有积雪、泥泞和难以逾越的障碍。游戏以有趣多样的任务、广阔的地图，以及最重要的一点——丰富的车辆选择来迎接玩家：越野车、牵引车、全地形车和卡车。选择货物和车辆后，就应上路了，而这条路可不会轻松。在 SnowRunner 中，交通工具会陷进泥里、穿越泛滥的河流、在山坡上打滑、困在雪中等等。绞盘常常会是可靠的朋友。",
+        "如果道路显得完全无法通行，那么随时可以传送到车库，从那里重新完成运输，不再犯之前的错误。在单人游戏模式下，可以快进昼夜。玩法旨在带来乐趣，因此总是迎合玩家。地点以彼此紧密相连的地区呈现。SnowRunner 从密歇根开始，从那里可以前往另一个州。有时会出现这样的情况：穿过邻近地区反而划算许多。密歇根由 4 张秋季地图组成，阿拉斯加则提供 4 个雪景地貌。",
+        "游戏流程力求尽可能多样化，发挥着完整角色扮演游戏的功能。这里有当地居民的任务和大公司的委托。获得的经验用于升级和新车辆。最早的任务之一会提议去修桥。为此需要运送所需材料。还要清理堆积物，清除倒塌输电线路所在的区域。游戏中有 200 多个委托，这将占用至少 100 小时的游戏时间。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
       "tags": [
         "冒险",
         "模拟",
@@ -4519,7 +4664,7 @@
       "appid": "1348661",
       "title": "Hearts of Iron 4",
       "url": "https://byrutgame.org/4129-hearts-of-iron-4.html",
-      "downloads": 1488414,
+      "downloads": 1488457,
       "topRank": 27,
       "maxDownloadGb": 6.73,
       "releaseDate": "2021-11-23",
@@ -4673,8 +4818,14 @@
       "sourceUrl": "https://byrutgame.org/4129-hearts-of-iron-4.html",
       "sourceVersion": "v 1.20.1.0 + DLC - Ultimate Bundle [Новая версия]",
       "sourceUpdatedAt": "28 ноября 2026, 13:11",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "尽管钢铁雄心4以其真实感而闻名，但在新作中，个别国家和民族的焦点树已被完全重做。这款以第二次世界大战为主题的战略游戏提供您扮演意大利、埃塞俄比亚、西班牙、日本和中国等国家。两个场景的日期不同：1936年和1939年。在其中一个场景中，您将参与第二次意大利-埃塞俄比亚战争和西班牙内战，而在第二个场景中，您将看到日本入侵中国领土，以及第二次世界大战的进行。",
+        "在推进钢铁雄心IV的剧情战役时，您将为英国、法国、德国、美国、苏联、日本和意大利等国升级单独加成。许多加成将是互斥的，因此请密切关注它们的发展。此外，在早期阶段，游戏还加入了波兰和匈牙利，但它们只是参与战争。您不能替它们进行战争。在每场战役开始时，您要选择剧情阵营。它决定您的领导人和整个国家后续的所有行动。您可以选择中立、法西斯主义、共产主义或民主制。",
+        "在您发展壮大的过程中，许多国家都可能向您宣战，而反应完全取决于意识形态。总体战略战争不仅在陆地上进行，也在海上和空中进行。当新的盟友突然变成针对您而建立的联盟的参与者时，请记住这一点。您可以领导任何国家，但请记住，选择意大利时，您的士兵将在春天陷入泥泞，在夏天死于酷热；选择苏联时，您将不得不克服积雪、泥泞、恶劣天气以及敌人的优势兵力。游戏中许多国家之间还可以停战，但德国和整个亚特兰大除外。多玩家模式支持服务器上的玩法，其中最多可有32名战斗参与者。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/4129-hearts-of-iron-4.html",
       "tags": [
         "模拟",
         "策略",
@@ -4689,7 +4840,7 @@
       "appid": "1332010",
       "title": "Stray",
       "url": "https://byrutgame.org/7848-stray.html",
-      "downloads": 1416333,
+      "downloads": 1416342,
       "topRank": 218,
       "maxDownloadGb": 6.2,
       "releaseDate": "2022-07-19",
@@ -4857,8 +5008,14 @@
       "sourceUrl": "https://byrutgame.org/7848-stray.html",
       "sourceVersion": "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]",
       "sourceUpdatedAt": "16 августа 2023, 15:54",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "Stray 将玩家带入遥远的未来，一个赛博朋克世界。故事讲述一只迷路的猫寻找回家之路的冒险。这只流浪动物来到了堡垒城市九龙，想找到出口并不容易。这里早已无人居住，街道上挤满了机器人。了解这座早已被遗弃的聚居地的秘密。与飞行无人机 B12 成为朋友，它将成为旅途中忠实的伙伴和助手。",
+        "你将化身为猫探索城市，这会对玩法产生重大影响。这只小动物可以隐蔽而敏捷，以避开与贫民窟危险居民的不必要遭遇。如果需要引起注意，只需响亮而拉长地喵叫，那么这位长胡须的旅行者面前就会有人打开门。",
+        "角色将到访人类难以到达的地方。躲在车下，潜入地下室，在围栏上行走，并优雅地在窗檐上保持平衡。穿行于堆满垃圾、被霓虹招牌照亮的街道。如果爬到更高处，就能欣赏到下方忙碌机器人的绝佳景象。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/7848-stray.html",
       "tags": [
         "冒险",
         "独立",
@@ -4873,7 +5030,7 @@
       "appid": "1222670",
       "title": "The Sims 4",
       "url": "https://byrutgame.org/14439-the-sims-4.html",
-      "downloads": 1401681,
+      "downloads": 1401747,
       "topRank": 10,
       "maxDownloadGb": 93.48,
       "releaseDate": "2020-06-18",
@@ -5051,7 +5208,7 @@
       "sourceVersion": "v 1.129.39.1030 + DLC - Deluxe Edition [Новая версия]",
       "sourceUpdatedAt": "8 ноября 2026, 22:46",
       "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionReviewReason": "untranslated-content",
       "tags": [
         "冒险",
         "休闲",
@@ -5067,7 +5224,7 @@
       "appid": "12210",
       "title": "GTA 4",
       "url": "https://byrutgame.org/6177-gta-4.html",
-      "downloads": 1401034,
+      "downloads": 1401158,
       "topRank": 8,
       "maxDownloadGb": 22.43,
       "releaseDate": "2020-03-24",
@@ -5210,8 +5367,15 @@
       "sourceUrl": "https://byrutgame.org/6177-gta-4.html",
       "sourceVersion": "v 1.2.0.59 / Build 14009960 - Complete Edition [Новая версия]",
       "sourceUpdatedAt": "15 октября 2023, 14:29",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "GTA 4成为犯罪动作游戏系列中一款具有革命性和突破性的作品，拥有条件开放世界和几乎完全的行动自由。它不仅在前作基础上于技术和剧情上有所不同，还为这一类型及其他类型的所有代表作设定了新的质量标杆。值得一提的是，GTA 的概念早已超出该系列的范围，这一系列游戏中的一些机制也被其他工作室的项目所采用。",
+        "Grand Theft Auto 4的故事发生在自由城，这座城市是现实纽约的翻版。主角是一位有俄罗斯血统的塞尔维亚人。这个年轻人名叫尼科·贝利奇，他应兄弟罗曼的邀请来到“大苹果”，而罗曼此前曾向主角许诺金山银山。顺带一提，罗曼住在霍夫海滩区，其现实原型正是大名鼎鼎的布莱顿海滩，俄罗斯侨民社区在那里扎根。",
+        "Grand Theft Auto IV与系列前作的不同之处在于，它讲的正是生活，而要体会这一点，玩家需要更多关注支线任务以及与周围环境的社会互动，尼科·贝利奇会逐渐在自己身边建立起这样的互动关系。例如，在又一场血腥厮杀之后，主角需要放松，而为此与一位老相识见面再合适不过。可以通过手机约定约会。",
+        "主角随身携带的智能手机是游戏的主要创新之一。通过电话可以与联系人名单中的某个人约定见面，从他们那里接到剧情任务或支线任务，或者只是和某人共度时光，比如与前面提到的女友。女孩也可以“更换”，为此游戏设有约会网站，尼科是那里的常客。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6177-gta-4.html",
       "tags": [
         "动作",
         "冒险",
@@ -5229,7 +5393,7 @@
       "appid": "2000950",
       "title": "Call of Duty: Modern Warfare 2019",
       "url": "https://byrutgame.org/30-call-of-duty-modern-warfare-2019-pc.html",
-      "downloads": 1389106,
+      "downloads": 1389169,
       "topRank": 21,
       "maxDownloadGb": 210.94,
       "releaseDate": "2023-03-08",
@@ -5411,8 +5575,15 @@
       "sourceUrl": "https://byrutgame.org/30-call-of-duty-modern-warfare-2019-pc.html",
       "sourceVersion": "v 8.67 Build 14356076 [Новая версия]",
       "sourceUpdatedAt": "21 июля 2025, 20:11",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "使命召唤：现代战争 2019是2007年发行的现代战争系列首部作品的重启作。剧情讲述叙利亚和伊拉克的战争。合作模式则讲述乌克兰东部的冲突。游戏流程包含5个阵营：SAS、阿尔卡塔拉、中央情报局、乌尔济克斯坦民兵和俄罗斯联邦武装力量。",
+        "行动将在两个虚构国家——卡斯特维亚和乌尔济克斯坦展开。主角是原版使命召唤中为人熟知的角色——约翰·普莱斯上尉。玩法要求玩家做出战术决策，并始终让玩家保持紧张，在激烈射击中努力分辨谁是敌人、谁是和平平民。游戏提供大量枪械和辅助装备，其中包括各种手榴弹和装置。在动态交火中，玩家可以躲在掩体后，并指挥自己的手下。",
+        "剧情线结束后，会开放合作模式，最多可有4人参与，每名参与者都会承担具有独特能力的独特角色。随着推进将积累经验点数。它们可用于呼叫支援，例如召唤六管机枪炮塔或AC130级武装直升机。",
+        "合作战役包含四种任务类型，以丰富的玩法和长时间的会话为特点。其中包括突袭机场，需要潜入飞机机舱、撤离核武器并跳伞，或者标记装有贵重货物的箱子等等。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/30-call-of-duty-modern-warfare-2019-pc.html",
       "tags": [
         "动作",
         "游戏库"
@@ -5426,7 +5597,7 @@
       "appid": "1196590",
       "title": "Resident Evil Village",
       "url": "https://byrutgame.org/8702-resident-evil-village.html",
-      "downloads": 1366851,
+      "downloads": 1366879,
       "topRank": 111,
       "maxDownloadGb": 38.44,
       "releaseDate": "2021-05-06",
@@ -5506,7 +5677,7 @@
       "releaseYear": 2021,
       "criticRating": 83,
       "steamRating": 95.1,
-      "steamReviewCount": 16517,
+      "steamReviewCount": 16518,
       "genres": [
         "动作"
       ],
@@ -5592,8 +5763,14 @@
       "sourceUrl": "https://byrutgame.org/8702-resident-evil-village.html",
       "sourceVersion": "v Build 22373341 + DLC - Gold Edition [Новая версия]",
       "sourceUpdatedAt": "1 апреля 2026, 12:33",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "生化危机：村庄延续了生化危机7中伊森的经历。海报标题中隐藏的罗马数字暗示，这并不是支线，而是系列第八部。在正统主线中，这已经是第十个项目。温特斯成功逃离食人者宅邸并救出妻子米娅。他们离开了美国乡村，决定过普通生活。然而几年后，伊森再次身处偏僻之地，只不过这次是在白雪覆盖的地区。促使他进入这个神秘村庄的正是克里斯·雷德菲尔德——RE系列的传奇角色。",
+        "在尝试重制版之后，创作者再次让系列回归第一人称视角。过去，场景只是作为背景——尽管制作精良——用来讲述对抗保护伞公司怪物的故事。在生化危机：村庄中，环境刻画得如此细致，以至于村庄本身可以被视为一个完整的角色。生化危机8的主角将面对这座位于城堡旁的神秘聚落的过去、现在和未来。除了怪物，他还会遇到普通人。例如商人公爵（The Duke）。你可以向这位彬彬有礼、待人周到的村庄居民打听传闻并购买物品。",
+        "近战武器现在会在使用过程中损坏。只有主角的刀是例外。经典枪械方面，这里有手枪和霰弹枪。游戏非常注重探索场景、寻找有用物品和钥匙、解谜以及管理物品栏。这里的敌人可以使用武器并穿戴护甲。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/8702-resident-evil-village.html",
       "tags": [
         "动作",
         "游戏库"
@@ -5610,7 +5787,7 @@
       "appid": "377160",
       "title": "Fallout 4",
       "url": "https://byrutgame.org/6176-fallout-4.html",
-      "downloads": 1362040,
+      "downloads": 1362091,
       "topRank": 72,
       "maxDownloadGb": 219.33,
       "releaseDate": "2015-11-09",
@@ -5693,7 +5870,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "異塵餘生4",
+      "nameCn": "辐射4",
       "nameEn": "Fallout 4",
       "developer": "Bethesda Game Studios",
       "publisher": "Bethesda Softworks",
@@ -5786,20 +5963,31 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/ss_c310f858e6a7b02ffa21db984afb0dd1b24c1423.1920x1080.jpg?t=1786648137"
       ],
       "storeUrl": "https://store.steampowered.com/app/377160/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "llm",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/6176-fallout-4.html",
       "sourceVersion": "v 1.11.240.0 / Build 24564252 | Anniversary Edition [Новая версия]",
       "sourceUpdatedAt": "18 августа 2026, 19:11",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "辐射4是著名后末日角色扮演游戏系列的续作。玩家从低温休眠中醒来，发现自己是从111号避难所中唯一幸存的人。来到地面后，他置身于废土——一个被核战争摧毁的世界。",
+        "游戏玩法包括：",
+        "拥有数百个可探索地点的自由开放世界，大量NPC、同伴和任务，以及与多个派系互动，包括学院、钢铁兄弟会、义勇军和“地下铁路”特工；",
+        "S.P.E.C.I.A.L!——灵活的角色技能系统，借助它可以打造杀戮机器或世界上最好的谈判专家；",
+        "众多独特区域：波士顿遗迹、联邦的焚毁森林、废弃大都市、空无一人的地铁站等；",
+        "V.A.T.S.!——“避难所科技”公司创造的精确瞄准系统，允许在慢动作模式下射击敌人的特定身体部位；",
+        "丰富的制作与基地建造系统，包含数千种材料和物品，可用于建造自己的避难所，随后还能建造整个定居点。制作还包括打造独特武器或护甲。",
+        "在同伴中，有忠犬作为个人宠物可供选择。至于异性人类同伴，可以与每一人建立各种关系，直至恋爱关系。废土居民可以自由前往任何想去的地方。可以误入辐射沼泽，听到当地警察局的无线电信号，并循着求救信号前往，目睹一场血腥屠杀，从而开启一连串神秘任务。而这只是辐射4的自由与广阔空间所带来的少数随机活动示例之一。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6176-fallout-4.html",
       "tags": [
         "角色扮演",
         "游戏库"
       ],
       "deckLine": "Bethesda Game Studios 开发、Bethesda Softworks 发行，2015 年 11 月 9 日 发售的角色扮演作品。",
-      "coverAlt": "異塵餘生4（Fallout 4）官方封面图",
+      "coverAlt": "辐射4（Fallout 4）官方封面图",
       "reviewReasons": []
     },
     {
@@ -5807,7 +5995,7 @@
       "appid": "1293830",
       "title": "Forza Horizon 4",
       "url": "https://byrutgame.org/3472-forza-horizon-4.html",
-      "downloads": 1352436,
+      "downloads": 1352456,
       "topRank": 169,
       "maxDownloadGb": 94.95,
       "releaseDate": "2021-03-09",
@@ -6002,8 +6190,15 @@
       "sourceUrl": "https://byrutgame.org/3472-forza-horizon-4.html",
       "sourceVersion": "v 1.478.564.0 + DLC - Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "9 сентября 2025, 12:51",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "极限竞速：地平线4是一款拥有开放游戏世界的拟真赛车模拟游戏，玩家可以探索众多城市、参加各式各样的比赛，并与其他玩家互动。驾车驰骋在英国赛道上，解锁新车辆，并参加锦标赛和竞速赛事。",
+        "游戏玩法侧重于玩家之间的互动。要参加某些比赛，你需要找到合适的地点，并把所有参与者聚集到同一个大厅中。玩家可以参加环形赛、漂移、越野以及许多其他类型的比赛，驾驶各种各样的车辆。",
+        "解锁超过400辆不同级别和品牌的汽车。在工坊中可以对它们进行升级和定制。更换发动机、悬挂、离合器，提升操控性和速度。或者改变外观，安装尾翼、换上新的保险杠，并在车上粘贴各种图案。跑车、超级跑车、赛车、越野车、卡车、吉普车以及许多其他交通工具。",
+        "探索广阔区域，体验动态季节更替。积雪、湿滑道路或泥泞可能会降低行驶表现，使车辆不那么灵活。在夜间道路、雨中、雪山、平原或海滩上驰骋。该游戏获得了众多奖项，并被许多网站评为最佳街机赛车游戏。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/3472-forza-horizon-4.html",
       "tags": [
         "竞速",
         "游戏库"
@@ -6017,7 +6212,7 @@
       "appid": "1259420",
       "title": "Days Gone",
       "url": "https://byrutgame.org/2507-days-gone-pc.html",
-      "downloads": 1317856,
+      "downloads": 1317888,
       "topRank": 76,
       "maxDownloadGb": 62.9,
       "releaseDate": "2021-05-17",
@@ -6096,7 +6291,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "《往日不再》",
+      "nameCn": "往日不再",
       "nameEn": "Days Gone",
       "developer": "Bend Studio",
       "publisher": "PlayStation Publishing LLC",
@@ -6104,7 +6299,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 85.8,
-      "steamReviewCount": 6064,
+      "steamReviewCount": 6065,
       "genres": [
         "动作",
         "冒险"
@@ -6226,243 +6421,21 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_80bbb5ea187cc422012f7a84e694f20f87a26862.1920x1080.jpg?t=1750947718"
       ],
       "storeUrl": "https://store.steampowered.com/app/1259420/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "llm",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/2507-days-gone-pc.html",
       "sourceVersion": "v 1.13 / Build 19221447 + DLC | Broken Road [Новая версия]",
       "sourceUpdatedAt": "22 июля 2025, 12:37",
       "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
+      "descriptionReviewReason": "forbidden-content",
       "tags": [
         "动作",
         "冒险",
         "游戏库"
       ],
       "deckLine": "Bend Studio 开发、PlayStation Publishing LLC 发行，2021 年 5 月 17 日 发售的动作作品。",
-      "coverAlt": "《往日不再》（Days Gone）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "6443",
-      "appid": "239140",
-      "title": "Dying Light",
-      "url": "https://byrutgame.org/6443-dying-light.html",
-      "downloads": 1310282,
-      "topRank": 122,
-      "maxDownloadGb": 44.48,
-      "releaseDate": "2015-01-26",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250",
-        "download-size"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 122 名）",
-        "任一下载规格达到 44.48GB，进入 8GB 候选"
-      ],
-      "year": 2015,
-      "sizeText": "44.48 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
-      "detail": {
-        "title": "Dying Light",
-        "url": "https://byrutgame.org/6443-dying-light.html",
-        "sourceVersion": "v 1.55.1 + DLC - Definitive Edition [Новая версия]",
-        "sourceUpdatedAt": "8 июля 2026, 14:27",
-        "developer": "Techland",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/dying-light-scr12.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/dying-light-scr12.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/fe187642bf702f05e552_logo-6443.webp",
-        "descriptionParagraphs": [
-          "Страшный вирус перерастает в проблему мирового масштаба в Dying Light. Начиная с города Харран, что в Латинской Америке, зараза косит весь мир, превращая заразившихся в ходящих мертвецов. Герой должен выживать в таких обстоятельствах и попробовать исправить ситуацию. Будучи оперативником под прикрытием, Кайл Крейн получает самое ответственное задание. Ему нужно отыскать парня по имени Сулейман, чтобы забрать у него важный файл, который тот украл. Это поможет спасти Землю от ужасной катастрофы. Отправившись выполнять задачу, Крейн цепляется парашютом за здание, упав на Землю. Здесь его поджидает пара бандитов, от которых спасает пистолет. Внезапно налетают зомби, убежать от которых Кайлу помогают парень и девушка.",
-          "Ролевая система разделена на уровни с отдельной веткой развития, сюда входит:",
-          "Выживаемость - нужно выполнять миссии, помогая остальным выжившим спасаться.",
-          "Ловкость - это карабканье по стенах и выполнение трюков.",
-          "Сила - истребление недругов.",
-          "Спустя время протагонист приходит чувства и видит незнакомую простую обстановку. Здесь он освоит навыки паркура и сможет крафтить предметы, найдя чертеж и собрав нужные элементы. Отправившись в город, герой сможет карабкаться по вертикальным поверхностям, оставаясь вне зоны доступа монстров. Их на улицах просто целые толпы. Для сражения с противником геймер будет преимущественно использовать подручные средства, например, трубы, хотя оружие здесь тоже есть.",
-          "В сумерках в городе становится еще опаснее, ведь в Харран приходят более страшные мутанты. Их местонахождение отмечается на мини-карте. Опыт, полученный за выживание днем, ночью удваивается, поэтому можно стараться обходить врагом. В городке есть две противоположные группы людей, которые также ведут войну между собой. Осторожность здесь не будет лишней."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/6443-dying-light.html",
-        "downloadSizes": [
-          "44.48 ГБ",
-          "27.53 ГБ",
-          "28.96 ГБ",
-          "18.22 ГБ",
-          "19 ГБ"
-        ],
-        "releaseText": "26 янв. 2015",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "灭明",
-      "nameEn": "Dying Light",
-      "developer": "Techland",
-      "publisher": "Techland",
-      "releaseText": "2015 年 1 月 26 日",
-      "releaseYear": 2015,
-      "criticRating": 87,
-      "steamRating": 94.3,
-      "steamReviewCount": 90847,
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "荷兰语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "韩语",
-          "简体中文",
-          "西班牙语 - 拉丁美洲",
-          "日语",
-          "泰语",
-          "繁体中文",
-          "土耳其语",
-          "捷克语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "荷兰语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "韩语",
-          "简体中文",
-          "西班牙语 - 拉丁美洲",
-          "日语",
-          "泰语",
-          "繁体中文",
-          "土耳其语",
-          "捷克语"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "荷兰语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "韩语",
-          "简体中文",
-          "西班牙语 - 拉丁美洲",
-          "日语",
-          "泰语",
-          "繁体中文",
-          "土耳其语",
-          "捷克语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "以丧尸横行的末世为背景的开放世界第一人称动作生存游戏。在一个被神秘病毒摧残过后的城市里漫游。收集物资，制作武器并迎战成群的感染者。",
-      "platforms": [
-        "PC",
-        "macOS",
-        "Linux"
-      ],
-      "pcMinimum": {
-        "os": "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
-        "processor": "Intel® Core™ i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz",
-        "memory": "4 GB RAM DDR3",
-        "graphics": "NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
-        "storage": "40 GB free space",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
-        "processor": "Intel® Core™ i5-4670K @3.4 GHz / AMD FX-8350 @4.0 GHz",
-        "memory": "8 GB RAM DDR3",
-        "graphics": "NVIDIA® GeForce® GTX 780 / AMD Radeon™ R9 290 (2GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
-        "storage": "40 GB free space",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/034d83f36118d362162c6da74ea3f90b9a965d83/capsule_231x87_schinese.jpg?t=1793627304",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header_schinese.jpg?t=1793627304",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/034d83f36118d362162c6da74ea3f90b9a965d83/capsule_231x87_schinese.jpg?t=1793627304"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_1f0dc94f46fa1a953827188188887f6a12911ec2.1920x1080.jpg?t=1793627304",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_e31d8536ca5c947c8cbf6486473f50c3c27ee255.1920x1080.jpg?t=1793627304",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_37f8192f3bf85359ddee0b5c2e9a58eaaf6c4026.1920x1080.jpg?t=1793627304",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg?t=1793627304"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/239140/?l=schinese",
-      "nameSource": "translator",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/6443-dying-light.html",
-      "sourceVersion": "v 1.55.1 + DLC - Definitive Edition [Новая версия]",
-      "sourceUpdatedAt": "8 июля 2026, 14:27",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-unavailable",
-      "tags": [
-        "动作",
-        "冒险",
-        "角色扮演",
-        "游戏库"
-      ],
-      "deckLine": "Techland 开发、Techland 发行，2015 年 1 月 26 日 发售的动作作品。",
-      "coverAlt": "灭明（Dying Light）官方封面图",
+      "coverAlt": "往日不再（Days Gone）官方封面图",
       "reviewReasons": []
     }
   ],
@@ -6476,6 +6449,22 @@
       "sourceId": "1705",
       "appid": "219990"
     },
+    "227300": {
+      "slug": "game-euro-truck-simulator-2",
+      "hash": "0e51ea5148ff2d5fa7696e3fc10190767c72886791c833bbbb77cf7c9f9d0cbc",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-euro-truck-simulator-2.md",
+      "sourceId": "2392"
+    },
+    "271590": {
+      "slug": "game-grand-theft-auto-5",
+      "hash": "b5617a38cbaa19da8798bfe26c265ae6c2e5d9710cf422a5e7365adc12ca2816",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-grand-theft-auto-5.md",
+      "sourceId": "2363"
+    },
     "275850": {
       "slug": "game-no-mans-sky",
       "hash": "72b2810419b2da196d3ae4a64aee799776d90fab2576cd05ffcd26a2f43f4766",
@@ -6487,12 +6476,11 @@
     },
     "292030": {
       "slug": "game-the-witcher-3-wild-hunt-remastered",
-      "hash": "ac157ea6e5c61aff923b7f523ae062d2612a119f67dfcb5a228a783e5afadca4",
+      "hash": "8ec65eb25a7b54d8af22ac16040f9aa5883f24fa65838cabdc9e069572e196df",
       "postedAt": "2026-11-28",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-12-01",
       "file": "site/src/content/articles/game-the-witcher-3-wild-hunt-remastered.md",
-      "sourceId": "4483",
-      "appid": "292030"
+      "sourceId": "4483"
     },
     "294100": {
       "slug": "game-rimworld",
@@ -6503,6 +6491,14 @@
       "appid": "294100",
       "sourceId": "4659"
     },
+    "377160": {
+      "slug": "game-fallout-4",
+      "hash": "2176546679d648fdc7b094f8efde7ecad99d8034e1a28ff1c58b10649c3528cf",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-fallout-4.md",
+      "sourceId": "6176"
+    },
     "391540": {
       "slug": "game-undertale",
       "hash": "8fb0ca385924049062e0b011f417eeda8823691cd73997ef7293a7e84d7418ba",
@@ -6512,14 +6508,21 @@
       "sourceId": "3426",
       "appid": "391540"
     },
+    "412020": {
+      "slug": "game-metro-exodus-gold-edition",
+      "hash": "562b0f8907adae86a5e07f7c8d743604c0524e1951623cb84e9b006b22f2221b",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-metro-exodus-gold-edition.md",
+      "sourceId": "467"
+    },
     "427520": {
       "slug": "game-factorio",
-      "hash": "0bf48afacde88f51c62efd9e2f6f6758782240b238e1ae58e5c63bbdedb5123d",
+      "hash": "93ff437e65083fb19f255e76b61f68afdbcbb435ff0832f04453641e00ff751b",
       "postedAt": "2026-11-28",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-12-01",
       "file": "site/src/content/articles/game-factorio.md",
-      "sourceId": "1946",
-      "appid": "427520"
+      "sourceId": "1946"
     },
     "451340": {
       "slug": "game-gold-mining-simulator",
@@ -6538,6 +6541,14 @@
       "file": "site/src/content/articles/game-oxygen-not-included.md",
       "sourceId": "1290",
       "appid": "457140"
+    },
+    "534380": {
+      "slug": "game-dying-light-2-stay-human",
+      "hash": "80041620c7d0f1fc5cca08db67a0b42f34d8f11733f78c239b19deab3b99246d",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-dying-light-2-stay-human.md",
+      "sourceId": "2566"
     },
     "560130": {
       "slug": "game-pillars-of-eternity-2-deadfire",
@@ -6566,6 +6577,22 @@
       "appid": "1127400",
       "sourceId": "7425"
     },
+    "1174180": {
+      "slug": "game-red-dead-redemption-2",
+      "hash": "4537b0142f339dd3d746e645781c7535b6e4eed3eac6f5db569f08f2ab507ace",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-red-dead-redemption-2.md",
+      "sourceId": "17"
+    },
+    "1245620": {
+      "slug": "game-elden-ring",
+      "hash": "51ccac6492193e5280a79fd8f894a05b1d0a3a6b9feed76475e2fcd52c2e775c",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-elden-ring.md",
+      "sourceId": "16609"
+    },
     "1275890": {
       "slug": "game-baldis-basics-plus",
       "hash": "2391c60ca90668611cab20389c8dde26f1f51201e912684dffeb365d2bfc8de1",
@@ -6574,6 +6601,46 @@
       "file": "site/src/content/articles/game-baldis-basics-plus.md",
       "appid": "1275890",
       "sourceId": "8059"
+    },
+    "1293830": {
+      "slug": "game-forza-horizon-4",
+      "hash": "d47fb3c284034a6f1edfcd3c0ddddf508a9bdcfbb4d80c82e82d042ab68ee1b2",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-forza-horizon-4.md",
+      "sourceId": "3472"
+    },
+    "1332010": {
+      "slug": "game-stray",
+      "hash": "f6230b2c4a58536338010395f4ab0a008cd033a3a004aad12ed026851e3fcdda",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-stray.md",
+      "sourceId": "7848"
+    },
+    "1551360": {
+      "slug": "game-forza-horizon-5",
+      "hash": "54b4f076b45728c2a09c841fe9ca9ced1748a2127ee7c670e5a2acdd958582ae",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-forza-horizon-5.md",
+      "sourceId": "11763"
+    },
+    "1643320": {
+      "slug": "game-stalker-2-heart-of-chornobyl",
+      "hash": "6ad77dfe1fd66f7a492125e1b471a535490989424414e195c0613cc4d28354de",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-stalker-2-heart-of-chornobyl.md",
+      "sourceId": "9692"
+    },
+    "2208920": {
+      "slug": "game-assassins-creed-valhalla",
+      "hash": "95ce35a7681f30685009d9bcbbccc359cf255978bd2333b1d2687d6ab505dc77",
+      "postedAt": "2026-12-01",
+      "updatedAt": "2026-12-01",
+      "file": "site/src/content/articles/game-assassins-creed-valhalla.md",
+      "sourceId": "9129"
     }
   },
   "aliases": {
@@ -6631,7 +6698,7 @@
     "12210": {
       "count": 2,
       "title": "GTA 4",
-      "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable",
+      "reason": "pc-minimum,pc-recommended,name-cn",
       "transient": true
     },
     "14450": {
@@ -6655,13 +6722,7 @@
     "219990": {
       "count": 1,
       "title": "Grim Dawn",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "227300": {
-      "count": 0,
-      "title": "Euro Truck Simulator 2",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     },
     "239140": {
@@ -6673,49 +6734,19 @@
     "261550": {
       "count": 0,
       "title": "Mount and Blade 2: Bannerlord",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "271590": {
-      "count": 0,
-      "title": "Grand Theft Auto 5",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     },
     "275850": {
       "count": 0,
       "title": "No Man's Sky",
-      "reason": "pc-recommended,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "292030": {
-      "count": 0,
-      "title": "The Witcher 3: Wild Hunt - Remastered",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "pc-recommended",
       "transient": true
     },
     "294100": {
       "count": 0,
       "title": "RimWorld",
-      "reason": "pc-recommended,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "377160": {
-      "count": 2,
-      "title": "Fallout 4",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "412020": {
-      "count": 0,
-      "title": "Metro Exodus: Gold Edition",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "427520": {
-      "count": 0,
-      "title": "Factorio",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "pc-recommended",
       "transient": true
     },
     "451340": {
@@ -6724,120 +6755,72 @@
       "reason": "重新入队：description,简介待审：translation-unavailable",
       "transient": true
     },
-    "534380": {
-      "count": 0,
-      "title": "Dying Light 2: Stay Human",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
-    },
     "976310": {
       "count": 0,
       "title": "Mortal Kombat 11: Ultimate Edition",
-      "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable",
+      "reason": "pc-minimum,pc-recommended,name-cn",
       "transient": true
     },
     "1091500": {
-      "count": 0,
+      "count": 1,
       "title": "Cyberpunk 2077",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "1174180": {
-      "count": 0,
-      "title": "Red Dead Redemption 2",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
+      "reason": "description,简介待审：forbidden-content"
     },
     "1196590": {
       "count": 2,
       "title": "Resident Evil Village",
-      "reason": "pc-minimum,pc-recommended,description,简介待审：translation-unavailable",
+      "reason": "pc-minimum,pc-recommended",
       "transient": true
     },
     "1222670": {
       "count": 0,
       "title": "The Sims 4",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "1245620": {
-      "count": 0,
-      "title": "Elden Ring",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "1259420": {
-      "count": 2,
-      "title": "Days Gone",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "1293830": {
-      "count": 2,
-      "title": "Forza Horizon 4",
-      "reason": "description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "1332010": {
-      "count": 0,
-      "title": "Stray",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "name-cn,description,简介待审：untranslated-content",
       "transient": true
     },
     "1348661": {
       "count": 0,
       "title": "Hearts of Iron 4",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     },
     "1465360": {
       "count": 0,
       "title": "SnowRunner",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "1551360": {
-      "count": 0,
-      "title": "Forza Horizon 5",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     },
     "1593500": {
       "count": 0,
       "title": "God of War (2022)",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "1643320": {
-      "count": 0,
-      "title": "STALKER 2: Heart of Chornobyl",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     },
     "1817070": {
       "count": 0,
       "title": "Marvel's Spider-Man Remastered",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     },
     "2000950": {
       "count": 2,
       "title": "Call of Duty: Modern Warfare 2019",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "transient": true
-    },
-    "2208920": {
-      "count": 0,
-      "title": "Assassins Creed Valhalla",
-      "reason": "description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     },
     "2369390": {
       "count": 0,
       "title": "Far Cry 6",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
+      "reason": "name-cn",
       "transient": true
     }
   },
-  "abandoned": {}
+  "abandoned": {
+    "1259420": {
+      "count": 3,
+      "title": "Days Gone",
+      "reason": "description,简介待审：forbidden-content",
+      "abandonedAt": "2026-12-01"
+    }
+  }
 }
