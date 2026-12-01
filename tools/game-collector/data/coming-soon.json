@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "games": [
     {
       "appid": "1547540",
@@ -8,8 +8,8 @@
       "nameCn": "异星降临：外星人绑架事件",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/they-are-here/",
-      "updatedAt": "2026-11-30",
-      "matchStatus": "matched"
+      "updatedAt": "2026-12-02",
+      "matchStatus": "unmatched"
     },
     {
       "appid": "2318330",
@@ -17,8 +17,8 @@
       "nameCn": "Neverway",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/neverway/",
-      "updatedAt": "2026-12-01",
-      "matchStatus": "unmatched"
+      "updatedAt": "2026-12-02",
+      "matchStatus": "matched"
     },
     {
       "appid": "3915840",
@@ -26,8 +26,8 @@
       "nameCn": "Steel Ark",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/steel-ark/",
-      "updatedAt": "2026-12-01",
-      "matchStatus": "unmatched"
+      "updatedAt": "2026-12-02",
+      "matchStatus": "matched"
     },
     {
       "appid": "4084710",
@@ -37,24 +37,6 @@
       "gamerskyUrl": "https://www.gamersky.com/z/rayman-legends-retold/",
       "updatedAt": "2026-11-30",
       "matchStatus": "matched"
-    },
-    {
-      "appid": "5160800",
-      "nameEn": "Find The Needle",
-      "nameCn": "Find The Needle",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/find-the-needle/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-01"
-    },
-    {
-      "appid": "5175310",
-      "nameEn": "Worst Class Ever",
-      "nameCn": "我带过的最差一届",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/worst-class-ever/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-01"
     },
     {
       "appid": null,

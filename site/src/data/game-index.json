@@ -112,6 +112,13 @@
     "releaseDate": "2019-09-26"
   },
   {
+    "appid": "1225770",
+    "slug": "",
+    "nameCn": "Sorted by Christmas",
+    "nameEn": "Sorted by Christmas",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "1275890",
     "slug": "game-baldis-basics-plus",
     "nameCn": "Baldi's Basics Plus",
@@ -147,11 +154,25 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "1442250",
+    "slug": "",
+    "nameCn": "Sus Squad",
+    "nameEn": "Sus Squad",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "1517160",
     "slug": "",
     "nameCn": "鬼山之下",
     "nameEn": "Under The Ghost Mountain",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "1527410",
+    "slug": "",
+    "nameCn": "Morse Operator",
+    "nameEn": "Morse Operator",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "1550920",
@@ -196,6 +217,13 @@
     "releaseDate": "2026-11-28"
   },
   {
+    "appid": "1731410",
+    "slug": "",
+    "nameCn": "Monastery",
+    "nameEn": "Monastery",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "1782200",
     "slug": "",
     "nameCn": "You Are Rich: Art you can buy the author's right to",
@@ -224,6 +252,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "1927200",
+    "slug": "",
+    "nameCn": "near the fear",
+    "nameEn": "near the fear",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "1972940",
     "slug": "",
     "nameCn": "Second Saga",
@@ -243,6 +278,13 @@
     "nameCn": "复古时空",
     "nameEn": "RetroSpace",
     "releaseDate": ""
+  },
+  {
+    "appid": "2079820",
+    "slug": "",
+    "nameCn": "Ctrl+Alt+Destroy",
+    "nameEn": "Ctrl+Alt+Destroy",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "2087540",
@@ -287,6 +329,13 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "2262120",
+    "slug": "",
+    "nameCn": "Merchant Legends: The Founding",
+    "nameEn": "Merchant Legends: The Founding",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "2331930",
     "slug": "",
     "nameCn": "VOIDRUSH",
@@ -301,11 +350,25 @@
     "releaseDate": ""
   },
   {
+    "appid": "2371450",
+    "slug": "",
+    "nameCn": "Ocean Explorer",
+    "nameEn": "Ocean Explorer",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "2387740",
     "slug": "",
     "nameCn": "Light of Atlantis",
     "nameEn": "Light of Atlantis",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "2404980",
+    "slug": "",
+    "nameCn": "A Game About Shredding Everything",
+    "nameEn": "A Game About Shredding Everything",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "2431590",
@@ -343,6 +406,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "2467120",
+    "slug": "",
+    "nameCn": "FrostPanic: Whispers of Sertão",
+    "nameEn": "FrostPanic: Whispers of Sertão",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "2480570",
     "slug": "",
     "nameCn": "The graveyard duty fall of the last demon",
@@ -371,6 +441,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "2540650",
+    "slug": "",
+    "nameCn": "Keyframes",
+    "nameEn": "Keyframes",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "2547810",
     "slug": "",
     "nameCn": "The Tower Stories Green 1",
@@ -383,6 +460,13 @@
     "nameCn": "Excalibur's Swordstone Idle Forge",
     "nameEn": "Excalibur's Swordstone Idle Forge",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "2594620",
+    "slug": "",
+    "nameCn": "Figure Drawing Garden",
+    "nameEn": "Figure Drawing Garden",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "2650150",
@@ -420,11 +504,25 @@
     "releaseDate": "2026-11-24"
   },
   {
+    "appid": "2730940",
+    "slug": "",
+    "nameCn": "MyRummy® 2",
+    "nameEn": "MyRummy® 2",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "2755260",
     "slug": "",
     "nameCn": "Dome RPG",
     "nameEn": "Dome RPG",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "2761360",
+    "slug": "",
+    "nameCn": "Hi Sudoku：经典数独",
+    "nameEn": "Hi Sudoku",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "2765070",
@@ -462,6 +560,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "2793770",
+    "slug": "",
+    "nameCn": "Flip Master",
+    "nameEn": "Flip Master",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "2809970",
     "slug": "",
     "nameCn": "XenoTechArena",
@@ -490,11 +595,25 @@
     "releaseDate": ""
   },
   {
+    "appid": "2849750",
+    "slug": "",
+    "nameCn": "KILLDOZER SIMULATOR",
+    "nameEn": "KILLDOZER SIMULATOR",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "2853880",
     "slug": "",
     "nameCn": "The Lords' Game",
     "nameEn": "The Lords' Game",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "2862790",
+    "slug": "",
+    "nameCn": "Christmas War",
+    "nameEn": "Christmas War",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "2871520",
@@ -509,6 +628,13 @@
     "nameCn": "Colonies of The Remnant",
     "nameEn": "Colonies of The Remnant",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "2946800",
+    "slug": "",
+    "nameCn": "Proverbial",
+    "nameEn": "Proverbial",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "2952740",
@@ -630,6 +756,13 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "3113400",
+    "slug": "",
+    "nameCn": "Cosminomy",
+    "nameEn": "Cosminomy",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "3113690",
     "slug": "",
     "nameCn": "Ship Miner",
@@ -642,6 +775,20 @@
     "nameCn": "Aksun",
     "nameEn": "Aksun",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "3161310",
+    "slug": "",
+    "nameCn": "Hela：鼠鼠奇旅",
+    "nameEn": "Hela: of Mice & Magic",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "3173780",
+    "slug": "",
+    "nameCn": "Toadled: Eating Frenzy",
+    "nameEn": "Toadled: Eating Frenzy",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "3184440",
@@ -690,7 +837,7 @@
     "slug": "",
     "nameCn": "菇域幽城",
     "nameEn": "Shroom and Gloom",
-    "releaseDate": ""
+    "releaseDate": "2026-09-10"
   },
   {
     "appid": "3296990",
@@ -742,11 +889,32 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "3391130",
+    "slug": "",
+    "nameCn": "SHOCK",
+    "nameEn": "SHOCK",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "3408370",
+    "slug": "",
+    "nameCn": "三国志-乱世如梦",
+    "nameEn": "Chaos of Three Kingdoms",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "3425460",
     "slug": "",
     "nameCn": "Console Shop Simulator",
     "nameEn": "Console Shop Simulator",
     "releaseDate": "2026-11-28"
+  },
+  {
+    "appid": "3440230",
+    "slug": "",
+    "nameCn": "ES Clicker",
+    "nameEn": "ES Clicker",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "3446770",
@@ -768,6 +936,13 @@
     "nameCn": "GridController",
     "nameEn": "GridController",
     "releaseDate": "2026-11-28"
+  },
+  {
+    "appid": "3473440",
+    "slug": "",
+    "nameCn": "鸟雀斗",
+    "nameEn": "Sparrow Warfare",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "3476280",
@@ -833,11 +1008,18 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "3561900",
+    "slug": "",
+    "nameCn": "The Roast - Coffee Shop Simulator",
+    "nameEn": "The Roast - Coffee Shop Simulator",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "3562580",
     "slug": "",
-    "nameCn": "Agefield High:Rock the School",
+    "nameCn": "Agefield High: Rock the School",
     "nameEn": "Agefield High: Rock the School",
-    "releaseDate": ""
+    "releaseDate": "2026-08-12"
   },
   {
     "appid": "3565090",
@@ -882,6 +1064,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "3601810",
+    "slug": "",
+    "nameCn": "Clear the Snow",
+    "nameEn": "Clear the Snow",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "3612300",
     "slug": "",
     "nameCn": "Fool's Trigger",
@@ -914,6 +1103,13 @@
     "slug": "",
     "nameCn": "In Time",
     "nameEn": "In Time",
+    "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "3678850",
+    "slug": "",
+    "nameCn": "The Pearl Shop",
+    "nameEn": "The Pearl Shop",
     "releaseDate": "2026-11-30"
   },
   {
@@ -994,11 +1190,46 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "3848360",
+    "slug": "",
+    "nameCn": "Snakez Arena",
+    "nameEn": "Snakez Arena",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "3856480",
     "slug": "",
     "nameCn": "噬灵法师",
     "nameEn": "Soulcery: Deck of Shadows",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "3856590",
+    "slug": "",
+    "nameCn": "Bone-Bound",
+    "nameEn": "Bone-Bound",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "3856950",
+    "slug": "",
+    "nameCn": "Bridgelands",
+    "nameEn": "Bridgelands",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "3890260",
+    "slug": "",
+    "nameCn": "Edenwound",
+    "nameEn": "Edenwound",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "3891160",
+    "slug": "",
+    "nameCn": "恸哭幽光／CRYMELIGHT",
+    "nameEn": "CRYMELIGHT",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "3899990",
@@ -1020,6 +1251,13 @@
     "nameCn": "移形改命 - Forge the Fates",
     "nameEn": "Forge the Fates",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "3923050",
+    "slug": "",
+    "nameCn": "Slide Soldiers",
+    "nameEn": "Slide Soldiers",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "3926400",
@@ -1085,11 +1323,32 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "3980550",
+    "slug": "",
+    "nameCn": "Who Am I",
+    "nameEn": "Who Am I",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "3982430",
+    "slug": "",
+    "nameCn": "Omertà: Mafia Novel",
+    "nameEn": "Omertà: Mafia Novel",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "3985280",
     "slug": "",
     "nameCn": "Song of Kings",
     "nameEn": "Song of Kings",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "3989790",
+    "slug": "",
+    "nameCn": "Cranked",
+    "nameEn": "Cranked",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "3991790",
@@ -1118,6 +1377,13 @@
     "nameCn": "文字生存守则",
     "nameEn": "文字生存守则",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "4006370",
+    "slug": "",
+    "nameCn": "Santa's Legacy",
+    "nameEn": "Santa's Legacy",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4009490",
@@ -1167,6 +1433,13 @@
     "nameCn": "REMM: Space Adjutant",
     "nameEn": "REMM: Space Adjutant",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "4075840",
+    "slug": "",
+    "nameCn": "Front Page",
+    "nameEn": "Front Page",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4078600",
@@ -1260,6 +1533,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "4146300",
+    "slug": "",
+    "nameCn": "Biltur Simulator",
+    "nameEn": "Biltur Simulator",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4155330",
     "slug": "",
     "nameCn": "Pulse Citadel",
@@ -1281,11 +1561,32 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "4165680",
+    "slug": "",
+    "nameCn": "Dices golf",
+    "nameEn": "Dices golf",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "4172880",
+    "slug": "",
+    "nameCn": "Hacker The Dark Shadow",
+    "nameEn": "Hacker The Dark Shadow",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4179700",
     "slug": "",
     "nameCn": "Galactic Arms",
     "nameEn": "Galactic Arms",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "4185220",
+    "slug": "",
+    "nameCn": "Souffle",
+    "nameEn": "Souffle",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4185260",
@@ -1300,6 +1601,13 @@
     "nameCn": "爸爸的爸爸叫什么？",
     "nameEn": "What’s father’s father called?",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "4190610",
+    "slug": "",
+    "nameCn": "湖畔迷你农场：青蛙与荷叶",
+    "nameEn": "Mini Pond Farm: Frogs & Lilypads",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4192180",
@@ -1335,6 +1643,13 @@
     "nameCn": "Gardens Of Lutonia",
     "nameEn": "Gardens Of Lutonia",
     "releaseDate": "2026-11-28"
+  },
+  {
+    "appid": "4222500",
+    "slug": "",
+    "nameCn": "Solid Boat Adventure",
+    "nameEn": "Solid Boat Adventure",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4232570",
@@ -1414,6 +1729,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "4256600",
+    "slug": "",
+    "nameCn": "That's Not My Cat!",
+    "nameEn": "That's Not My Cat!",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4257680",
     "slug": "",
     "nameCn": "Odds At Oddity",
@@ -1442,11 +1764,25 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "4266710",
+    "slug": "",
+    "nameCn": "Ice Pond: An Ice Fishing Adventure",
+    "nameEn": "Ice Pond: An Ice Fishing Adventure",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4269330",
     "slug": "",
     "nameCn": "Shmandala",
     "nameEn": "Shmandala",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4271530",
+    "slug": "",
+    "nameCn": "Skyrest",
+    "nameEn": "Skyrest",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4275000",
@@ -1461,6 +1797,13 @@
     "nameCn": "Last State",
     "nameEn": "Last State",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "4285140",
+    "slug": "",
+    "nameCn": "Hired Blade",
+    "nameEn": "Hired Blade",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4287140",
@@ -1561,6 +1904,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "4320730",
+    "slug": "",
+    "nameCn": "Super Onslaught",
+    "nameEn": "Super Onslaught",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4323390",
     "slug": "",
     "nameCn": "Swept Under",
@@ -1573,6 +1923,20 @@
     "nameCn": "Night on Bald Mountain",
     "nameEn": "Night on Bald Mountain",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4327800",
+    "slug": "",
+    "nameCn": "Reinvaders",
+    "nameEn": "Reinvaders",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "4346780",
+    "slug": "",
+    "nameCn": "灵异家园",
+    "nameEn": "Supernatural Haven",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4348240",
@@ -1624,6 +1988,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "4370210",
+    "slug": "",
+    "nameCn": "裂脑轮回",
+    "nameEn": "Split Brain Samsara",
+    "releaseDate": "2026-11-26"
+  },
+  {
     "appid": "4382960",
     "slug": "",
     "nameCn": "Snackrifice",
@@ -1645,11 +2016,25 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "4397360",
+    "slug": "",
+    "nameCn": "The Flying Feather Shotgun",
+    "nameEn": "The Flying Feather Shotgun",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4406990",
     "slug": "",
     "nameCn": "Cafe Card",
     "nameEn": "Cafe Card",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4413220",
+    "slug": "",
+    "nameCn": "Streetball Legends",
+    "nameEn": "Streetball Legends",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4416070",
@@ -1757,6 +2142,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "4481510",
+    "slug": "",
+    "nameCn": "Prism Drift",
+    "nameEn": "Prism Drift",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4483090",
     "slug": "",
     "nameCn": "Robot Basketball League",
@@ -1820,6 +2212,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "4529730",
+    "slug": "",
+    "nameCn": "XX GAME: The Evolution Merge Puzzle",
+    "nameEn": "XX GAME: The Evolution Merge Puzzle",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4530370",
     "slug": "",
     "nameCn": "足球经理27",
@@ -1855,6 +2254,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "4544250",
+    "slug": "",
+    "nameCn": "VVV",
+    "nameEn": "VVV",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4552390",
     "slug": "",
     "nameCn": "Culinary Conquest",
@@ -1874,6 +2280,13 @@
     "nameCn": "乔伊的梦魇 II",
     "nameEn": "Joey's Nightmare II",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4559730",
+    "slug": "",
+    "nameCn": "Passage 5",
+    "nameEn": "Passage 5",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4561890",
@@ -1939,11 +2352,32 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "4599540",
+    "slug": "",
+    "nameCn": "Antarctic Showdown",
+    "nameEn": "Antarctic Showdown",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "4601360",
     "slug": "",
     "nameCn": "Magic Quest Online",
     "nameEn": "Magic Quest Online",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "4601470",
+    "slug": "",
+    "nameCn": "问君可同路",
+    "nameEn": "Going my way?",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "4606480",
+    "slug": "",
+    "nameCn": "Nozie Tower Defense XL",
+    "nameEn": "Nozie Tower Defense XL",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4606530",
@@ -1974,6 +2408,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "4617170",
+    "slug": "",
+    "nameCn": "Broadside Bets",
+    "nameEn": "Broadside Bets",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4618850",
     "slug": "",
     "nameCn": "Route 340",
@@ -1999,6 +2440,13 @@
     "slug": "",
     "nameCn": "Tinplate Scramble",
     "nameEn": "Tinplate Scramble",
+    "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4628970",
+    "slug": "",
+    "nameCn": "Bullet Beast",
+    "nameEn": "Bullet Beast",
     "releaseDate": "2026-11-30"
   },
   {
@@ -2058,6 +2506,13 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "4662880",
+    "slug": "",
+    "nameCn": "Quarter Note Cafe",
+    "nameEn": "Quarter Note Cafe",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4666520",
     "slug": "",
     "nameCn": "Fishing Nooks: Beaver's Pond",
@@ -2079,11 +2534,25 @@
     "releaseDate": ""
   },
   {
+    "appid": "4670120",
+    "slug": "",
+    "nameCn": "Still With Me",
+    "nameEn": "Still With Me",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4671460",
     "slug": "",
     "nameCn": "李商隐：青袍玉珂传",
     "nameEn": "李商隐：青袍玉珂传",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4677580",
+    "slug": "",
+    "nameCn": "Flagship Down",
+    "nameEn": "Flagship Down",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4679490",
@@ -2100,6 +2569,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "4684610",
+    "slug": "",
+    "nameCn": "A Knight's Fury - The Vaults of Venom",
+    "nameEn": "A Knight's Fury - The Vaults of Venom",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4685950",
     "slug": "",
     "nameCn": "蚂蚁点倍",
@@ -2112,6 +2588,13 @@
     "nameCn": "Fruit Squish - Merge Puzzle",
     "nameEn": "Fruit Squish - Merge Puzzle",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4701810",
+    "slug": "",
+    "nameCn": "Pistol Cat",
+    "nameEn": "Pistol Cat",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4704000",
@@ -2135,11 +2618,25 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "4712430",
+    "slug": "",
+    "nameCn": "Monster Meadows - Online Board Game",
+    "nameEn": "Monster Meadows - Online Board Game",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4714830",
     "slug": "",
     "nameCn": "Desert Echo",
     "nameEn": "Desert Echo",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4725190",
+    "slug": "",
+    "nameCn": "Project Melvin",
+    "nameEn": "Project Melvin",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4725220",
@@ -2175,6 +2672,13 @@
     "nameCn": "摸鱼火车 Vibe Train",
     "nameEn": "Vibe Train",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "4730130",
+    "slug": "",
+    "nameCn": "Aita: The Dark Domain",
+    "nameEn": "Aita: The Dark Domain",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4732890",
@@ -2289,11 +2793,25 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "4767900",
+    "slug": "",
+    "nameCn": "The Tolerance Group",
+    "nameEn": "The Tolerance Group",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4768470",
     "slug": "",
     "nameCn": "Witch’s Tidy-Up",
     "nameEn": "Witch’s Tidy-Up",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "4772660",
+    "slug": "",
+    "nameCn": "Anomaly Grid",
+    "nameEn": "Anomaly Grid",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4773320",
@@ -2329,6 +2847,13 @@
     "nameCn": "Iron Ledger: Deterrence Has A Price",
     "nameEn": "Iron Ledger: Deterrence Has A Price",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "4778840",
+    "slug": "",
+    "nameCn": "The Clown's Forest: Shadows of Blood",
+    "nameEn": "The Clown's Forest: Shadows of Blood",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4779290",
@@ -2392,6 +2917,13 @@
     "nameCn": "GodParty",
     "nameEn": "GodParty",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "4818620",
+    "slug": "",
+    "nameCn": "WBS26 Wrestling Booker Simulator",
+    "nameEn": "WBS26 Wrestling Booker Simulator",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4819280",
@@ -2471,6 +3003,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "4843100",
+    "slug": "",
+    "nameCn": "Bogosort",
+    "nameEn": "Bogosort",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4847770",
     "slug": "",
     "nameCn": "NULLVECTOR",
@@ -2478,11 +3017,25 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "4850210",
+    "slug": "",
+    "nameCn": "My Racing Car",
+    "nameEn": "My Racing Car",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4850250",
     "slug": "",
     "nameCn": "MixVerse",
     "nameEn": "MixVerse",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "4851120",
+    "slug": "",
+    "nameCn": "孤王",
+    "nameEn": "King Alone",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4856490",
@@ -2539,6 +3092,13 @@
     "nameCn": "Arcana Rift: Tactics",
     "nameEn": "Arcana Rift: Tactics",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "4878590",
+    "slug": "",
+    "nameCn": "Cidle Online",
+    "nameEn": "Cidle Online",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4878600",
@@ -2602,6 +3162,13 @@
     "nameCn": "FutureFireflies",
     "nameEn": "FutureFireflies",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "4911910",
+    "slug": "",
+    "nameCn": "Pirates Life",
+    "nameEn": "Pirates Life",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4912110",
@@ -2674,6 +3241,20 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "4925600",
+    "slug": "",
+    "nameCn": "Kitten Wool Cup",
+    "nameEn": "Kitten Wool Cup",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "4927270",
+    "slug": "",
+    "nameCn": "DELVERS: Dragon's Hoard",
+    "nameEn": "DELVERS: Dragon's Hoard",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4930380",
     "slug": "",
     "nameCn": "TaskTank",
@@ -2716,6 +3297,20 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "4941230",
+    "slug": "",
+    "nameCn": "Jackpot Poker Destruction",
+    "nameEn": "Jackpot Poker Destruction",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "4943150",
+    "slug": "",
+    "nameCn": "Kaperfahrt",
+    "nameEn": "Kaperfahrt",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4944190",
     "slug": "",
     "nameCn": "webFPV",
@@ -2735,6 +3330,13 @@
     "nameCn": "7 Shifts in Subway",
     "nameEn": "7 Shifts in Subway",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "4949470",
+    "slug": "",
+    "nameCn": "Sandweh",
+    "nameEn": "Sandweh",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "4949800",
@@ -2793,6 +3395,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "4965260",
+    "slug": "",
+    "nameCn": "I just wanted a marshmallow.",
+    "nameEn": "I just wanted a marshmallow.",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "4965710",
     "slug": "",
     "nameCn": "Hyper-Realistic Fishing Sim",
@@ -2819,6 +3428,13 @@
     "nameCn": "Horn & Dice",
     "nameEn": "Horn & Dice",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "4972450",
+    "slug": "",
+    "nameCn": "Aurora Core",
+    "nameEn": "Aurora Core",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "4973950",
@@ -2919,11 +3535,32 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5000230",
+    "slug": "",
+    "nameCn": "The Scarlet Thread",
+    "nameEn": "The Scarlet Thread",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5000500",
     "slug": "",
     "nameCn": "少女三国志",
     "nameEn": "少女三国志",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5000810",
+    "slug": "",
+    "nameCn": "When Life Gives You Lemons",
+    "nameEn": "When Life Gives You Lemons",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5001010",
+    "slug": "",
+    "nameCn": "Reino Visigodo: Conquista de Hispania",
+    "nameEn": "Visigothic Kingdom: Conquest of Hispania",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5002170",
@@ -2940,11 +3577,32 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5008260",
+    "slug": "",
+    "nameCn": "突突工坊",
+    "nameEn": "ShootyCraft",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5009290",
+    "slug": "",
+    "nameCn": "NARNOK: Feed Grommy Candy",
+    "nameEn": "NARNOK: Feed Grommy Candy",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5013410",
     "slug": "",
     "nameCn": "TIDE OR HIDE",
     "nameEn": "TIDE OR HIDE",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5013510",
+    "slug": "",
+    "nameCn": "Console Dealer",
+    "nameEn": "Console Dealer",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5013700",
@@ -3031,6 +3689,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5032860",
+    "slug": "",
+    "nameCn": "Myriad",
+    "nameEn": "Myriad",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5033130",
     "slug": "",
     "nameCn": "Neon Run",
@@ -3066,6 +3731,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5044350",
+    "slug": "",
+    "nameCn": "Tick Walk",
+    "nameEn": "Tick Walk",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5044750",
     "slug": "",
     "nameCn": "鼹鼠与矿石",
@@ -3094,6 +3766,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5045810",
+    "slug": "",
+    "nameCn": "KAPPAN CRAFT",
+    "nameEn": "KAPPAN CRAFT",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5046830",
     "slug": "",
     "nameCn": "留在四月以后",
@@ -3108,6 +3787,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5048250",
+    "slug": "",
+    "nameCn": "ダイノボックス",
+    "nameEn": "DinoBox",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5049560",
     "slug": "",
     "nameCn": "Alone at School:Christmas",
@@ -3120,6 +3806,13 @@
     "nameCn": "The House on Grisewood",
     "nameEn": "The House on Grisewood",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5051710",
+    "slug": "",
+    "nameCn": "Dead Bet",
+    "nameEn": "Dead Bet",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5052710",
@@ -3178,6 +3871,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "5056950",
+    "slug": "",
+    "nameCn": "mythorune",
+    "nameEn": "mythorune",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5057540",
     "slug": "",
     "nameCn": "Overrafted!",
@@ -3204,6 +3904,13 @@
     "nameCn": "Matryoshka",
     "nameEn": "Matryoshka",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "5061290",
+    "slug": "",
+    "nameCn": "Roll for Order: Sort Every Set!",
+    "nameEn": "Roll for Order: Sort Every Set!",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5062420",
@@ -3381,6 +4088,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5102610",
+    "slug": "",
+    "nameCn": "猛砸皮纳塔！",
+    "nameEn": "Kick The Piñata!",
+    "releaseDate": "2026-11-26"
+  },
+  {
     "appid": "5103030",
     "slug": "",
     "nameCn": "a sproutingale",
@@ -3395,6 +4109,13 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5104500",
+    "slug": "",
+    "nameCn": "Own The Map",
+    "nameEn": "Own The Map",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5105490",
     "slug": "",
     "nameCn": "Sorcerous 2 City of Cults",
@@ -3407,6 +4128,13 @@
     "nameCn": "DIGITRE:SUM 10/20",
     "nameEn": "DIGITRE:SUM 10/20",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5111610",
+    "slug": "",
+    "nameCn": "Cue Chaos",
+    "nameEn": "Cue Chaos",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5111810",
@@ -3435,6 +4163,13 @@
     "nameCn": "Prism Factory",
     "nameEn": "Prism Factory",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5115040",
+    "slug": "",
+    "nameCn": "Quest Dice",
+    "nameEn": "Quest Dice",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5116920",
@@ -3526,6 +4261,13 @@
     "nameCn": "President FC: Football Club Owner",
     "nameEn": "President FC: Football Club Owner",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5130190",
+    "slug": "",
+    "nameCn": "The Adventures of Portos",
+    "nameEn": "The Adventures of Portos",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5131820",
@@ -3693,7 +4435,14 @@
     "slug": "",
     "nameCn": "Find The Needle",
     "nameEn": "Find The Needle",
-    "releaseDate": ""
+    "releaseDate": "2026-11-06"
+  },
+  {
+    "appid": "5160910",
+    "slug": "",
+    "nameCn": "One Bard Move",
+    "nameEn": "One Bard Move",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5160920",
@@ -3708,6 +4457,13 @@
     "nameCn": "14号凶宅",
     "nameEn": "HauntedHouseNO14",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5163180",
+    "slug": "",
+    "nameCn": "Cee One Vee",
+    "nameEn": "Cee One Vee",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5164110",
@@ -3738,6 +4494,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5167210",
+    "slug": "",
+    "nameCn": "Reversed",
+    "nameEn": "Reversed",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5167720",
     "slug": "",
     "nameCn": "NERIS ZERO",
@@ -3750,6 +4513,13 @@
     "nameCn": "Witchkeeping",
     "nameEn": "Witchkeeping",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5172290",
+    "slug": "",
+    "nameCn": "Chiki Poki: Rush🎉",
+    "nameEn": "Chiki Poki: Rush🎉",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "5172860",
@@ -3766,11 +4536,25 @@
     "releaseDate": "2026-11-24"
   },
   {
+    "appid": "5174640",
+    "slug": "",
+    "nameCn": "GEOMETRY NEXUS",
+    "nameEn": "GEOMETRY NEXUS",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5175310",
     "slug": "",
     "nameCn": "我带过的最差一届",
     "nameEn": "Worst Class Ever",
-    "releaseDate": ""
+    "releaseDate": "2026-11-09"
+  },
+  {
+    "appid": "5175620",
+    "slug": "",
+    "nameCn": "Munera",
+    "nameEn": "Munera",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5176070",
@@ -3778,6 +4562,13 @@
     "nameCn": "Bush League Baseball",
     "nameEn": "Bush League Baseball",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "5177730",
+    "slug": "",
+    "nameCn": "A Hundred Light Years",
+    "nameEn": "A Hundred Light Years",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5178240",
@@ -3815,6 +4606,27 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5185030",
+    "slug": "",
+    "nameCn": "Boba Escape",
+    "nameEn": "Boba Escape",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5185900",
+    "slug": "",
+    "nameCn": "Divinestead",
+    "nameEn": "Divinestead",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5189550",
+    "slug": "",
+    "nameCn": "组大牌",
+    "nameEn": "UnlimitedMahjong",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5189950",
     "slug": "",
     "nameCn": "Winx Club - Moonlight Quest",
@@ -3848,6 +4660,13 @@
     "nameCn": "Тварь/The Creature: Death is not what it seems to be...",
     "nameEn": "Тварь/The Creature: Death is not what it seems to be...",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5191710",
+    "slug": "",
+    "nameCn": "Muritura",
+    "nameEn": "Muritura",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5193770",
@@ -3962,11 +4781,25 @@
     "releaseDate": "2026-11-24"
   },
   {
+    "appid": "5212740",
+    "slug": "",
+    "nameCn": "Ultimate RPS Championship",
+    "nameEn": "Ultimate RPS Championship",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5214320",
     "slug": "",
     "nameCn": "Magical Rune Tower: Sort the Alchemist Tower",
     "nameEn": "Magical Rune Tower: Sort the Alchemist Tower",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5214360",
+    "slug": "",
+    "nameCn": "絶望ショッピング ZETSUBO SHOPPING",
+    "nameEn": "絶望ショッピング ZETSUBO SHOPPING",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5214570",
@@ -4018,6 +4851,20 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5224540",
+    "slug": "",
+    "nameCn": "AREA 51: The Awakening",
+    "nameEn": "AREA 51: The Awakening",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5227900",
+    "slug": "",
+    "nameCn": "PAIMT ARENA",
+    "nameEn": "PAIMT ARENA",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5228390",
     "slug": "",
     "nameCn": "PERSONAL COMPUTER SOCCER by David Minayo",
@@ -4060,6 +4907,13 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5236290",
+    "slug": "",
+    "nameCn": "EchoMon: Pack & Stack!",
+    "nameEn": "EchoMon: Pack & Stack!",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5239830",
     "slug": "",
     "nameCn": "Zombie Apocalypse Together",
@@ -4095,11 +4949,25 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5251590",
+    "slug": "",
+    "nameCn": "Castlefolk",
+    "nameEn": "Castlefolk",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5252110",
     "slug": "",
     "nameCn": "Rally Dynasty",
     "nameEn": "Rally Dynasty",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "5252590",
+    "slug": "",
+    "nameCn": "Escape Space 127",
+    "nameEn": "Escape Space 127",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5253240",
@@ -4135,6 +5003,13 @@
     "nameCn": "Dark Hours: Anomalies",
     "nameEn": "Dark Hours: Anomalies",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5260710",
+    "slug": "",
+    "nameCn": "奇幻小红娘",
+    "nameEn": "Fantasy Matchmaker",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5267090",
@@ -4179,6 +5054,13 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5278530",
+    "slug": "",
+    "nameCn": "Rosalia: Match-3 Puzzle",
+    "nameEn": "Rosalia: Match-3 Puzzle",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5278970",
     "slug": "",
     "nameCn": "Sketchy Warfare",
@@ -4186,11 +5068,25 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5279840",
+    "slug": "",
+    "nameCn": "SCRAPSCRAP",
+    "nameEn": "SCRAPSCRAP",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5280310",
     "slug": "",
     "nameCn": "Himekishi Survivor",
     "nameEn": "Himekishi Survivor",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5283270",
+    "slug": "",
+    "nameCn": "MAMA",
+    "nameEn": "MAMA",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5284880",
@@ -4226,6 +5122,13 @@
     "nameCn": "FGD - Forever Grind Dungeon",
     "nameEn": "FGD - Forever Grind Dungeon",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5292590",
+    "slug": "",
+    "nameCn": "PW7A",
+    "nameEn": "PW7A",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5292600",
@@ -4277,6 +5180,20 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5309220",
+    "slug": "",
+    "nameCn": "Relicbearer TD",
+    "nameEn": "Relicbearer TD",
+    "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5309470",
+    "slug": "",
+    "nameCn": "Octodefense",
+    "nameEn": "Octodefense",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5311780",
     "slug": "",
     "nameCn": "ABLATION",
@@ -4310,6 +5227,13 @@
     "nameCn": "方寸小家 RoomFolk",
     "nameEn": "方寸小家 RoomFolk",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5315960",
+    "slug": "",
+    "nameCn": "Asteroid : Vector Zero",
+    "nameEn": "Asteroid : Vector Zero",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "5316320",
@@ -4347,11 +5271,25 @@
     "releaseDate": "2026-11-24"
   },
   {
+    "appid": "5325330",
+    "slug": "",
+    "nameCn": "16 DAYS OF DELIRIUM",
+    "nameEn": "16 DAYS OF DELIRIUM",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5326690",
     "slug": "",
     "nameCn": "Cindervale",
     "nameEn": "Cindervale",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5328400",
+    "slug": "",
+    "nameCn": "Tidy Up the Ark",
+    "nameEn": "Tidy Up the Ark",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5329520",
@@ -4380,6 +5318,13 @@
     "nameCn": "ShotMachine",
     "nameEn": "ShotMachine",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5335500",
+    "slug": "",
+    "nameCn": "Emanet - Kalanların Hikayesi",
+    "nameEn": "Emanet: What Was Left Behind",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5335510",
@@ -4417,11 +5362,25 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5342770",
+    "slug": "",
+    "nameCn": "Guns & Gambits",
+    "nameEn": "Guns & Gambits",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5344130",
     "slug": "",
     "nameCn": "和1000王子学中文",
     "nameEn": "LEARN CHINESE WITH 1000 PRINCES",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5344670",
+    "slug": "",
+    "nameCn": "窗间羊国",
+    "nameEn": "Woollings",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5345620",
@@ -4438,6 +5397,13 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5346780",
+    "slug": "",
+    "nameCn": "Project Redline Revolt",
+    "nameEn": "Project Redline Revolt",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5347440",
     "slug": "",
     "nameCn": "Deadshift",
@@ -4445,11 +5411,25 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5347650",
+    "slug": "",
+    "nameCn": "Steel Umbrella",
+    "nameEn": "Steel Umbrella",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5349170",
     "slug": "",
     "nameCn": "Who A Meme I?",
     "nameEn": "Who A Meme I?",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5349710",
+    "slug": "",
+    "nameCn": "恐应研式 恐惧诊断",
+    "nameEn": "IAFT Fear Diagnosis",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5349740",
@@ -4471,6 +5451,13 @@
     "nameCn": "Triads",
     "nameEn": "Triads",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5352990",
+    "slug": "",
+    "nameCn": "My Octopus Friend",
+    "nameEn": "My Octopus Friend",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "5353560",
@@ -4557,6 +5544,13 @@
     "releaseDate": "2026-11-28"
   },
   {
+    "appid": "5369160",
+    "slug": "",
+    "nameCn": "Padel Manager 27",
+    "nameEn": "Padel Manager 27",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5370260",
     "slug": "",
     "nameCn": "一起堆杂物塔",
@@ -4641,6 +5635,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5379620",
+    "slug": "",
+    "nameCn": "Arena of No Return",
+    "nameEn": "Arena of No Return",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5380500",
     "slug": "",
     "nameCn": "Gravity Chaos: Video Store",
@@ -4674,6 +5675,13 @@
     "nameCn": "N in One 世界桥牌游戏合集：盘式桥牌、芝加哥桥牌、双人百分赛、队式 IMP",
     "nameEn": "N in One World Bridge Collection: Rubber Bridge, Chicago Bridge, Matchpoint Pairs, IMP Teams",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5382270",
+    "slug": "",
+    "nameCn": "KEYS",
+    "nameEn": "KEYS",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5382560",
@@ -4753,6 +5761,13 @@
     "releaseDate": "2026-11-28"
   },
   {
+    "appid": "5390240",
+    "slug": "",
+    "nameCn": "Fetch()",
+    "nameEn": "Fetch()",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5391260",
     "slug": "",
     "nameCn": "Fish It!: Sort the Aquarium Shop",
@@ -4765,6 +5780,13 @@
     "nameCn": "2D Hates 3D",
     "nameEn": "2D Hates 3D",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5396650",
+    "slug": "",
+    "nameCn": "Climbing Gym Manager",
+    "nameEn": "Climbing Gym Manager",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5397720",
@@ -4809,6 +5831,13 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5406550",
+    "slug": "",
+    "nameCn": "Goshiwon | 고시원",
+    "nameEn": "Goshiwon | 고시원",
+    "releaseDate": "2026-11-26"
+  },
+  {
     "appid": "5406780",
     "slug": "",
     "nameCn": "Ludo Wala 3D & Action",
@@ -4828,6 +5857,13 @@
     "nameCn": "Cozy Cat Match 2",
     "nameEn": "Cozy Cat Match 2",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5407760",
+    "slug": "",
+    "nameCn": "Dernière Volonté",
+    "nameEn": "Last Will",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5407790",
@@ -4907,6 +5943,27 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "5414920",
+    "slug": "",
+    "nameCn": "Sort of the Apocalypse",
+    "nameEn": "Sort of the Apocalypse",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5415090",
+    "slug": "",
+    "nameCn": "Abandoned Below",
+    "nameEn": "Abandoned Below",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5415110",
+    "slug": "",
+    "nameCn": "Monstarium",
+    "nameEn": "Monstarium",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5415190",
     "slug": "",
     "nameCn": "Collec",
@@ -4968,6 +6025,13 @@
     "nameCn": "Blackest Friday",
     "nameEn": "Blackest Friday",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5421290",
+    "slug": "",
+    "nameCn": "Ember and Ash: The Cradle",
+    "nameEn": "Ember and Ash: The Cradle",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "5421790",
@@ -5061,6 +6125,20 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5430070",
+    "slug": "",
+    "nameCn": "Janusz Survivors - Wesele Apokalipsy",
+    "nameEn": "Janusz Survivors - Wesele Apokalipsy",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5430350",
+    "slug": "",
+    "nameCn": "Grid & Loot",
+    "nameEn": "Grid & Loot",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5430860",
     "slug": "",
     "nameCn": "Wiggle Town",
@@ -5117,6 +6195,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5438150",
+    "slug": "",
+    "nameCn": "Impenetrable",
+    "nameEn": "Impenetrable",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5438690",
     "slug": "",
     "nameCn": "Oh Baby Blocks",
@@ -5131,11 +6216,25 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5440240",
+    "slug": "",
+    "nameCn": "Nordstones",
+    "nameEn": "Nordstones",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5440590",
     "slug": "",
     "nameCn": "扑克江湖",
     "nameEn": "扑克江湖",
     "releaseDate": "2026-11-28"
+  },
+  {
+    "appid": "5440830",
+    "slug": "",
+    "nameCn": "Moorlet",
+    "nameEn": "Moorlet",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5441670",
@@ -5152,6 +6251,13 @@
     "releaseDate": "2026-11-28"
   },
   {
+    "appid": "5442290",
+    "slug": "",
+    "nameCn": "Gears & Glory",
+    "nameEn": "Gears & Glory",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5442810",
     "slug": "",
     "nameCn": "Lianur: Shadows of the Divine",
@@ -5164,6 +6270,13 @@
     "nameCn": "Sphere of Influence",
     "nameEn": "Sphere of Influence",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5443800",
+    "slug": "",
+    "nameCn": "T.S.K 战线指挥官",
+    "nameEn": "T.S.K Commander",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "5443940",
@@ -5215,6 +6328,13 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5449030",
+    "slug": "",
+    "nameCn": "No Sleep Tonight",
+    "nameEn": "No Sleep Tonight",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5450220",
     "slug": "",
     "nameCn": "Crayon Sparks",
@@ -5257,6 +6377,13 @@
     "releaseDate": "2026-11-24"
   },
   {
+    "appid": "5454600",
+    "slug": "",
+    "nameCn": "Heal Me Faster",
+    "nameEn": "Heal Me Faster",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5454620",
     "slug": "",
     "nameCn": "RETENTION",
@@ -5264,11 +6391,25 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5454800",
+    "slug": "",
+    "nameCn": "Dustline 2D",
+    "nameEn": "Dustline 2D",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5454830",
     "slug": "",
     "nameCn": "SpaceMaker",
     "nameEn": "SpaceMaker",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5455410",
+    "slug": "",
+    "nameCn": "Bloomline",
+    "nameEn": "Bloomline",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5455460",
@@ -5304,6 +6445,13 @@
     "nameCn": "Bust 10",
     "nameEn": "Bust 10",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5457790",
+    "slug": "",
+    "nameCn": "The Fight Business",
+    "nameEn": "The Fight Business",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5458430",
@@ -5348,11 +6496,25 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5460910",
+    "slug": "",
+    "nameCn": "Mayday Airways",
+    "nameEn": "Mayday Airways",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5461550",
     "slug": "",
     "nameCn": "超自然百货生产公司 | 怪物管理",
     "nameEn": "Containment Shift Company",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "5461950",
+    "slug": "",
+    "nameCn": "The Last Lantern - idle",
+    "nameEn": "The Last Lantern - idle",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5461990",
@@ -5390,6 +6552,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5466410",
+    "slug": "",
+    "nameCn": "Fuji Flip",
+    "nameEn": "Fuji Flip",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5467210",
     "slug": "",
     "nameCn": "KINETET",
@@ -5409,6 +6578,13 @@
     "nameCn": "The Glass Perimeter",
     "nameEn": "The Glass Perimeter",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5468730",
+    "slug": "",
+    "nameCn": "Maple's Secret",
+    "nameEn": "Maple's Secret",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5469680",
@@ -5437,6 +6613,13 @@
     "nameCn": "SHRED A BILLION",
     "nameEn": "SHRED A BILLION",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "5472140",
+    "slug": "",
+    "nameCn": "Knight’s Reckoning",
+    "nameEn": "Knight’s Reckoning",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5472910",
@@ -5523,6 +6706,20 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "5478030",
+    "slug": "",
+    "nameCn": "Sleighline",
+    "nameEn": "Sleighline",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5478560",
+    "slug": "",
+    "nameCn": "烽烟三国 Warfires of the Three Kingdoms",
+    "nameEn": "烽烟三国 Warfires of the Three Kingdoms",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5479020",
     "slug": "",
     "nameCn": "桌面摇摇实验室 2D",
@@ -5572,6 +6769,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5483250",
+    "slug": "",
+    "nameCn": "Box Them Cats",
+    "nameEn": "Box Them Cats",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5483280",
     "slug": "",
     "nameCn": "Metal Wayfarer",
@@ -5591,6 +6795,20 @@
     "nameCn": "穗吟镇",
     "nameEn": "Wheatstead",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5485990",
+    "slug": "",
+    "nameCn": "你的“那个”",
+    "nameEn": "Your \"Thing\"",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5487050",
+    "slug": "",
+    "nameCn": "Infasia : Tears of Void",
+    "nameEn": "Infasia : Tears of Void",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5487170",
@@ -5880,6 +7098,13 @@
     "releaseDate": "2026-11-24"
   },
   {
+    "appid": "5509920",
+    "slug": "",
+    "nameCn": "Clock-Out Crew",
+    "nameEn": "Clock-Out Crew",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5509990",
     "slug": "",
     "nameCn": "Cozy Puzzle Simulator 3D",
@@ -5943,11 +7168,32 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5515580",
+    "slug": "",
+    "nameCn": "Ribbonk",
+    "nameEn": "Ribbonk",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5516980",
     "slug": "",
     "nameCn": "Tidy Up: Bricks n Blocks",
     "nameEn": "Tidy Up: Bricks n Blocks",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "5517430",
+    "slug": "",
+    "nameCn": "Relive the Fear - Mistvale Garage",
+    "nameEn": "Relive the Fear - Mistvale Garage",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5517440",
+    "slug": "",
+    "nameCn": "The Red Button Problem",
+    "nameEn": "The Red Button Problem",
+    "releaseDate": "2026-11-30"
   },
   {
     "appid": "5517540",
@@ -5964,6 +7210,13 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5518130",
+    "slug": "",
+    "nameCn": "Bakebound",
+    "nameEn": "Bakebound",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5518570",
     "slug": "",
     "nameCn": "TrapRush",
@@ -5976,6 +7229,27 @@
     "nameCn": "Narrow",
     "nameEn": "Narrow",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5519040",
+    "slug": "",
+    "nameCn": "Signal Wake",
+    "nameEn": "Signal Wake",
+    "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5520090",
+    "slug": "",
+    "nameCn": "Neon & Bones",
+    "nameEn": "Neon & Bones",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5520240",
+    "slug": "",
+    "nameCn": "[Room Escape] Two World",
+    "nameEn": "[Room Escape] Two World",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5520280",
@@ -6048,6 +7322,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5525550",
+    "slug": "",
+    "nameCn": "Bravola: Card Football",
+    "nameEn": "Bravola: Card Football",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5526540",
     "slug": "",
     "nameCn": "Air Crisis",
@@ -6090,6 +7371,13 @@
     "releaseDate": "2026-11-26"
   },
   {
+    "appid": "5529340",
+    "slug": "",
+    "nameCn": "BallerZ",
+    "nameEn": "BallerZ",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5531610",
     "slug": "",
     "nameCn": "GBald",
@@ -6123,6 +7411,20 @@
     "nameCn": "Grand Spectacle: Tidy Up Together",
     "nameEn": "Grand Spectacle: Tidy Up Together",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5533280",
+    "slug": "",
+    "nameCn": "Chess Mutator",
+    "nameEn": "Chess Mutator",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5533510",
+    "slug": "",
+    "nameCn": "Short Circuit",
+    "nameEn": "Short Circuit",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5534210",
@@ -6160,11 +7462,25 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5535320",
+    "slug": "",
+    "nameCn": "Tidy Up Christmas Shop",
+    "nameEn": "Tidy Up Christmas Shop",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5535350",
     "slug": "",
     "nameCn": "FORGE",
     "nameEn": "FORGE",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "5535550",
+    "slug": "",
+    "nameCn": "Lunnitsa",
+    "nameEn": "Lunnitsa",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5535750",
@@ -6209,6 +7525,27 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5537980",
+    "slug": "",
+    "nameCn": "Cheese Panic",
+    "nameEn": "Cheese Panic",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5538410",
+    "slug": "",
+    "nameCn": "The Way: The Life and Ministry of Jesus",
+    "nameEn": "The Way: The Life and Ministry of Jesus",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5538670",
+    "slug": "",
+    "nameCn": "Scrap Cascade",
+    "nameEn": "Scrap Cascade",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5538780",
     "slug": "",
     "nameCn": "My Shitty Life",
@@ -6228,6 +7565,13 @@
     "nameCn": "Raisin Universe",
     "nameEn": "Raisin Universe",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "5540640",
+    "slug": "",
+    "nameCn": "Blast Front: AZUL SOL FORCE",
+    "nameEn": "Blast Front: AZUL SOL FORCE",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5541530",
@@ -6265,11 +7609,32 @@
     "releaseDate": "2026-11-28"
   },
   {
+    "appid": "5542370",
+    "slug": "",
+    "nameCn": "Infernum",
+    "nameEn": "Infernum",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5542650",
+    "slug": "",
+    "nameCn": "Murder in the Arctic Circle",
+    "nameEn": "Murder in the Arctic Circle",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5543010",
     "slug": "",
     "nameCn": "Harbourside",
     "nameEn": "Harbourside",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5543680",
+    "slug": "",
+    "nameCn": "Suits & Stallions",
+    "nameEn": "Suits & Stallions",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5543790",
@@ -6307,11 +7672,25 @@
     "releaseDate": "2026-11-28"
   },
   {
+    "appid": "5545260",
+    "slug": "",
+    "nameCn": "Industry Keeper",
+    "nameEn": "Industry Keeper",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5546020",
     "slug": "",
     "nameCn": "云养一个女鹅",
     "nameEn": "My Little Shadow",
     "releaseDate": "2026-11-24"
+  },
+  {
+    "appid": "5546110",
+    "slug": "",
+    "nameCn": "SwitcHead",
+    "nameEn": "SwitcHead",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5546350",
@@ -6333,6 +7712,13 @@
     "nameCn": "差使：黄昏引魂人",
     "nameEn": "CHASA : Twilight Reaper",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5546970",
+    "slug": "",
+    "nameCn": "RPG Bouncers",
+    "nameEn": "RPG Bouncers",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5547050",
@@ -6363,11 +7749,32 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5547890",
+    "slug": "",
+    "nameCn": "초동 수사 - 수사 기록: 그린벨트 편",
+    "nameEn": "Initial Investigation",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5548590",
     "slug": "",
     "nameCn": "Equilibria",
     "nameEn": "Equilibria",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5548820",
+    "slug": "",
+    "nameCn": "Where To Pee? - Urinal Etiquette Simulator",
+    "nameEn": "Where To Pee? - Urinal Etiquette Simulator",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5549620",
+    "slug": "",
+    "nameCn": "TSUKUMO CODE",
+    "nameEn": "TSUKUMO CODE",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5549660",
@@ -6410,6 +7817,20 @@
     "nameCn": "Destination & Acceleration",
     "nameEn": "Destination & Acceleration",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5551460",
+    "slug": "",
+    "nameCn": "We Need a Bigger Ship",
+    "nameEn": "We Need a Bigger Ship",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5551760",
+    "slug": "",
+    "nameCn": "Sanatorium of Evil",
+    "nameEn": "Sanatorium of Evil",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5552070",
@@ -6524,6 +7945,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5559440",
+    "slug": "",
+    "nameCn": "Captain Fuor",
+    "nameEn": "Captain Fuor",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5559520",
     "slug": "",
     "nameCn": "Fished Out",
@@ -6559,6 +7987,20 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5561190",
+    "slug": "",
+    "nameCn": "Last Spin: Survive",
+    "nameEn": "Last Spin: Survive",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5561760",
+    "slug": "",
+    "nameCn": "Astral Wizards",
+    "nameEn": "Astral Wizards",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5561920",
     "slug": "",
     "nameCn": "The Winner 2 - The Reality Show",
@@ -6587,6 +8029,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5562660",
+    "slug": "",
+    "nameCn": "Feed the Bloom",
+    "nameEn": "Feed the Bloom",
+    "releaseDate": "2026-11-30"
+  },
+  {
     "appid": "5562840",
     "slug": "",
     "nameCn": "Mechannihilation",
@@ -6594,11 +8043,25 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5564280",
+    "slug": "",
+    "nameCn": "Bloom & Broom",
+    "nameEn": "Bloom & Broom",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5564550",
     "slug": "",
     "nameCn": "Glacier Fishing",
     "nameEn": "Glacier Fishing",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "5565060",
+    "slug": "",
+    "nameCn": "SUPER FIGHTERS -LEGENDS-",
+    "nameEn": "SUPER FIGHTERS -LEGENDS-",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5565650",
@@ -6741,6 +8204,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5571200",
+    "slug": "",
+    "nameCn": "Nobody Needs a Body",
+    "nameEn": "Nobody Needs a Body",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5571360",
     "slug": "",
     "nameCn": "Paranormal Cleaner",
@@ -6783,11 +8253,25 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "5572520",
+    "slug": "",
+    "nameCn": "Map Attack",
+    "nameEn": "Map Attack",
+    "releaseDate": "2026-11-29"
+  },
+  {
     "appid": "5572530",
     "slug": "",
     "nameCn": "Tinsel Tumble",
     "nameEn": "Tinsel Tumble",
     "releaseDate": "2026-11-27"
+  },
+  {
+    "appid": "5572550",
+    "slug": "",
+    "nameCn": "WRECKHOLM",
+    "nameEn": "WRECKHOLM",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5572730",
@@ -6802,6 +8286,13 @@
     "nameCn": "Gym Squad: The Whey of War",
     "nameEn": "Gym Squad: The Whey of War",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5575190",
+    "slug": "",
+    "nameCn": "Horror In Neverland",
+    "nameEn": "Horror In Neverland",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5575840",
@@ -6823,6 +8314,13 @@
     "nameCn": "Brand: Fracture",
     "nameEn": "Brand: Fracture",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5577020",
+    "slug": "",
+    "nameCn": "Schnuffels Hexa-World - You got schnuffeld",
+    "nameEn": "Schnuffels Hexa-World - You got schnuffeld",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5577110",
@@ -6972,6 +8470,13 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5582380",
+    "slug": "",
+    "nameCn": "Dread Arcana",
+    "nameEn": "Dread Arcana",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5583410",
     "slug": "",
     "nameCn": "The Longest Sword",
@@ -7049,6 +8554,13 @@
     "releaseDate": "2026-11-29"
   },
   {
+    "appid": "5586340",
+    "slug": "",
+    "nameCn": "Cozy Chess",
+    "nameEn": "Cozy Chess",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5586540",
     "slug": "",
     "nameCn": "Harper's Hallways",
@@ -7077,6 +8589,13 @@
     "releaseDate": "2026-11-28"
   },
   {
+    "appid": "5589470",
+    "slug": "",
+    "nameCn": "Starry Paws",
+    "nameEn": "Starry Paws",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5590200",
     "slug": "",
     "nameCn": "Pyramid Party",
@@ -7084,11 +8603,25 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5590390",
+    "slug": "",
+    "nameCn": "BRASOVOLT",
+    "nameEn": "BRASOVOLT",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5590510",
     "slug": "",
     "nameCn": "AntiClimatic",
     "nameEn": "AntiClimatic",
     "releaseDate": "2026-11-28"
+  },
+  {
+    "appid": "5590690",
+    "slug": "",
+    "nameCn": "Reborn Salt",
+    "nameEn": "Reborn Salt",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5590730",
@@ -7119,6 +8652,13 @@
     "releaseDate": "2026-11-27"
   },
   {
+    "appid": "5594580",
+    "slug": "",
+    "nameCn": "Arcana Clash",
+    "nameEn": "Arcana Clash",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5594590",
     "slug": "",
     "nameCn": "Kawaii Kaiju: Beam!",
@@ -7138,6 +8678,13 @@
     "nameCn": "Shattered Dice of Fate",
     "nameEn": "Shattered Dice of Fate",
     "releaseDate": "2026-11-29"
+  },
+  {
+    "appid": "5596240",
+    "slug": "",
+    "nameCn": "AquaScape Desk",
+    "nameEn": "AquaScape Desk",
+    "releaseDate": "2026-12-01"
   },
   {
     "appid": "5596280",
@@ -7175,6 +8722,34 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5599800",
+    "slug": "",
+    "nameCn": "Earth Unbound",
+    "nameEn": "Earth Unbound",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5601470",
+    "slug": "",
+    "nameCn": "I Found A Vault Full Of Gems So Now I'm Stealing Every Single One",
+    "nameEn": "I Found A Vault Full Of Gems So Now I'm Stealing Every Single One",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5601480",
+    "slug": "",
+    "nameCn": "SEA CATCH",
+    "nameEn": "SEA CATCH",
+    "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5601620",
+    "slug": "",
+    "nameCn": "死域信号",
+    "nameEn": "Dead Signal",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5601690",
     "slug": "",
     "nameCn": "Tidy Spools",
@@ -7210,10 +8785,24 @@
     "releaseDate": "2026-11-30"
   },
   {
+    "appid": "5604240",
+    "slug": "",
+    "nameCn": "死境螺旋",
+    "nameEn": "Necro Helix",
+    "releaseDate": "2026-12-01"
+  },
+  {
     "appid": "5605880",
     "slug": "",
     "nameCn": "Core 31",
     "nameEn": "Core 31",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5609760",
+    "slug": "",
+    "nameCn": "The Lantern Fox: Educational Puzzles for Kids",
+    "nameEn": "The Lantern Fox: Educational Puzzles for Kids",
+    "releaseDate": "2026-12-01"
   }
 ]
