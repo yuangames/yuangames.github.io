@@ -6,13 +6,10 @@ const DIST = 'dist';
 
 const PAGES = [
   '/index.html',
-  '/news/index.html',
-  '/news/neon-circuit-reveal/index.html',
-  '/reviews/index.html',
-  '/reviews/silent-harbor-review/index.html',
-  '/esports/index.html',
-  '/esports/esports-winter-split-finals/index.html',
-  '/colophon/index.html',
+  '/games/index.html',
+  '/mods/index.html',
+  '/games/game-factorio/index.html',
+  '/guides/cyberpunk-2077/index.html',
 ];
 
 const file = (p) => `${DIST}${p.endsWith('.html') ? p : p.replace(/\/?$/, '/') + 'index.html'}`;

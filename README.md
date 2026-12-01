@@ -354,4 +354,4 @@ git push origin main
 - 评测栏目暂无评分字段。Halftone 原生不提供 score / pros / cons，如需结构化评分需在 `src/content.config.ts` 扩展 schema 并在组件中渲染。
 - `src/assets/sample/` 下为主题自带的程序生成占位图，正式内容上线前应替换为实际截图。
 - 空站可正常构建：无任何文章时 `/colophon` 不再因取「开站于」日期而报错，folio 会省略该段。但栏目页与首页为空属预期状态，采集开始后会自然填充。
-- 子目录 `site/.github/workflows/ci.yml` 不会被 GitHub Actions 执行（Actions 只读取仓库根 `.github/workflows/`）。若需 CI 生效，需将其迁移到仓库根；本地校验命令见上。
+- CI 位于仓库根 `.github/workflows/ci.yml`（`site/**` 变更或 PR 触发），执行类型检查、lint、对比度、测试、构建、Lighthouse 与站内链接检查；部署流程在构建前额外跑类型检查、lint 与对比度。

@@ -48,6 +48,11 @@ jobs:
         run: pnpm install --frozen-lockfile
         working-directory: site
 
+      # 类型、lint、对比度是毫秒级门槛，直接挡在部署前；测试与 Lighthouse 由 ci.yml 负责。
+      - name: Check site
+        run: pnpm check && pnpm lint && pnpm check:contrast
+        working-directory: site
+
       - name: Build site
         run: pnpm build
         working-directory: site

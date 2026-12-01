@@ -10,6 +10,10 @@ on:
     paths:
       - 'site/**'
       - '.github/workflows/ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   check:
@@ -19,15 +23,20 @@ jobs:
         working-directory: site
     steps:
       - uses: actions/checkout@v7
+      # pnpm 必须先装好：setup-node 的 pnpm 缓存会在 PATH 中查找 pnpm。
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.34.5
       - uses: actions/setup-node@v7
         with:
           node-version-file: site/.nvmrc
-      - name: Install pnpm from packageManager
-        run: npm i -g "$(node -p "require('./site/package.json').packageManager.split('+')[0]")"
+          cache: pnpm
+          cache-dependency-path: site/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
       - run: pnpm lint
       - run: pnpm check:contrast
+      - run: pnpm test
       - run: pnpm build
         env:
           SITE_URL: https://yuangames.github.io
