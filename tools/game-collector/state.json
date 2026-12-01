@@ -1960,20 +1960,116 @@
       "title": "GTA 4",
       "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable"
     },
+    "14450": {
+      "count": 0,
+      "title": "ГТА 6",
+      "reason": "重新入队：Steam 解析失败",
+      "transient": true
+    },
+    "16624": {
+      "count": 0,
+      "title": "Diablo 2: Resurrected",
+      "reason": "重新入队：Steam 解析失败",
+      "transient": true
+    },
+    "28079": {
+      "count": 0,
+      "title": "PC Building Simulator 2",
+      "reason": "重新入队：Steam 解析失败",
+      "transient": true
+    },
     "219990": {
       "count": 1,
       "title": "Grim Dawn",
       "reason": "name-cn,description,简介待审：translation-unavailable"
+    },
+    "227300": {
+      "count": 0,
+      "title": "Euro Truck Simulator 2",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
     },
     "239140": {
       "count": 1,
       "title": "Dying Light",
       "reason": "description,简介待审：translation-unavailable"
     },
+    "261550": {
+      "count": 0,
+      "title": "Mount and Blade 2: Bannerlord",
+      "reason": "重新入队：name-cn,description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "271590": {
+      "count": 0,
+      "title": "Grand Theft Auto 5",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "275850": {
+      "count": 0,
+      "title": "No Man's Sky",
+      "reason": "重新入队：pc-recommended,description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "292030": {
+      "count": 0,
+      "title": "The Witcher 3: Wild Hunt - Remastered",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "294100": {
+      "count": 0,
+      "title": "RimWorld",
+      "reason": "重新入队：pc-recommended,description,简介待审：translation-unavailable",
+      "transient": true
+    },
     "377160": {
       "count": 2,
       "title": "Fallout 4",
       "reason": "description,简介待审：translation-unavailable"
+    },
+    "412020": {
+      "count": 0,
+      "title": "Metro Exodus: Gold Edition",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "427520": {
+      "count": 0,
+      "title": "Factorio",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "451340": {
+      "count": 0,
+      "title": "Gold Mining Simulator",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "534380": {
+      "count": 0,
+      "title": "Dying Light 2: Stay Human",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "976310": {
+      "count": 0,
+      "title": "Mortal Kombat 11: Ultimate Edition",
+      "reason": "重新入队：pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1091500": {
+      "count": 0,
+      "title": "Cyberpunk 2077",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1174180": {
+      "count": 0,
+      "title": "Red Dead Redemption 2",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
     },
     "1196590": {
       "count": 2,
@@ -1981,9 +2077,16 @@
       "reason": "pc-minimum,pc-recommended,description,简介待审：translation-unavailable"
     },
     "1222670": {
-      "count": 1,
-      "title": "The Sims 4",
-      "reason": "name-cn,description,简介待审：translation-unavailable"
+      "count": 0,
+      "title": "Симс 4",
+      "reason": "重新入队：name-cn,description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1245620": {
+      "count": 0,
+      "title": "Elden Ring",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
     },
     "1259420": {
       "count": 2,
@@ -1995,174 +2098,65 @@
       "title": "Forza Horizon 4",
       "reason": "description,简介待审：translation-unavailable"
     },
+    "1332010": {
+      "count": 0,
+      "title": "Stray",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1348661": {
+      "count": 0,
+      "title": "Hearts of Iron 4",
+      "reason": "重新入队：name-cn,description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1465360": {
+      "count": 0,
+      "title": "SnowRunner",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1551360": {
+      "count": 0,
+      "title": "Forza Horizon 5",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1593500": {
+      "count": 0,
+      "title": "God of War (2022)",
+      "reason": "重新入队：name-cn,description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1643320": {
+      "count": 0,
+      "title": "STALKER 2: Heart of Chornobyl",
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "1817070": {
+      "count": 0,
+      "title": "Marvel's Spider-Man Remastered",
+      "reason": "重新入队：name-cn,description,简介待审：translation-unavailable",
+      "transient": true
+    },
     "2000950": {
       "count": 2,
       "title": "Call of Duty: Modern Warfare 2019",
       "reason": "name-cn,description,简介待审：translation-unavailable"
-    }
-  },
-  "abandoned": {
-    "14450": {
-      "count": 3,
-      "title": "ГТА 6",
-      "reason": "Steam 解析失败",
-      "abandonedAt": "2026-11-29"
-    },
-    "16624": {
-      "count": 3,
-      "title": "Diablo 2: Resurrected",
-      "reason": "Steam 解析失败",
-      "abandonedAt": "2026-11-30"
-    },
-    "28079": {
-      "count": 3,
-      "title": "PC Building Simulator 2",
-      "reason": "Steam 解析失败",
-      "abandonedAt": "2026-11-29"
-    },
-    "227300": {
-      "count": 3,
-      "title": "Euro Truck Simulator 2",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "261550": {
-      "count": 3,
-      "title": "Mount and Blade 2: Bannerlord",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "271590": {
-      "count": 3,
-      "title": "Grand Theft Auto 5",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "275850": {
-      "count": 3,
-      "title": "No Man's Sky",
-      "reason": "pc-recommended,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "292030": {
-      "count": 3,
-      "title": "The Witcher 3: Wild Hunt - Remastered",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "294100": {
-      "count": 3,
-      "title": "RimWorld",
-      "reason": "pc-recommended,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "412020": {
-      "count": 3,
-      "title": "Metro Exodus: Gold Edition",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "427520": {
-      "count": 3,
-      "title": "Factorio",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "451340": {
-      "count": 3,
-      "title": "Gold Mining Simulator",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "534380": {
-      "count": 3,
-      "title": "Dying Light 2: Stay Human",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "976310": {
-      "count": 3,
-      "title": "Mortal Kombat 11: Ultimate Edition",
-      "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "1091500": {
-      "count": 3,
-      "title": "Cyberpunk 2077",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "1174180": {
-      "count": 3,
-      "title": "Red Dead Redemption 2",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "1222670": {
-      "count": 3,
-      "title": "Симс 4",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "1245620": {
-      "count": 3,
-      "title": "Elden Ring",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "1332010": {
-      "count": 3,
-      "title": "Stray",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "1348661": {
-      "count": 3,
-      "title": "Hearts of Iron 4",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "1465360": {
-      "count": 3,
-      "title": "SnowRunner",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "1551360": {
-      "count": 3,
-      "title": "Forza Horizon 5",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "1593500": {
-      "count": 3,
-      "title": "God of War (2022)",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
-    },
-    "1643320": {
-      "count": 3,
-      "title": "STALKER 2: Heart of Chornobyl",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
-    },
-    "1817070": {
-      "count": 3,
-      "title": "Marvel's Spider-Man Remastered",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-29"
     },
     "2208920": {
-      "count": 3,
+      "count": 0,
       "title": "Assassins Creed Valhalla",
-      "reason": "description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
+      "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
     },
     "2369390": {
-      "count": 3,
+      "count": 0,
       "title": "Far Cry 6",
-      "reason": "name-cn,description,简介待审：translation-unavailable",
-      "abandonedAt": "2026-11-30"
+      "reason": "重新入队：name-cn,description,简介待审：translation-unavailable",
+      "transient": true
     }
-  }
+  },
+  "abandoned": {}
 }

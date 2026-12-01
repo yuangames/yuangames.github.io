@@ -1966,8 +1966,9 @@ test('每日运行优先补偿待重试条目并在发布成功后销账', async
   assert.equal(state.retry['2'], undefined);
 });
 
-test('连续失败保留旧文章，第三次记录原因并停止后续尝试', async () => {
+test('连续失败保留旧文章：暂时性失败不弃用，永久性失败第三次放弃', async () => {
   for (const kind of ['missing-fields', 'translation', 'images']) {
+    const transient = kind !== 'images';
     const old = completeGame({ appid: '10', sourceId: '1', nameCn: '旧游戏', nameEn: 'Old Game', storeUrl: 'https://store.steampowered.com/app/10/' });
     const failed = kind === 'translation'
       ? { ...old, descriptionStatus: 'pending-review', descriptionReviewReason: 'translation-request-failed' }
@@ -1978,29 +1979,42 @@ test('连续失败保留旧文章，第三次记录原因并停止后续尝试',
       retry: {}, abandoned: {}, aliases: { '1': '10' },
     };
     const report = buildCandidateReport([{ ...failed, confirmed3A: true }]);
+    const failingOptions = {
+      resolveGame: async () => failed,
+      fetchImages: async () => { throw new Error('logo.webp 缺图'); },
+      sleep: async () => {},
+    };
     for (let round = 1; round <= 3; round += 1) {
-      const result = await runDaily(report, [failed], state, { confirmed: {}, pending: {} }, {
-        resolveGame: async () => failed,
-        fetchImages: async () => { throw new Error('logo.webp 缺图'); },
-        sleep: async () => {},
-      });
+      const result = await runDaily(report, [failed], state, { confirmed: {}, pending: {} }, failingOptions);
       assert.equal(result.failed, 1, `${kind} round ${round}: ${JSON.stringify(result)}`);
-      if (round < 3) {
+      if (transient) {
+        assert.equal(state.retry['10'].count, 0, `${kind} round ${round}`);
+        assert.equal(state.retry['10'].transient, true);
+        assert.equal(result.abandoned, 0);
+        assert.deepEqual(Object.keys(state.abandoned), []);
+      } else if (round < 3) {
         assert.equal(state.retry['10'].count, round);
         assert.deepEqual(Object.keys(state.abandoned), []);
       } else {
         assert.equal(result.abandoned, 1);
         assert.equal(state.retry['10'], undefined);
-        assert.match(state.abandoned['10'].reason, kind === 'translation' ? /translation-request-failed/ : kind === 'missing-fields' ? /steam-rating/ : /logo\.webp/);
+        assert.match(state.abandoned['10'].reason, /logo\.webp/);
       }
       assert.equal(state.games['10'].hash, hashGame(old));
       assert.equal(state.games['10'].file, 'game-old-game.md');
     }
-    const afterAbandon = await runDaily(report, [failed], state, { confirmed: {}, pending: {} }, {
-      resolveGame: async () => { throw new Error('放弃条目不应再次解析'); },
-    });
-    assert.equal(afterAbandon.failed, 0);
-    assert.equal(afterAbandon.abandoned, 0);
+    if (transient) {
+      // 暂时性失败不会停止重试，也不会留下弃用记录。
+      const again = await runDaily(report, [failed], state, { confirmed: {}, pending: {} }, failingOptions);
+      assert.equal(again.failed, 1, `${kind} 暂时性失败不应停止重试`);
+      assert.deepEqual(Object.keys(state.abandoned), []);
+    } else {
+      const afterAbandon = await runDaily(report, [failed], state, { confirmed: {}, pending: {} }, {
+        resolveGame: async () => { throw new Error('放弃条目不应再次解析'); },
+      });
+      assert.equal(afterAbandon.failed, 0);
+      assert.equal(afterAbandon.abandoned, 0);
+    }
   }
 });
 
@@ -2037,20 +2051,39 @@ test('简介待审时发布在采集图片前退出并保留旧文章', async ()
 test('解析失败按次数入队，达到阈值转放弃', () => {
   const state = { retry: {}, abandoned: {} };
   const entry = { sourceId: '9999', appid: '4242', title: 'Broken Game' };
-  // 前两次只入队，不放弃。
-  assert.equal(recordFailure(state, entry, 'Steam 解析失败'), false);
+  const reason = '图片采集失败：缺少 logo.webp';
+  // 前两次只入队，不放弃。只有永久性失败才累计次数。
+  assert.equal(recordFailure(state, entry, reason), false);
   assert.equal(state.aliases['9999'], '4242');
-  assert.equal(recordFailure(state, entry, 'Steam 解析失败'), false);
+  assert.equal(recordFailure(state, entry, reason), false);
   assert.equal(state.retry['4242'].count, 2);
   assert.deepEqual(Object.keys(state.abandoned), []);
   // 第三次触发放弃并留下原因。
-  assert.equal(recordFailure(state, entry, 'Steam 解析失败'), true);
+  assert.equal(recordFailure(state, entry, reason), true);
   assert.equal(state.retry['4242'], undefined);
-  assert.equal(state.abandoned['4242'].reason, 'Steam 解析失败');
+  assert.equal(state.abandoned['4242'].reason, reason);
   assert.equal(state.abandoned['4242'].count, MAX_RETRIES);
   // 成功后销账。
   clearRetry(state, { sourceId: '1', appid: '7' });
   state.retry['7'] = { count: 1 };
   clearRetry(state, { sourceId: '1', appid: '7' });
   assert.equal(state.retry['7'], undefined);
+});
+
+test('暂时性失败只登记原因，不累计弃用次数', () => {
+  const state = { retry: {}, abandoned: {} };
+  const entry = { appid: '5150', title: 'Transient Game' };
+  for (let i = 0; i < 5; i += 1) {
+    assert.equal(recordFailure(state, entry, 'description,简介待审：translation-unavailable'), false);
+  }
+  assert.equal(state.retry['5150'].count, 0);
+  assert.equal(state.retry['5150'].transient, true);
+  assert.equal(state.abandoned['5150'], undefined);
+  // Steam 解析失败同样视为暂时性。
+  assert.equal(recordFailure(state, entry, 'Steam 解析失败'), false);
+  assert.equal(state.retry['5150'].count, 0);
+  // 之后遇到永久性失败，才从零开始累计。
+  assert.equal(recordFailure(state, entry, '图片采集失败：缺少 logo.webp'), false);
+  assert.equal(state.retry['5150'].count, 1);
+  assert.equal(state.retry['5150'].transient, undefined);
 });

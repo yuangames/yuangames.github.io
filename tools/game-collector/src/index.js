@@ -85,13 +85,31 @@ const gameKey = (game) => String(game.appid ?? game.sourceId);
 /** 连续失败达到阈值即转入放弃清单，避免同一款游戏每轮都白试。 */
 export const MAX_RETRIES = 3;
 
-/** 记录一次解析失败；返回 true 表示已放弃该条目。 */
+/**
+ * 暂时性失败：换一轮或外部依赖恢复后可能自愈，不累计弃用次数。
+ * 覆盖 LLM 翻译、Steam 评分暂为 0、源站临时缺字段与网络类错误。
+ */
+export const TRANSIENT_FAILURE_PATTERN =
+  /translation-unavailable|translation-request-failed|name-cn|language-(?:interface|subtitles|audio)|steam-rating|steam-review-count|pc-(?:minimum|recommended)|source-(?:version|updated-at|url)|Steam 解析失败|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|socket hang up|fetch failed|HTTP (?:429|5\d\d)/;
+
+export const isTransientFailure = (reason = '') => TRANSIENT_FAILURE_PATTERN.test(String(reason));
+
+/** 记录一次解析失败；返回 true 表示已放弃该条目。暂时性失败只登记原因，不计入弃用。 */
 export function recordFailure(state, entry, reason) {
   state.retry ??= {};
   state.abandoned ??= {};
   state.aliases ??= {};
   const key = gameKey(entry);
   if (entry.sourceId) state.aliases[entry.sourceId] = key;
+  if (isTransientFailure(reason)) {
+    state.retry[key] = {
+      count: state.retry[key]?.count ?? 0,
+      title: entry.title ?? entry.nameCn ?? key,
+      reason,
+      transient: true,
+    };
+    return false;
+  }
   const attempt = (state.retry[key]?.count ?? 0) + 1;
   state.retry[key] = { count: attempt, title: entry.title ?? entry.nameCn ?? key, reason };
   if (attempt >= MAX_RETRIES) {

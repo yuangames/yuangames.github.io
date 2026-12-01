@@ -12,6 +12,7 @@ import { fetchSteamDetails, normalizeSteamData } from './steam.js';
 import { getChannel } from './channels/index.js';
 import { runDemoPipeline } from './demo.js';
 import { runOutcome } from './run-outcome.js';
+import { appendFile } from 'node:fs/promises';
 
 /** 抓取模块接口（03 实现）：给定系列条目，返回多页正文材料或抛出错误。缺失时优雅降级。 */
 async function loadFetcher() {
@@ -177,6 +178,11 @@ async function main() {
   const unseeded = skipped.filter((item) => item.config).length;
   const outcome = runOutcome({ planned: queue.length, published, unseeded });
   console.log(`[run] ${outcome.message}`);
+  if (outcome.idle) {
+    console.log(`::warning::${outcome.message}`);
+    const summary = process.env.GITHUB_STEP_SUMMARY;
+    if (summary) await appendFile(summary, `### 攻略采集空闲\n\n${outcome.message}\n`);
+  }
   if (!outcome.ok) process.exitCode = 1;
 }
 

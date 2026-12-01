@@ -100,7 +100,8 @@ jobs:
         working-directory: tools/trainer-collector
         env:
           DRY_RUN_INPUT: ${{ inputs.dry_run }}
-          LIMIT_INPUT: ${{ inputs.limit }}
+          # 仓库变量给周更定档；手动触发的 limit 优先。
+          LIMIT_INPUT: ${{ inputs.limit || vars.COLLECTOR_TRAINER_LIMIT }}
         run: |
           set -euo pipefail
           ARGS=()
