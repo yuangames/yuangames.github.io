@@ -58,7 +58,10 @@ languages: ${JSON.stringify({ interface: ['简体中文'], audio: [], subtitles:
   const articleHtml = html.split(/<section[^>]*aria-labelledby="reading"/)[0];
   assert.equal((articleHtml.match(/<img\b/g) ?? []).length, 6);
   const galleryTags = articleHtml.match(/<img\b[^>]*>/g) ?? [];
-  assert.ok(galleryTags.every((tag) => /src="\/_astro\/[^"]+\.webp"/.test(tag)));
+  const [coverTag, ...galleryOnly] = galleryTags;
+  // 头图用 AVIF（与其它详情页一致），Logo 与四张截图保持站内 WebP。
+  assert.match(coverTag, /src="\/_astro\/[^"]+\.avif"/);
+  assert.ok(galleryOnly.every((tag) => /src="\/_astro\/[^"]+\.webp"/.test(tag)));
   assert.ok(galleryTags.every((tag) => /alt="[^"]*[一-鿿][^"]*"/.test(tag)));
   const positions = [
     'alt="画廊测试封面"', '<h1', 'alt="画廊测试游戏 Logo"',
