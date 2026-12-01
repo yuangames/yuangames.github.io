@@ -4,7 +4,28 @@ import tailwindcss from '@tailwindcss/vite';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import icon from 'astro-icon';
+import { readFileSync, readdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
 import { site } from './src/config.ts';
+
+// 构建期算出「还没有任何非草稿文章」的栏目：这些栏目页暂不进 sitemap（页面本身仍可访问）。
+const contentDir = fileURLToPath(new URL('./src/content/', import.meta.url));
+const withArticles = new Set();
+try {
+  for (const file of readdirSync(path.join(contentDir, 'articles'))) {
+    if (!/\.(md|mdx)$/.test(file)) continue;
+    const text = readFileSync(path.join(contentDir, 'articles', file), 'utf8');
+    if (/^draft:\s*true\b/m.test(text)) continue;
+    const desk = /^desk:\s*['"]?([a-z0-9-]+)['"]?/m.exec(text)?.[1];
+    if (desk) withArticles.add(desk);
+  }
+} catch {}
+const emptyDesks = new Set();
+try {
+  const desks = JSON.parse(readFileSync(path.join(contentDir, 'desks.json'), 'utf8'));
+  for (const desk of desks) if (!withArticles.has(desk.id)) emptyDesks.add(desk.id);
+} catch {}
 
 // https://astro.build/config
 export default defineConfig({
@@ -14,11 +35,11 @@ export default defineConfig({
     mdx(),
     sitemap({
       filter: (page) => {
-        if (page.endsWith('/styleguide/')) return false;
-        // A continuation page sits at /<desk>/<series>/<n>/; the series is already listed by
-        // its first page, so the numbered routes stay out of the sitemap.
         const segments = new URL(page).pathname.split('/').filter(Boolean);
-        return !(segments.length >= 3 && /^\d+$/.test(segments[segments.length - 1]));
+        if (segments[0] === 'styleguide') return false;
+        // 空栏目在出现首篇内容前不进 sitemap；续页则全部收录。
+        if (segments.length === 1 && emptyDesks.has(segments[0])) return false;
+        return true;
       },
     }),
     icon(),

@@ -164,7 +164,7 @@ images: ${JSON.stringify(images)}
 
   // 页面顺序：所属游戏 → 作者 → 下载信息 → 版本 → 简介 → 来源地址。
   const order = [
-    'href="/games/game-factorio"',
+    'href="/games/game-factorio/"',
     '测试作者',
     '百度网盘',
     '版本</dt>',

@@ -1,6 +1,7 @@
 // 全站搜索索引：每个已发布条目一条，供导航栏的 Ctrl+K 搜索框在浏览器端过滤。
 // 只在构建时生成一次，落在 /search-index.json。
 import { getCollection } from 'astro:content';
+import { articleHref, seriesHref } from '../lib/content';
 
 export async function GET() {
   const [articles, desks] = await Promise.all([getCollection('articles'), getCollection('desks')]);
@@ -11,9 +12,7 @@ export async function GET() {
       const desk = article.data.desk.id;
       const name = deskName.get(desk) ?? desk;
       const series = article.data.series;
-      const href = series
-        ? `/${desk}/${series}${(article.data.page ?? 1) > 1 ? `/${article.data.page}` : ''}`
-        : `/${desk}/${article.id}`;
+      const href = series ? seriesHref(article, article.data.page ?? 1) : articleHref(article);
       return {
         title: article.data.title,
         deck: article.data.deck,

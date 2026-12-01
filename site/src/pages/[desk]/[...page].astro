@@ -40,10 +40,22 @@ export const getStaticPaths = (async ({ paginate }) => {
 const { page, desk, span } = Astro.props;
 const ui = t(Astro.currentLocale ?? site.locale);
 const empty = page.data.length === 0;
-const folio = `${span} · ${ui.pageOf(page.currentPage, page.lastPage)}`;
+const pageLabel = ui.pageOf(page.currentPage, page.lastPage);
+// 空栏目直接印 0 篇，不把空 span 拼成“ · 第 1 页”。
+const folio = [span, pageLabel].filter(Boolean).join(' · ');
+const title = page.currentPage > 1 ? `${desk.data.name} · ${pageLabel}` : desk.data.name;
+const description =
+  page.currentPage > 1
+    ? `${desk.data.blurb ?? desk.data.name}（${pageLabel}）`
+    : desk.data.blurb;
 ---
 
-<Base title={desk.data.name} description={desk.data.blurb} image={page.data[0]?.data.hero}>
+<Base
+  title={title}
+  description={description}
+  image={page.data[0]?.data.hero}
+  noindex={empty}
+>
   <div class="max-w-article mx-auto px-4 pt-10 sm:pt-16">
     <div class="flex flex-wrap items-baseline gap-x-6 gap-y-1 border-b-2 border-current pb-2">
       <h1 class="font-ui text-3xl font-black tracking-[-0.035em] uppercase">

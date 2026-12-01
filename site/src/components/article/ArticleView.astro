@@ -94,10 +94,11 @@ const url = (path: string) => new URL(path, Astro.site).href;
 
 const jsonLd = [
   {
-    '@type': 'NewsArticle',
+    '@type': item.desk.id === 'news' ? 'NewsArticle' : 'Article',
     headline: item.data.title,
     description: standfirst,
     datePublished: item.data.date.toISOString(),
+    dateModified: new Date(item.data.contentUpdatedAt ?? item.data.date).toISOString(),
     image: url(await shareCard(item.data.hero)),
     author: authors.map((author) => ({ '@type': 'Person', name: author.data.name })),
     articleSection: item.desk.data.name,
@@ -107,8 +108,8 @@ const jsonLd = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: site.name, item: url('/') },
-      { '@type': 'ListItem', position: 2, name: item.desk.data.name, item: url(href) },
-      { '@type': 'ListItem', position: 3, name: item.data.title },
+      { '@type': 'ListItem', position: 2, name: item.desk.data.name, item: url(deskHref(item.desk.id)) },
+      { '@type': 'ListItem', position: 3, name: item.data.title, item: url(item.href) },
     ],
   },
 ];

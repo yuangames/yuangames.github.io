@@ -21,15 +21,15 @@ export const getArticles = async (filter?: (article: Article) => boolean) =>
 export const getDesks = async () =>
   (await getCollection('desks')).sort((a, b) => a.data.order - b.data.order);
 
-export const deskHref = (desk: string) => `/${desk}`;
+export const deskHref = (desk: string) => `/${desk}/`;
 /** A desk id is the route segment and a filename is the slug, so the path needs no third field. */
-export const articleHref = (article: Article) => `/${article.data.desk.id}/${article.id}`;
+export const articleHref = (article: Article) => `/${article.data.desk.id}/${article.id}/`;
 /**
  * Page one of a series opens at /<desk>/<series> and its continuations hang a page number off
  * it. Only page one may omit the number, or two routes would claim the same URL.
  */
 export const seriesHref = (article: Article, page?: number) =>
-  `/${article.data.desk.id}/${article.data.series}${page && page > 1 ? `/${page}` : ''}`;
+  `/${article.data.desk.id}/${article.data.series}${page && page > 1 ? `/${page}` : ''}/`;
 
 /**
  * Every page of the series an article belongs to, in reading order. The collection is read

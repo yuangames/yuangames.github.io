@@ -21,18 +21,18 @@ export const site = {
 export const nav = {
   header: [
     { label: '首页', href: '/' },
-    { label: '游戏库', href: '/games' },
-    { label: '攻略', href: '/guides' },
-    { label: 'MOD', href: '/mods' },
-    { label: '修改器', href: '/trainers' },
-    { label: '关于', href: '/colophon' },
+    { label: '游戏库', href: '/games/' },
+    { label: '攻略', href: '/guides/' },
+    { label: 'MOD', href: '/mods/' },
+    { label: '修改器', href: '/trainers/' },
+    { label: '关于', href: '/colophon/' },
   ],
   footer: [
     {
       title: '更多',
       links: [
-        { label: '关于本站', href: '/colophon' },
-        { label: '反馈', href: '/feedback' },
+        { label: '关于本站', href: '/colophon/' },
+        { label: '反馈', href: '/feedback/' },
       ],
     },
   ],

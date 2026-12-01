@@ -84,7 +84,7 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
                    nothing to give. design-tells-ignore */
                 class="hover:text-primary aria-[current=page]:text-primary aria-[current=page]:border-current border-b-2 border-transparent no-underline"
                 href={item.href}
-                aria-current={path === item.href ? 'page' : undefined}
+                aria-current={path === (item.href.replace(/\/+$/, '') || '/') ? 'page' : undefined}
               >
                 {item.label}
               </a>
