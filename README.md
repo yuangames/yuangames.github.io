@@ -106,7 +106,7 @@ pnpm collect                 # 正式运行，写入文章与图片并更新 sta
 pnpm collect -- --dry-run    # 只演算，不落盘
 ```
 
-GitHub Actions 每周一自动执行一次（`.github/workflows/collect.yml`，UTC 周日 16:17 / 北京周一 00:17），周二同一时间自动补跑（仅当周一运行失败或缺失时）；也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用仓库变量 `COLLECTOR_LIST_PAGES` 调整），默认最多**发布或更新 10 篇**；限额不缩小扫描范围，但未发布候选的深度解析只按剩余额度进行。流水线为：
+GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17）；也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用仓库变量 `COLLECTOR_LIST_PAGES` 调整），默认最多**发布或更新 10 篇**；限额不缩小扫描范围，但未发布候选的深度解析只按剩余额度进行。流水线为：
 
 ```
 TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC 与候选分类 → Steam 元数据
