@@ -1,12 +1,12 @@
 ---
-title: "Stellaris"
-deck: "23 Mar 2020 Stellaris Trainer FLiNG Trainer 178 25 Options · Game Version: 2.3.0-v4.4.4+ · Last Updated: 2026.06.26"
+title: "Stellaris 修改器"
+deck: "FLiNG 制作的《Stellaris》修改器，版本 2.3.0-v4.4.4+，来源更新于 2026-06-26。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
-date: '2020-03-23'
+date: '2026-11-29'
 hero: '../../assets/trainers/trainer-stellaris-stellaris-trainer/cover.webp'
-heroAlt: "Stellaris修改器《Stellaris》封面图"
+heroAlt: "Stellaris 修改器封面图"
 heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
@@ -18,6 +18,6 @@ sourceUrl: "https://flingtrainer.com/trainer/stellaris-trainer/"
 modVersion: "2.3.0-v4.4.4+"
 sourceUpdatedAt: "2026-06-26"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/stellaris-trainer/"}]
-descriptionParagraphs: ["25 Options","23 Mar 2020 Stellaris Trainer FLiNG Trainer 178 25 Options · Game Version: 2.3.0-v4.4.4+ · Last Updated: 2026.06.26","Num 2 &#8211; Instant Construction/Recruit","Num 3 &#8211; Construction Ship Instant Construction","Num 4 &#8211; Instant Survey"]
+descriptionParagraphs: ["Num 2 – Instant Construction/Recruit","Num 3 – Construction Ship Instant Construction","Num 4 – Instant Survey"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/stellaris-trainer/"
 ---

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { renderTrainerArticle } from '../src/article.js';
+import { renderTrainerArticle, trainerDeck } from '../src/article.js';
 
 const trainer = (overrides = {}) => ({
   title: 'Cyberpunk 2077 Trainer',
@@ -34,4 +34,10 @@ test('站内无对应游戏时保留展示名，不产生死链', () => {
     date: '2026-11-30',
   });
   assert.match(markdown, /^game: "Cyberpunk 2077"$/m);
+});
+test('trainerDeck 只由结构化字段生成，不夹带来源元数据', () => {
+  assert.equal(
+    trainerDeck({ gameName: 'Cyberpunk 2077', modAuthor: 'FLiNG', options: 46, gameVersion: 'v1.03-v2.5+', updatedAt: '2026-10-28' }),
+    'FLiNG 制作的《Cyberpunk 2077》修改器，46 项功能，版本 v1.03-v2.5+，来源更新于 2026-10-28。',
+  );
 });

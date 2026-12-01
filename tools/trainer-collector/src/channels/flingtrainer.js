@@ -22,12 +22,38 @@ const absolute = (value, base = config.sourceBase) => {
 
 const decodeEntities = (text) =>
   String(text ?? '')
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(Number.parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
     .replace(/&quot;/g, '"')
     .replace(/&#0?39;|&apos;/g, "'")
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&');
+
+/** 页面噪声段落：jQuery 残留、整行英文元数据、纯选项行。 */
+const JUNK_PARAGRAPH =
+  /jQuery|document\.ready|\bfunction\s*\(|\bvar\s+\w+\s*=|Game Version|Last Updated|^\d+\s+Options$/i;
+const RAW_TRAINER_LINE = /\bTrainer\b[\s\S]*\bOptions\b|\bOptions\b[\s\S]*\bTrainer\b/i;
+
+export const cleanParagraph = (text) =>
+  decodeEntities(String(text ?? '')).replace(/\s+/g, ' ').trim();
+
+export const isJunkParagraph = (paragraph) =>
+  paragraph.length <= 1 || JUNK_PARAGRAPH.test(paragraph) || RAW_TRAINER_LINE.test(paragraph);
+
+export const cleanDescriptionParagraphs = (paragraphs = []) => {
+  const seen = new Set();
+  const out = [];
+  for (const raw of paragraphs) {
+    const paragraph = cleanParagraph(raw);
+    if (isJunkParagraph(paragraph) || seen.has(paragraph)) continue;
+    seen.add(paragraph);
+    out.push(paragraph);
+    if (out.length >= 3) break;
+  }
+  return out;
+};
 
 const stripTags = (html) =>
   decodeEntities(String(html ?? '').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')).trim();
@@ -112,20 +138,19 @@ export function parseDetail(html = '', pageUrl = '') {
     .replace(/<\/p\s*>/gi, '\n\n')
     .split(/\n{2,}/)
     .map((paragraph) => stripTags(paragraph))
-    .filter((paragraph) => paragraph.length > 1 && !/^(?:Download|Options|Game Version|Last Updated|Trainer|FLiNG)\b/i.test(paragraph))
-    .slice(0, 4);
+    .filter((paragraph) => paragraph.length > 1 && !/^(?:Download|Options|Game Version|Last Updated|Trainer|FLiNG)\b/i.test(paragraph));
   return {
     sourceId,
-    title,
+    title: cleanParagraph(title),
     url,
-    gameName,
+    gameName: cleanParagraph(gameName),
     gameVersion,
     options,
     publishedAt,
     updatedAt,
-    author,
+    author: cleanParagraph(author),
     cover,
-    descriptionParagraphs,
+    descriptionParagraphs: cleanDescriptionParagraphs(descriptionParagraphs),
   };
 }
 

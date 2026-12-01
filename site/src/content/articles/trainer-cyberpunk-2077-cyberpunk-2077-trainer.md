@@ -1,12 +1,12 @@
 ---
-title: "Cyberpunk 2077"
-deck: "10 Dec 2020 Cyberpunk 2077 Trainer FLiNG Trainer 1,614 46 Options · Game Version: Steam Epic Games Store GOG Xbox/Game Pass v1.03-v2.5+ · Last Updated: 2026.10.28"
+title: "Cyberpunk 2077 修改器"
+deck: "FLiNG 制作的《Cyberpunk 2077》修改器，版本 v1.03-v2.5+，来源更新于 2026-10-28。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
-date: '2020-12-10'
+date: '2026-11-29'
 hero: '../../assets/trainers/trainer-cyberpunk-2077-cyberpunk-2077-trainer/cover.webp'
-heroAlt: "Cyberpunk 2077修改器《Cyberpunk 2077》封面图"
+heroAlt: "Cyberpunk 2077 修改器封面图"
 heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
@@ -18,6 +18,6 @@ sourceUrl: "https://flingtrainer.com/trainer/cyberpunk-2077-trainer-16095388215/
 modVersion: "v1.03-v2.5+"
 sourceUpdatedAt: "2026-10-28"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/cyberpunk-2077-trainer-16095388215/"}]
-descriptionParagraphs: ["46 Options","10 Dec 2020 Cyberpunk 2077 Trainer FLiNG Trainer 1,614 46 Options · Game Version: Steam Epic Games Store GOG Xbox/Game Pass v1.03-v2.5+ · Last Updated: 2026.10.28","Num 2 &#8211; Infinite Stamina","Num 3 &#8211; Infinite Items/Ammo jQuery(\"document\").ready(function(){ toolTips('.tooltip_post_id_custom_b2d7ffabaa2b02f7b0814821b84b6a0a','Takes effect when item\\/ammo quantity decreases\\.","Only works for item quantity greater than 1 and less than 9999\\."]
+descriptionParagraphs: ["Num 2 – Infinite Stamina","Only works for item quantity greater than 1 and less than 9999\\."]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/cyberpunk-2077-trainer-16095388215/"
 ---

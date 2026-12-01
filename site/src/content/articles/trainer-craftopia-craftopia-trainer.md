@@ -1,12 +1,12 @@
 ---
-title: "Craftopia"
-deck: "10 Sep 2020 Craftopia Trainer FLiNG Trainer 68 21 Options · Game Version: Early Access+ · Last Updated: 2026.07.14"
+title: "Craftopia 修改器"
+deck: "FLiNG 制作的《Craftopia》修改器，版本 Early Access+，来源更新于 2026-07-14。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
-date: '2020-09-10'
+date: '2026-11-29'
 hero: '../../assets/trainers/trainer-craftopia-craftopia-trainer/cover.webp'
-heroAlt: "Craftopia修改器《Craftopia》封面图"
+heroAlt: "Craftopia 修改器封面图"
 heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
@@ -18,6 +18,6 @@ sourceUrl: "https://flingtrainer.com/trainer/craftopia-trainer/"
 modVersion: "Early Access+"
 sourceUpdatedAt: "2026-07-14"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/craftopia-trainer/"}]
-descriptionParagraphs: ["21 Options","10 Sep 2020 Craftopia Trainer FLiNG Trainer 68 21 Options · Game Version: Early Access+ · Last Updated: 2026.07.14","Num 2 &#8211; Infinite Life","Num 3 &#8211; Infinite Mana","Num 4 &#8211; Infinite Stamina"]
+descriptionParagraphs: ["Num 2 – Infinite Life","Num 3 – Infinite Mana","Num 4 – Infinite Stamina"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/craftopia-trainer/"
 ---

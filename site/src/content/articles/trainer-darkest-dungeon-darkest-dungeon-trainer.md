@@ -1,12 +1,12 @@
 ---
-title: "Darkest Dungeon"
-deck: "07 Jun 2020 Darkest Dungeon Trainer FLiNG Trainer 37 14 Options · Game Version: v13287-v27868+ · Last Updated: 2026.08.25"
+title: "Darkest Dungeon 修改器"
+deck: "FLiNG 制作的《Darkest Dungeon》修改器，版本 v13287-v27868+，来源更新于 2026-08-25。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
-date: '2020-06-07'
+date: '2026-11-29'
 hero: '../../assets/trainers/trainer-darkest-dungeon-darkest-dungeon-trainer/cover.webp'
-heroAlt: "Darkest Dungeon修改器《Darkest Dungeon》封面图"
+heroAlt: "Darkest Dungeon 修改器封面图"
 heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
@@ -18,6 +18,6 @@ sourceUrl: "https://flingtrainer.com/trainer/darkest-dungeon-trainer/"
 modVersion: "v13287-v27868+"
 sourceUpdatedAt: "2026-08-25"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/darkest-dungeon-trainer/"}]
-descriptionParagraphs: ["14 Options","07 Jun 2020 Darkest Dungeon Trainer FLiNG Trainer 37 14 Options · Game Version: v13287-v27868+ · Last Updated: 2026.08.25","Num 2 &#8211; Zero Stress","Num 3 &#8211; Maximum Light","Num 4 &#8211; Items Won&#8217;t Decrease"]
+descriptionParagraphs: ["Num 2 – Zero Stress","Num 3 – Maximum Light","Num 4 – Items Won’t Decrease"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/darkest-dungeon-trainer/"
 ---

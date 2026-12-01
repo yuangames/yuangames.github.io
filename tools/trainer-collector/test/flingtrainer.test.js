@@ -33,6 +33,23 @@ test('parseDetail extracts fields and date', () => {
   assert.ok(detail.descriptionParagraphs.length > 0);
 });
 
+test('parseDetail 解码数字实体并丢弃元数据与脚本噪声', () => {
+  const html = `
+<h1>Hero&#8217;s Adventure Trainer</h1>
+<span>46 Options · Game Version: v1 · Last Updated: 26 Nov 2026</span>
+<div class="entry-content">
+  <p>Num 2 &#8211; Infinite Health</p>
+  <p>10 Dec 2020 Hero Trainer FLiNG Trainer 46 Options · Game Version: v1 · Last Updated: 26 Nov 2026</p>
+  <p>jQuery(document).ready(function(){ var x = 1; });</p>
+</div>
+</div>
+`;
+  const detail = parseDetail(html, 'https://flingtrainer.com/trainer/hero/');
+  assert.equal(detail.gameName, 'Hero’s Adventure');
+  assert.ok(detail.descriptionParagraphs.includes('Num 2 – Infinite Health'));
+  assert.ok(!detail.descriptionParagraphs.some((p) => /jQuery|Game Version|Trainer.*Options/i.test(p)));
+});
+
 test('download link is page type and quality gate passes', () => {
   const link = trainerDownloadLink({ url: 'https://flingtrainer.com/trainer/x/' });
   assert.equal(link.type, 'page');

@@ -4,7 +4,7 @@ import { config } from './config.js';
 import { fetchText } from './http.js';
 import { listUrl, parseList, parseDetail } from './channels/flingtrainer.js';
 import { trainerDownloadLink } from './download.js';
-import { renderTrainerArticle, writeArticle, slugify } from './article.js';
+import { renderTrainerArticle, trainerDeck, writeArticle, slugify } from './article.js';
 import { fetchTrainerCover } from './images.js';
 import { trainerQualityReasons } from './quality.js';
 import { hashTrainer, loadState, saveState, trainerKey } from './state.js';
@@ -56,8 +56,14 @@ async function collectCandidates(pages) {
 const buildTrainer = (detail, cover, gameSlug = '') => {
   const downloadLinks = [trainerDownloadLink({ url: detail.url })].filter(Boolean);
   return {
-    title: detail.title.replace(/\s*Trainer\s*$/i, ''),
-    deck: detail.descriptionParagraphs[0] || `${detail.gameName} 修改器`,
+    title: `${detail.gameName} 修改器`,
+    deck: trainerDeck({
+      gameName: detail.gameName,
+      modAuthor: detail.author,
+      options: detail.options,
+      gameVersion: detail.gameVersion,
+      updatedAt: detail.updatedAt,
+    }),
     gameName: detail.gameName,
     gameSlug,
     modAuthor: detail.author || 'FLiNG',
@@ -67,10 +73,7 @@ const buildTrainer = (detail, cover, gameSlug = '') => {
     sourceUpdatedAt: detail.updatedAt || detail.publishedAt || '',
     publishedAt: detail.publishedAt,
     downloadLinks,
-    descriptionParagraphs: [
-      ...(detail.options ? [`${detail.options} Options`] : []),
-      ...detail.descriptionParagraphs,
-    ].slice(0, 5),
+    descriptionParagraphs: detail.descriptionParagraphs.slice(0, 3),
     descriptionSourceUrl: detail.url,
     cover,
   };
@@ -137,7 +140,8 @@ async function main() {
         report.skipped.push({ sourceId: candidate.sourceId, reasons: ['cover-missing'] });
         continue;
       }
-      const date = detail.publishedAt || today();
+      // 站点 `date` 统一为收录日；来源发布日期只用于本轮的补库排序。
+      const date = today();
       await writeArticle(slug, renderTrainerArticle({ trainer, slug, date }));
       state.trainers[trainerKey(candidate.sourceId)] = {
         sourceId: candidate.sourceId,

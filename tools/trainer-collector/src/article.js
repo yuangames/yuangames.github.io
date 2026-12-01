@@ -17,9 +17,18 @@ export const slugify = (text, fallback = '') => {
 
 const imagePath = (slug, file) => `../../assets/trainers/${slug}/${file}`;
 
+/** 简介统一由结构化字段生成，避免把来源页的英文元数据行当正文。 */
+export const trainerDeck = ({ gameName, modAuthor, options = 0, gameVersion = '', updatedAt = '' }) => {
+  const parts = [`${modAuthor || 'FLiNG'} 制作的《${gameName}》修改器`];
+  if (options > 0) parts.push(`${options} 项功能`);
+  if (gameVersion) parts.push(`版本 ${gameVersion}`);
+  if (updatedAt) parts.push(`来源更新于 ${updatedAt}`);
+  return `${parts.join('，')}。`;
+};
+
 export function renderTrainerArticle({ trainer, slug, date }) {
   const deck = trainer.deck || trainer.descriptionParagraphs?.[0] || trainer.title;
-  const heroAlt = trainer.coverAlt || `${trainer.gameName}修改器《${trainer.title}》封面图`;
+  const heroAlt = trainer.coverAlt || `${trainer.gameName} 修改器封面图`;
   // 站内有对应游戏条目时写 slug 供页面链接，否则保留展示名。
   const gameRef = trainer.gameSlug || trainer.gameName;
   const lines = [

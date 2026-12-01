@@ -1,12 +1,12 @@
 ---
-title: "Dying Light 2 Stay Human"
-deck: "03 Feb 2022 Dying Light 2 Stay Human Trainer FLiNG Trainer 582 33 Options · Game Version: v1.0-v1.3x+ · Last Updated: 2026.10.22"
+title: "Dying Light 2 Stay Human 修改器"
+deck: "FLiNG 制作的《Dying Light 2 Stay Human》修改器，版本 v1.0-v1.3x+，来源更新于 2026-10-22。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
-date: '2022-02-04'
+date: '2026-11-30'
 hero: '../../assets/trainers/trainer-dying-light-2-stay-human-dying-light-2-stay-human-trainer/cover.webp'
-heroAlt: "Dying Light 2 Stay Human修改器《Dying Light 2 Stay Human》封面图"
+heroAlt: "Dying Light 2 Stay Human 修改器封面图"
 heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
@@ -18,6 +18,6 @@ sourceUrl: "https://flingtrainer.com/trainer/dying-light-2-stay-human-trainer-16
 modVersion: "v1.0-v1.3x+"
 sourceUpdatedAt: "2026-10-22"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/dying-light-2-stay-human-trainer-1675224644/"}]
-descriptionParagraphs: ["33 Options","03 Feb 2022 Dying Light 2 Stay Human Trainer FLiNG Trainer 582 33 Options · Game Version: v1.0-v1.3x+ · Last Updated: 2026.10.22","Num 2 &#8211; Infinite Stamina","Num 3 &#8211; Infinite Immunity","Num 4 &#8211; Infinite Weapon Durability"]
+descriptionParagraphs: ["Num 2 – Infinite Stamina","Num 3 – Infinite Immunity","Num 4 – Infinite Weapon Durability"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/dying-light-2-stay-human-trainer-1675224644/"
 ---
