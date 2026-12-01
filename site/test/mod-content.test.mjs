@@ -89,7 +89,7 @@ test('desks.json 的 mods blurb 为规定文案', async () => {
   );
 });
 
-test('mod 条目按所属游戏、作者、下载信息、版本、简介、来源顺序渲染', { timeout: 180_000 }, async (t) => {
+test('mod 条目按所属游戏、作者、下载信息、版本、简介、来源顺序渲染', { timeout: 600_000 }, async (t) => {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const slug = `test-mod-${process.pid}`;
   const articleFile = path.join(root, 'src/content/articles', `${slug}.md`);

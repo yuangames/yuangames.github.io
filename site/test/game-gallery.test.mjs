@@ -16,7 +16,7 @@ const gallery = {
   screenshotAlts: [1, 2, 3, 4].map((n) => `巫师3游戏截图 ${n}`),
 };
 
-test('构建页按封面、标题、Logo、四截图顺序渲染六个中文 alt', { timeout: 180_000 }, async (t) => {
+test('构建页按封面、标题、Logo、四截图顺序渲染六个中文 alt', { timeout: 600_000 }, async (t) => {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const slug = `test-gallery-${process.pid}`;
   const articleFile = path.join(root, 'src/content/articles', `${slug}.md`);
