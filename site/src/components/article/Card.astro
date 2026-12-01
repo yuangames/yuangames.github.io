@@ -7,6 +7,7 @@
 // headline, deck, folio, every time, because that is the order a reader scans them.
 import { Image } from 'astro:assets';
 import { blog, site } from '../../config';
+import { cappedWidths } from '../../lib/image-widths';
 import type { Item } from '../../lib/content';
 import { t } from '../../i18n';
 
@@ -34,7 +35,7 @@ const {
 const lead = size === 'lead';
 const row = layout === 'row';
 const ui = t(Astro.currentLocale ?? site.locale);
-const widths = row ? [256, 512] : lead ? [640, 960, 1400] : [400, 640, 960];
+const widths = cappedWidths(item.data.hero.width, row ? [256, 512] : lead ? [640, 960, 1400] : [400, 640, 960]);
 const sizes = row
   ? '(min-width: 640px) 16rem, 7rem'
   : lead
@@ -76,8 +77,8 @@ const sizes = row
     </h3>
     {deck && <p class="mt-2 max-w-[52ch] text-[0.9375rem] leading-relaxed">{item.data.deck}</p>}
     <p class="text-muted mt-2 font-mono text-[0.6875rem] uppercase">
-      By {item.byline}
-      {blog.showReadingTime && ` · ${item.minutes} min`}
+      {ui.by} {item.byline}
+      {blog.showReadingTime && ` · ${ui.minutes(item.minutes)}`}
       {item.seriesPages && ` · ${ui.totalPages(item.seriesPages)}`}
     </p>
   </div>

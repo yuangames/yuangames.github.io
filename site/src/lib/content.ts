@@ -6,6 +6,9 @@ import { getCollection, getEntries, getEntry, type CollectionEntry } from 'astro
 import type { ImageMetadata } from 'astro';
 import { blog, site } from '../config';
 import { t } from '../i18n';
+import { collapseSeries, related as relatedIn } from './collections';
+
+export { collapseSeries };
 
 export type Article = CollectionEntry<'articles'>;
 export type Desk = CollectionEntry<'desks'>;
@@ -36,18 +39,27 @@ export const seriesHref = (article: Article, page?: number) =>
  * directly rather than through getArticles so the desk is matched explicitly: a series id is
  * unique within its desk, not necessarily across the whole site.
  */
-export const getSeriesPages = async (article: Article): Promise<Article[]> =>
-  (
-    article.data.series
-      ? await getCollection(
-          'articles',
-          (e) =>
-            !e.data.draft &&
-            e.data.desk.id === article.data.desk.id &&
-            e.data.series === article.data.series,
-        )
-      : []
-  ).sort((a, b) => (a.data.page ?? 1) - (b.data.page ?? 1));
+const seriesPagesCache = new Map<string, Promise<Article[]>>();
+
+/** Every page of the series an article belongs to, in reading order. Cached per build. */
+export const getSeriesPages = (article: Article): Promise<Article[]> => {
+  if (!article.data.series) return Promise.resolve([]);
+  const key = `${article.data.desk.id}/${article.data.series}`;
+  const cached = seriesPagesCache.get(key);
+  if (cached) return cached;
+  const pages = (async () =>
+    (
+      await getCollection(
+        'articles',
+        (e) =>
+          !e.data.draft &&
+          e.data.desk.id === article.data.desk.id &&
+          e.data.series === article.data.series,
+      )
+    ).sort((a, b) => (a.data.page ?? 1) - (b.data.page ?? 1)))();
+  seriesPagesCache.set(key, pages);
+  return pages;
+};
 
 export const getAuthors = (article: Article) => getEntries(article.data.byline);
 
@@ -72,6 +84,24 @@ export const formatDate = (date: Date, locale: string = site.locale) =>
 /** The month alone, for a list already grouped under the year it belongs to. */
 export const formatMonth = (date: Date, locale: string = site.locale) =>
   dates(locale, { month: 'long' }).format(date);
+
+/**
+ * A folio: how much is filed here, over what stretch. Articles arrive newest first, so the
+ * span runs from the last entry to the first. Cross-year desks print the year on both ends.
+ */
+export const deskSpan = (articles: { data: { date: Date } }[], locale: string = site.locale) => {
+  if (articles.length === 0) return '';
+  const firstDate = articles[articles.length - 1].data.date;
+  const lastDate = articles[0].data.date;
+  const month = dates(locale, { month: 'long' });
+  const formatter =
+    firstDate.getUTCFullYear() === lastDate.getUTCFullYear()
+      ? month
+      : dates(locale, { year: 'numeric', month: 'long' });
+  const first = formatter.format(firstDate);
+  const last = formatter.format(lastDate);
+  return `${t(locale).stories(articles.length)} · ${first === last ? last : `${first} – ${last}`}`;
+};
 
 // Computed, never a field. The raw markdown is close enough to the rendered word count.
 // Korean, Japanese and Chinese are not spaced into words, so their characters are counted
@@ -109,98 +139,30 @@ export type Item = Awaited<ReturnType<typeof present>> & { seriesPages?: number 
 export const presentAll = (articles: Article[], locale: string = site.locale) =>
   Promise.all(articles.map((article) => present(article, locale)));
 
-/**
- * One series is one entry in any list, represented by its first page and carrying the page
- * count for the folio. Single-page pieces keep their place untouched, so a desk with no
- * series reads exactly as it did before the fold existed.
- */
-export const collapseSeries = (items: Item[]): Item[] => {
-  // The key carries the desk: two desks may file a series of the same name.
-  const groups = new Map<string, Item[]>();
-  for (const item of items) {
-    if (!item.data.series) continue;
-    const key = `${item.desk.id}/${item.data.series}`;
-    groups.set(key, [...(groups.get(key) ?? []), item]);
-  }
-  const seen = new Set<string>();
-  return items.flatMap((item) => {
-    const series = item.data.series;
-    if (!series) return [item];
-    const key = `${item.desk.id}/${series}`;
-    if (seen.has(key)) return [];
-    seen.add(key);
-    const pages = groups.get(key)!;
-    const lead = pages.reduce((min, page) =>
-      (page.data.page ?? 1) < (min.data.page ?? 1) ? page : min,
-    );
-    return [{ ...lead, seriesPages: pages.length }];
+const buildAllItems = async () => collapseSeries(await presentAll(await getArticles()));
+let allItemsCache: Promise<Item[]> | null = null;
+
+/** Every published entry, presented and series-folded, once per build. */
+export const getAllItems = (): Promise<Item[]> => (allItemsCache ??= buildAllItems());
+
+/** Related-reading pool: everything except the current entry (a whole series counts as one). */
+export const getRelatedPool = async (article: Article): Promise<Item[]> => {
+  const items = await getAllItems();
+  return items.filter((item) => {
+    if (article.data.series) {
+      return !(item.desk.id === article.data.desk.id && item.data.series === article.data.series);
+    }
+    return item.id !== article.id;
   });
 };
 
-/** The feed folds the same way, straight from the collection: one entry per series. */
-export const collapseArticles = (articles: Article[]): Article[] => {
-  const groups = new Map<string, Article[]>();
-  for (const article of articles) {
-    if (!article.data.series) continue;
-    const key = `${article.data.desk.id}/${article.data.series}`;
-    groups.set(key, [...(groups.get(key) ?? []), article]);
-  }
-  const seen = new Set<string>();
-  return articles.flatMap((article) => {
-    const series = article.data.series;
-    if (!series) return [article];
-    const key = `${article.data.desk.id}/${series}`;
-    if (seen.has(key)) return [];
-    seen.add(key);
-    const pages = groups.get(key)!;
-    return [
-      pages.reduce((min, page) => ((page.data.page ?? 1) < (min.data.page ?? 1) ? page : min)),
-    ];
-  });
-};
-
-/**
- * A folio: how much is filed here, over what stretch. Articles arrive newest first, so the
- * span runs from the last entry to the first. One piece prints one month. The counting itself
- * is left to the language, which is the only place that knows its own plural rule.
- */
-export const deskSpan = (articles: { data: { date: Date } }[], locale: string = site.locale) => {
-  if (articles.length === 0) return '';
-  const firstDate = articles[articles.length - 1].data.date;
-  const lastDate = articles[0].data.date;
-  const month = dates(locale, { month: 'long' });
-  // 跨年栏目（如修改器按来源发布日期补库）要把年份印出来，否则 “August – December” 会丢上下文。
-  const formatter =
-    firstDate.getUTCFullYear() === lastDate.getUTCFullYear()
-      ? month
-      : dates(locale, { year: 'numeric', month: 'long' });
-  const first = formatter.format(firstDate);
-  const last = formatter.format(lastDate);
-  return `${t(locale).stories(articles.length)} · ${first === last ? last : `${first} – ${last}`}`;
-};
-
-/**
- * What to read next. Shared tags weigh double a shared desk, and the pool arrives newest
- * first, so pieces that tie on score stay in date order. Pass a pool with the current
- * article -- and anything already printed on the page -- taken out of it.
- */
-export const related = (item: Item, pool: Item[], limit: number = blog.relatedPosts) => {
-  const tags = new Set(item.data.tags ?? []);
-  return pool
-    .map((other) => ({
-      other,
-      score:
-        (other.data.tags ?? []).filter((tag) => tags.has(tag)).length * 2 +
-        (other.desk.id === item.desk.id ? 1 : 0),
-    }))
-    .filter(({ score }) => score > 0)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map(({ other }) => other);
-};
+/** What to read next; default limit comes from the config. */
+export const related = (item: Item, pool: Item[], limit: number = blog.relatedPosts) =>
+  relatedIn(item, pool, limit);
 
 /** The dimensions every scraper expects of a share card. */
 export const cardSize = { width: 1200, height: 630 };
+
 
 /**
  * The share card. AVIF is what the photographs ship as and what the pages serve, but the

@@ -22,17 +22,16 @@ import ModGallery from './ModGallery.astro';
 import Pager from './Pager.astro';
 import FeedbackWidget from '../common/FeedbackWidget.astro';
 import { blog, site } from '../../config';
+import { cappedWidths } from '../../lib/image-widths';
 import { isGameGallery, isModGallery } from '../../lib/gallery';
 import {
-  collapseSeries,
   deskHref,
-  getArticles,
   getAuthors,
   present,
-  presentAll,
   related,
   shareCard,
   type Article,
+  type Item,
 } from '../../lib/content';
 import { t } from '../../i18n';
 
@@ -42,8 +41,9 @@ interface Props {
   // The collected game entry a mod belongs to, resolved by the page (components do
   // not fetch content). Absent for non-mod pieces and for drafts.
   game?: Article;
+  pool: Item[];
 }
-const { article, pages = [], game: modGame } = Astro.props;
+const { article, pages = [], game: modGame, pool: relatedPool } = Astro.props;
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const item = await present(article, locale);
@@ -59,9 +59,8 @@ const gallery = item.data.images;
 const gameGallery = gameEntry && isGameGallery(gallery) ? gallery : undefined;
 const modGallery = modEntry && isModGallery(gallery) ? gallery : undefined;
 const blocks = item.data.rail ?? [];
-// A series counts once in the recommendation pool too: otherwise the continuations of one
-// story would keep offering each other as related reading.
-const pool = collapseSeries(await presentAll(await getArticles((other) => other.id !== article.id)));
+// The page computes the related pool once per build; the component never scans the collection.
+const pool = relatedPool;
 const more = pool.filter((other) => other.desk.id === item.desk.id).slice(0, 3);
 // A photo essay wants the measure to itself; everything else carries the rail, but only a
 // report is long enough to carry it as a column beside the body.
@@ -158,7 +157,7 @@ const jsonLd = [
               class="aspect-[3/2] w-full object-cover"
               src={item.data.hero}
               alt={item.data.heroAlt}
-              widths={[640, 960, 1400, 1920]}
+              widths={cappedWidths(item.data.hero.width, [640, 960, 1400, 1920])}
               format="avif"
               sizes="(min-width: 768px) 44vw, 100vw"
               loading="eager"
@@ -199,7 +198,7 @@ const jsonLd = [
           class="aspect-[3/2] w-full object-cover"
           src={item.data.hero}
           alt={item.data.heroAlt}
-          widths={[640, 960, 1400]}
+          widths={cappedWidths(item.data.hero.width, [640, 960, 1400])}
           format="avif"
           sizes={beside ? '(min-width: 1024px) 62vw, 100vw' : '(min-width: 768px) 44vw, 100vw'}
           loading="eager"

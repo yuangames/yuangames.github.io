@@ -4,6 +4,7 @@
 // docs/mods-template.md section 6.
 import { Image } from 'astro:assets';
 import type { Item } from '../../lib/content';
+import { cappedWidths } from '../../lib/image-widths';
 import { isModGallery } from '../../lib/gallery';
 import { t } from '../../i18n';
 import { site } from '../../config';
@@ -21,7 +22,7 @@ const images = isModGallery(item.data.images) ? item.data.images : undefined;
             class="aspect-video w-full object-cover"
             src={screenshot}
             alt={images.screenshotAlts[index]}
-            widths={[640, 960, 1400, 1920]}
+            widths={cappedWidths(screenshot.width, [640, 960, 1400, 1920])}
             format="webp"
             loading="lazy"
             sizes="(min-width: 640px) 44vw, 100vw"

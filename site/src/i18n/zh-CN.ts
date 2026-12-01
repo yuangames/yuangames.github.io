@@ -75,6 +75,8 @@ export default {
   // Counts and datelines. `stories` 是版次统计用的量词。
   by: '作者',
   minutes: (n: number) => `${n} 分钟`,
+  part: (n: number) => `第 ${n} 篇`,
+  editedBy: (name: string) => `${name} 编辑。`,
   stories: (n: number) => `${n} 篇内容`,
 
   // The article and its rail

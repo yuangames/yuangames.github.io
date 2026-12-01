@@ -1,5 +1,5 @@
 // src/config.ts — single entry point for site settings. Everything site-specific lives here; never hardcode in components.
-import defaultOgImage from './assets/sample/the-cranes-at-kieldrecht.avif';
+import defaultOgImage from './assets/og-default.png';
 import wechatQr from './assets/wechat-qr.png';
 
 export const site = {

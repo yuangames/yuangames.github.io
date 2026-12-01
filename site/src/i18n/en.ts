@@ -84,6 +84,8 @@ export default {
   // Counts and datelines. `stories` is what a folio counts.
   by: 'By',
   minutes: (n: number) => `${n} min`,
+  part: (n: number) => `Part ${n}`,
+  editedBy: (name: string) => `Edited by ${name}.`,
   stories: (n: number) => `${n} ${n === 1 ? 'entry' : 'entries'}`,
 
   // The article and its rail

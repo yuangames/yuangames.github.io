@@ -4,7 +4,7 @@
 // the same URL.
 import { getEntry } from 'astro:content';
 import ArticleView from '../../components/article/ArticleView.astro';
-import { getArticles, getSeriesPages, type Article } from '../../lib/content';
+import { getArticles, getRelatedPool, getSeriesPages, type Article } from '../../lib/content';
 
 export async function getStaticPaths() {
   return (await getArticles())
@@ -27,6 +27,7 @@ const gameEntry = (article.data.desk.id === 'mods' || article.data.desk.id === '
   ? await getEntry('articles', article.data.game)
   : undefined;
 const modGame = gameEntry && !gameEntry.data.draft ? gameEntry : undefined;
+const pool = await getRelatedPool(article);
 ---
 
-<ArticleView article={article} pages={pages} game={modGame} />
+<ArticleView article={article} pages={pages} game={modGame} pool={pool} />

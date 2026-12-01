@@ -77,6 +77,8 @@ const ko: Strings = {
 
   by: '글',
   minutes: (n) => `${n}분`,
+  part: (n: number) => `파트 ${n}`,
+  editedBy: (name: string) => `${name} 편집.`,
   stories: (n) => `콘텐츠 ${n}건`,
 
   figures: '숫자로 보기',

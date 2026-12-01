@@ -138,7 +138,7 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
       {/* The one line crediting the theme. Deleting it is a line of work and no licence
           trouble; leaving it is how the next person finds the theme. */}
       <p class="max-w-wide text-muted mx-auto px-4 pb-10 font-mono text-[0.6875rem]">
-        &copy; {year} {site.name}. Edited by {site.author}.{' '}
+        &copy; {year} {site.name}. {ui.editedBy(site.author)}{' '}
         <a class="hover:text-foreground" href={themeCredit} rel="nofollow">
           Halftone
         </a>{' '}

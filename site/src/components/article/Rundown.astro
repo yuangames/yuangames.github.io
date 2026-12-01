@@ -4,6 +4,9 @@
 // reader is scanning headlines, not being sold cards, so the picture stays a thumbnail.
 import { Image } from 'astro:assets';
 import type { Item } from '../../lib/content';
+import { cappedWidths } from '../../lib/image-widths';
+import { site } from '../../config';
+import { t } from '../../i18n';
 
 interface Props {
   items: Item[];
@@ -14,6 +17,7 @@ interface Props {
   class?: string;
 }
 const { items, numbered = false, desk = true, class: className } = Astro.props;
+const ui = t(Astro.currentLocale ?? site.locale);
 ---
 
 <ol class={className}>
@@ -24,7 +28,7 @@ const { items, numbered = false, desk = true, class: className } = Astro.props;
           class="aspect-[3/2] w-full object-cover"
           src={item.data.hero}
           alt=""
-          widths={[224, 448]}
+          widths={cappedWidths(item.data.hero.width, [224, 448])}
           format="avif"
           sizes="(min-width: 640px) 7rem, 4.5rem"
           loading="lazy"
@@ -36,7 +40,7 @@ const { items, numbered = false, desk = true, class: className } = Astro.props;
           {item.data.title}
         </a>
         <p class="text-muted mt-1 font-mono text-[0.625rem] uppercase">
-          {numbered && <span class="text-foreground">Part {index + 1} · </span>}
+          {numbered && <span class="text-foreground">{ui.part(index + 1)} · </span>}
           {desk && `${item.desk.data.name} · `}
           {item.date}
         </p>

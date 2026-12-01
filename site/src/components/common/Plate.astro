@@ -5,6 +5,7 @@
 // the home cover, a desk front and a photo essay strip all use the same plate.
 import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
+import { cappedWidths } from '../../lib/image-widths';
 
 interface Props {
   image: ImageMetadata;
@@ -40,7 +41,7 @@ const minBlock = `min(${((image.height / image.width) * 100).toFixed(2)}vw, ${ma
   <Image
     src={image}
     alt={alt}
-    widths={[640, 960, 1400, 1920, 2560]}
+    widths={cappedWidths(image.width, [640, 960, 1400, 1920, 2560])}
     format="avif"
     quality={80}
     sizes="100vw"

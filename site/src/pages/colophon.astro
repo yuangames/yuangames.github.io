@@ -8,7 +8,7 @@ import PageHead from '../components/common/PageHead.astro';
 import WechatQr from '../components/common/WechatQr.astro';
 import { site } from '../config';
 import { t } from '../i18n';
-import { formatDate, getArticles, getDesks, collapseSeries, presentAll } from '../lib/content';
+import { formatDate, getAllItems, getDesks } from '../lib/content';
 
 const ui = t(Astro.currentLocale ?? site.locale);
 
@@ -24,8 +24,7 @@ for (const author of authors) {
 const editor = authors[0];
 const contacts = [...(editor?.data.links ?? [])];
 
-const articles = await getArticles();
-const items = collapseSeries(await presentAll(articles));
+const items = await getAllItems();
 const desks = await getDesks();
 // 开站日期是固定事实：最早的修改器条目可能带着来源发布日期，不能拿来推断开站时间。
 const since = formatDate(new Date(site.foundedAt));

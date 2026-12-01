@@ -1,8 +1,10 @@
 // 反馈入口的纯逻辑：预填 URL 口径与游戏匹配。浏览器脚本与 node 测试共用这一份，
 // 不读 tools/（ADR-0008）。字段与对齐口径与 tools/feedback/src/parse.js 保持一致。
 
+import { FEEDBACK_REPO } from './site-meta';
+
 export const FEEDBACK_MARKER = '<!-- feedback-form:v1 -->';
-export const FEEDBACK_ISSUE_REPO = 'yuangames/yuangames.github.io';
+export const FEEDBACK_ISSUE_REPO = FEEDBACK_REPO;
 
 // 反馈类型的唯一有序枚举：value 进 issue 正文，labelKey 指向 i18n 文案。
 export const FEEDBACK_TYPE_OPTIONS = [

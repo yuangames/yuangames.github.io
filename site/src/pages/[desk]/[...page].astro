@@ -8,24 +8,15 @@ import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/article/Card.astro';
 import { blog, site } from '../../config';
-import {
-  collapseSeries,
-  deskHref,
-  deskSpan,
-  getArticles,
-  getDesks,
-  presentAll,
-} from '../../lib/content';
+import { deskHref, deskSpan, getAllItems, getDesks } from '../../lib/content';
 import { t } from '../../i18n';
 
 export const getStaticPaths = (async ({ paginate }) => {
   const desks = await getDesks();
   const routes = await Promise.all(
     desks.map(async (desk) => {
-      // 系列折叠后再分页，否则同一故事的续页会拆散栏目的版面并虚增页数。
-      const items = collapseSeries(
-        await presentAll(await getArticles((a) => a.data.desk.id === desk.id)),
-      );
+      // 构建期只 present 一次；按栏目过滤后再分页，系列折叠已在缓存里完成。
+      const items = (await getAllItems()).filter((item) => item.desk.id === desk.id);
       // The folio counts the whole desk, not the page, so it is settled here and passed down.
       return paginate(items, {
         params: { desk: desk.id },
