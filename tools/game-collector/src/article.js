@@ -28,7 +28,8 @@ const relativeToArticle = (file) =>
     .split(path.sep)
     .join('/');
 
-const today = () => new Date().toISOString().slice(0, 10);
+// 北京时间切日，与采集器其它日期口径一致。
+const today = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
 /** 发布门：六个角色、WebP 文件名与中文 alt 缺一不可。 */
 function galleryFields(game, images) {

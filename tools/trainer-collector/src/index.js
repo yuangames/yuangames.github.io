@@ -42,7 +42,8 @@ const parseArgs = (argv) => {
   return args;
 };
 
-const today = () => new Date().toISOString().slice(0, 10);
+// 北京时间切日，凌晨采集不记成前一天。
+const today = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
 async function collectCandidates(pages) {
   const seen = new Set();

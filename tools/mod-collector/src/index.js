@@ -41,6 +41,9 @@ const HELP_TEXT = `用法：node src/index.js [--dry-run] [--source <id>] [--win
 const MAX_RETRIES = 3;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+// 北京时间切日，凌晨采集不记成前一天。
+const beijingToday = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+
 const parseArgs = (argv) => {
   const args = { dryRun: false, source: '', window: 0, limit: 0, json: false, help: false, rollbackMerge: '' };
   for (let index = 0; index < argv.length; index += 1) {
@@ -284,7 +287,7 @@ export async function run({
   writeArticle = writeArticleFile,
   saveState = saveStateFile,
   mergeReviewFile = config.paths.mergeReviewFile,
-  today = new Date().toISOString().slice(0, 10),
+  today = beijingToday(),
 } = {}) {
   const adapter = adapterOverride ?? resolveAdapter(source.adapter ?? source.id);
   const baseIndex = gameIndex ?? await loadGameIndex(articlesDir);

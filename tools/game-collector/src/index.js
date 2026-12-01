@@ -37,7 +37,8 @@ function mergeLanguages(steam, source) {
 }
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-const today = () => new Date().toISOString().slice(0, 10);
+// 站点面向中文读者：收录日期按北京时间切日，凌晨采集不记成前一天。
+const today = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
 /** 扫描窗口合并：榜单优先、sourceId/appid 去重，详情失败保留条目并标记待审。 */
 export async function prepareDailyCandidates(topEntries, listEntries, whitelist = [], options = {}) {

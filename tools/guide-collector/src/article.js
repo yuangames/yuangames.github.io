@@ -118,7 +118,7 @@ export function assembleSeries({
   images = [],
   meta = {},
   content = {},
-  date = new Date().toISOString().slice(0, 10),
+  date = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10),
   splitMode = '',
 }) {
   if (!pick?.series) throw new Error('assembleSeries 需要 pick.series');

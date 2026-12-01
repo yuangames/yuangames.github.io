@@ -167,7 +167,11 @@ export async function updateMapping({
   for (const entry of promoteCandidates) {
     try {
       const updated = await refreshEntry(entry, { fetchDetails, wait, today, intervalMs });
-      if (updated && updated.delisted !== true) promoted.push(updated);
+      if (updated && updated.delisted !== true) {
+        // matchStatus 只属于观察名单，主映射 schema 不接受该字段。
+        const { matchStatus, ...mainEntry } = updated;
+        promoted.push(mainEntry);
+      }
     } catch (error) {
       errors.push({ stage: 'promote', appid: entry.appid, reason: error.message });
     }
