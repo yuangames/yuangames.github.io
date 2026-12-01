@@ -166,9 +166,16 @@ export const collapseArticles = (articles: Article[]): Article[] => {
  */
 export const deskSpan = (articles: { data: { date: Date } }[], locale: string = site.locale) => {
   if (articles.length === 0) return '';
+  const firstDate = articles[articles.length - 1].data.date;
+  const lastDate = articles[0].data.date;
   const month = dates(locale, { month: 'long' });
-  const first = month.format(articles[articles.length - 1].data.date);
-  const last = month.format(articles[0].data.date);
+  // 跨年栏目（如修改器按来源发布日期补库）要把年份印出来，否则 “August – December” 会丢上下文。
+  const formatter =
+    firstDate.getUTCFullYear() === lastDate.getUTCFullYear()
+      ? month
+      : dates(locale, { year: 'numeric', month: 'long' });
+  const first = formatter.format(firstDate);
+  const last = formatter.format(lastDate);
   return `${t(locale).stories(articles.length)} · ${first === last ? last : `${first} – ${last}`}`;
 };
 

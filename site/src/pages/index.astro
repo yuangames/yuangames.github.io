@@ -25,9 +25,13 @@ const items = collapseSeries(await presentAll(await getArticles()));
 // where they have nominated too few, the newest pieces fill the rest of the column. 同一栏目
 // 在头版最多占一席，避免某个栏目被头版吃空、在自己的区块里消失。
 const ranked = [...items.filter((i) => i.data.featured), ...items];
-const plate = [];
-const onPlate = new Set();
-const desksOnPlate = new Set();
+// 头版 lead 必须是 ≥1920 的高清封面：低分辨率图当 lead 会让 plate 检查失败，整轮构建作废。
+// 低分辨率条目仍可作为普通卡片出现在栏目区块里。
+const PLATE_MIN_WIDTH = 1920;
+const leadPick = ranked.find((i) => i.data.hero.width >= PLATE_MIN_WIDTH) ?? ranked[0];
+const plate = leadPick ? [leadPick] : [];
+const onPlate = new Set(plate.map((i) => i.href));
+const desksOnPlate = new Set(plate.map((i) => i.desk.id));
 for (const item of ranked) {
   if (plate.length >= 1 + coverLines.max) break;
   if (onPlate.has(item.href) || desksOnPlate.has(item.desk.id)) continue;

@@ -11,6 +11,8 @@ export const site = {
   url: 'https://yuangames.github.io',
   locale: 'zh-CN', // BCP 47, e.g. 'en', 'ko'
   author: '游戏源生编辑部',
+  // 开站日期：关于页数据带的固定事实，不从文章日期推导（最早条目可能是修改器的来源发布日期）。
+  foundedAt: '2026-11-28',
   // The share card for pages that carry no photograph of their own (colophon, 404). Swap the
   // import above for your own picture; it is cropped to 1200x630 at build.
   defaultOgImage,

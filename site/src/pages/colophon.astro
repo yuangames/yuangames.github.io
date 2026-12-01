@@ -8,7 +8,7 @@ import PageHead from '../components/common/PageHead.astro';
 import WechatQr from '../components/common/WechatQr.astro';
 import { site } from '../config';
 import { t } from '../i18n';
-import { formatDate, getArticles, getDesks } from '../lib/content';
+import { formatDate, getArticles, getDesks, collapseSeries, presentAll } from '../lib/content';
 
 const ui = t(Astro.currentLocale ?? site.locale);
 
@@ -25,14 +25,15 @@ const editor = authors[0];
 const contacts = [...(editor?.data.links ?? [])];
 
 const articles = await getArticles();
+const items = collapseSeries(await presentAll(articles));
 const desks = await getDesks();
-// 站点可能在还没有任何稿件时上线（文章由定时任务逐步采集），此时没有“开站于”可印。
-const since = articles.length > 0 ? formatDate(articles[articles.length - 1].data.date) : null;
-const latest = articles.length > 0 ? formatDate(articles[0].data.date) : null;
+// 开站日期是固定事实：最早的修改器条目可能带着来源发布日期，不能拿来推断开站时间。
+const since = formatDate(new Date(site.foundedAt));
+const latest = items.length > 0 ? formatDate(items[0].data.date) : null;
 const stats = [
-  { value: String(articles.length), label: '收录' },
+  { value: String(items.length), label: '收录' },
   { value: String(desks.length), label: '栏目' },
-  { value: since ?? '—', label: '开站于' },
+  { value: since, label: '开站于' },
   { value: latest ?? '—', label: '最近更新' },
 ];
 
@@ -62,7 +63,7 @@ const principles = [
       kicker="关于"
       title="关于本站"
       lede={`${site.name}（${site.tagline}）是一处游戏资料与实用信息站。我们把一款游戏从零到一需要核对的东西集中到一处：开发商与发行商、发售日与版本、配置需求、语言支持，以及正版获取的入口。攻略与 MOD 正在逐步填充，只收有明确来源、可核实的内容。`}
-      folio={`${ui.stories(articles.length)} · ${desks.length} 个栏目${since ? ` · 开站于 ${since}` : ''}`}
+      folio={`${ui.stories(items.length)} · ${desks.length} 个栏目 · 开站于 ${since}`}
     />
   </div>
 
