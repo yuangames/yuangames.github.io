@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "games": [
     {
       "appid": "1547540",
@@ -8,8 +8,8 @@
       "nameCn": "异星降临：外星人绑架事件",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/they-are-here/",
-      "updatedAt": "2026-12-02",
-      "matchStatus": "unmatched"
+      "updatedAt": "2026-12-03",
+      "matchStatus": "matched"
     },
     {
       "appid": "2318330",
