@@ -37,13 +37,14 @@ const minBlock = `min(${((image.height / image.width) * 100).toFixed(2)}vw, ${ma
 <div class:list={['plate', className]} style={`min-block-size: ${minBlock};`}>
   {/* The sample photographs ship as AVIF; re-encoding them to Astro's default WebP
       doubled the built payload (1.5MB against 804KB across the cover). 显式 quality：
-      sharp 的 AVIF 默认只有 50，大头版会发虚。 */}
+      sharp 的 AVIF 默认只有 50，大头版会发虚；80 又让首屏头版接近 130KB。
+      60 在头版尺寸下肉眼差别很小，体积约为 80 的六成，Lighthouse LCP 也更稳。 */}
   <Image
     src={image}
     alt={alt}
     widths={cappedWidths(image.width, [640, 960, 1400, 1920, 2560])}
     format="avif"
-    quality={80}
+    quality={60}
     sizes="100vw"
     loading={priority ? 'eager' : 'lazy'}
     fetchpriority={priority ? 'high' : 'auto'}
