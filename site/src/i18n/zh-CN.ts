@@ -92,6 +92,8 @@ export default {
   newer: '← 更新',
   older: '更早 →',
   pageOf: (n: number, total: number) => `第 ${n} 页，共 ${total} 页`,
+  firstPage: '首页',
+  lastPage: '末页',
 
   // 攻略系列的页间导航：续页上下相衔，第 1 页给出全系列目录。
   prevPage: '← 上一页',
@@ -99,6 +101,10 @@ export default {
   seriesToc: '本系列目录',
   pageLabel: (n: number) => `第 ${n} 页`,
   totalPages: (n: number) => `共 ${n} 页`,
+
+  // 页脚访问统计：全站累计，数字来自第三方 Busuanzi。
+  statsPv: '访问 PV',
+  statsUv: '访客 UV',
 
   // 首页底部的关于栏
   aboutKicker: '关于',
@@ -160,4 +166,11 @@ export default {
   feedbackSubmit: '在 GitHub 上提交',
   feedbackClose: '关闭反馈',
   feedbackEsc: 'Esc',
+
+  // 文章评论：giscus + GitHub Discussions，需 GitHub 账号登录。
+  commentsTitle: '评论',
+  commentsNotice: '评论由 GitHub Discussions 提供，需使用 GitHub 账号登录。',
+  commentsLoad: '加载评论',
+  commentsLoading: '正在加载评论…',
+  commentsLoadFailed: '评论加载失败，请检查网络后重试。',
 };

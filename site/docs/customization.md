@@ -15,6 +15,8 @@ edit a component.
 | `blog`       | `postsPerPage` `relatedPosts` `showReadingTime`               | A desk front's page size, and what the foot of an article carries               |
 | `features`   | `darkMode`                                                    | The switches                                                                    |
 | `analytics`  | `provider` `id` `host`                                        | One tag, or none. `host` is for a self-hosted install                           |
+| `comments`   | `provider` `repo` `repoId` `category` `categoryId`            | Article comments on GitHub Discussions via giscus; nothing renders until `categoryId` is set |
+| `stats`      | `provider`                                                    | Footer site PV/UV. `null` sends no request                                      |
 
 The rest of this file goes group by group, plus the file that is not config: the tokens in
 `theme.css`.
@@ -112,15 +114,15 @@ promise about the picture, and it is better made once, in config, than guessed a
 
 ```ts
 export const blog = {
-  postsPerPage: 4,
+  postsPerPage: 10,
   relatedPosts: 3,
   showReadingTime: true,
 };
 ```
 
 A desk front carries its newest piece on a plate and the rest as a list, `postsPerPage` at a time.
-Six is chosen so that a desk with seven pieces actually paginates; raise it and page two appears
-later. `relatedPosts` is how many pieces the "what to read next" rundown at the foot of an article
+Ten is what this site runs: the trainer desk alone has more than forty entries, and ten keeps it to
+five pages. Raise it and page two appears later. `relatedPosts` is how many pieces the "what to read next" rundown at the foot of an article
 carries. They are scored, not listed: a shared tag weighs double a shared desk, and anything the
 rail already printed is taken out first, so nothing on the page comes round twice.
 `showReadingTime: false` drops the estimate from the dateline.
@@ -166,6 +168,38 @@ the hosted service.
 Plausible and Umami need no consent notice in their hosted form: neither sets a cookie nor stores
 an identifier. GA4 does both, and a site using it needs its own notice. That is a legal choice, not
 a theme setting, and the theme does not make it for you.
+
+## Comments
+
+```ts
+export const comments = {
+  provider: 'giscus' as 'giscus' | null,
+  repo: 'yuangames/yuangames.github.io',
+  repoId: 'R_kgDOV-z-cg',
+  category: 'Comments',
+  categoryId: '',
+};
+```
+
+Comments live in GitHub Discussions and are rendered by giscus, after the author block and before
+related reading. The embed is injected only after the reader clicks "Load comments", so a page
+nobody comments on makes no third-party request. A guide series shares one thread: the mapping is
+`specific` and the term is `<desk>/<series>`. Nothing renders until `categoryId` is filled in — see
+`docs/adr/0010-article-comments-giscus.md` for the repository settings that must happen first.
+
+## Footer stats
+
+```ts
+export const stats = {
+  provider: 'busuanzi' as null | 'busuanzi',
+};
+```
+
+The footer line shows cumulative site PV and visitors from Busuanzi. The script is injected after
+load, and the line stays hidden until a number arrives, so a blocked request leaves no empty row.
+`provider: null` removes both the line and the script. The visitor count is a per-day browser
+identifier sum, not a strict unique-visitor count; the definition is in `GLOSSARY.md` and the
+decision in `docs/adr/0011-footer-visitor-stats-busuanzi.md`.
 
 ## UI strings and languages
 

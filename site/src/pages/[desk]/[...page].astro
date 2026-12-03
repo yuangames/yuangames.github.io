@@ -78,21 +78,32 @@ const description =
 
     {page.lastPage > 1 && (
       <nav
-        class="mt-10 grid grid-cols-3 items-baseline gap-4 font-mono text-xs uppercase"
+        class="mt-10 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 font-mono text-xs uppercase"
         aria-label={ui.pagination}
       >
-        <span>
+        {/* 第 2 页的“上一页”已经回到第 1 页，不再重复印“首页”；末页同理。 */}
+        <span class="flex gap-4">
+          {page.currentPage > 2 && (
+            <a class="hover:text-primary no-underline" href={deskHref(desk.id)}>
+              {ui.firstPage}
+            </a>
+          )}
           {page.url.prev && (
             <a class="hover:text-primary no-underline" href={page.url.prev}>
               {ui.newer}
             </a>
           )}
         </span>
-        <span class="text-muted text-center">{ui.pageOf(page.currentPage, page.lastPage)}</span>
-        <span class="text-end">
+        <span class="text-muted">{ui.pageOf(page.currentPage, page.lastPage)}</span>
+        <span class="flex gap-4">
           {page.url.next && (
             <a class="hover:text-primary no-underline" href={page.url.next}>
               {ui.older}
+            </a>
+          )}
+          {page.currentPage < page.lastPage - 1 && (
+            <a class="hover:text-primary no-underline" href={`/${desk.id}/${page.lastPage}/`}>
+              {ui.lastPage}
             </a>
           )}
         </span>

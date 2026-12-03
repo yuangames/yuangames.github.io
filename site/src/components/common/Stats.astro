@@ -1,0 +1,66 @@
+---
+// 页脚访问统计：Busuanzi 提供全站累计 PV 与访客数。脚本在 load 之后空闲时注入，
+// 数字出现前整行隐藏；加载失败或被拦截时保持隐藏，不留 0 与空行。
+// 口径与取舍见 GLOSSARY.md（PV / UV）与 docs/adr/0011。
+import { site, stats } from '../../config';
+import { t } from '../../i18n';
+
+const ui = t(Astro.currentLocale ?? site.locale);
+const on = stats.provider === 'busuanzi';
+---
+
+{
+  on && (
+    <Fragment>
+      <p
+        class="text-muted max-w-wide mx-auto px-4 pb-3 font-mono text-[0.6875rem]"
+        data-site-stats
+        hidden
+      >
+        <span>
+          {ui.statsPv} <span id="busuanzi_value_site_pv">—</span>
+        </span>
+        <span aria-hidden="true"> · </span>
+        <span>
+          {ui.statsUv} <span id="busuanzi_value_site_uv">—</span>
+        </span>
+      </p>
+      <script is:inline>
+        (function () {
+          const row = document.querySelector('[data-site-stats]');
+          if (!row) return;
+          const pv = document.getElementById('busuanzi_value_site_pv');
+          const uv = document.getElementById('busuanzi_value_site_uv');
+          if (!pv || !uv) return;
+          // Busuanzi 用协议相对地址请求：HTTP 页面会被 Lighthouse 判为混合内容。
+          // 只在 HTTPS 下加载（线上即 HTTPS；本地 HTTP 预览不显示数字，也不发请求）。
+          if (window.location.protocol !== 'https:') return;
+
+          const observer = new MutationObserver(function () {
+            if (!/\d/.test(pv.textContent || '') && !/\d/.test(uv.textContent || '')) return;
+            row.hidden = false;
+            observer.disconnect();
+          });
+          observer.observe(pv, { childList: true, characterData: true, subtree: true });
+          observer.observe(uv, { childList: true, characterData: true, subtree: true });
+
+          const load = function () {
+            const script = document.createElement('script');
+            script.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+            script.async = true;
+            script.addEventListener('error', function () {
+              observer.disconnect();
+            });
+            document.head.appendChild(script);
+          };
+          const queue = function () {
+            if (window.requestIdleCallback) window.requestIdleCallback(load, { timeout: 3000 });
+            else setTimeout(load, 1200);
+          };
+          if (document.readyState === 'complete') queue();
+          else window.addEventListener('load', queue, { once: true });
+        })();
+      </script>
+    </Fragment>
+  )
+}

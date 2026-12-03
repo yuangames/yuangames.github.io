@@ -37,6 +37,7 @@ the cover; everywhere else it waits.
 | `Author`      | `author` `role?` `links?` `href?`                             | A contributor: portrait, name, role, bio. At the foot of an article and down the colophon masthead         |
 | `ThemeToggle` | –                                                             | Light/dark. The value lands on `<html data-theme>`, which flips `color-scheme`                             |
 | `Analytics`   | –                                                             | The analytics tag. Emits nothing until `analytics.provider` is named                                       |
+| `Stats`       | –                                                             | Footer site PV/UV from Busuanzi; hidden until a number arrives                                             |
 
 `PageHead`'s `folio` is the mono count line under the lede — "19 stories · 4 desks". Omit it where
 there is nothing to count.
@@ -51,6 +52,7 @@ groups by title and prints only the qualifier after it.
 | `Card`    | `item` `layout?` `size?` `kicker?` `deck?` `priority?` `class?` | One article with its photograph. `layout: 'row'` sets the picture beside the type; `size: 'lead'` gives it the weight of a lead |
 | `Rundown` | `items` `numbered?` `desk?` `class?`                            | A column of small pictures and headlines. The related reading at the foot of a piece                                            |
 | `Rail`    | `blocks?` `more` `desk` `deskHref` `beside?`                    | The column beside the body: the blocks the piece asked for, then what else the desk has filed                                   |
+| `Comments`| `term`                                                          | The giscus embed, injected only after a click. `term` merges a guide series into one thread                                     |
 
 `Card` always prints in the same order — picture, label, headline, deck, folio — because that is
 the order a reader scans them. `kicker: false` and `deck: false` are for the places where the label

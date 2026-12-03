@@ -9,6 +9,7 @@ import FeedbackWidget from '../components/common/FeedbackWidget.astro';
 import ThemeToggle from '../components/common/ThemeToggle.astro';
 import BrandMark from '../components/common/BrandMark.astro';
 import Search from '../components/common/Search.astro';
+import Stats from '../components/common/Stats.astro';
 import WechatQr from '../components/common/WechatQr.astro';
 import { contact, features, nav, site } from '../config';
 import { t } from '../i18n';
@@ -135,6 +136,8 @@ const themeCredit = 'https://ondelva.com/themes/halftone';
           </nav>
         ))}
       </div>
+      {/* 全站累计访问量：脚本空闲加载，数字出现前不占位。 */}
+      <Stats />
       {/* The one line crediting the theme. Deleting it is a line of work and no licence
           trouble; leaving it is how the next person finds the theme. */}
       <p class="max-w-wide text-muted mx-auto px-4 pb-10 font-mono text-[0.6875rem]">

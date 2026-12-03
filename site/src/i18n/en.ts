@@ -101,6 +101,8 @@ export default {
   newer: '← Newer',
   older: 'Older →',
   pageOf: (n: number, total: number) => `Page ${n} of ${total}`,
+  firstPage: 'First',
+  lastPage: 'Last',
 
   // A guide series runs page to page; the first page doubles as its table of contents.
   prevPage: '← Previous',
@@ -108,6 +110,10 @@ export default {
   seriesToc: 'In this series',
   pageLabel: (n: number) => `Page ${n}`,
   totalPages: (n: number) => `${n === 1 ? '1 page' : `${n} pages`}`,
+
+  // Footer site stats: cumulative totals from the third-party Busuanzi service.
+  statsPv: 'Page views',
+  statsUv: 'Visitors',
 
   // 首页底部的关于栏
   aboutKicker: 'About',
@@ -169,4 +175,11 @@ export default {
   feedbackSubmit: 'Submit on GitHub',
   feedbackClose: 'Close feedback',
   feedbackEsc: 'Esc',
+
+  // Article comments: giscus on GitHub Discussions; a GitHub account is required.
+  commentsTitle: 'Comments',
+  commentsNotice: 'Comments are hosted on GitHub Discussions and require a GitHub account.',
+  commentsLoad: 'Load comments',
+  commentsLoading: 'Loading comments…',
+  commentsLoadFailed: 'Comments could not load. Check your connection and try again.',
 };

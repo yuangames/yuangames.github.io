@@ -20,6 +20,7 @@ import GameGallery from './GameGallery.astro';
 import ModMeta from './ModMeta.astro';
 import ModGallery from './ModGallery.astro';
 import Pager from './Pager.astro';
+import Comments from './Comments.astro';
 import FeedbackWidget from '../common/FeedbackWidget.astro';
 import { blog, site } from '../../config';
 import { cappedWidths } from '../../lib/image-widths';
@@ -78,6 +79,10 @@ const reading = related(
 const shell = beside ? 'max-w-article' : 'max-w-content';
 const standfirst = item.data.standfirst ?? item.data.deck;
 const href = deskHref(item.desk.id);
+// 评论串按系列合并：攻略续页共用系列首页的一条讨论。
+const commentTerm = item.data.series
+  ? `${item.desk.id}/${item.data.series}`
+  : `${item.desk.id}/${article.id}`;
 // 详情页的获取途径 / 下载地址锚点：存在其中任一个时，右下角给出悬浮直达按钮；返回顶部
 // 固定在悬浮按钮组的最后一位。
 const acquireLabel = gameEntry
@@ -262,6 +267,7 @@ const jsonLd = [
       </div>
     </div>
   </div>
+  <Comments term={commentTerm} />
   <div class="fixed right-4 bottom-4 z-40 flex flex-col gap-2 sm:right-6 sm:bottom-6">
     <FeedbackWidget stacked />
     {acquireLabel && (

@@ -1,0 +1,147 @@
+---
+// 文章评论：giscus + GitHub Discussions。点击后才注入脚本与 iframe，未点击时页面不发出
+// 任何第三方请求；明暗主题跟随站点 data-theme。攻略系列以 desk/series 为 term，所有
+// 续页共用一条讨论串。设置步骤与取舍见 docs/adr/0010。
+import { comments, site } from '../../config';
+import { t } from '../../i18n';
+
+interface Props {
+  term: string; // 稳定且唯一：单篇 desk/slug，系列 desk/series
+}
+const { term } = Astro.props;
+const ui = t(Astro.currentLocale ?? site.locale);
+// 仓库尚未完成 Discussions / App 设置时（categoryId 为空）整块不渲染。
+const enabled = comments.provider === 'giscus' && Boolean(comments.repoId && comments.categoryId);
+const giscus = {
+  repo: comments.repo,
+  repoId: comments.repoId,
+  category: comments.category,
+  categoryId: comments.categoryId,
+};
+---
+
+{
+  enabled && (
+    <Fragment>
+      <section
+        class="max-w-content mx-auto mt-16 px-4 sm:mt-20"
+        aria-labelledby="comments-heading"
+        data-comments
+        data-term={term}
+        data-lang={site.locale}
+        data-config={JSON.stringify(giscus)}
+        data-loading={ui.commentsLoading}
+        data-failed={ui.commentsLoadFailed}
+      >
+        <h2
+          id="comments-heading"
+          class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
+        >
+          {ui.commentsTitle}
+        </h2>
+        <div data-comments-body class="mt-5">
+          <p class="text-muted font-mono text-xs leading-relaxed">{ui.commentsNotice}</p>
+          <button
+            type="button"
+            data-comments-load
+            class="bg-primary text-on-primary hover:bg-primary-hover font-ui mt-4 px-4 py-2.5 text-sm font-bold"
+          >
+            {ui.commentsLoad}
+          </button>
+          <p data-comments-status class="text-muted mt-3 font-mono text-xs" aria-live="polite"></p>
+        </div>
+      </section>
+      {/* 未配置时整段不输出：只有启用评论的文章页才带这段脚本。 */}
+      <script is:inline>
+        (function () {
+          const GISCUS_ORIGIN = 'https://giscus.app';
+          const root = document.querySelector('[data-comments]');
+          if (!root) return;
+          const body = root.querySelector('[data-comments-body]');
+          const button = root.querySelector('[data-comments-load]');
+          const status = root.querySelector('[data-comments-status]');
+          if (!body || !button || !status) return;
+
+          const term = root.dataset.term || '';
+          const lang = root.dataset.lang || 'zh-CN';
+          const loadingLabel = root.dataset.loading || '';
+          const failedLabel = root.dataset.failed || '';
+          const config = JSON.parse(root.dataset.config || '{}');
+          const loadLabel = button.textContent || '';
+          let started = false;
+
+          const theme = function () {
+            const current = document.documentElement.getAttribute('data-theme');
+            return current === 'light'
+              ? 'light'
+              : current === 'dark'
+                ? 'dark'
+                : 'preferred_color_scheme';
+          };
+
+          const syncTheme = function () {
+            const frame = document.querySelector('iframe.giscus-frame');
+            if (!frame || !frame.contentWindow) return;
+            frame.contentWindow.postMessage(
+              { giscus: { setConfig: { theme: theme() } } },
+              GISCUS_ORIGIN,
+            );
+          };
+
+          const fail = function () {
+            started = false;
+            const holder = body.querySelector('.giscus');
+            if (holder) holder.remove();
+            button.hidden = false;
+            button.disabled = false;
+            button.textContent = loadLabel;
+            status.textContent = failedLabel;
+          };
+
+          const start = function () {
+            if (started) return;
+            started = true;
+            button.disabled = true;
+            button.hidden = true;
+            button.textContent = loadingLabel;
+            status.textContent = '';
+
+            const holder = document.createElement('div');
+            holder.className = 'giscus';
+            body.appendChild(holder);
+
+            const script = document.createElement('script');
+            script.src = GISCUS_ORIGIN + '/client.js';
+            script.async = true;
+            script.crossOrigin = 'anonymous';
+            const attrs = {
+              'data-repo': config.repo || '',
+              'data-repo-id': config.repoId || '',
+              'data-category': config.category || '',
+              'data-category-id': config.categoryId || '',
+              'data-mapping': 'specific',
+              'data-term': term,
+              'data-strict': '1',
+              'data-reactions-enabled': '1',
+              'data-emit-metadata': '0',
+              'data-input-position': 'top',
+              'data-theme': theme(),
+              'data-lang': lang,
+              'data-loading': 'eager',
+            };
+            for (const key of Object.keys(attrs)) script.setAttribute(key, attrs[key]);
+            script.addEventListener('error', fail);
+            body.appendChild(script);
+
+            new MutationObserver(syncTheme).observe(document.documentElement, {
+              attributes: true,
+              attributeFilter: ['data-theme'],
+            });
+          };
+
+          button.addEventListener('click', start);
+        })();
+      </script>
+    </Fragment>
+  )
+}

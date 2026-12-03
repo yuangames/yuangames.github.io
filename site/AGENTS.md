@@ -108,8 +108,9 @@ frontmatter field for something already derived.
   real capitals in the mono face. `tnum` is present and is what the rail figures use.
 - Set a section label in small uppercase with wide tracking. The mono face at a small size does it.
 - Add a client-side framework, or link a CDN for a font, script or icon. Webfonts are fetched at
-  build time and served from your own origin. The one exception is the analytics snippet, which is
-  off until you name a provider.
+  build time and served from your own origin. The only exceptions are the analytics snippet, the
+  giscus comments embed (loaded only after a click) and the Busuanzi footer counter (loaded after
+  the page is idle); all three are off until configured in `src/config.ts`.
 - Use a raw `<img>`. `<Image>` / `<Picture>` from `astro:assets`, out of `src/assets/`. Only the
   favicons belong in `public/`.
 - Remove the skip link, focus rings, alt text or aria-labels. Breaking at 360px is a bug.

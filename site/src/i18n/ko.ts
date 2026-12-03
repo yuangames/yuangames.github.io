@@ -92,12 +92,18 @@ const ko: Strings = {
   newer: '← 최신',
   older: '이전 →',
   pageOf: (n, total) => `${total}쪽 중 ${n}쪽`,
+  firstPage: '처음',
+  lastPage: '마지막',
 
   prevPage: '← 이전',
   nextPage: '다음 →',
   seriesToc: '이 시리즈 목차',
   pageLabel: (n) => `${n}쪽`,
   totalPages: (n) => `총 ${n}쪽`,
+
+  // 바닥글 방문 통계: Busuanzi가 제공하는 전체 누적값.
+  statsPv: '페이지뷰',
+  statsUv: '방문자',
 
   // 홈 하단 소개 영역
   aboutKicker: '소개',
@@ -158,5 +164,12 @@ const ko: Strings = {
   feedbackSubmit: 'GitHub에 제출',
   feedbackClose: '피드백 닫기',
   feedbackEsc: 'Esc',
+
+  // 기사 댓글: GitHub Discussions의 giscus, GitHub 계정 필요.
+  commentsTitle: '댓글',
+  commentsNotice: '댓글은 GitHub Discussions에 저장되며 GitHub 계정이 필요합니다.',
+  commentsLoad: '댓글 불러오기',
+  commentsLoading: '댓글을 불러오는 중…',
+  commentsLoadFailed: '댓글을 불러오지 못했습니다. 네트워크를 확인하고 다시 시도하세요.',
 };
 export default ko;

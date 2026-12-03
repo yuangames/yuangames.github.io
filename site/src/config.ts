@@ -62,7 +62,7 @@ export const coverLines = {
 };
 
 export const blog = {
-  postsPerPage: 4, // a desk front runs four; the fifth article starts page two
+  postsPerPage: 10, // 栏目页每页十条；首页栏目区仍固定四条，不受此值影响
   relatedPosts: 3,
   showReadingTime: true,
 };
@@ -78,4 +78,21 @@ export const analytics = {
   provider: null as null | 'plausible' | 'ga4' | 'umami',
   id: '',
   host: '',
+};
+
+// 文章评论。giscus 把评论存成 GitHub Discussions；分类必须是 Announcements 类型，
+// 读者只能评论、不能自行开串。categoryId 在 giscus.app 配置页取得，为空时评论区不渲染
+// （仓库尚未完成 Discussions 与 App 设置）。设置步骤与取舍见 docs/adr/0010。
+export const comments = {
+  provider: 'giscus' as 'giscus' | null,
+  repo: 'yuangames/yuangames.github.io',
+  repoId: 'R_kgDOV-z-cg',
+  category: 'Comments',
+  categoryId: '',
+};
+
+// 页脚访问统计。目前只接 Busuanzi（全站累计 PV / 访客数）；provider 为空时不发任何请求。
+// 口径见 GLOSSARY.md，取舍见 docs/adr/0011。
+export const stats = {
+  provider: 'busuanzi' as null | 'busuanzi',
 };
