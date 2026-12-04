@@ -1,8 +1,8 @@
 ---
 // The article rail: the blocks the piece asked for, in the order it asked for them, then what
-// else the desk has filed. It is a column beside the body only from 64rem up, and only where
-// the page asked for one; everywhere else it prints under the body, which is why the figures
-// are a description list and not a boxed sidebar.
+// else the desk has filed. It is a column beside the body from 64rem up to the wide tier
+// (<100rem), and only where the page asked for one; everywhere else it prints under the body,
+// which is why the figures are a description list and not a boxed sidebar.
 import type { Article, Item } from '../../lib/content';
 import { site } from '../../config';
 import { t } from '../../i18n';
@@ -22,6 +22,7 @@ const stats = blocks.filter((block) => block.kind === 'stat');
 ---
 
 <aside
+  data-rail
   class:list={[
     'border-border mt-12 border-t pt-6',
     beside && 'lg:sticky lg:top-20 lg:mt-0 lg:self-start lg:border-0 lg:pt-0',

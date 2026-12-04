@@ -204,6 +204,14 @@
     --content-width: clamp(42rem, 44vw, 64rem);
     --article-width: calc(var(--content-width) + var(--rail-width) + 2.5rem);
   }
+  /* 宽屏阅读：≥100rem 时正文放到 --wide-width 并占满页面。栏下移与网格收单列见文件末的
+     无层级规则——它们要盖过 Tailwind 的 lg: 工具类。 */
+  @media (min-width: 100rem) {
+    .article-wide {
+      --content-width: var(--wide-width);
+      --article-width: var(--wide-width);
+    }
+  }
   /*
     The article body. Everything markdown can produce is set here and nowhere else, so the
     reading experience changes in one block rather than in utility classes scattered over a
@@ -358,5 +366,24 @@
   }
   .article-body hr::before {
     content: '+';
+  }
+}
+
+/*
+  宽屏阅读（≥100rem）。正文已放到 --wide-width，右侧栏不再有位置，于是攻略的「更多攻略」
+  退回正文下方：网格收成单列，栏体回到「上边框、随正文流」的常态。无层级书写是为了盖过
+  Tailwind 分层里的 lg:grid-cols-* 与 lg:sticky。
+*/
+@media (min-width: 100rem) {
+  .article-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .article-wide [data-rail] {
+    position: static;
+    top: auto;
+    margin-top: 3rem;
+    align-self: auto;
+    border-top-width: 1px;
+    padding-top: 1.5rem;
   }
 }
