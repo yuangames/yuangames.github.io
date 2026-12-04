@@ -104,7 +104,7 @@ export default {
   firstPage: 'First',
   lastPage: 'Last',
 
-  // A guide series runs page to page; the first page doubles as its table of contents.
+  // A guide series runs page to page; every page carries its contents, current one marked.
   prevPage: '← Previous',
   nextPage: 'Next →',
   seriesToc: 'In this series',

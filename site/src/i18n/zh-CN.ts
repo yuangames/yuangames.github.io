@@ -95,7 +95,7 @@ export default {
   firstPage: '首页',
   lastPage: '末页',
 
-  // 攻略系列的页间导航：续页上下相衔，第 1 页给出全系列目录。
+  // 攻略系列的页间导航：每一页都给出全系列目录并高亮当前页，续页上下相衔。
   prevPage: '← 上一页',
   nextPage: '下一页 →',
   seriesToc: '本系列目录',

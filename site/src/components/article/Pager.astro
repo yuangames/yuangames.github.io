@@ -1,5 +1,5 @@
 ---
-// 攻略系列的骨架：第 1 页列出本系列各页锚点充当目录，每页文末给出「上一页 / 下一页」，
+// 攻略系列的骨架：每一页都列出本系列目录并高亮当前页，每页文末给出「上一页 / 下一页」，
 // 使多页之间互相可达。仅系列文章渲染，单页文章永远不会走到这里。
 import type { Article } from '../../lib/content';
 import { seriesHref } from '../../lib/content';
@@ -18,52 +18,62 @@ const next = index >= 0 && index < pages.length - 1 ? pages[index + 1] : undefin
 const href = (page: Article) => seriesHref(page, page.data.page ?? 1);
 ---
 
-{
-  pages.length > 1 && (
-    <>
-      {/* 目录只占第 1 页：续页的读者已经翻到这里了，再列一遍只是噪音。 */}
-      {index === 0 && (
-        <nav class="mt-12" aria-labelledby="series-toc">
-          <h2
-            id="series-toc"
-            class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
-          >
-            {ui.seriesToc}
-          </h2>
-          <ol class="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2">
-            {pages.map((page) => (
-              <li class="border-border flex items-baseline gap-3 border-b pb-2">
-                <span class="text-muted shrink-0 font-mono text-xs">
-                  {ui.pageLabel(page.data.page ?? 1)}
+{pages.length > 1 && (
+  <>
+    {/* 目录在每一页都出现：翻到续页的读者不必回到第 1 页找路，当前页一条高亮。 */}
+    <nav class="mt-12" aria-labelledby="series-toc">
+      <h2
+        id="series-toc"
+        class="font-ui border-b-2 border-current pb-2 text-base font-extrabold uppercase"
+      >
+        {ui.seriesToc}
+      </h2>
+      <ol class="mt-4 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
+        {pages.map((page) => {
+          const isCurrent = (page.data.page ?? 1) === current;
+          return (
+            <li class="border-border flex items-baseline gap-3 border-b pb-2">
+              <span
+                class:list={[
+                  'shrink-0 font-mono text-xs',
+                  isCurrent ? 'text-primary' : 'text-muted',
+                ]}
+              >
+                {ui.pageLabel(page.data.page ?? 1)}
+              </span>
+              {isCurrent ? (
+                <span class="text-primary min-w-0 truncate font-bold" aria-current="page">
+                  {page.data.title}
                 </span>
+              ) : (
                 <a class="hover:text-primary min-w-0 truncate no-underline" href={href(page)}>
                   {page.data.title}
                 </a>
-              </li>
-            ))}
-          </ol>
-        </nav>
-      )}
-      <nav
-        class="border-border text-muted mt-12 grid grid-cols-3 items-baseline gap-4 border-t pt-4 font-mono text-xs uppercase"
-        aria-label={ui.pagination}
-      >
-        <span>
-          {prev && (
-            <a class="hover:text-primary no-underline" href={href(prev)}>
-              {ui.prevPage}
-            </a>
-          )}
-        </span>
-        <span class="text-center">{ui.pageOf(current, pages.length)}</span>
-        <span class="text-end">
-          {next && (
-            <a class="hover:text-primary no-underline" href={href(next)}>
-              {ui.nextPage}
-            </a>
-          )}
-        </span>
-      </nav>
-    </>
-  )
-}
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </nav>
+    <nav
+      class="border-border text-muted mt-12 grid grid-cols-3 items-baseline gap-4 border-t pt-4 font-mono text-xs uppercase"
+      aria-label={ui.pagination}
+    >
+      <span>
+        {prev && (
+          <a class="hover:text-primary no-underline" href={href(prev)}>
+            {ui.prevPage}
+          </a>
+        )}
+      </span>
+      <span class="text-center">{ui.pageOf(current, pages.length)}</span>
+      <span class="text-end">
+        {next && (
+          <a class="hover:text-primary no-underline" href={href(next)}>
+            {ui.nextPage}
+          </a>
+        )}
+      </span>
+    </nav>
+  </>
+)}
