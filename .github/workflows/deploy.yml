@@ -24,9 +24,29 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      added: ${{ steps.count.outputs.added }}
+      updated: ${{ steps.count.outputs.updated }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # 数据量要与父提交比对，只取两条历史即可。
+          fetch-depth: 2
+
+      # 数据量取触发提交里的稿件增减：四个采集器同一口径，不依赖各自的日志格式。
+      - name: Count collected articles
+        id: count
+        run: |
+          set -euo pipefail
+          ADDED=0
+          UPDATED=0
+          if git rev-parse --verify --quiet HEAD^ >/dev/null; then
+            ADDED="$(git diff --name-status HEAD^ HEAD -- site/src/content/articles | grep -c '^A' || true)"
+            UPDATED="$(git diff --name-status HEAD^ HEAD -- site/src/content/articles | grep -c '^[MR]' || true)"
+          fi
+          echo "added=${ADDED}" >> "${GITHUB_OUTPUT}"
+          echo "updated=${UPDATED}" >> "${GITHUB_OUTPUT}"
 
       # pnpm 必须先装好：setup-node 只负责缓存，不会安装包管理器
       # （cache: pnpm 会在 PATH 中查找 pnpm，找不到即失败）。
@@ -76,7 +96,42 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+  # 采集成功的通知统一在这里发出：采集器推送后即结束，只有部署结束才知道部署结果。
+  notify:
+    needs: [build, deploy]
+    if: |
+      always()
+      && github.event_name == 'push'
+      && startsWith(github.event.head_commit.message || '', 'collect(')
+      && needs.build.result != 'cancelled'
+      && needs.deploy.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          # 只要通知脚本，不取历史
+          fetch-depth: 1
+
+      # 通知属旁路观测：发不出去只留 warning，不把一次成功的部署判成失败。
+      - name: Notify WeCom
+        continue-on-error: true
+        env:
+          QYWX_WEBHOOK_URL: ${{ secrets.QYWX_WEBHOOK_URL }}
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+          ADDED: ${{ needs.build.outputs.added }}
+          UPDATED: ${{ needs.build.outputs.updated }}
+          BUILD_RESULT: ${{ needs.build.result }}
+          DEPLOY_RESULT: ${{ needs.deploy.result }}
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
+        run: bash tools/ci/notify-qywx.sh deploy

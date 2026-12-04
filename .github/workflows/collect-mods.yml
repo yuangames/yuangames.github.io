@@ -23,6 +23,8 @@ on:
 
 permissions:
   contents: write
+  # 失败通知要读本次运行的步骤结论
+  actions: read
 
 concurrency:
   group: mod-collector
@@ -71,6 +73,11 @@ jobs:
         with:
           # 推送只允许使用显式 PAT，避免 checkout 注入 GITHUB_TOKEN 认证头。
           persist-credentials: false
+
+      # 无变更时提交流程直接退出、HEAD 不变；通知据此区分【没有产出】与【已推送】。
+      - name: Record head
+        id: head
+        run: echo "sha=$(git rev-parse HEAD)" >> "${GITHUB_OUTPUT}"
 
       - name: Setup pnpm
         # 与 collect.yml / deploy.yml 保持一致：v6 + 10.34.5
@@ -135,3 +142,16 @@ jobs:
           # 配了 PAT（COLLECTOR_PUSH_TOKEN，classic、repo 权限）才推得动部署。
           PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
         run: bash tools/mod-collector/scripts/commit-collection.sh
+
+      # 有提交时由 deploy.yml 汇总数据量与部署结果；这里只报无变更与失败，避免一条消息发两次。
+      - name: Notify WeCom
+        if: always()
+        continue-on-error: true
+        env:
+          QYWX_WEBHOOK_URL: ${{ secrets.QYWX_WEBHOOK_URL }}
+          LABEL: MOD 采集
+          HEAD_BEFORE: ${{ steps.head.outputs.sha }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          JOB_STATUS: ${{ job.status }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/ci/notify-qywx.sh collect

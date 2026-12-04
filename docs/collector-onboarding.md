@@ -35,6 +35,14 @@
 3. 推送只用 `COLLECTOR_PUSH_TOKEN`（PAT）并禁止回退 GITHUB_TOKEN。
 4. 发布前跑 `pnpm --dir tools/<collector> check` 与 `pnpm check && pnpm build`（site）。
 5. 单轮上限走仓库变量（如 `COLLECTOR_<DESK>_LIMIT`），映射扫描页走 `COLLECTOR_MAPPING_PAGES`。
+6. 复制 `Record head` 与 `Notify WeCom` 两个步骤，并在 `tools/ci/notify-qywx.sh` 的标签映射里登记新的提交前缀。
+
+## 通知
+
+1. 采集成功的消息由 `deploy.yml` 的 `notify` 作业汇总发出：数据量取触发提交在 `site/src/content/articles` 下的新增与更新文件数，不读采集器日志。
+2. 无变更与采集失败由采集器自报，采集器不需要自己统计发布量。
+3. 提交信息必须以 `collect(<desk>):` 开头，否则部署侧认不出来源，整轮静默。映射规则见 ADR-0012。
+4. 密钥是仓库 secret `QYWX_WEBHOOK_URL`；缺失时只打 warning，不影响采集与部署。
 
 ## 反馈接入
 

@@ -23,6 +23,8 @@ on:
 
 permissions:
   contents: write
+  # 失败通知要读本次运行的步骤结论
+  actions: read
 
 concurrency:
   group: trainer-collector
@@ -70,6 +72,11 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
+
+      # 无变更时提交流程直接退出、HEAD 不变；通知据此区分【没有产出】与【已推送】。
+      - name: Record head
+        id: head
+        run: echo "sha=$(git rev-parse HEAD)" >> "${GITHUB_OUTPUT}"
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v6
@@ -127,3 +134,16 @@ jobs:
         env:
           PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
         run: bash tools/trainer-collector/scripts/commit-collection.sh
+
+      # 有提交时由 deploy.yml 汇总数据量与部署结果；这里只报无变更与失败，避免一条消息发两次。
+      - name: Notify WeCom
+        if: always()
+        continue-on-error: true
+        env:
+          QYWX_WEBHOOK_URL: ${{ secrets.QYWX_WEBHOOK_URL }}
+          LABEL: 修改器采集
+          HEAD_BEFORE: ${{ steps.head.outputs.sha }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          JOB_STATUS: ${{ job.status }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/ci/notify-qywx.sh collect
