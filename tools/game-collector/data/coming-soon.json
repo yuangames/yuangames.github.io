@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "games": [
     {
       "appid": "1547540",
@@ -12,13 +12,112 @@
       "matchStatus": "matched"
     },
     {
+      "appid": "1647220",
+      "nameEn": "Once,in Times of Chaos",
+      "nameCn": "隐藏真探",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/once-in-times-of-chaos/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "2067820",
+      "nameEn": "RetroSpace",
+      "nameCn": "复古时空",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/retrospacece/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "2087540",
+      "nameEn": "Escape from Playtime",
+      "nameCn": "Escape from Playtime",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/experiment-82626/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "2121510",
+      "nameEn": "Tenebris Somnia",
+      "nameCn": "Tenebris Somnia",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/tenebris-somnia/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
       "appid": "2318330",
       "nameEn": "",
       "nameCn": "Neverway",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/neverway/",
-      "updatedAt": "2026-12-02",
-      "matchStatus": "matched"
+      "updatedAt": "2026-12-05",
+      "matchStatus": "unmatched"
+    },
+    {
+      "appid": "2333000",
+      "nameEn": "Silver Pines",
+      "nameCn": "银松镇",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/silver-pines/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "2781660",
+      "nameEn": "Dawn of Defense",
+      "nameCn": "军团塔防",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/dawn-of-defense/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "2828710",
+      "nameEn": "Valor Mortis",
+      "nameCn": "不朽遗志",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/valor-mortis/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "2871520",
+      "nameEn": "Deep Dish Dungeon",
+      "nameCn": "深馅地牢",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/deep-dish-dungeon/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "2967950",
+      "nameEn": "The Witch's Bakery",
+      "nameCn": "The Witch's Bakery",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/the-witch-s-bakery/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "3309160",
+      "nameEn": "Chronocracy",
+      "nameCn": "拓荒世界",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/chronocracy/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "3681610",
+      "nameEn": "DRAGON QUEST MONSTERS: The Withered World",
+      "nameCn": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/dragon-quest-monsters-the-withered-world/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
     },
     {
       "appid": "3915840",
@@ -26,8 +125,206 @@
       "nameCn": "Steel Ark",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/steel-ark/",
-      "updatedAt": "2026-12-02",
-      "matchStatus": "matched"
+      "updatedAt": "2026-12-05",
+      "matchStatus": "unmatched"
+    },
+    {
+      "appid": "3955960",
+      "nameEn": "Chant Wizard",
+      "nameCn": "叨叨巫师",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/chant-wizard/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "3960600",
+      "nameEn": "Warrior Cats: Clans of the Forest",
+      "nameCn": "Warrior Cats: Clans of the Forest",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/warrior-cats-clans-of-the-forest/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4084710",
+      "nameEn": "Rayman Legends Retold",
+      "nameCn": "雷曼：传奇再叙",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/rayman-legends-retold/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4115450",
+      "nameEn": "Phantom Blade Zero",
+      "nameCn": "影之刃零",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/dbzero/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4252340",
+      "nameEn": "CPM 2",
+      "nameCn": "CPM 2",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/cpm-2/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4262460",
+      "nameEn": "ROB RUN",
+      "nameCn": "ROB RUN",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/rob-run2026/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4304900",
+      "nameEn": "Big Dig",
+      "nameCn": "考古致富：挖出个博物馆",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/big-dig/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4348910",
+      "nameEn": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "nameCn": "深空当铺：可能是偷的",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/probably-stolen/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4530370",
+      "nameEn": "Football Manager 27",
+      "nameCn": "足球经理27",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/football-manager-27/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4576490",
+      "nameEn": "Casualties: Unknown",
+      "nameCn": "未知伤亡",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/casualties-unknown/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4584470",
+      "nameEn": "Chess: Three Kingdom",
+      "nameCn": "象棋三国志",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/chess-three-kingdom/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4623570",
+      "nameEn": "Deskrawl: Idle ARPG",
+      "nameCn": "桌面破坏神：挂机ARPG",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/deskrawl-idle-arpg/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4668870",
+      "nameEn": "Medieval Juice Crafter",
+      "nameCn": "一起来榨大果汁",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/medieval-juice-crafter/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4829780",
+      "nameEn": "Frontier Tale",
+      "nameCn": "开拓物语",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/frontier-tale/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "4890760",
+      "nameEn": "THE DEAD WE KNEW: Open World Survival",
+      "nameCn": "THE DEAD WE KNEW: Open World Survival",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/the-dead-we-knew-open-world-survival/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "5160800",
+      "nameEn": "Find The Needle",
+      "nameCn": "Find The Needle",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/find-the-needle/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "5175310",
+      "nameEn": "Worst Class Ever",
+      "nameCn": "我带过的最差一届",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/worst-class-ever/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "5219900",
+      "nameEn": "The First Pixel",
+      "nameCn": "桌面奇点",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/the-first-pixel/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "5245810",
+      "nameEn": "ForgeTax",
+      "nameCn": "ForgeTax",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/forgetax/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "5282710",
+      "nameEn": "Quiet Bloom",
+      "nameCn": "丰饶之境",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/quiet-bloom/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "5335510",
+      "nameEn": "Moon Sweepers",
+      "nameCn": "Moon Sweepers",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/moon-sweepers/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
+    },
+    {
+      "appid": "5451610",
+      "nameEn": "Tidy Mall Together",
+      "nameCn": "我们的超市整整齐齐",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/tidy-mall-together/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-05"
     },
     {
       "appid": null,
