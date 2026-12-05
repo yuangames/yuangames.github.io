@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "games": [
     {
       "appid": "1547540",
@@ -12,94 +12,13 @@
       "matchStatus": "matched"
     },
     {
-      "appid": "1647220",
-      "nameEn": "Once,in Times of Chaos",
-      "nameCn": "隐藏真探",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/once-in-times-of-chaos/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "2067820",
-      "nameEn": "RetroSpace",
-      "nameCn": "复古时空",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/retrospacece/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "2087540",
-      "nameEn": "Escape from Playtime",
-      "nameCn": "Escape from Playtime",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/experiment-82626/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "2121510",
-      "nameEn": "Tenebris Somnia",
-      "nameCn": "Tenebris Somnia",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/tenebris-somnia/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
       "appid": "2318330",
       "nameEn": "",
       "nameCn": "Neverway",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/neverway/",
-      "updatedAt": "2026-12-05",
-      "matchStatus": "unmatched"
-    },
-    {
-      "appid": "2333000",
-      "nameEn": "Silver Pines",
-      "nameCn": "银松镇",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/silver-pines/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "2781660",
-      "nameEn": "Dawn of Defense",
-      "nameCn": "军团塔防",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/dawn-of-defense/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "2828710",
-      "nameEn": "Valor Mortis",
-      "nameCn": "不朽遗志",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/valor-mortis/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "2871520",
-      "nameEn": "Deep Dish Dungeon",
-      "nameCn": "深馅地牢",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/deep-dish-dungeon/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "2967950",
-      "nameEn": "The Witch's Bakery",
-      "nameCn": "The Witch's Bakery",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/the-witch-s-bakery/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-06",
+      "matchStatus": "matched"
     },
     {
       "appid": "3309160",
@@ -125,8 +44,8 @@
       "nameCn": "Steel Ark",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/steel-ark/",
-      "updatedAt": "2026-12-05",
-      "matchStatus": "unmatched"
+      "updatedAt": "2026-12-06",
+      "matchStatus": "matched"
     },
     {
       "appid": "3955960",
@@ -505,6 +424,15 @@
       "gamerskyUrl": "https://www.gamersky.com/z/final-fantasy-resonance/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "DQ怪物4",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/dragon-quest-monsters-the-withered-world/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-06"
     },
     {
       "appid": null,
