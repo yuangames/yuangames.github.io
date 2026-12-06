@@ -1142,6 +1142,38 @@ test('超长段落按免费接口查询上限分块，不静默截断', async ()
   assert.equal(result.chunks, sizes.length);
 });
 
+test('代理丢弃长文本参数时自动拆分重试并完整翻译', async () => {
+  const paragraph = 'Игрок исследует большой открытый мир и сражается с монстрами. '.repeat(8).trim();
+  const sizes = [];
+  const result = await translateDescriptionParagraphs([paragraph], {
+    translatorUrl: 'https://api.example/get',
+    fetchImpl: async (url, init) => {
+      const contentType = String(init?.headers?.['Content-Type'] ?? '');
+      const q = init?.method === 'GET'
+        ? new URL(url).searchParams.get('q')
+        : contentType.includes('json')
+          ? JSON.parse(init.body).q
+          : new URLSearchParams(init.body).get('q');
+      sizes.push(q.length);
+      if (q.length > 150) {
+        return new Response(JSON.stringify({
+          responseStatus: 403,
+          responseDetails: 'NO QUERY SPECIFIED. EXAMPLE REQUEST: GET?Q=HELLO&LANGPAIR=EN|IT',
+          responseData: { translatedText: 'NO QUERY SPECIFIED' },
+        }), { status: 200 });
+      }
+      return new Response(JSON.stringify({
+        responseStatus: 200,
+        responseData: { translatedText: '中文翻译。' },
+      }), { status: 200 });
+    },
+  });
+  assert.ok(sizes.length > 1);
+  assert.ok(sizes.some((size) => size <= 150), JSON.stringify(sizes));
+  assert.equal(result.paragraphs.length, 1);
+  assert.match(result.paragraphs[0], /中文翻译/);
+});
+
 test('免费翻译接口额度用尽时提前结束整轮，不当作配置故障', async () => {
   await assert.rejects(
     translateDescriptionParagraphs(['Русский текст.'], {

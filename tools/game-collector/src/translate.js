@@ -186,6 +186,27 @@ export function splitTranslationChunks(text, maxChars = MAX_QUERY_CHARS) {
   return chunks;
 }
 
+const LENGTH_REJECT_PATTERN = /NO QUERY SPECIFIED|QUERY LENGTH LIMIT|URI Too Long|414/i;
+
+/**
+ * 翻译单块文本；公共接口/代理对长文本可能直接丢弃参数并返回 NO QUERY SPECIFIED，
+ * 此时按语义边界对半拆分重试，直到成功或拆到无法再分。
+ */
+async function translateChunk(text, options) {
+  try {
+    return await requestTranslation(text, options);
+  } catch (error) {
+    if (!LENGTH_REJECT_PATTERN.test(String(error.message ?? '')) || text.length <= 120) throw error;
+    console.warn(`[translate] 免费接口拒绝长文本（${text.length} 字符），拆分后重试`);
+    const middle = Math.ceil(text.length / 2);
+    const space = text.lastIndexOf(' ', middle);
+    const cut = space > 60 ? space : middle;
+    const left = await translateChunk(text.slice(0, cut).trim(), options);
+    const right = await translateChunk(text.slice(cut).trim(), options);
+    return left + right;
+  }
+}
+
 /** 完整翻译 .game_desc 段落；任何缺失、空段或残留俄文都抛错，由采集器转入待审。 */
 export async function translateDescriptionParagraphs(sourceParagraphs, options = {}) {
   if (!Array.isArray(sourceParagraphs) || sourceParagraphs.length === 0) {
@@ -209,7 +230,7 @@ export async function translateDescriptionParagraphs(sourceParagraphs, options =
     const pieces = [];
     for (const chunk of splitTranslationChunks(paragraph, maxQueryChars)) {
       chunkCount += 1;
-      pieces.push(await requestTranslation(chunk, { source: 'ru', target: 'zh-CN', url, fetchImpl }));
+      pieces.push(await translateChunk(chunk, { source: 'ru', target: 'zh-CN', url, fetchImpl }));
     }
     const merged = sanitizeText(pieces.join(''));
     if (!merged.trim()) throw translationError('translation-empty-paragraph', '翻译结果包含空段落');
