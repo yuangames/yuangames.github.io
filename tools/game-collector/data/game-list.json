@@ -24099,9 +24099,63 @@
       "appid": "4348910",
       "nameEn": "Probably Stolen - Cyberpunk Shopkeeper Sim",
       "nameCn": "深空当铺：可能是偷的",
-      "nameCnSource": "gamersky",
+      "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/probably-stolen/",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-06",
+      "releaseDate": "2026-10-28",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立",
+        "角色扮演",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "delisted": false
     },
     {
       "appid": "4350100",
@@ -27824,7 +27878,7 @@
       "nameCn": "足球经理27",
       "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/football-manager-27/",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-06",
       "releaseDate": "2026-11-10",
       "platforms": [
         "Windows",
@@ -29495,7 +29549,7 @@
       "nameCn": "未知伤亡",
       "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/casualties-unknown/",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-06",
       "releaseDate": "2026-11-09",
       "platforms": [
         "Windows"
@@ -29695,9 +29749,54 @@
       "appid": "4584470",
       "nameEn": "Chess: Three Kingdom",
       "nameCn": "象棋三国志",
-      "nameCnSource": "gamersky",
+      "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/chess-three-kingdom/",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-06",
+      "releaseDate": "2026-11-04",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "策略",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "delisted": false
     },
     {
       "appid": "4591740",
@@ -30911,9 +31010,72 @@
       "appid": "4623570",
       "nameEn": "Deskrawl: Idle ARPG",
       "nameCn": "桌面破坏神：挂机ARPG",
-      "nameCnSource": "gamersky",
+      "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/deskrawl-idle-arpg/",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-06",
+      "releaseDate": "2026-09-28",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "delisted": false
     },
     {
       "appid": "4627540",
@@ -32075,9 +32237,76 @@
       "appid": "4668870",
       "nameEn": "Medieval Juice Crafter",
       "nameCn": "一起来榨大果汁",
-      "nameCnSource": "gamersky",
+      "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/medieval-juice-crafter/",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-06",
+      "releaseDate": "2026-09-15",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "delisted": false
     },
     {
       "appid": "4670120",
@@ -38040,7 +38269,7 @@
       "nameCn": "开拓物语",
       "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/frontier-tale/",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-06",
       "releaseDate": "2026-11-12",
       "platforms": [
         "Windows"
@@ -40584,7 +40813,70 @@
       "nameCn": "THE DEAD WE KNEW: Open World Survival",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/the-dead-we-knew-open-world-survival/",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-06",
+      "releaseDate": "2026-10-22",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演",
+        "模拟",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 82,
+          "description": "#category_contrast_controls"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 70,
+          "description": "环绕声"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "delisted": false
     },
     {
       "appid": "4892860",
@@ -56888,7 +57180,7 @@
       "nameCn": "Find The Needle",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/find-the-needle/",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-06",
       "releaseDate": "2026-11-06",
       "platforms": [
         "Windows"
