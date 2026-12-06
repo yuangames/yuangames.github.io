@@ -94,38 +94,57 @@ function readTranslatedText(data) {
 /**
  * 调用免费公共翻译接口。两种形态依次尝试：表单式（MyMemory 等）与 JSON 式（LibreTranslate 等）。
  */
+/** Google 免费翻译端点：公共接口在部分 CI IP 段会被拒绝时的兜底。 */
+async function googleTranslate(text, source, target, fetchImpl) {
+  const endpoint = new URL('https://translate.googleapis.com/translate_a/single');
+  endpoint.searchParams.set('client', 'gtx');
+  endpoint.searchParams.set('sl', source);
+  endpoint.searchParams.set('tl', target);
+  endpoint.searchParams.set('dt', 't');
+  endpoint.searchParams.set('q', text);
+  const response = await fetchImpl(endpoint.toString(), { signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = await response.json();
+  const translated = Array.isArray(data?.[0]) ? data[0].map((part) => part?.[0] ?? '').join('') : '';
+  if (!translated.trim()) throw new Error('翻译结果为空');
+  return decodeEntities(translated).trim();
+}
+
 async function requestTranslation(text, { source, target, url = translatorUrl(), fetchImpl = fetch } = {}) {
   if (!url) throw translationError('translation-unavailable', '未配置 COLLECTOR_TRANSLATOR_URL');
   const attempts = [
-    () => get(url, text, source, target, fetchImpl).then(readTranslatedText),
-    () =>
+    ['GET', () => get(url, text, source, target, fetchImpl).then(readTranslatedText)],
+    ['POST 表单', () =>
       post(
         url,
         { q: text, langpair: `${source}|${target}` },
         { 'Content-Type': 'application/x-www-form-urlencoded' },
         true,
         fetchImpl,
-      ).then(readTranslatedText),
-    () =>
+      ).then(readTranslatedText)],
+    ['POST JSON', () =>
       post(
         url,
         { q: text, source, target: target.split('-')[0] },
         { 'Content-Type': 'application/json' },
         false,
         fetchImpl,
-      ).then(readTranslatedText),
+      ).then(readTranslatedText)],
   ];
+  if (!url.includes('translate.googleapis.com') && !url.includes('translate.google.com')) {
+    attempts.push(['Google 免费接口', () => googleTranslate(text, source, target, fetchImpl)]);
+  }
 
-  let lastError;
-  for (const attempt of attempts) {
+  const failures = [];
+  for (const [label, attempt] of attempts) {
     try {
       return await attempt();
     } catch (error) {
       if (error.code === 'translation-provider-unavailable' || error.code === 'translation-quota-exhausted') throw error;
-      lastError = error;
+      failures.push(`${label}：${error.message}`);
     }
   }
-  throw translationError('translation-request-failed', `翻译请求失败：${lastError?.message ?? '未知错误'}`);
+  throw translationError('translation-request-failed', `翻译请求失败：${failures.join('；') || '未知错误'}`);
 }
 
 /** 免费接口译名通道。失败返回 null，由上层继续其它译名来源。 */
