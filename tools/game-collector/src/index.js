@@ -12,7 +12,7 @@ import { fetchImages } from './images.js';
 import { renderArticle, slugify, writeArticle } from './article.js';
 import { hashGame, loadState, saveState } from './state.js';
 import { lookupWikiName } from './wiki.js';
-import { candidatesFromLlm, translateDescriptionParagraphs, translateFromService } from './translate.js';
+import { translateDescriptionParagraphs, translateFromService, translatorAvailable } from './translate.js';
 import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
 import { findByName as findMappingByName, isTrustedSource, loadComingSoon, loadGameList } from './game-list.js';
 import { writeGameIndex } from './game-index.js';
@@ -83,15 +83,26 @@ export async function prepareDailyCandidates(topEntries, listEntries, whitelist 
 /** 采集进度主键：优先 Steam appid，缺失时退回源站 sourceId。 */
 const gameKey = (game) => String(game.appid ?? game.sourceId);
 
+// 译文缓存上限：按插入顺序淘汰最旧条目，避免 state.json 无限膨胀。
+export const MAX_TRANSLATION_CACHE = 1000;
+
+export function pruneTranslations(state) {
+  state.translations ??= {};
+  const keys = Object.keys(state.translations);
+  for (const key of keys.slice(0, Math.max(0, keys.length - MAX_TRANSLATION_CACHE))) {
+    delete state.translations[key];
+  }
+}
+
 /** 连续失败达到阈值即转入放弃清单，避免同一款游戏每轮都白试。 */
 export const MAX_RETRIES = 3;
 
 /**
  * 暂时性失败：换一轮或外部依赖恢复后可能自愈，不累计弃用次数。
- * 覆盖 LLM 翻译、Steam 评分暂为 0、源站临时缺字段与网络类错误。
+ * 覆盖简介翻译失败、Steam 评分暂为 0、源站临时缺字段与网络类错误。
  */
 export const TRANSIENT_FAILURE_PATTERN =
-  /translation-unavailable|translation-request-failed|name-cn|language-(?:interface|subtitles|audio)|steam-rating|steam-review-count|pc-(?:minimum|recommended)|source-(?:version|updated-at|url)|Steam 解析失败|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|socket hang up|fetch failed|HTTP (?:429|5\d\d)/;
+  /translation-unavailable|translation-request-failed|translation-quota-exhausted|name-cn|language-(?:interface|subtitles|audio)|steam-rating|steam-review-count|pc-(?:minimum|recommended)|source-(?:version|updated-at|url)|Steam 解析失败|ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|socket hang up|fetch failed|HTTP (?:429|5\d\d)/;
 
 export const isTransientFailure = (reason = '') => TRANSIENT_FAILURE_PATTERN.test(String(reason));
 
@@ -198,15 +209,12 @@ export async function chineseName(game, existingNameCn, mapping, deps = {}) {
   const wiki = await (deps.lookupWiki ?? lookupWikiName)(game.nameEn);
   if (wiki) return { nameCn: wiki, source: 'wiki' };
 
-  const candidates = await (deps.llmCandidates ?? candidatesFromLlm)(game.nameEn);
-  if (candidates.length) return { nameCn: candidates[0], source: 'llm', candidates };
-
   const translated = await (deps.translateName ?? translateFromService)(game.nameEn);
   if (translated) return { nameCn: translated, source: 'translator' };
 
-  // 五层全失败：不能把英文名当主标题，也不能拿占位串冒充译名。
+  // 所有译名来源都失败：不能把英文名当主标题，也不能拿占位串冒充译名。
   // 记为待处理，交给人工或下一轮重试，本轮不发布这一条。
-  console.warn(`[name] ${game.nameEn} 五层均未命中，本条暂不发布`);
+  console.warn(`[name] ${game.nameEn} 所有译名来源均未命中，本条暂不发布`);
   return null;
 }
 
@@ -247,9 +255,21 @@ export async function resolveGame(entry, options = {}) {
       descriptionReviewReason = 'invalid-description-source';
     } else {
       try {
-        const translated = await translateDescription(detail.descriptionParagraphs);
-        const paragraphs = translated?.paragraphs;
-        if (!Array.isArray(paragraphs) || paragraphs.length !== detail.descriptionParagraphs.length) {
+        const sourceParagraphs = detail.descriptionParagraphs;
+        const cacheKey = hashGame(sourceParagraphs);
+        const cached = options.translations?.[cacheKey];
+        let paragraphs;
+        if (Array.isArray(cached) && cached.length === sourceParagraphs.length) {
+          // 同一段来源简介已翻译过，免费接口额度不再重复消耗。
+          paragraphs = cached;
+        } else {
+          const translated = await translateDescription(sourceParagraphs);
+          paragraphs = translated?.paragraphs;
+          if (Array.isArray(paragraphs) && paragraphs.length === sourceParagraphs.length && options.translations) {
+            options.translations[cacheKey] = paragraphs;
+          }
+        }
+        if (!Array.isArray(paragraphs) || paragraphs.length !== sourceParagraphs.length) {
           throw Object.assign(new Error('翻译段落数量与原文不一致'), { code: 'paragraph-count-mismatch' });
         }
         if (paragraphs.some((paragraph) => typeof paragraph !== 'string')) {
@@ -273,7 +293,7 @@ export async function resolveGame(entry, options = {}) {
     ...raw,
     nameCn,
     nameSource,
-    // 新采集页面必须给出分类；没有确认依据时明确标为 3A 候选，不能省略成无分类。
+    // 没有确认依据时把 3A 元数据明确为 false，不省略；页面分类由站点统一显示为 PC。
     isConfirmed3A: entry.isConfirmed3A === true,
     criticRating: Number.isInteger(raw.criticRating) && raw.criticRating > 0 && raw.criticRating <= 100
       ? raw.criticRating
@@ -509,14 +529,21 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   const result = { added: 0, updated: 0, unchanged: 0, retried: 0, failed: 0, abandoned: 0 };
   const todo = [];
   const seenGames = new Set();
+  // 译文按来源段落哈希缓存到 state.translations，跨轮复用，避免免费翻译额度被每日重刷耗尽。
+  const translations = (state.translations ??= {});
   state.pool = [];
+  let quotaExhausted = false;
 
   const processCandidate = async (entry) => {
     const retried = hasRetry(state, entry);
     if (retried) result.retried += 1;
     let game;
     try {
-      game = await resolve(entry, options);
+      game = await resolve(entry, { ...options, translations });
+      if (game?.descriptionReviewReason === 'translation-quota-exhausted') {
+        // 免费额度按天重置：本轮不再继续翻译，已完成部分照常发布，避免白耗时间。
+        quotaExhausted = true;
+      }
       if (game) {
         state.pool.push(game);
         if (!publicationReady(game)) {
@@ -564,9 +591,18 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   // 已发布条目每天都刷新；未发布候选只在剩余发布额度内解析，避免把全榜单都跑一遍 Steam 与翻译。
   const published = candidates.filter((entry) => publishedRecord(state, entry));
   const unpublished = candidates.filter((entry) => !publishedRecord(state, entry));
-  for (const entry of published) await processCandidate(entry);
+  for (const entry of published) {
+    if (quotaExhausted) break;
+    await processCandidate(entry);
+  }
   const remaining = Math.max(0, limit - todo.length);
-  for (const entry of unpublished.slice(0, remaining)) await processCandidate(entry);
+  for (const entry of unpublished.slice(0, remaining)) {
+    if (quotaExhausted) break;
+    await processCandidate(entry);
+  }
+  if (quotaExhausted) {
+    console.warn('[translate] 免费翻译额度已用尽，本轮提前结束；已完成部分照常发布并写入译文缓存');
+  }
   const taken = new Set([
     ...(options.taken ?? []),
     ...Object.values(state.games).map((record) => record.slug),
@@ -593,6 +629,12 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
 
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
+  // 简介翻译只走免费公共接口；未配置时直接失败，避免静默产出 0 条。
+  if (!translatorAvailable()) {
+    throw Object.assign(new Error('未配置 COLLECTOR_TRANSLATOR_URL，无法翻译游戏简介'), {
+      code: 'translation-unavailable',
+    });
+  }
   const nameTable = await loadNameMap();
   const mapping = await loadGameList();
   const whitelist = await loadWhitelist();
@@ -609,9 +651,19 @@ async function main() {
   // 已存在的文件名也参与占用，迁移或手工补稿后仍不会另造重复 URL。
   const files = await fs.readdir(config.paths.articles).catch(() => []);
   const taken = files.filter((name) => name.endsWith('.md')).map((name) => name.slice(0, -3));
-  const result = await runDaily(report, entries, state, nameTable, {
-    dryRun, limit: config.perRunLimit, taken, mapping,
-  });
+  let result;
+  try {
+    result = await runDaily(report, entries, state, nameTable, {
+      dryRun, limit: config.perRunLimit, taken, mapping,
+    });
+  } catch (error) {
+    // 免费翻译额度或配置故障会中断整轮；先落盘已完成进度与译文缓存，避免下次从零重复消耗。
+    if (!dryRun) {
+      pruneTranslations(state);
+      await saveState(state);
+    }
+    throw error;
+  }
 
   // 映射更新失败只记录原因并保留旧数据，不影响本轮游戏发布与推送。
   let mappingReport;
@@ -646,6 +698,7 @@ async function main() {
 
   if (!dryRun) {
     await saveNameMap(nameTable);
+    pruneTranslations(state);
     await saveState(state);
   }
   console.log('[run] 完成');

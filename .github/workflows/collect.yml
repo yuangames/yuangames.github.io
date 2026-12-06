@@ -80,10 +80,7 @@ jobs:
           COLLECTOR_LIMIT: ${{ inputs.limit || vars.COLLECTOR_LIMIT || '20' }}
           # 每日映射扫描的 Steam 发售列表页数；单页 100 条。
           COLLECTOR_MAPPING_PAGES: ${{ vars.COLLECTOR_MAPPING_PAGES || '3' }}
-          COLLECTOR_LLM_BASE_URL: ${{ secrets.COLLECTOR_LLM_BASE_URL }}
-          COLLECTOR_LLM_API_KEY: ${{ secrets.COLLECTOR_LLM_API_KEY }}
-          COLLECTOR_LLM_MODEL: ${{ secrets.COLLECTOR_LLM_MODEL }}
-          # 机器翻译兜底通道：留空即关闭该层，不影响其它译名来源。
+          # 免费公共翻译接口：简介与兜底译名都从这里翻译，不依赖大模型。
           COLLECTOR_TRANSLATOR_URL: ${{ secrets.COLLECTOR_TRANSLATOR_URL }}
 
       # 先验证再推送：frontmatter 有问题就在这一步失败，而不是等部署时才发现。

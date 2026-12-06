@@ -22,7 +22,7 @@ import { hashGame, stableStringify, migrateState, loadState, saveState } from '.
 import { sanitizeText, hasForbidden } from '../src/sanitize.js';
 import { downloadBuffer } from '../src/http.js';
 import { absorbName, nameKey } from '../src/namemap.js';
-import { translatorUrl, translateDescriptionParagraphs } from '../src/translate.js';
+import { translateFromService, translatorUrl, translateDescriptionParagraphs } from '../src/translate.js';
 import { stripDisambiguationForTest } from '../src/wiki.js';
 import { prepareDailyCandidates, publish, recordFailure, clearRetry, resolveGame, runDaily, MAX_RETRIES } from '../src/index.js';
 import { buildCandidateReport, loadWhitelist, parseWhitelist, renderCandidateReport } from '../src/selection.js';
@@ -862,7 +862,7 @@ test('待审简介禁止生成文章，避免发布残缺内容或覆盖存量�
   }), /简介待审/);
 });
 
-test('文章分类只按确认结果区分 3A 与 3A 候选', () => {
+test('文章标签只按确认结果区分 3A 与 3A 候选', () => {
   const game = {
     nameCn: '某游戏', nameEn: 'Some Game', developer: 'Studio',
     releaseDate: '2020-01-01', genres: ['动作'], storeUrl: 'https://example.invalid',
@@ -1091,131 +1091,130 @@ test('词表回写只进待核对区，正式名以游戏基础映射为准', ()
   assert.equal(absorbName(map, 'X Game', 'X Game（暂无通行译名）', 'literal'), false);
 });
 
-test('game_desc 俄文段落完整翻译为中文且保持顺序', async () => {
+test('game_desc 段落通过免费翻译接口完整翻译并保持顺序', async () => {
   const source = [
     'Игрок исследует большой открытый мир и древние руины.',
     'Второй абзац рассказывает о сражениях и развитии персонажа.',
   ];
   const requests = [];
+  const translations = ['玩家探索广阔的开放世界和古老遗迹。', '第二段讲述战斗和角色成长。'];
   const result = await translateDescriptionParagraphs(source, {
-    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+    translatorUrl: 'https://api.example/get',
     fetchImpl: async (_url, init) => {
-      requests.push(JSON.parse(init.body));
+      requests.push(Object.fromEntries(init.body));
       return new Response(JSON.stringify({
-        choices: [{
-          finish_reason: 'stop',
-          message: { content: JSON.stringify(['玩家探索广阔的开放世界和古老遗迹。', '第二段讲述战斗和角色成长。']) },
-        }],
+        responseStatus: 200,
+        responseData: { translatedText: translations[requests.length - 1] },
       }), { status: 200, headers: { 'Content-Type': 'application/json' } });
     },
   });
-  assert.deepEqual(result.paragraphs, ['玩家探索广阔的开放世界和古老遗迹。', '第二段讲述战斗和角色成长。']);
+  assert.deepEqual(result.paragraphs, translations);
   assert.deepEqual(result.sourceParagraphs, source);
-  assert.equal(requests.length, 1);
-  assert.match(requests[0].messages[0].content, /JSON 数组/);
+  assert.equal(requests.length, 2);
+  assert.equal(requests[0].langpair, 'ru|zh-CN');
+  assert.equal(result.chunks, 2);
 });
 
-test('超长简介按段落分块完整翻译，不静默截断', async () => {
-  const source = Array.from({ length: 5 }, (_, index) => `Абзац ${index + 1}: `.padEnd(20, 'ы'));
-  const batchSizes = [];
-  let call = 0;
+test('超长段落按免费接口查询上限分块，不静默截断', async () => {
+  const sentence = 'Игрок исследует большой открытый мир и сражается с монстрами. ';
+  const source = [sentence.repeat(20)];
+  const sizes = [];
   const result = await translateDescriptionParagraphs(source, {
-    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
-    maxChunkChars: 45,
+    translatorUrl: 'https://api.example/get',
     fetchImpl: async (_url, init) => {
-      const batch = JSON.parse(JSON.parse(init.body).messages[1].content);
-      batchSizes.push(batch.length);
-      const content = batch.map((_, index) => `第${++call}段中文翻译。`);
+      const q = Object.fromEntries(init.body).q;
+      sizes.push(q.length);
       return new Response(JSON.stringify({
-        choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(content) } }],
+        responseStatus: 200,
+        responseData: { translatedText: '中文翻译。' },
       }), { status: 200 });
     },
   });
-  assert.deepEqual(batchSizes, [2, 2, 1]);
-  assert.equal(result.chunks, 3);
-  assert.deepEqual(result.paragraphs, Array.from({ length: 5 }, (_, index) => `第${index + 1}段中文翻译。`));
+  assert.ok(sizes.length > 1);
+  assert.ok(sizes.every((size) => size <= 480), JSON.stringify(sizes));
+  assert.equal(result.paragraphs.length, 1);
+  assert.match(result.paragraphs[0], /中文翻译/);
+  assert.equal(result.chunks, sizes.length);
 });
 
-test('简介翻译缺段时拒绝发布', async () => {
+test('免费翻译接口额度用尽时提前结束整轮，不当作配置故障', async () => {
   await assert.rejects(
-    translateDescriptionParagraphs(['第一段俄文。', '第二段俄文。'], {
-      llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+    translateDescriptionParagraphs(['Русский текст.'], {
+      translatorUrl: 'https://api.example/get',
       fetchImpl: async () => new Response(JSON.stringify({
-        choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(['只有第一段中文。']) } }],
+        responseStatus: 403,
+        responseDetails: 'MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY.',
+        quotaFinished: true,
       }), { status: 200 }),
     }),
-    (error) => error.code === 'paragraph-count-mismatch',
+    (error) => error.code === 'translation-quota-exhausted',
   );
 });
 
 test('简介翻译请求失败时进入待审而不是回退俄文', async () => {
   await assert.rejects(
     translateDescriptionParagraphs(['俄文简介。'], {
-      llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+      translatorUrl: 'https://api.example/get',
       fetchImpl: async () => { throw new Error('offline'); },
     }),
     (error) => error.code === 'translation-request-failed',
   );
 });
 
-test('简介翻译接口返回 402 时按账号故障抛出，不降级为普通待审', async () => {
+test('免费翻译接口返回 401/402/403 时按配置故障抛出，不降级为普通待审', async () => {
   for (const status of [401, 402, 403]) {
     await assert.rejects(
       translateDescriptionParagraphs(['俄文简介。'], {
-        llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
-        fetchImpl: async () => new Response('insufficient balance', { status }),
+        translatorUrl: 'https://api.example/get',
+        fetchImpl: async () => new Response('denied', { status }),
       }),
       (error) => error.code === 'translation-provider-unavailable' && error.message.includes(String(status)),
     );
   }
 });
 
-test('模型截断或单段异常超长的简介进入待审', async () => {
-  const options = {
-    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
-    fetchImpl: async () => new Response(JSON.stringify({
-      choices: [{ finish_reason: 'length', message: { content: JSON.stringify(['中文半句']) } }],
-    }), { status: 200 }),
-  };
+test('单段异常超长的简介进入待审', async () => {
   await assert.rejects(
-    translateDescriptionParagraphs(['俄文简介。'], options),
-    (error) => error.code === 'translation-truncated',
-  );
-  await assert.rejects(
-    translateDescriptionParagraphs(['ы'.repeat(100)], { ...options, maxChunkChars: 20 }),
+    translateDescriptionParagraphs(['ы'.repeat(6001)], {
+      translatorUrl: 'https://api.example/get',
+      fetchImpl: async () => new Response(JSON.stringify({
+        responseStatus: 200,
+        responseData: { translatedText: '中文。' },
+      }), { status: 200 }),
+    }),
     (error) => error.code === 'paragraph-too-long',
   );
 });
 
-test('简介翻译结果类型异常时拒绝发布', async () => {
-  await assert.rejects(
-    translateDescriptionParagraphs(['第一段俄文。', '第二段俄文。'], {
-      llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
-      fetchImpl: async () => new Response(JSON.stringify({
-        choices: [{ finish_reason: 'stop', message: { content: JSON.stringify(['第一段中文。', 123]) } }],
-      }), { status: 200 }),
-    }),
-    (error) => error.code === 'translation-format',
-  );
-});
-
 test('翻译结果残留俄文或下载破解内容时拒绝发布', async () => {
-  const options = {
-    llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
-  };
-  for (const [content, code] of [
-    [JSON.stringify(['Осталась русская строка.']), 'untranslated-content'],
-    [JSON.stringify(['请下载种子并激活游戏。']), 'forbidden-content'],
+  for (const [translatedText, code] of [
+    ['Осталась русская строка.', 'untranslated-content'],
+    ['请下载种子并激活游戏。', 'forbidden-content'],
   ]) {
     await assert.rejects(
       translateDescriptionParagraphs(['Исходный абзац.'], {
-        ...options,
+        translatorUrl: 'https://api.example/get',
         fetchImpl: async () => new Response(JSON.stringify({
-          choices: [{ finish_reason: 'stop', message: { content } }],
+          responseStatus: 200,
+          responseData: { translatedText },
         }), { status: 200 }),
       }),
       (error) => error.code === code,
     );
+  }
+});
+
+test('未配置免费翻译接口时简介翻译明确失败', async () => {
+  const saved = process.env.COLLECTOR_TRANSLATOR_URL;
+  delete process.env.COLLECTOR_TRANSLATOR_URL;
+  try {
+    await assert.rejects(
+      translateDescriptionParagraphs(['俄文简介。']),
+      (error) => error.code === 'translation-unavailable',
+    );
+  } finally {
+    if (saved === undefined) delete process.env.COLLECTOR_TRANSLATOR_URL;
+    else process.env.COLLECTOR_TRANSLATOR_URL = saved;
   }
 });
 
@@ -1227,6 +1226,17 @@ test('公共翻译通道未配置地址时明确关闭', () => {
   assert.equal(translatorUrl(), 'https://api.example/get');
   if (saved === undefined) delete process.env.COLLECTOR_TRANSLATOR_URL;
   else process.env.COLLECTOR_TRANSLATOR_URL = saved;
+});
+
+test('免费接口译名去掉书名号等禁用符号', async () => {
+  const name = await translateFromService('Elden Ring', {
+    translatorUrl: 'https://api.example/get',
+    fetchImpl: async () => new Response(JSON.stringify({
+      responseStatus: 200,
+      responseData: { translatedText: '《艾尔登法环》' },
+    }), { status: 200 }),
+  });
+  assert.equal(name, '艾尔登法环');
 });
 
 test('维基条目名去掉消歧义后缀', () => {
@@ -1443,6 +1453,14 @@ test('简介翻译失败或缺块时保留待审状态且不写入俄文', async
   assert.equal(failed.descriptionReviewReason, 'translation-request-failed');
   assert.equal(failed.descriptionParagraphs, undefined);
   assert.equal(failed.descriptionSourceUrl, undefined);
+
+  const cached = await resolveGame(entry, {
+    ...options,
+    translations: { [hashGame(entry.detail.descriptionParagraphs)]: ['已缓存的开放世界简介。'] },
+    translateDescription: async () => { throw new Error('命中缓存时不应调用翻译'); },
+  });
+  assert.equal(cached.descriptionStatus, 'ready');
+  assert.deepEqual(cached.descriptionParagraphs, ['已缓存的开放世界简介。']);
 
   const missing = await resolveGame({ ...entry, detail: { ...entry.detail, descriptionParagraphs: [] } }, {
     ...options,
@@ -1987,6 +2005,35 @@ test('翻译接口账号故障时整轮显式失败，不静默产出 0 新增',
     resolveGame: async () => { throw Object.assign(new Error('HTTP 402'), { code: 'translation-provider-unavailable' }); },
     sleep: async () => {},
   }), (error) => error.code === 'translation-provider-unavailable');
+});
+
+test('免费翻译额度用尽时提前结束整轮，不再解析后续候选', async () => {
+  const entries = ['1', '2', '3'].map((id) => ({
+    sourceId: id, appid: id, title: `Game ${id}`, detail: { releaseText: '1 января 2020' },
+  }));
+  const report = buildCandidateReport(entries, [], { today: '2026-11-29' });
+  const calls = [];
+  const result = await runDaily(
+    report,
+    entries,
+    { games: {}, retry: {}, abandoned: {}, aliases: {}, translations: {} },
+    { confirmed: {}, pending: {} },
+    {
+      resolveGame: async (entry) => {
+        calls.push(entry.sourceId);
+        return {
+          ...entry,
+          nameCn: `游戏${entry.sourceId}`,
+          descriptionStatus: 'pending-review',
+          descriptionReviewReason: 'translation-quota-exhausted',
+        };
+      },
+      sleep: async () => {},
+    },
+  );
+  assert.deepEqual(calls, ['1']);
+  assert.equal(result.failed, 1);
+  assert.equal(result.added, 0);
 });
 
 test('连续失败保留旧文章：暂时性失败不弃用，永久性失败第三次放弃', async () => {

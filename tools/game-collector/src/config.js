@@ -24,13 +24,6 @@ export const config = {
     cookies: 'birthtime=0; lastagecheckage=1-January-1970; mature_content=1',
   },
 
-  llm: {
-    baseUrl: process.env.COLLECTOR_LLM_BASE_URL ?? '',
-    apiKey: process.env.COLLECTOR_LLM_API_KEY ?? '',
-    model: process.env.COLLECTOR_LLM_MODEL ?? '',
-    timeoutMs: 90_000,
-  },
-
   mapping: {
     // 每日扫 Steam 发售列表的页数；单页上限实测 100 条。
     steamListPages: int(process.env.COLLECTOR_MAPPING_PAGES, 3),

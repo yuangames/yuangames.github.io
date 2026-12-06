@@ -7,14 +7,9 @@
 | 名称 | 必需性 | 用途与失败语义 |
 | --- | --- | --- |
 | `COLLECTOR_PUSH_TOKEN` | 正式运行必需 | 用于把文章、图片与 `state.json` 推送到 `main`，并由 PAT 身份触发 `Deploy to GitHub Pages`。推荐 classic PAT 的 `repo` 权限（至少仓库 Contents: Read and write）。为空或 PAT 推送失败时，`Commit and push` 必须非零退出；禁止回退 `GITHUB_TOKEN` 后假报成功，也不得回显令牌。反馈 workflow 也复用该 PAT 派发 `repository_dispatch`（触发采集器与 `deploy.yml`）并推送配额等状态文件。 |
-| `COLLECTOR_LLM_BASE_URL` | 自动翻译简介时必需 | OpenAI 兼容接口地址；采集器在其后追加 `/chat/completions`。 |
-| `COLLECTOR_LLM_API_KEY` | 自动翻译简介时必需 | 上述接口的密钥，仅作为请求凭据使用，不得输出。 |
-| `COLLECTOR_LLM_MODEL` | 自动翻译简介时必需 | 上述接口使用的模型名称。 |
-| `COLLECTOR_TRANSLATOR_URL` | 可选 | 公共译名服务地址；留空即关闭该降级层，不影响其他中文名来源。 |
+| `COLLECTOR_TRANSLATOR_URL` | 正式运行必需 | 免费公共翻译接口地址（MyMemory 表单式或 LibreTranslate JSON 式）；简介翻译与兜底译名都走它。未配置时采集器启动即失败；接口返回 401/402/403 时整轮失败并触发失败通知；当日额度用尽时提前结束本轮并保留已完成结果，不静默产出 0 条。 |
 
-`COLLECTOR_LLM_BASE_URL`、`COLLECTOR_LLM_API_KEY`、`COLLECTOR_LLM_MODEL` 必须齐备才能自动翻译 `.game_desc`。缺失时，需要新简介的条目进入待审，保留旧内容；不得回退为原创模板正文。接口返回 401/402/403（密钥失效、余额不足或权限问题）时整轮采集显式失败并触发失败通知，不静默产出 0 条。该接口同时可作为中文译名的可选辅助层，但简介翻译不因“译名层可选”而跳过。
-
-Steam 公开商店接口与官方素材不需要 API 密钥。
+免费公共接口按单次查询长度切块（默认不超过 480 字符），配额与限流由服务方决定。译文按来源段落哈希缓存在 `state.json` 的 `translations` 字段，相同简介跨轮复用；额度用尽时错误处理是提前结束并保留已完成部分，不回退俄文或原创模板正文。Steam 公开商店接口与官方素材不需要 API 密钥。
 
 ## Variables
 

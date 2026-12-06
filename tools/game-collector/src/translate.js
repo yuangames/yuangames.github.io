@@ -1,186 +1,170 @@
-// 中文译名的机器翻译兜底层：大模型多候选择优，或公共翻译接口免密钥兜底。
-// 这一层的产物只进待核对区，不直接当作可信来源。
-import { config } from './config.js';
+// 中文译名与简介翻译：只使用免费的公共翻译接口（COLLECTOR_TRANSLATOR_URL），不依赖大模型。
+// 简介翻译失败时整体进入待审，绝不回退俄文或原创模板正文。
 import { hasForbiddenDescriptionContent } from './description.js';
 import { sanitizeText } from './sanitize.js';
 
-const SYSTEM = [
-  '你是游戏资料编辑，负责把英文游戏名译成简体中文。',
-  '要求：只输出译名本身；用简体中文；不含 emoji、书名号与引号；不要加说明文字。',
-].join('');
+const TIMEOUT_MS = 30_000;
+// MyMemory 单次查询上限 500 字符，留出余量；其它公共接口同样安全。
+const MAX_QUERY_CHARS = 480;
+// 单段超过此长度视为源站异常，转人工复核，避免一次简介拆出上百个请求。
+const MAX_PARAGRAPH_CHARS = 6000;
+// 401/402/403 是密钥、余额或权限问题，重试不会自愈，必须显式失败而不是静默待审。
+const FATAL_STATUS = new Set([401, 402, 403]);
 
-/** 大模型通道是否可用。 */
-export function llmNameAvailable() {
-  return Boolean(config.llm.baseUrl && config.llm.apiKey && config.llm.model);
-}
+const translationError = (code, message) => Object.assign(new Error(message), { code });
 
 /** 公共翻译通道是否已配置地址。 */
 export function translatorUrl() {
   return (process.env.COLLECTOR_TRANSLATOR_URL ?? '').trim();
 }
 
-async function post(url, body, headers = {}, form = false) {
-  const res = await fetch(url, {
+export function translatorAvailable() {
+  return Boolean(translatorUrl());
+}
+
+function decodeEntities(text) {
+  return String(text)
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+}
+
+async function post(url, body, headers, form, fetchImpl) {
+  const response = await fetchImpl(url, {
     method: 'POST',
     headers,
     body: form ? new URLSearchParams(body) : JSON.stringify(body),
-    signal: AbortSignal.timeout(config.llm.timeoutMs),
+    signal: AbortSignal.timeout(TIMEOUT_MS),
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return res.json();
-}
-
-/**
- * 从大模型拿 3 个候选译名，返回数组。失败返回空数组，由调用方继续降级。
- */
-export async function candidatesFromLlm(nameEn) {
-  if (!llmNameAvailable()) return [];
-  try {
-    const data = await post(
-      `${config.llm.baseUrl.replace(/\/+$/, '')}/chat/completions`,
-      {
-        model: config.llm.model,
-        temperature: 0.2,
-        max_tokens: 160,
-        messages: [
-          { role: 'system', content: SYSTEM },
-          {
-            role: 'user',
-            content:
-              `请给出《${nameEn}》的三个简体中文译名候选，每行一个，按推荐程度排序，` +
-              '只写译名本身。',
-          },
-        ],
-      },
-      { 'Content-Type': 'application/json', Authorization: `Bearer ${config.llm.apiKey}` },
-    );
-    const text = data?.choices?.[0]?.message?.content ?? '';
-    return String(text)
-      .split('\n')
-      .map((line) => line.replace(/^\s*\d+[\.、)]\s*/, '').trim())
-      .filter(Boolean)
-      .slice(0, 3);
-  } catch (error) {
-    console.warn(`[translate] 大模型取候选失败：${error.message}`);
-    return [];
+  if (!response.ok) {
+    if (FATAL_STATUS.has(response.status)) {
+      throw translationError(
+        'translation-provider-unavailable',
+        `免费翻译接口不可用（HTTP ${response.status}）：请检查 COLLECTOR_TRANSLATOR_URL 的额度与权限`,
+      );
+    }
+    throw new Error(`HTTP ${response.status}`);
   }
+  return response.json();
+}
+
+/** 解析公共接口响应；MyMemory 用 responseStatus 表达额度与长度错误，HTTP 仍为 200。 */
+function readTranslatedText(data) {
+  if (!data || typeof data !== 'object') throw new Error('返回内容不是 JSON 对象');
+  if (data.quotaFinished === true) {
+    throw translationError('translation-quota-exhausted', '免费翻译接口当日额度已用尽');
+  }
+  const status = Number(data.responseStatus);
+  if (Number.isFinite(status) && status >= 400) {
+    const detail = String(data.responseDetails ?? '');
+    if (/ALL AVAILABLE FREE TRANSLATIONS|DAILY LIMIT|QUOTA/i.test(detail)) {
+      throw translationError('translation-quota-exhausted', `免费翻译接口额度已用尽：${detail.slice(0, 100)}`);
+    }
+    throw new Error(detail || `responseStatus ${status}`);
+  }
+  const translated = data?.responseData?.translatedText ?? data?.translatedText;
+  if (typeof translated !== 'string' || !translated.trim()) throw new Error('翻译结果为空');
+  return decodeEntities(translated).trim();
 }
 
 /**
- * 公共翻译接口通道。两种形态依次尝试：表单式（MyMemory 等）与 JSON 式（LibreTranslate 等）。
+ * 调用免费公共翻译接口。两种形态依次尝试：表单式（MyMemory 等）与 JSON 式（LibreTranslate 等）。
  */
-export async function translateFromService(nameEn) {
-  const url = translatorUrl();
-  if (!url) return null;
-  const targets = [
+async function requestTranslation(text, { source, target, url = translatorUrl(), fetchImpl = fetch } = {}) {
+  if (!url) throw translationError('translation-unavailable', '未配置 COLLECTOR_TRANSLATOR_URL');
+  const attempts = [
     () =>
       post(
         url,
-        { q: nameEn, langpair: 'en|zh-CN' },
+        { q: text, langpair: `${source}|${target}` },
         { 'Content-Type': 'application/x-www-form-urlencoded' },
         true,
-      ).then((data) => ({
-        text: data?.responseData?.translatedText ?? data?.translatedText ?? '',
-        matches: data?.responseData?.matches?.map((m) => m.translation) ?? [],
-      })),
+        fetchImpl,
+      ).then(readTranslatedText),
     () =>
       post(
         url,
-        { q: nameEn, source: 'en', target: 'zh' },
+        { q: text, source, target: target.split('-')[0] },
         { 'Content-Type': 'application/json' },
-      ).then((data) => ({ text: data?.translatedText ?? '', matches: [] })),
+        false,
+        fetchImpl,
+      ).then(readTranslatedText),
   ];
 
-  for (const attempt of targets) {
+  let lastError;
+  for (const attempt of attempts) {
     try {
-      const result = await attempt();
-      const values = [result.text, ...result.matches].filter(Boolean);
-      if (values.length) return values[0];
+      return await attempt();
     } catch (error) {
-      console.warn(`[translate] 接口调用失败：${error.message}`);
+      if (error.code === 'translation-provider-unavailable' || error.code === 'translation-quota-exhausted') throw error;
+      lastError = error;
     }
   }
-  return null;
+  throw translationError('translation-request-failed', `翻译请求失败：${lastError?.message ?? '未知错误'}`);
 }
 
-const DESCRIPTION_SYSTEM = [
-  '你是游戏资料翻译编辑。把用户给定的俄文游戏简介完整翻译成简体中文。',
-  '不得摘要、改写、合并或省略段落；只清理广告、按钮和下载引导，不添加解释。',
-  '只输出合法 JSON 数组，每个来源段落对应一个字符串，顺序与数量必须完全一致。',
-  '不得输出下载、磁力、网盘、破解、激活或其他来源站正文。',
-].join('\n');
+/** 免费接口译名通道。失败返回 null，由上层继续其它译名来源。 */
+export async function translateFromService(nameEn, options = {}) {
+  const url = options.translatorUrl ?? translatorUrl();
+  if (!url) return null;
+  try {
+    const translated = await requestTranslation(nameEn, {
+      source: 'en', target: 'zh-CN', url, fetchImpl: options.fetchImpl,
+    });
+    return sanitizeText(translated) || null;
+  } catch (error) {
+    console.warn(`[translate] 译名接口调用失败：${error.message}`);
+    return null;
+  }
+}
 
-const translationError = (code, message) => Object.assign(new Error(message), { code });
+function splitLongSentence(sentence, maxChars) {
+  const pieces = [];
+  let rest = sentence.trim();
+  while (rest.length > maxChars) {
+    let cut = rest.lastIndexOf(' ', maxChars);
+    if (cut <= 0) cut = maxChars;
+    pieces.push(rest.slice(0, cut).trim());
+    rest = rest.slice(cut).trim();
+  }
+  if (rest) pieces.push(rest);
+  return pieces;
+}
 
-// 401/402/403 是账号、余额或权限问题，重试与降级都不会自愈，必须显式失败而不是静默待审。
-const FATAL_PROVIDER_STATUS = new Set([401, 402, 403]);
-
-/** 按段落切块，单段异常超长进入待审；多段长文分块翻译，不设总字数硬上限。 */
-export function chunkDescriptionParagraphs(paragraphs, maxChunkChars = 6000) {
-  if (!Number.isInteger(maxChunkChars) || maxChunkChars <= 0) {
+/** 把单个段落按句末标点切成不超过免费接口上限的请求块；超长句再按空格硬切。 */
+export function splitTranslationChunks(text, maxChars = MAX_QUERY_CHARS) {
+  if (!Number.isInteger(maxChars) || maxChars <= 0) {
     throw translationError('invalid-chunk-size', '简介分块大小无效');
   }
+  const value = String(text ?? '').trim();
+  if (!value) return [];
+  if (value.length <= maxChars) return [value];
+  const sentences = value.match(/[^.!?…]+(?:[.!?…]+|$)\s*/g) ?? [value];
   const chunks = [];
-  let current = [];
-  let size = 0;
-  for (const paragraph of paragraphs) {
-    if (paragraph.length > maxChunkChars) {
-      throw translationError('paragraph-too-long', '简介单段异常超长，需人工复核');
+  let current = '';
+  for (const sentence of sentences) {
+    if (!sentence.trim()) continue;
+    if (sentence.length > maxChars) {
+      if (current.trim()) chunks.push(current.trim());
+      current = '';
+      chunks.push(...splitLongSentence(sentence, maxChars));
+      continue;
     }
-    const nextSize = size + paragraph.length + (current.length ? 2 : 0);
-    if (current.length && nextSize > maxChunkChars) {
-      chunks.push(current);
-      current = [];
-      size = 0;
+    if ((current + sentence).length > maxChars) {
+      if (current.trim()) chunks.push(current.trim());
+      current = sentence;
+    } else {
+      current += sentence;
     }
-    current.push(paragraph);
-    size += paragraph.length + (current.length > 1 ? 2 : 0);
   }
-  if (current.length) chunks.push(current);
+  if (current.trim()) chunks.push(current.trim());
   return chunks;
 }
 
-function parseTranslation(data, sourceParagraphs) {
-  const choice = data?.choices?.[0];
-  if (choice?.finish_reason === 'length') {
-    throw translationError('translation-truncated', '翻译结果被模型截断');
-  }
-  if (choice?.message?.refusal) {
-    throw translationError('translation-refused', '模型拒绝翻译简介');
-  }
-  const content = choice?.message?.content;
-  if (typeof content !== 'string' || !content.trim()) {
-    throw translationError('translation-empty', '翻译结果为空');
-  }
-  let parsed;
-  try {
-    parsed = JSON.parse(content.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, ''));
-  } catch {
-    throw translationError('translation-format', '翻译结果不是合法 JSON 数组');
-  }
-  if (!Array.isArray(parsed) || parsed.length !== sourceParagraphs.length) {
-    throw translationError('paragraph-count-mismatch', '翻译段落数量与原文不一致');
-  }
-  if (parsed.some((paragraph) => typeof paragraph !== 'string')) {
-    throw translationError('translation-format', '翻译结果包含非文本段落');
-  }
-  const paragraphs = parsed.map((paragraph) => sanitizeText(paragraph));
-  if (paragraphs.some((paragraph) => !paragraph.trim())) {
-    throw translationError('translation-empty-paragraph', '翻译结果包含空段落');
-  }
-  if (paragraphs.some((paragraph) => /[А-Яа-яЁё]/u.test(paragraph))) {
-    throw translationError('untranslated-content', '翻译结果仍包含俄文');
-  }
-  if (!paragraphs.some((paragraph) => /[\u3400-\u9fff]/u.test(paragraph))) {
-    throw translationError('untranslated-content', '翻译结果未包含中文');
-  }
-  if (paragraphs.some(hasForbiddenDescriptionContent)) {
-    throw translationError('forbidden-content', '翻译结果包含禁止内容');
-  }
-  return paragraphs;
-}
-
-/** 完整翻译 .game_desc 段落；任何缺失、截断或残缺都抛错，由采集器转入待审。 */
+/** 完整翻译 .game_desc 段落；任何缺失、空段或残留俄文都抛错，由采集器转入待审。 */
 export async function translateDescriptionParagraphs(sourceParagraphs, options = {}) {
   if (!Array.isArray(sourceParagraphs) || sourceParagraphs.length === 0) {
     throw translationError('missing-description', '缺少 .game_desc 简介');
@@ -188,51 +172,31 @@ export async function translateDescriptionParagraphs(sourceParagraphs, options =
   if (sourceParagraphs.some((paragraph) => typeof paragraph !== 'string' || !paragraph.trim())) {
     throw translationError('empty-source-paragraph', '来源简介包含空段落');
   }
-  const llm = options.llm ?? config.llm;
-  if (!llm.baseUrl || !llm.apiKey || !llm.model) {
-    throw translationError('translation-unavailable', '未配置简介翻译模型');
-  }
+  const url = options.translatorUrl ?? translatorUrl();
+  if (!url) throw translationError('translation-unavailable', '未配置 COLLECTOR_TRANSLATOR_URL');
 
-  const source = sourceParagraphs.map((paragraph) => paragraph.trim());
-  const chunks = chunkDescriptionParagraphs(source, options.maxChunkChars ?? 6000);
   const fetchImpl = options.fetchImpl ?? fetch;
-  const url = `${llm.baseUrl.replace(/\/+$/, '')}/chat/completions`;
-  const translated = [];
-  for (const chunk of chunks) {
-    let data;
-    try {
-      const response = await fetchImpl(url, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${llm.apiKey}`,
-        },
-        body: JSON.stringify({
-          model: llm.model,
-          temperature: 0,
-          max_tokens: 8000,
-          messages: [
-            { role: 'system', content: DESCRIPTION_SYSTEM },
-            { role: 'user', content: JSON.stringify(chunk) },
-          ],
-        }),
-        signal: AbortSignal.timeout(config.llm.timeoutMs),
-      });
-      if (!response.ok) {
-        if (FATAL_PROVIDER_STATUS.has(response.status)) {
-          throw translationError(
-            'translation-provider-unavailable',
-            `简介翻译接口不可用（HTTP ${response.status}）：请检查 COLLECTOR_LLM_BASE_URL / COLLECTOR_LLM_API_KEY 的余额与权限`,
-          );
-        }
-        throw new Error(`HTTP ${response.status}`);
-      }
-      data = await response.json();
-    } catch (error) {
-      if (error.code === 'translation-provider-unavailable') throw error;
-      throw translationError('translation-request-failed', `简介翻译请求失败：${error.message}`);
+  const maxQueryChars = options.maxQueryChars ?? MAX_QUERY_CHARS;
+  const source = sourceParagraphs.map((paragraph) => paragraph.trim());
+  const paragraphs = [];
+  let chunkCount = 0;
+  for (const paragraph of source) {
+    if (paragraph.length > MAX_PARAGRAPH_CHARS) {
+      throw translationError('paragraph-too-long', '简介单段异常超长，需人工复核');
     }
-    translated.push(...parseTranslation(data, chunk));
+    const pieces = [];
+    for (const chunk of splitTranslationChunks(paragraph, maxQueryChars)) {
+      chunkCount += 1;
+      pieces.push(await requestTranslation(chunk, { source: 'ru', target: 'zh-CN', url, fetchImpl }));
+    }
+    const merged = sanitizeText(pieces.join(''));
+    if (!merged.trim()) throw translationError('translation-empty-paragraph', '翻译结果包含空段落');
+    if (/[А-Яа-яЁё]/u.test(merged)) throw translationError('untranslated-content', '翻译结果仍包含俄文');
+    if (hasForbiddenDescriptionContent(merged)) throw translationError('forbidden-content', '翻译结果包含禁止内容');
+    paragraphs.push(merged);
   }
-  return { paragraphs: translated, sourceParagraphs: source, chunks: chunks.length };
+  if (!paragraphs.some((paragraph) => /[\u3400-\u9fff]/u.test(paragraph))) {
+    throw translationError('untranslated-content', '翻译结果未包含中文');
+  }
+  return { paragraphs, sourceParagraphs: source, chunks: chunkCount };
 }

@@ -17,14 +17,14 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 
 - 配置窗口内所有已正式发售的 PC 游戏都进入候选队列；不限 3A、不限体积。TOP 250 与白名单只影响排序和 3A 标签。
 - 仅收录已在 PC 正式发售的游戏；未发售、抢先体验、非官方模拟器或移植内容排除。免费游戏不因价格额外排除。
-- 候选满足质量门即可发布，页面分类为“PC · 3A 候选”；只有白名单或人工确认才显示“PC · 3A”。
+- 候选满足质量门即可发布，页面分类统一显示“PC”；白名单/人工确认只保留 3A 元数据，不再展示为分类。
 - 排序以 TOP 250 / 已确认 3A 优先，其次人工确认，其余按来源站下载量降序。
 
 ## 流水线
 
 扫描 TOP 250 与配置窗口 → 按 appid 去重、重试优先 → 校验正式发售 PC 资格与候选分类 → Steam 补充中文名、元数据与官方素材 → 完整翻译 `.game_desc` → 准备六图并转为本地 WebP → 质量门 → 原子发布文章与图片 → 原子写入 `state.json` → 站点构建验证 → 提交并用 PAT 推送 → 触发 Pages 部署。
 
-除 Metacritic 可显示“暂无”外，必填字段、完整中文简介和六图齐全后才允许发布。Steam 好评率与评价数量均为硬必填。单款缺字段、翻译失败或图片失败时保留旧内容、记录待重试，连续三次失败后转入放弃清单；这类单款失败不阻断整轮，但构建或 PAT 推送失败必须让工作流显式失败。
+除 Metacritic 可显示“暂无”外，必填字段、完整中文简介和六图齐全后才允许发布。Steam 好评率与评价数量均为硬必填。单款缺字段、翻译失败或图片失败时保留旧内容、记录待重试，连续三次失败后转入放弃清单；这类单款失败不阻断整轮，免费翻译额度用尽会提前结束本轮并保留已完成结果，但接口未配置、401/402/403、构建或 PAT 推送失败必须让工作流显式失败。译文按来源段落哈希缓存在 `state.json`，相同简介不会重复消耗额度。
 
 ## 游戏基础映射
 
@@ -46,8 +46,7 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 | `COLLECTOR_MAPPING_PAGES` | 3 | 每日映射扫描 Steam 发售列表的页数；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | 200 | 单周回补条目上限 |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | 20 | 单轮补齐游民条目英文名的上限 |
-| `COLLECTOR_LLM_BASE_URL` / `COLLECTOR_LLM_API_KEY` / `COLLECTOR_LLM_MODEL` | 空 | OpenAI 兼容接口；三项齐备才可自动翻译 `.game_desc`，缺失时相关条目待审，不改用模板正文 |
-| `COLLECTOR_TRANSLATOR_URL` | 空 | 可选的公共译名服务；留空关闭该降级层，不影响其他译名来源 |
+| `COLLECTOR_TRANSLATOR_URL` | 空 | 免费公共翻译接口（MyMemory 表单式或 LibreTranslate JSON 式）；简介翻译必需，未配置时采集器直接失败；同时作为兜底译名来源。Actions 用同名 Secret 注入 |
 
 GitHub Actions 的 Secret 名称、权限与失败语义见 [SECRETS.md](SECRETS.md)。Steam 公开商店接口与官方素材无需 API 密钥。
 

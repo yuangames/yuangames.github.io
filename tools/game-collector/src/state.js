@@ -13,6 +13,7 @@ export const emptyState = () => ({
   aliases: {},
   retry: {},
   abandoned: {},
+  translations: {},
 });
 
 /** 稳定序列化：键排序后再拼接，保证同一份资料算出同一个哈希。 */
@@ -66,6 +67,7 @@ export function migrateState(state, pool = state.pool ?? []) {
   state.retry = migrateRecords(state.retry);
   state.abandoned = migrateRecords(state.abandoned);
   state.pool ??= [];
+  state.translations ??= {};
   state.version = 2;
   return state;
 }

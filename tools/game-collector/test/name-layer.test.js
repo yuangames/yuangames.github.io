@@ -15,7 +15,6 @@ const mapping = (games) => ({ updatedAt: '2026-11-30', games });
 
 const emptyDeps = {
   lookupWiki: async () => '',
-  llmCandidates: async () => [],
   translateName: async () => '',
 };
 
@@ -28,7 +27,7 @@ test('Steam 官方名优先于任何映射', async () => {
     { nameCn: '官方中文名', nameEn: 'Example' },
     undefined,
     mapping([mappingEntry()]),
-    { lookupWiki: never('wiki'), llmCandidates: never('llm'), translateName: never('translator') },
+    { lookupWiki: never('wiki'), translateName: never('translator') },
   );
   assert.equal(result.nameCn, '官方中文名');
   assert.equal(result.source, 'steam');
@@ -61,31 +60,25 @@ test('映射游民名排在维基之前，且只带待核对来源', async () =>
     { nameCn: 'Example', nameEn: 'Example' },
     undefined,
     mapping([mappingEntry({ nameCn: '游民译名', nameCnSource: 'gamersky' })]),
-    { lookupWiki: never('wiki'), llmCandidates: never('llm'), translateName: never('translator') },
+    { lookupWiki: never('wiki'), translateName: never('translator') },
   );
   assert.equal(result.nameCn, '游民译名');
   assert.equal(result.source, 'gamersky');
 });
 
-test('映射无命中时依次降级到维基、模型与翻译', async () => {
+test('映射无命中时依次降级到维基与免费翻译', async () => {
   const wiki = await chineseName({ nameCn: 'Example', nameEn: 'Example' }, undefined, mapping([]), {
     ...emptyDeps,
     lookupWiki: async () => '维基译名',
   });
   assert.equal(wiki.source, 'wiki');
 
-  const llm = await chineseName({ nameCn: 'Example', nameEn: 'Example' }, undefined, mapping([]), {
-    ...emptyDeps,
-    llmCandidates: async () => ['模型译名'],
-  });
-  assert.equal(llm.source, 'llm');
-  assert.equal(llm.nameCn, '模型译名');
-
   const translated = await chineseName({ nameCn: 'Example', nameEn: 'Example' }, undefined, mapping([]), {
     ...emptyDeps,
     translateName: async () => '翻译译名',
   });
   assert.equal(translated.source, 'translator');
+  assert.equal(translated.nameCn, '翻译译名');
 });
 
 test('映射内同名多译名视为歧义，跳到下一层而不是乱选', async () => {
@@ -110,7 +103,7 @@ test('下架条目不参与译名解析', async () => {
   assert.equal(picked, undefined);
 });
 
-test('五种来源全部失败时返回 null，不改用英文占位', async () => {
+test('所有译名来源全部失败时返回 null，不改用英文占位', async () => {
   const result = await chineseName({ nameCn: 'Example', nameEn: 'Example' }, undefined, mapping([]), emptyDeps);
   assert.equal(result, null);
 });

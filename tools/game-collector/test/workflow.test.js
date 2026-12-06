@@ -78,9 +78,10 @@ test('采集工作流保留每日定时、dry-run、默认限额并在发布前�
   assert.match(text, /name: Test collector[\s\S]*?run: pnpm check[\s\S]*?working-directory: tools\/game-collector/);
   assert.match(text, /name: Verify site build[\s\S]*?run: pnpm check && pnpm build/);
   assert.match(text, /name: Checkout[\s\S]*?persist-credentials: false/);
-  for (const secret of ['COLLECTOR_PUSH_TOKEN', 'COLLECTOR_LLM_BASE_URL', 'COLLECTOR_LLM_API_KEY', 'COLLECTOR_LLM_MODEL', 'COLLECTOR_TRANSLATOR_URL']) {
+  for (const secret of ['COLLECTOR_PUSH_TOKEN', 'COLLECTOR_TRANSLATOR_URL']) {
     assert.ok(text.includes(`secrets.${secret}`), secret);
   }
+  assert.ok(!text.includes('COLLECTOR_LLM_'), '采集工作流不应再依赖大模型密钥');
 });
 
 test('PAT 缺失或格式非法时在任何 Git 操作前明确失败', async (t) => {
