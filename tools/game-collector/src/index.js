@@ -491,7 +491,7 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   const resolve = options.resolveGame ?? resolveGame;
   const publishEntry = options.publish ?? publish;
   const wait = options.sleep ?? sleep;
-  const limit = Number.isInteger(options.limit) && options.limit >= 0 ? options.limit : 10;
+  const limit = Number.isInteger(options.limit) && options.limit >= 0 ? options.limit : config.perRunLimit;
   const candidates = report.candidates
     .map((candidate) => {
       const entry = entries.find((item) => item.sourceId === candidate.sourceId || item.appid === candidate.appid) ?? {};

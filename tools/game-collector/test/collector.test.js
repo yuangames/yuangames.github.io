@@ -1223,20 +1223,20 @@ test('维基条目名去掉消歧义后缀', () => {
   assert.equal(stripDisambiguationForTest('某游戏'), '某游戏');
 });
 
-test('任一下载规格达到 8GB 只进入候选，不自动成为正式 3A', () => {
+test('小体积游戏同样进入候选，不再按 8GB 设门槛', () => {
   const report = buildCandidateReport([{
-    sourceId: '10', title: 'Large Indie', downloads: 500, developer: 'Ubisoft',
-    detail: { downloadSizes: ['7.99 ГБ', '8 ГБ'] },
+    sourceId: '10', title: 'Small Indie', downloads: 500, developer: 'Ubisoft',
+    detail: { downloadSizes: ['500 МБ'] },
   }]);
   assert.equal(report.candidates.length, 1);
   assert.deepEqual(
     report.candidates[0].reasonCodes,
-    ['download-size'],
+    ['list-entry'],
   );
   assert.equal(report.candidates[0].decision, 'candidate');
   assert.equal(report.candidates[0].isConfirmed3A, false);
   assert.equal(report.candidates[0].priority, 3);
-  assert.match(report.candidates[0].reasons.join('；'), /8GB/);
+  assert.equal(report.candidates[0].maxDownloadGb, 500 / 1024);
 });
 
 test('TOP 250 进入高优先候选，白名单命中才确认正式 3A', () => {
@@ -1337,16 +1337,18 @@ test('每日候选准备合并榜单与列表、按 appid 去重并逐项补详�
     'https://byrutgame.org/3-known.html', 'https://byrutgame.org/5-large.html',
     'https://byrutgame.org/6-no-signal.html',
   ]);
-  assert.deepEqual(report.candidates.map((entry) => entry.sourceId), ['3', '2', '1', '5']);
+  assert.deepEqual(report.candidates.map((entry) => entry.sourceId), ['3', '2', '1', '6', '5']);
   assert.equal(report.candidates[2].appid, '10');
   assert.equal(report.candidates[0].confirmation.confirmedBy, '维护者');
   assert.equal(report.candidates[1].decision, 'pending-review');
-  assert.deepEqual(report.candidates[1].reasonCodes, ['top-250', 'download-size', 'release-status-unknown']);
+  assert.deepEqual(report.candidates[1].reasonCodes, ['top-250', 'release-status-unknown']);
   assert.equal(report.candidates[2].decision, 'pending-review');
   assert.deepEqual(report.candidates[2].reasonCodes, ['top-250', 'detail-fetch-failed']);
-  assert.equal(report.candidates[3].maxDownloadGb, 8);
-  assert.deepEqual(report.candidates[3].reasonCodes, ['download-size', 'detail-fetch-failed']);
-  assert.deepEqual(report.excluded.map((entry) => entry.sourceId), ['6']);
+  assert.equal(report.candidates[3].maxDownloadGb, 1);
+  assert.deepEqual(report.candidates[3].reasonCodes, ['list-entry']);
+  assert.equal(report.candidates[4].maxDownloadGb, 8);
+  assert.deepEqual(report.candidates[4].reasonCodes, ['list-entry', 'detail-fetch-failed']);
+  assert.deepEqual(report.excluded, []);
 });
 
 test('候选经报告与 Steam 解析后保留基础资料及来源口径', async () => {
@@ -1717,7 +1719,7 @@ test('dry-run 不采集图片、不写正文或文章且不改变发布状态', 
   assert.deepEqual(state, previousState);
 });
 
-test('每日运行发布 TOP250 与 8GB 候选并保留非正式 3A 分类', async () => {
+test('每日运行发布候选条目并保留非正式 3A 分类', async () => {
   const top = completeGame({ appid: '1', sourceId: '1', nameCn: '榜单游戏', nameEn: 'Top Game', isConfirmed3A: false,
     storeUrl: 'https://store.steampowered.com/app/1/' });
   const large = completeGame({ appid: '2', sourceId: '2', nameCn: '大包游戏', nameEn: 'Large Game', isConfirmed3A: false,
@@ -1919,8 +1921,8 @@ test('每日运行更新已发布内容并保留原文件与首次发布日期',
   assert.equal(state.games['10'].hash, hashGame(changed));
 });
 
-test('每日发布默认上限十篇且配置可覆盖，更新也计入限额', async () => {
-  const entries = Array.from({ length: 12 }, (_, index) => ({
+test('每日发布默认上限二十篇且配置可覆盖，更新也计入限额', async () => {
+  const entries = Array.from({ length: 25 }, (_, index) => ({
     ...completeGame({ appid: String(index + 1), sourceId: String(index + 1), nameCn: `游戏${index + 1}`, nameEn: `Game ${index + 1}`,
       sourceUrl: `https://byrutgame.org/${index + 1}-game.html`, url: `https://byrutgame.org/${index + 1}-game.html`,
       descriptionSourceUrl: `https://byrutgame.org/${index + 1}-game.html`, storeUrl: `https://store.steampowered.com/app/${index + 1}/`,
@@ -1936,7 +1938,7 @@ test('每日发布默认上限十篇且配置可覆盖，更新也计入限额',
     });
     return { calls, result };
   };
-  assert.equal((await run()).calls.length, 10);
+  assert.equal((await run()).calls.length, 20);
   assert.equal((await run(2)).calls.length, 2);
   assert.equal((await run(0)).calls.length, 0);
 });

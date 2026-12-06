@@ -1,4 +1,4 @@
-// 候选筛选与正式 3A 判定：下载量、体积和厂牌都不能替代人工确认。
+// 候选筛选与 3A 标签：收录不限 3A、不限体积，只排除未发售、抢先体验与非官方移植。
 import fs from 'node:fs/promises';
 import { toIsoDate } from './steam.js';
 import { config } from './config.js';
@@ -25,7 +25,7 @@ function findConfirmation(entry, whitelist) {
   );
 }
 
-/** 生成可解释的候选报告；候选信号与正式 3A 确认始终分开计算。 */
+/** 生成可解释的候选报告；除硬性排除外全部进入候选，3A 确认只作为标签。 */
 export function buildCandidateReport(entries, whitelist = [], options = {}) {
   const today = options.today ?? new Date().toISOString().slice(0, 10);
   const candidates = [];
@@ -81,7 +81,7 @@ export function buildCandidateReport(entries, whitelist = [], options = {}) {
         reasonCodes: exclusionCodes,
         reasons: exclusionReasons,
       });
-    } else if (topCandidate || whitelisted || manualConfirmed || maxDownloadGb >= 8) {
+    } else {
       const reasonCodes = [];
       const reasons = [];
       if (topCandidate) {
@@ -90,15 +90,15 @@ export function buildCandidateReport(entries, whitelist = [], options = {}) {
       }
       if (whitelisted) {
         reasonCodes.push('whitelist');
-        reasons.push('命中人工维护的 3A 白名单，确认为正式 3A');
+        reasons.push('命中人工维护的 3A 白名单，标记为正式 3A');
       }
       if (manualConfirmed && !whitelisted) {
         reasonCodes.push('manual-confirmation');
-        reasons.push('已有人工确认结果，确认为正式 3A');
+        reasons.push('已有人工确认结果，标记为正式 3A');
       }
-      if (maxDownloadGb >= 8) {
-        reasonCodes.push('download-size');
-        reasons.push(`任一下载规格达到 ${maxDownloadGb}GB，进入 8GB 候选`);
+      if (!reasonCodes.length) {
+        reasonCodes.push('list-entry');
+        reasons.push('已正式发售的 PC 游戏，进入每日采集队列');
       }
       const detail = entry.detail ?? {};
       const descriptionError = text(detail.descriptionError);
@@ -125,14 +125,6 @@ export function buildCandidateReport(entries, whitelist = [], options = {}) {
         priority: topCandidate || whitelisted ? 1 : manualConfirmed ? 2 : 3,
         reasonCodes,
         reasons,
-      });
-    } else {
-      excluded.push({
-        ...base,
-        decision: 'excluded',
-        priority: null,
-        reasonCodes: ['no-candidate-signal'],
-        reasons: ['未进入 TOP 250、无 8GB 规格且未命中确认白名单'],
       });
     }
   }

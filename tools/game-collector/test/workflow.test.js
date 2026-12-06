@@ -70,7 +70,7 @@ test('采集工作流保留每日定时、dry-run、默认限额并在发布前�
   const text = await fs.readFile(workflow, 'utf8');
   assert.match(text, /cron: '17 16 \* \* \*'/);
   assert.match(text, /COLLECTOR_LIST_PAGES: \$\{\{ vars\.COLLECTOR_LIST_PAGES \|\| '8' \}\}/);
-  assert.match(text, /COLLECTOR_LIMIT: \$\{\{ inputs\.limit \|\| vars\.COLLECTOR_LIMIT \|\| '10' \}\}/);
+  assert.match(text, /COLLECTOR_LIMIT: \$\{\{ inputs\.limit \|\| vars\.COLLECTOR_LIMIT \|\| '20' \}\}/);
   assert.match(text, /COLLECTOR_MAPPING_PAGES: \$\{\{ vars\.COLLECTOR_MAPPING_PAGES \|\| '3' \}\}/);
   // 四个采集工作流的手动触发参数统一为 dry_run + limit。
   assert.match(text, /limit:\s*\n\s*description: '单轮最多发布或更新几条/);

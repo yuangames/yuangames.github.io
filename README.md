@@ -106,7 +106,7 @@ pnpm collect                 # 正式运行，写入文章与图片并更新 sta
 pnpm collect -- --dry-run    # 只演算，不落盘
 ```
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17）；也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用仓库变量 `COLLECTOR_LIST_PAGES` 调整），默认最多**发布或更新 10 篇**；限额不缩小扫描范围，但未发布候选的深度解析只按剩余额度进行。流水线为：
+GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17）；也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用仓库变量 `COLLECTOR_LIST_PAGES` 调整），默认最多**发布或更新 20 篇**；限额不缩小扫描范围，但未发布候选的深度解析只按剩余额度进行。流水线为：
 
 ```
 TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC 与候选分类 → Steam 元数据
@@ -117,7 +117,7 @@ TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC
 关键约定：
 
 - **只写游戏库**：生成稿件的 `desk` 固定为 `games`，图片落在 `src/assets/games/`。
-- **候选与 3A 分开**：TOP 250、任一下载规格 ≥8GB 或命中白名单/人工确认的记录进入候选；候选通过质量门即可发布，分类为“3A 候选”。只有白名单或人工确认才显示正式“3A”。
+- **候选与 3A 分开**：配置窗口内所有已正式发售的 PC 游戏都进入候选，不限 3A、不限体积；候选通过质量门即可发布，分类为“3A 候选”。TOP 250 与白名单/人工确认只影响排序和正式“3A”标识。
 - **收录资格**：仅正式发售 PC 游戏；未发售、抢先体验、非官方模拟器或移植内容排除，免费游戏不因价格额外排除。
 - **字段质量门**：Steam 好评率与评价数量硬必填；Metacritic 可为空并显示“暂无”。资料、`.game_desc` 完整译文、语言、最低/推荐配置和六图缺一即待审。
 - **内容边界**：仅翻译详情页 `.game_desc`；不采集、翻译或发布下载、种子、磁力、网盘、破解、激活绕过、DRM 绕过步骤及其他来源站正文。见 [ADR-0001](docs/adr/0001-collection-content-boundary.md) 与 [ADR-0004](docs/adr/0004-game-description-translation.md)。
@@ -132,7 +132,7 @@ TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC
 
 ### 方式一（续）：定时任务自动采集（攻略）
 
-采集器位于 `tools/guide-collector/`，产出的是「一个游戏 = 一个多页系列」，而非单篇资讯：正文搬运源站图文并保留原文句子，仅做 HTML→Markdown 清洗；配图统一改用 Steam 官方素材，不使用源站图；文末固定一行灰色小字标注来源站名，不含链接。与游戏库采集的差异在于：游戏库每篇遵循 TOP 250 / 8GB 候选、正式 3A 单独确认、`.game_desc` 翻译和本地六图规则；攻略是多篇拼接成一个系列，走质量门阈值与 `--force` 旁路。模板、字段口径与质量门阈值以 [docs/guides-template.md](docs/guides-template.md) 为唯一来源，内容来源口径见 [ADR-0003](docs/adr/0003-guide-content-sourcing.md)。
+采集器位于 `tools/guide-collector/`，产出的是「一个游戏 = 一个多页系列」，而非单篇资讯：正文搬运源站图文并保留原文句子，仅做 HTML→Markdown 清洗；配图统一改用 Steam 官方素材，不使用源站图；文末固定一行灰色小字标注来源站名，不含链接。与游戏库采集的差异在于：游戏库按配置窗口内全部正式发售 PC 游戏候选（不限 3A、不限体积）、正式 3A 单独确认、`.game_desc` 翻译和本地六图规则；攻略是多篇拼接成一个系列，走质量门阈值与 `--force` 旁路。模板、字段口径与质量门阈值以 [docs/guides-template.md](docs/guides-template.md) 为唯一来源，内容来源口径见 [ADR-0003](docs/adr/0003-guide-content-sourcing.md)。
 
 ```bash
 cd tools/guide-collector

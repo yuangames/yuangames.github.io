@@ -11,14 +11,14 @@ pnpm collect          # 正式运行
 pnpm collect -- --dry-run   # 只演算，不写文件
 ```
 
-GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用 `COLLECTOR_LIST_PAGES` 调整）；默认最多**发布或更新 10 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam 与翻译解析。
+GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用 `COLLECTOR_LIST_PAGES` 调整）；默认最多**发布或更新 20 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam 与翻译解析。
 
 ## 候选与分类
 
-- 进入 TOP 250，或详情页任一下载规格 ≥8GB，即进入候选队列。
+- 配置窗口内所有已正式发售的 PC 游戏都进入候选队列；不限 3A、不限体积。TOP 250 与白名单只影响排序和 3A 标签。
 - 仅收录已在 PC 正式发售的游戏；未发售、抢先体验、非官方模拟器或移植内容排除。免费游戏不因价格额外排除。
 - 候选满足质量门即可发布，页面分类为“PC · 3A 候选”；只有白名单或人工确认才显示“PC · 3A”。
-- 排序以 TOP 250 / 已确认 3A 优先，其余为 8GB 候选；同优先级按来源站下载量降序。
+- 排序以 TOP 250 / 已确认 3A 优先，其次人工确认，其余按来源站下载量降序。
 
 ## 流水线
 
@@ -42,7 +42,7 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
 | `COLLECTOR_LIST_PAGES` | 8 | 每轮扫描的列表页深度，与 TOP 250 合并；Actions 可用同名仓库变量覆盖 |
-| `COLLECTOR_LIMIT` | 10 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_LIMIT` | 20 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_MAPPING_PAGES` | 3 | 每日映射扫描 Steam 发售列表的页数；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | 200 | 单周回补条目上限 |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | 20 | 单轮补齐游民条目英文名的上限 |
