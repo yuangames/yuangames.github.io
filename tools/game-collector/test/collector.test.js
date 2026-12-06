@@ -1231,10 +1231,11 @@ test('翻译结果残留俄文或下载破解内容时拒绝发布', async () =>
     await assert.rejects(
       translateDescriptionParagraphs(['Исходный абзац.'], {
         translatorUrl: 'https://api.example/get',
-        fetchImpl: async () => new Response(JSON.stringify({
-          responseStatus: 200,
-          responseData: { translatedText },
-        }), { status: 200 }),
+        fetchImpl: async (url) => new Response(JSON.stringify(
+          String(url).includes('translate.googleapis.com')
+            ? [[[translatedText]]]
+            : { responseStatus: 200, responseData: { translatedText } },
+        ), { status: 200 }),
       }),
       (error) => error.code === code,
     );
@@ -1268,10 +1269,27 @@ test('公共翻译通道未配置地址时明确关闭', () => {
 test('免费接口译名去掉书名号等禁用符号', async () => {
   const name = await translateFromService('Elden Ring', {
     translatorUrl: 'https://api.example/get',
-    fetchImpl: async () => new Response(JSON.stringify({
-      responseStatus: 200,
-      responseData: { translatedText: '《艾尔登法环》' },
-    }), { status: 200 }),
+    fetchImpl: async (url) => new Response(JSON.stringify(
+      String(url).includes('translate.googleapis.com')
+        ? [[['艾尔登法环']]]
+        : { responseStatus: 200, responseData: { translatedText: '《艾尔登法环》' } },
+    ), { status: 200 }),
+  });
+  assert.equal(name, '艾尔登法环');
+});
+
+test('配置接口原样返回英文时改用 Google 免费接口', async () => {
+  const name = await translateFromService('Elden Ring', {
+    translatorUrl: 'https://api.example/get',
+    fetchImpl: async (url) => {
+      if (String(url).includes('translate.googleapis.com')) {
+        return new Response(JSON.stringify([[['艾尔登法环']]]), { status: 200 });
+      }
+      return new Response(JSON.stringify({
+        responseStatus: 200,
+        responseData: { translatedText: 'Elden Ring' },
+      }), { status: 200 });
+    },
   });
   assert.equal(name, '艾尔登法环');
 });

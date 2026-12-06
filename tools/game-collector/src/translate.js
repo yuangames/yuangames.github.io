@@ -110,7 +110,7 @@ async function googleTranslate(text, source, target, fetchImpl) {
   return decodeEntities(translated).trim();
 }
 
-async function requestTranslation(text, { source, target, url = translatorUrl(), fetchImpl = fetch } = {}) {
+async function requestTranslation(text, { source, target, url = translatorUrl(), fetchImpl = fetch, accept } = {}) {
   if (!url) throw translationError('translation-unavailable', '未配置 COLLECTOR_TRANSLATOR_URL');
   const attempts = [
     ['GET', () => get(url, text, source, target, fetchImpl).then(readTranslatedText)],
@@ -136,13 +136,26 @@ async function requestTranslation(text, { source, target, url = translatorUrl(),
   }
 
   const failures = [];
+  let rejected = 0;
+  let hadError = false;
   for (const [label, attempt] of attempts) {
     try {
-      return await attempt();
+      const translated = await attempt();
+      // 免费接口常把原文原样返回；未通过校验时继续尝试下一通道，而不是当作成功。
+      if (accept && !accept(translated)) {
+        rejected += 1;
+        failures.push(`${label}：翻译结果未通过校验`);
+        continue;
+      }
+      return translated;
     } catch (error) {
       if (error.code === 'translation-provider-unavailable' || error.code === 'translation-quota-exhausted') throw error;
+      hadError = true;
       failures.push(`${label}：${error.message}`);
     }
+  }
+  if (rejected > 0 && !hadError) {
+    throw translationError('untranslated-content', `翻译结果未通过校验：${failures.join('；')}`);
   }
   throw translationError('translation-request-failed', `翻译请求失败：${failures.join('；') || '未知错误'}`);
 }
@@ -153,7 +166,11 @@ export async function translateFromService(nameEn, options = {}) {
   if (!url) return null;
   try {
     const translated = await requestTranslation(nameEn, {
-      source: 'en', target: 'zh-CN', url, fetchImpl: options.fetchImpl,
+      source: 'en',
+      target: 'zh-CN',
+      url,
+      fetchImpl: options.fetchImpl,
+      accept: (value) => /[\u3400-\u9fff]/u.test(value),
     });
     return sanitizeText(translated) || null;
   } catch (error) {
@@ -249,7 +266,13 @@ export async function translateDescriptionParagraphs(sourceParagraphs, options =
     const pieces = [];
     for (const chunk of splitTranslationChunks(paragraph, maxQueryChars)) {
       chunkCount += 1;
-      pieces.push(await translateChunk(chunk, { source: 'ru', target: 'zh-CN', url, fetchImpl }));
+      pieces.push(await translateChunk(chunk, {
+        source: 'ru',
+        target: 'zh-CN',
+        url,
+        fetchImpl,
+        accept: (value) => !/[А-Яа-яЁё]/u.test(value),
+      }));
     }
     const merged = sanitizeText(pieces.join(''));
     if (!merged.trim()) throw translationError('translation-empty-paragraph', '翻译结果包含空段落');
