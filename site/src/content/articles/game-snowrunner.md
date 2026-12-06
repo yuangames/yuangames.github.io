@@ -1,5 +1,5 @@
 ---
-title: "雪地奔驰"
+title: "雪行者"
 subtitle: "SnowRunner"
 deck: "Saber Interactive 开发、Focus Entertainment 发行，2021 年 5 月 17 日 发售的冒险作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-03'
 contentUpdatedAt: '2026-12-06'
 hero: '../../assets/games/game-snowrunner/cover.webp'
-heroAlt: "雪地奔驰（SnowRunner）官方封面图"
+heroAlt: "雪行者（SnowRunner）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-snowrunner/logo.webp","screenshots":["../../assets/games/game-snowrunner/shot-1.webp","../../assets/games/game-snowrunner/shot-2.webp","../../assets/games/game-snowrunner/shot-3.webp","../../assets/games/game-snowrunner/shot-4.webp"],"logoAlt":"雪地奔驰（SnowRunner）游戏 Logo","screenshotAlts":["雪地奔驰（SnowRunner）游戏截图 1","雪地奔驰（SnowRunner）游戏截图 2","雪地奔驰（SnowRunner）游戏截图 3","雪地奔驰（SnowRunner）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-snowrunner/logo.webp","screenshots":["../../assets/games/game-snowrunner/shot-1.webp","../../assets/games/game-snowrunner/shot-2.webp","../../assets/games/game-snowrunner/shot-3.webp","../../assets/games/game-snowrunner/shot-4.webp"],"logoAlt":"雪行者（SnowRunner）游戏 Logo","screenshotAlts":["雪行者（SnowRunner）游戏截图 1","雪行者（SnowRunner）游戏截图 2","雪行者（SnowRunner）游戏截图 3","雪行者（SnowRunner）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

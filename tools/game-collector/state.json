@@ -3,381 +3,6 @@
   "seeded": true,
   "pool": [
     {
-      "sourceId": "9129",
-      "appid": "2208920",
-      "title": "Assassins Creed Valhalla",
-      "url": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
-      "downloads": 1812228,
-      "topRank": 172,
-      "maxDownloadGb": 144.96,
-      "releaseDate": "2022-12-06",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 172 名）"
-      ],
-      "year": 2022,
-      "sizeText": "69.01 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/501381b612_assassins-creed-valhalla.webp",
-      "detail": {
-        "title": "Assassins Creed Valhalla",
-        "url": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
-        "sourceVersion": "v 1.7.0 + DLC [Новая версия]",
-        "sourceUpdatedAt": "14 апреля 2023, 10:27",
-        "developer": "Ubisoft Montreal",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/501381b612_assassins-creed-valhalla.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/assassins-creed-valhalla-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/assassins-creed-valhalla-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/assassins-creed-valhalla-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/assassins-creed-valhalla-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/assassins-creed-valhalla-scr5.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/501381b612_assassins-creed-valhalla.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/assassins-creed-valhalla-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/assassins-creed-valhalla-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/assassins-creed-valhalla-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/assassins-creed-valhalla-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/assassins-creed-valhalla-scr5.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/52d64cf3fb25d90c2ad7_logo-9129.webp",
-        "descriptionParagraphs": [
-          "Assassins Creed Valhalla – очередное продолжение знаменитой серии от разработчиков из громадной компании Ubisoft. Вальгалла стал 12 частью франшизы, расширяющим вселенную и продолжающим развитие истории как девушки по имени Лейла Хассан, подключаемой к Анимусу в настоящем времени, так и многовековой войны между орденами Ассассинов и Тамплиеров в прошлом.",
-          "Жанровая принадлежность – сюжетное ролевое приключение с крупными ветками прокачки главного персонажа и его снаряжения, с громадным количеством экшена и стелса. Большинство игровых механик остались теми же, с некоторыми доработками. Основное внимание создатель снова заняли квесты, поручения и другие активности, расположенные на карте. Все представленные виды занятий, доступных пользователю стали ещё более разнообразными и проработанными для того, чтобы геймер не уставал от монотонности.",
-          "Местом действия новой части серии является древняя Англия 9 века, территорию которой раздирают между собой различные королевства и викинги, проводящие завоевания земель для собственных нужд. Стартует однопользовательская кампания в 873 году, а конкретнее, с начала путешествия воина по имени Эйвор. Его цель – покинуть границы Норвегии со своими сородичами и умелыми солдатами для того, чтобы отыскать для всех участников приключения жильё лучше, чем в объятой лютыми морозами Скандинавии.",
-          "На протяжении всего сюжета игроку будут противостоять войска и высшие чины 4 королевств, находящихся на территории нынешней Великой Британии: Уэссекса, Восточной Англии, Мерсии и Нортумбрии. Продвигаясь к финальным титрам, геймер будет знакомиться с историческими личностями и взаимодействовать с ними, что остаётся неизменным со времён оригинальной игры \"Кредо Ассассинов\". \"Вальхалла\" включает в себя сражения как на суше, так и водоёмах с использованием кораблей викингов."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
-        "downloadSizes": [
-          "69.01 ГБ",
-          "144.96 ГБ",
-          "64.9 ГБ"
-        ],
-        "releaseText": "6 дек. 2022",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "刺客信条：英灵殿",
-      "nameEn": "Assassins Creed Valhalla",
-      "developer": "Ubisoft Montreal",
-      "publisher": "Ubisoft",
-      "releaseText": "2022 年 12 月 6 日",
-      "releaseYear": 2022,
-      "criticRating": null,
-      "steamRating": 53.1,
-      "steamReviewCount": 6062,
-      "genres": [
-        "动作",
-        "冒险",
-        "角色扮演"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "阿拉伯语",
-          "简体中文",
-          "繁体中文",
-          "韩语",
-          "西班牙语 - 拉丁美洲",
-          "日语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "阿拉伯语",
-          "简体中文",
-          "繁体中文",
-          "韩语",
-          "西班牙语 - 拉丁美洲",
-          "日语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "阿拉伯语",
-          "简体中文",
-          "繁体中文",
-          "韩语",
-          "西班牙语 - 拉丁美洲",
-          "日语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "《刺客信条：英灵殿》是一款动作冒险游戏，您将在其中扮演一位从小在征战与荣耀的光辉故事中成长起来的维京战士。在英格兰的黑暗时代背景中探索美丽多变的开放世界。劫掠您的敌人，发展您的居民地，在英灵殿的众神间赢得自己的一席之地。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows 10 (versions 64 bits uniquement)",
-        "processor": "AMD Ryzen 3 1200 3.1 GHz / Intel Core i5-4460 3.2 GHz",
-        "memory": "8 GB RAM",
-        "graphics": "AMD R9 380 /NVIDIA GeForce GTX 960 DirectX 版本: 12",
-        "storage": "需要 160 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 10 (versions 64 bits uniquement)",
-        "processor": "AMD Ryzen 5 1600 3.2 GHz / Intel Core i7-4790 3.6 GHz",
-        "memory": "8 GB RAM",
-        "graphics": "AMD R9 380 /NVIDIA GeForce GTX 960 DirectX 版本: 12",
-        "storage": "需要 160 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_231x87.jpg?t=1795528347",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_231x87.jpg?t=1795528347"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_103481084a59b34837113daf27c04679caf743f3.1920x1080.jpg?t=1795528347",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_e7310b36689ec722d2ea4643efc15bd8fa720c67.1920x1080.jpg?t=1795528347",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_c3bff917ead50268eb7708ef3bf30e07b58929e9.1920x1080.jpg?t=1795528347",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/ss_5e527e1e063ef041ca6680f503081274dcc5513a.1920x1080.jpg?t=1795528347"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/2208920/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
-      "sourceVersion": "v 1.7.0 + DLC [Новая версия]",
-      "sourceUpdatedAt": "14 апреля 2023, 10:27",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "untranslated-content",
-      "tags": [
-        "动作",
-        "冒险",
-        "角色扮演",
-        "游戏库"
-      ],
-      "deckLine": "Ubisoft Montreal 开发、Ubisoft 发行，2022 年 12 月 6 日 发售的动作作品。",
-      "coverAlt": "刺客信条：英灵殿（Assassins Creed Valhalla）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "6949",
-      "appid": "1465360",
-      "title": "SnowRunner",
-      "url": "https://byrutgame.org/6949-snowrunner.html",
-      "downloads": 1532358,
-      "topRank": 39,
-      "maxDownloadGb": 70.85,
-      "releaseDate": "2021-05-17",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 39 名）"
-      ],
-      "year": 2021,
-      "sizeText": "70.85 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
-      "detail": {
-        "title": "SnowRunner",
-        "url": "https://byrutgame.org/6949-snowrunner.html",
-        "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
-        "sourceUpdatedAt": "3 ноября 2026, 13:54",
-        "developer": "Saber Interactive",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr8.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr8.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/5d54fae0e1face245e36_logo-6949.webp",
-        "descriptionParagraphs": [
-          "Главное отличие SnowRunner от множества других симуляторов грузоперевозок заключается в том, что здесь нет ровных дорог, шоссе и автобанов. Только снег, грязь и непреодолимые препятствия. Игра встречает интересными и разнообразными заданиями, обширными картами и, самое главное, широким выбором транспорта: внедорожники, тягачи, вездеходы и грузовики. После выбора груза и авто, следует отправиться в дорогу, которая не собирается быть легкой. Транспорт в Сноураннер будет грузнуть в грязи, преодолевать разливы рек, скользить по склонам гор, застревать в снегах и т.д. Часто лебедка будет верным другом.",
-          "Если путь покажется совсем непреодолимым, то можно любой момент телепортироваться в гараж, откуда совершить перевозку по-новой, не совершая предыдущие ошибки. В режиме одиночной игры доступна перемотка дня и ночи. Геймплей нацелен на то, чтобы приносить удовольствие, поэтому всегда идет навстречу игроку. Локации представлены регионами, тесно соединенные между собой. Стартует SnowRunner в Мичигане, откуда можно совершить поездку в другой штат. Иногда случается такое, что поехать через соседний регион оказывается в разы рентабельнее. Осенние 4 карты представляет Мичиган, Аляска предлагает 4 заснеженных ландшафта.",
-          "Игровой процесс старается быть максимально разнообразным, выполняя функции полноценной ролевой игры. Здесь есть задания у местных жителей и поручения крупных компаний. Заработанный опыт тратится на улучшения и новые авто. Одна из самых первых миссий предложит заняться починкой моста. Для этого следует доставить нужные материалы. Предстоит разгребать завалы, расчищать территорию от рухнувшей ЛЭП. В игре более 200 поручений, что займет не менее 100 часов игрового времени."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
-        "downloadSizes": [
-          "70.85 ГБ",
-          "53 ГБ",
-          "37.25 ГБ",
-          "42.56 ГБ",
-          "70 ГБ"
-        ],
-        "releaseText": "17 мая 2021",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "雪地奔驰",
-      "nameEn": "SnowRunner",
-      "developer": "Saber Interactive",
-      "publisher": "Focus Entertainment",
-      "releaseText": "2021 年 5 月 17 日",
-      "releaseYear": 2021,
-      "criticRating": null,
-      "steamRating": 84.1,
-      "steamReviewCount": 3002,
-      "genres": [
-        "冒险",
-        "模拟"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "简体中文",
-          "繁体中文"
-        ],
-        "interfaceSource": "steam",
-        "audio": [],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "简体中文",
-          "繁体中文"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "做好准备，迎接下一代越野体验吧！ 驾驶强力载具，克服各种极端户外环境，完成诸多挑战任务。您可以独力驰骋，也可以叫上最多三位好友一起欢乐！",
-      "platforms": [
-        "PC",
-        "macOS"
-      ],
-      "pcMinimum": {
-        "os": "Windows 7/8/10 (64-bit)",
-        "processor": "Intel i3-4130 3.4 GHz / AMD Ryzen 3 2200U 3.4 GHz",
-        "memory": "8 GB RAM",
-        "graphics": "2 GB, GeForce GTX 660 / Radeon R9 270",
-        "storage": "需要 50 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 7/8/10 (64-bit)",
-        "processor": "Intel i7-8700 3.2 GHz / AMD Ryzen 7 2700 3.2 GHz",
-        "memory": "16 GB RAM",
-        "graphics": "4 GB, GeForce GTX 970 / Radeon RX 580",
-        "storage": "需要 50 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/capsule_231x87.jpg?t=1792504894",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/header.jpg?t=1792504894",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/capsule_231x87.jpg?t=1792504894"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_940259cd3dc33743bc06f2e686f2b6878b961b14.1920x1080.jpg?t=1792504894",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_e81a1d783f9f32bdb5c9ff8b3fc761fcb09ab805.1920x1080.jpg?t=1792504894",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_0851d89715e625f0f316012d1d84e85a882b6099.1920x1080.jpg?t=1792504894",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_b1bb888101b715fa25f730741ab044afb4858ce6.1920x1080.jpg?t=1792504894"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/1465360/?l=schinese",
-      "nameSource": "translator",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/6949-snowrunner.html",
-      "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
-      "sourceUpdatedAt": "3 ноября 2026, 13:54",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "雪地越野与许多其他卡车运输模拟游戏的主要区别在于，这里没有平坦的道路、高速公路和国道。只有雪、泥泞和无法逾越的障碍。游戏中有各种各样有趣的任务、广阔的地图，最重要的是，有多种多样的车辆可供选择：越野车、牵引车、全地形车和卡车。选择货物和车辆后，您就该上路了，而这条路并不轻松。在雪地奔驰中，车辆会陷入泥潭、穿越泛滥的河流、在山坡上打滑、陷入雪地等。绞盘往往会成为您的忠实伙伴。",
-        "如果道路看起来完全无法通行，那么您可以随时传送回车库，然后从那里重新开始运输，不再犯之前的错误。在单人游戏模式下，可以快进白天和黑夜。游戏的目标是带来乐趣，因此它总是迎合玩家的喜好。场景由彼此紧密相连的区域组成。雪地奔驰从密歇根州开始，从那里您可以前往其他州。有时会发生这样的情况，即穿过邻近的地区要划算得多。4张秋季地图代表密歇根州，阿拉斯加州则提供4个雪景。",
-        "游戏过程力求尽可能多样化，具备一款完整角色扮演游戏的功能。这里有当地居民的任务和大型公司的委托。赚取的经验值用于升级和购买新车。最早的任务之一是修理一座桥。为此，您需要运送必要的材料。需要清理瓦砾，将倒塌的输电线从该区域清理掉。游戏中共有200多项任务，至少需要100个小时的游戏时间。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
-      "tags": [
-        "冒险",
-        "模拟",
-        "游戏库"
-      ],
-      "deckLine": "Saber Interactive 开发、Focus Entertainment 发行，2021 年 5 月 17 日 发售的冒险作品。",
-      "coverAlt": "雪地奔驰（SnowRunner）官方封面图",
-      "reviewReasons": []
-    },
-    {
       "sourceId": "997",
       "appid": "275850",
       "title": "No Man's Sky",
@@ -679,7 +304,7 @@
       "releaseYear": 2018,
       "criticRating": 87,
       "steamRating": 97.3,
-      "steamReviewCount": 27304,
+      "steamReviewCount": 27305,
       "genres": [
         "独立",
         "模拟",
@@ -799,419 +424,6 @@
       "reviewReasons": [
         "pc-recommended"
       ]
-    },
-    {
-      "sourceId": "1946",
-      "appid": "427520",
-      "title": "Factorio",
-      "url": "https://byrutgame.org/1946-factorio.html",
-      "downloads": 521779,
-      "topRank": 94,
-      "maxDownloadGb": 8.56,
-      "releaseDate": "2020-08-14",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 94 名）"
-      ],
-      "year": 2020,
-      "sizeText": "4.26 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
-      "detail": {
-        "title": "Factorio",
-        "url": "https://byrutgame.org/1946-factorio.html",
-        "sourceVersion": "v 2.1.26 + DLC [Новая версия]",
-        "sourceUpdatedAt": "3 декабря 2026, 13:32",
-        "developer": "Wube Software LTD.",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr12.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr12.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/factorio-logo.webp",
-        "descriptionParagraphs": [
-          "На новой планете должно быть всё, чтобы обеспечить людям комфортное, спокойное существование. Factorio - это песочница в 2D графике, где бы должно полностью оборудовать новую планету для будущей жизни людей. Только прибыв в новое место, нам надо добывать ресурсы, компоновать из них элементы, строить сооружения, чтобы люди в будущем могли заселиться и спокойно существовать. Не забывайте, что планета агрессивно реагирует на колонизаторов.",
-          "Свободный режим игры - он же сюжетный - предлагает вам использовать персонажа для своих нужд. Он беспрепятственно перемещается по карте, размер которой вы регламентируете заранее. Исследуемая планета богата природными ресурсами - водой, растительностью, полезными ископаемыми и строительными ресурсами, но для этого необходимо добраться до них на специальной технике, которая появляется не сразу. Добывать вы можете руками, а можете с помощью специальной техники. В будущем, так или иначе, вам придется ставить добывающие сооружения, а к ним дополнительно перерабатывающие станции. Игра сама даст вам понять, что пришло время устанавливать новые перерабатывающие станции, когда ваш персонаж не сможет заниматься сразу всем, в смысле переработки продукции. В Factorio вам предстоит создать перерабатывающие цепочки, зафиксировать результат и заниматься постоянной модернизацией своих процессов.",
-          "Стройте функциональные строения, способные переработать ресурсы;",
-          "Создавайте пути доставки этих материалов на базу;",
-          "Не забывайте про членистоногих, которые пытаются уничтожить ваше производство из-за загрязнения планеты. Их атаки надо отражать с помощью каменных стен, турелей и мин. Можно уничтожить их логово с помощью танков, тяжелой артиллерии и прочего вооружения.",
-          "Короткий сюжет рассказывает, что мы - астронавт, который потерпел крушение на этой планете. Хорошо, что он является специалистом в области инженерии, и способен создать экзоскетет, ЛЭП, нефтеперерабатывающую фабрику… Справится? Можно играть в кооперативном режиме, а также создавать карты и сценарии в редакторе."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
-        "downloadSizes": [
-          "4.26 ГБ",
-          "6.29 ГБ",
-          "8.56 ГБ",
-          "4.35 ГБ",
-          "1.49 ГБ",
-          "4.13 ГБ"
-        ],
-        "releaseText": "14 авг. 2020",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "异星工厂",
-      "nameEn": "Factorio",
-      "developer": "Wube Software LTD.",
-      "publisher": "Wube Software LTD.",
-      "releaseText": "2020 年 8 月 14 日",
-      "releaseYear": 2020,
-      "criticRating": 90,
-      "steamRating": 94.6,
-      "steamReviewCount": 11729,
-      "genres": [
-        "休闲",
-        "独立",
-        "模拟",
-        "策略"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "匈牙利语",
-          "荷兰语",
-          "挪威语",
-          "波兰语",
-          "葡萄牙语 - 葡萄牙",
-          "葡萄牙语 - 巴西",
-          "罗马尼亚语",
-          "芬兰语",
-          "瑞典语",
-          "捷克语",
-          "俄语",
-          "乌克兰语",
-          "日语",
-          "简体中文",
-          "繁体中文",
-          "韩语",
-          "土耳其语",
-          "希腊语",
-          "西班牙语 - 拉丁美洲",
-          "泰语",
-          "越南语",
-          "白俄罗斯语",
-          "加泰罗尼亚语",
-          "哈萨克语",
-          "格鲁吉亚语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "匈牙利语",
-          "荷兰语",
-          "挪威语",
-          "波兰语",
-          "葡萄牙语 - 葡萄牙",
-          "葡萄牙语 - 巴西",
-          "罗马尼亚语",
-          "芬兰语",
-          "瑞典语",
-          "捷克语",
-          "俄语",
-          "乌克兰语",
-          "日语",
-          "简体中文",
-          "繁体中文",
-          "韩语",
-          "土耳其语",
-          "希腊语",
-          "西班牙语 - 拉丁美洲",
-          "泰语",
-          "越南语",
-          "白俄罗斯语",
-          "加泰罗尼亚语",
-          "哈萨克语",
-          "格鲁吉亚语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "「异星工厂」Factorio 是一款2D生产建设模拟游戏，在这里你需要设计并建设出不同的自动生产流水线，不断生产出愈加复杂的工业品。尽情开动你的想象力，将传送带、机械臂、组装机等简单的设备精密结合，创造出属于你自己的自动化流水生产建筑群。同时别忘了在异星虫子的威胁下保护好你的工业帝国。",
-      "platforms": [
-        "PC",
-        "macOS",
-        "Linux"
-      ],
-      "pcMinimum": {
-        "os": "Windows 11, 10",
-        "processor": "Quad core 3Ghz+",
-        "memory": "8 GB RAM",
-        "graphics": "DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 DirectX 版本: 11",
-        "storage": "需要 5 GB 可用空间",
-        "directx": "",
-        "notes": "Normal sprite resolution, Low quality compression, 1080p resolution",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 11, 10",
-        "processor": "Quad core 4Ghz+ from 2020 or newer",
-        "memory": "16 GB RAM",
-        "graphics": "DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc DirectX 版本: 11",
-        "storage": "需要 10 GB 可用空间",
-        "directx": "",
-        "notes": "High sprite resolution, High quality compression",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.1920x1080.jpg?t=1792752343",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.1920x1080.jpg?t=1792752343",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.1920x1080.jpg?t=1792752343",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/427520/?l=schinese",
-      "nameSource": "translator",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/1946-factorio.html",
-      "sourceVersion": "v 2.1.26 + DLC [Новая версия]",
-      "sourceUpdatedAt": "3 декабря 2026, 13:32",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "新星球上应该具备一切条件，以确保人们能够过上舒适、安宁的生活。异星工厂是一款2D沙盒游戏，在游戏中，您必须为人类未来的生活全面打造一个新星球。刚抵达新地点，我们就需要开采资源，用它们来组装部件，建造设施，以便将来人们能够在此定居并安然生活。别忘了，这颗星球对殖民者有着强烈的敌意。",
-        "自由游戏模式（即剧情模式）让您能够根据自己的需要使用角色。他可以在地图上畅行无阻，而地图的大小由您事先确定。待探索的星球蕴藏着丰富的自然资源——水、植被、矿产和建筑资源，但要获得这些资源，必须使用特殊的设备，而这些设备不会马上出现。您可以徒手开采，也可以使用专用设备。无论如何，在未来，您都必须建造采矿设施，以及与之配套的加工站。当您的角色无法同时处理所有事情（即加工产品）时，游戏本身会提示您是时候建造新的加工站了。在Factorio中，您需要建立加工链，记录结果，并不断升级您的流程。",
-        "建造能够加工资源的实用建筑；",
-        "建立将这些物资运送到基地的路线；",
-        "别忘了那些节肢动物，它们正试图因地球污染而摧毁您的生产。必须用石墙、炮塔和地雷来抵御它们的攻击。您可以用坦克、重型火炮和其他武器来摧毁它们的巢穴。",
-        "简短的剧情讲述了我们是一名宇航员，在这颗星球上遭遇了坠机事故。幸好他是一位工程领域的专家，能够制造外骨骼、输电线路、炼油厂……他能应付得来吗？您可以以合作模式游玩，还可以在编辑器中创建地图和场景。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
-      "tags": [
-        "休闲",
-        "独立",
-        "模拟",
-        "游戏库"
-      ],
-      "deckLine": "Wube Software LTD. 开发、Wube Software LTD. 发行，2020 年 8 月 14 日 发售的休闲作品。",
-      "coverAlt": "异星工厂（Factorio）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "1290",
-      "appid": "457140",
-      "title": "Oxygen Not Included",
-      "url": "https://byrutgame.org/1290-oxygen-not-included.html",
-      "downloads": 358757,
-      "topRank": null,
-      "maxDownloadGb": 4.36,
-      "releaseDate": "2019-07-30",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 3,
-      "reasonCodes": [
-        "list-entry"
-      ],
-      "reasons": [
-        "已正式发售的 PC 游戏，进入每日采集队列"
-      ],
-      "year": 2019,
-      "sizeText": "3.04 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
-      "detail": {
-        "title": "Oxygen Not Included",
-        "url": "https://byrutgame.org/1290-oxygen-not-included.html",
-        "sourceVersion": "v 766087 + DLC | Complete Bundle [Новая версия]",
-        "sourceUpdatedAt": "5 декабря 2026, 16:42",
-        "developer": "Klei Entertainment",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr8.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr8.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-logo.webp",
-        "descriptionParagraphs": [
-          "Задача игрока в Oxygen Not Included — добыча еды, воды, кислорода, ценных ресурсов и счастья для дупликантов — жителей его колонии. Мир расселился по разным частям, из-за этого половина людей отправилась на другие планеты, а вторая часть прозвала себя дубликантами и решила путешествовать по космосу, летая между астероидами.",
-          "Идея самого хардкорного симулятора выживания в стратегической оболочке - Oxygen Not Included — показывает, что содержание собственной базы и нескольких человек на ней — это невероятно сложно. Чем ниже счастье наших поселенцем, тем больше они протестуют, тем хуже работают и справляются со своими задачами. Важно, что большинство поселенцев обладают индивидуальным характером. Благо, что разработчики сделали не несколько сотен игроков, а всего десяток.",
-          "Реальность симулятора зашкаливает. Например, чтобы ваши люди спокойно чувствовали себя на новом астероиде, который вы выбираете в начале, им нужна полноценная база. Чтобы прокачать её, необходимо вылезать из здания и лезть в ущелья, чтобы добыть ископаемые. После этого поселенцы захотят достаточное количество еды с «запасом», а потом потребуют машину для отдыха. Как только они начинают поглощать всё на своём пути, у вас появляются отходы, которые ведут к череде заболеваний. Таким образом в игре мы будем справляться с одной проблемой, которая тут же порождает другую.",
-          "У колонистов будет свой навык, определяющийся во время выполнения работ. Например, кто-то будет легко обучаться и строить планы; кто-то легко заниматься рытьем, потому что применение инструмента для него не ново; кто-то отлично справится с созданием креативных решений проблем. Каждый делает свою работу, но вы должны внимательно следить за наполнением мочевого пузыря, стрессом и «загруженностью» своих поселенцев."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
-        "downloadSizes": [
-          "3.04 ГБ",
-          "1.45 ГБ",
-          "4.36 ГБ",
-          "1.79 ГБ",
-          "1.72 ГБ"
-        ],
-        "releaseText": "30 июля 2019",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "缺氧",
-      "nameEn": "Oxygen Not Included",
-      "developer": "Klei Entertainment",
-      "publisher": "Klei Entertainment",
-      "releaseText": "2019 年 7 月 30 日",
-      "releaseYear": 2019,
-      "criticRating": 85,
-      "steamRating": 97.3,
-      "steamReviewCount": 47409,
-      "genres": [
-        "独立",
-        "模拟"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "简体中文",
-          "韩语",
-          "俄语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "简体中文",
-          "韩语",
-          "俄语"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "简体中文",
-          "韩语",
-          "俄语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "《缺氧》 是一款太空殖民模拟游戏。 在外太空岩深处，你手下的勤劳开拓者们需要熟练掌握科技，战胜新的陌生生命形式，以及利用难以置信的太空技术来生存。甚至，还有可能繁荣起来。",
-      "platforms": [
-        "PC",
-        "macOS",
-        "Linux"
-      ],
-      "pcMinimum": {
-        "os": "Windows 10 version 21H1 or later",
-        "processor": "Dual Core 2 GHz",
-        "memory": "8 GB RAM",
-        "graphics": "Intel HD 4600 (AMD or NVIDIA equivalent) DirectX 版本: 11",
-        "storage": "需要 3 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 11",
-        "processor": "Intel Core i7-8700K or equivalent",
-        "memory": "16 GB RAM",
-        "graphics": "Dedicated graphic card with 2GB VRAM DirectX 版本: 11",
-        "storage": "需要 3 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header_schinese.jpg?t=1795119151",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_78d1c92edeecc7b17cafa9248867fe7d4390a0a0.1920x1080.jpg?t=1795119151",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_67ab224dd8c781d5a27ee52657173298873d439a.1920x1080.jpg?t=1795119151",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_ba2b8c362327add29b08182d13b04bf502e065cd.1920x1080.jpg?t=1795119151",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_c5e20abaf2c82f9156da9c80b2ec7c0aefc46254.1920x1080.jpg?t=1795119151"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/457140/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
-      "sourceVersion": "v 766087 + DLC | Complete Bundle [Новая версия]",
-      "sourceUpdatedAt": "5 декабря 2026, 16:42",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "在缺氧中，玩家的任务是为复制人（其殖民地的居民）获取食物、水、氧气、宝贵的资源和幸福。世界分散在不同的地方，因此有一半的人去了其他星球，而另一半人则自称为复制人，并决定在太空中旅行，在小行星之间飞行。",
-        "最硬核的生存模拟游戏缺氧以策略游戏的包装形式呈现，它表明，维持自己的基地以及基地中的几个人是极其困难的。我们的定居者的幸福感越低，他们就越抗议，工作和完成任务的效率就越差。重要的是，大多数居民都有自己的个性。幸运的是，开发人员没有制作几百个角色，而是只制作了十几个。",
-        "模拟器的真实性超乎想象。例如，为了让您的人在您一开始选择的新小行星上感到安心，他们需要一个功能齐全的基地。为了升级基地，您必须走出建筑物，进入峡谷开采矿物。之后，定居者会想要有“储备”的充足食物，然后会要求一辆用于休闲的汽车。一旦他们开始吞噬沿途的一切，您就会产生废物，进而导致一系列疾病。因此，在游戏中，我们将解决一个问题，而这个问题又会立即引发另一个问题。",
-        "殖民者将拥有自己的技能，这些技能将在工作过程中确定。例如，有人会很容易学习和制定计划；有人会很容易进行挖掘，因为使用工具对他来说并不陌生；有人会非常擅长提出创造性的问题解决方案。每个人都在做自己的工作，但您必须密切关注定居者的膀胱充盈情况、压力和“工作负荷”。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
-      "tags": [
-        "独立",
-        "模拟",
-        "游戏库"
-      ],
-      "deckLine": "Klei Entertainment 开发、Klei Entertainment 发行，2019 年 7 月 30 日 发售的独立作品。",
-      "coverAlt": "缺氧（Oxygen Not Included）官方封面图",
-      "reviewReasons": []
     },
     {
       "sourceId": "16609",
@@ -1496,7 +708,7 @@
       "releaseYear": 2019,
       "criticRating": 93,
       "steamRating": 90.6,
-      "steamReviewCount": 245617,
+      "steamReviewCount": 245623,
       "genres": [
         "动作",
         "冒险"
@@ -1909,7 +1121,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 86.6,
-      "steamReviewCount": 66994,
+      "steamReviewCount": 66995,
       "genres": [
         "动作",
         "冒险",
@@ -3150,6 +2362,191 @@
       "reviewReasons": []
     },
     {
+      "sourceId": "6949",
+      "appid": "1465360",
+      "title": "SnowRunner",
+      "url": "https://byrutgame.org/6949-snowrunner.html",
+      "downloads": 1532358,
+      "topRank": 39,
+      "maxDownloadGb": 70.85,
+      "releaseDate": "2021-05-17",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 39 名）"
+      ],
+      "year": 2021,
+      "sizeText": "70.85 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
+      "detail": {
+        "title": "SnowRunner",
+        "url": "https://byrutgame.org/6949-snowrunner.html",
+        "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
+        "sourceUpdatedAt": "3 ноября 2026, 13:54",
+        "developer": "Saber Interactive",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr8.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr8.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/5d54fae0e1face245e36_logo-6949.webp",
+        "descriptionParagraphs": [
+          "Главное отличие SnowRunner от множества других симуляторов грузоперевозок заключается в том, что здесь нет ровных дорог, шоссе и автобанов. Только снег, грязь и непреодолимые препятствия. Игра встречает интересными и разнообразными заданиями, обширными картами и, самое главное, широким выбором транспорта: внедорожники, тягачи, вездеходы и грузовики. После выбора груза и авто, следует отправиться в дорогу, которая не собирается быть легкой. Транспорт в Сноураннер будет грузнуть в грязи, преодолевать разливы рек, скользить по склонам гор, застревать в снегах и т.д. Часто лебедка будет верным другом.",
+          "Если путь покажется совсем непреодолимым, то можно любой момент телепортироваться в гараж, откуда совершить перевозку по-новой, не совершая предыдущие ошибки. В режиме одиночной игры доступна перемотка дня и ночи. Геймплей нацелен на то, чтобы приносить удовольствие, поэтому всегда идет навстречу игроку. Локации представлены регионами, тесно соединенные между собой. Стартует SnowRunner в Мичигане, откуда можно совершить поездку в другой штат. Иногда случается такое, что поехать через соседний регион оказывается в разы рентабельнее. Осенние 4 карты представляет Мичиган, Аляска предлагает 4 заснеженных ландшафта.",
+          "Игровой процесс старается быть максимально разнообразным, выполняя функции полноценной ролевой игры. Здесь есть задания у местных жителей и поручения крупных компаний. Заработанный опыт тратится на улучшения и новые авто. Одна из самых первых миссий предложит заняться починкой моста. Для этого следует доставить нужные материалы. Предстоит разгребать завалы, расчищать территорию от рухнувшей ЛЭП. В игре более 200 поручений, что займет не менее 100 часов игрового времени."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
+        "downloadSizes": [
+          "70.85 ГБ",
+          "53 ГБ",
+          "37.25 ГБ",
+          "42.56 ГБ",
+          "70 ГБ"
+        ],
+        "releaseText": "17 мая 2021",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "雪行者",
+      "nameEn": "SnowRunner",
+      "developer": "Saber Interactive",
+      "publisher": "Focus Entertainment",
+      "releaseText": "2021 年 5 月 17 日",
+      "releaseYear": 2021,
+      "criticRating": null,
+      "steamRating": 84.1,
+      "steamReviewCount": 3002,
+      "genres": [
+        "冒险",
+        "模拟"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "做好准备，迎接下一代越野体验吧！ 驾驶强力载具，克服各种极端户外环境，完成诸多挑战任务。您可以独力驰骋，也可以叫上最多三位好友一起欢乐！",
+      "platforms": [
+        "PC",
+        "macOS"
+      ],
+      "pcMinimum": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "Intel i3-4130 3.4 GHz / AMD Ryzen 3 2200U 3.4 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "2 GB, GeForce GTX 660 / Radeon R9 270",
+        "storage": "需要 50 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "Intel i7-8700 3.2 GHz / AMD Ryzen 7 2700 3.2 GHz",
+        "memory": "16 GB RAM",
+        "graphics": "4 GB, GeForce GTX 970 / Radeon RX 580",
+        "storage": "需要 50 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/capsule_231x87.jpg?t=1792504894",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/header.jpg?t=1792504894",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/capsule_231x87.jpg?t=1792504894"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_940259cd3dc33743bc06f2e686f2b6878b961b14.1920x1080.jpg?t=1792504894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_e81a1d783f9f32bdb5c9ff8b3fc761fcb09ab805.1920x1080.jpg?t=1792504894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_0851d89715e625f0f316012d1d84e85a882b6099.1920x1080.jpg?t=1792504894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_b1bb888101b715fa25f730741ab044afb4858ce6.1920x1080.jpg?t=1792504894"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1465360/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/6949-snowrunner.html",
+      "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
+      "sourceUpdatedAt": "3 ноября 2026, 13:54",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "雪地越野与许多其他卡车运输模拟游戏的主要区别在于，这里没有平坦的道路、高速公路和国道。只有雪、泥泞和无法逾越的障碍。游戏中有各种各样有趣的任务、广阔的地图，最重要的是，有多种多样的车辆可供选择：越野车、牵引车、全地形车和卡车。选择货物和车辆后，您就该上路了，而这条路并不轻松。在雪地奔驰中，车辆会陷入泥潭、穿越泛滥的河流、在山坡上打滑、陷入雪地等。绞盘往往会成为您的忠实伙伴。",
+        "如果道路看起来完全无法通行，那么您可以随时传送回车库，然后从那里重新开始运输，不再犯之前的错误。在单人游戏模式下，可以快进白天和黑夜。游戏的目标是带来乐趣，因此它总是迎合玩家的喜好。场景由彼此紧密相连的区域组成。雪地奔驰从密歇根州开始，从那里您可以前往其他州。有时会发生这样的情况，即穿过邻近的地区要划算得多。4张秋季地图代表密歇根州，阿拉斯加州则提供4个雪景。",
+        "游戏过程力求尽可能多样化，具备一款完整角色扮演游戏的功能。这里有当地居民的任务和大型公司的委托。赚取的经验值用于升级和购买新车。最早的任务之一是修理一座桥。为此，您需要运送必要的材料。需要清理瓦砾，将倒塌的输电线从该区域清理掉。游戏中共有200多项任务，至少需要100个小时的游戏时间。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
+      "tags": [
+        "冒险",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Saber Interactive 开发、Focus Entertainment 发行，2021 年 5 月 17 日 发售的冒险作品。",
+      "coverAlt": "雪行者（SnowRunner）官方封面图",
+      "reviewReasons": []
+    },
+    {
       "sourceId": "7848",
       "appid": "1332010",
       "title": "Stray",
@@ -3228,7 +2625,7 @@
       "releaseYear": 2022,
       "criticRating": 82,
       "steamRating": 93.7,
-      "steamReviewCount": 14190,
+      "steamReviewCount": 14191,
       "genres": [
         "冒险",
         "独立"
@@ -3988,6 +3385,419 @@
       ],
       "deckLine": "Techland 开发、Techland 发行，2015 年 1 月 26 日 发售的动作作品。",
       "coverAlt": "灭明（Dying Light）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "1946",
+      "appid": "427520",
+      "title": "Factorio",
+      "url": "https://byrutgame.org/1946-factorio.html",
+      "downloads": 521779,
+      "topRank": 94,
+      "maxDownloadGb": 8.56,
+      "releaseDate": "2020-08-14",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 94 名）"
+      ],
+      "year": 2020,
+      "sizeText": "4.26 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+      "detail": {
+        "title": "Factorio",
+        "url": "https://byrutgame.org/1946-factorio.html",
+        "sourceVersion": "v 2.1.26 + DLC [Новая версия]",
+        "sourceUpdatedAt": "3 декабря 2026, 13:32",
+        "developer": "Wube Software LTD.",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/factorio-logo.webp",
+        "descriptionParagraphs": [
+          "На новой планете должно быть всё, чтобы обеспечить людям комфортное, спокойное существование. Factorio - это песочница в 2D графике, где бы должно полностью оборудовать новую планету для будущей жизни людей. Только прибыв в новое место, нам надо добывать ресурсы, компоновать из них элементы, строить сооружения, чтобы люди в будущем могли заселиться и спокойно существовать. Не забывайте, что планета агрессивно реагирует на колонизаторов.",
+          "Свободный режим игры - он же сюжетный - предлагает вам использовать персонажа для своих нужд. Он беспрепятственно перемещается по карте, размер которой вы регламентируете заранее. Исследуемая планета богата природными ресурсами - водой, растительностью, полезными ископаемыми и строительными ресурсами, но для этого необходимо добраться до них на специальной технике, которая появляется не сразу. Добывать вы можете руками, а можете с помощью специальной техники. В будущем, так или иначе, вам придется ставить добывающие сооружения, а к ним дополнительно перерабатывающие станции. Игра сама даст вам понять, что пришло время устанавливать новые перерабатывающие станции, когда ваш персонаж не сможет заниматься сразу всем, в смысле переработки продукции. В Factorio вам предстоит создать перерабатывающие цепочки, зафиксировать результат и заниматься постоянной модернизацией своих процессов.",
+          "Стройте функциональные строения, способные переработать ресурсы;",
+          "Создавайте пути доставки этих материалов на базу;",
+          "Не забывайте про членистоногих, которые пытаются уничтожить ваше производство из-за загрязнения планеты. Их атаки надо отражать с помощью каменных стен, турелей и мин. Можно уничтожить их логово с помощью танков, тяжелой артиллерии и прочего вооружения.",
+          "Короткий сюжет рассказывает, что мы - астронавт, который потерпел крушение на этой планете. Хорошо, что он является специалистом в области инженерии, и способен создать экзоскетет, ЛЭП, нефтеперерабатывающую фабрику… Справится? Можно играть в кооперативном режиме, а также создавать карты и сценарии в редакторе."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
+        "downloadSizes": [
+          "4.26 ГБ",
+          "6.29 ГБ",
+          "8.56 ГБ",
+          "4.35 ГБ",
+          "1.49 ГБ",
+          "4.13 ГБ"
+        ],
+        "releaseText": "14 авг. 2020",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "异星工厂",
+      "nameEn": "Factorio",
+      "developer": "Wube Software LTD.",
+      "publisher": "Wube Software LTD.",
+      "releaseText": "2020 年 8 月 14 日",
+      "releaseYear": 2020,
+      "criticRating": 90,
+      "steamRating": 94.6,
+      "steamReviewCount": 11729,
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "匈牙利语",
+          "荷兰语",
+          "挪威语",
+          "波兰语",
+          "葡萄牙语 - 葡萄牙",
+          "葡萄牙语 - 巴西",
+          "罗马尼亚语",
+          "芬兰语",
+          "瑞典语",
+          "捷克语",
+          "俄语",
+          "乌克兰语",
+          "日语",
+          "简体中文",
+          "繁体中文",
+          "韩语",
+          "土耳其语",
+          "希腊语",
+          "西班牙语 - 拉丁美洲",
+          "泰语",
+          "越南语",
+          "白俄罗斯语",
+          "加泰罗尼亚语",
+          "哈萨克语",
+          "格鲁吉亚语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "匈牙利语",
+          "荷兰语",
+          "挪威语",
+          "波兰语",
+          "葡萄牙语 - 葡萄牙",
+          "葡萄牙语 - 巴西",
+          "罗马尼亚语",
+          "芬兰语",
+          "瑞典语",
+          "捷克语",
+          "俄语",
+          "乌克兰语",
+          "日语",
+          "简体中文",
+          "繁体中文",
+          "韩语",
+          "土耳其语",
+          "希腊语",
+          "西班牙语 - 拉丁美洲",
+          "泰语",
+          "越南语",
+          "白俄罗斯语",
+          "加泰罗尼亚语",
+          "哈萨克语",
+          "格鲁吉亚语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "「异星工厂」Factorio 是一款2D生产建设模拟游戏，在这里你需要设计并建设出不同的自动生产流水线，不断生产出愈加复杂的工业品。尽情开动你的想象力，将传送带、机械臂、组装机等简单的设备精密结合，创造出属于你自己的自动化流水生产建筑群。同时别忘了在异星虫子的威胁下保护好你的工业帝国。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows 11, 10",
+        "processor": "Quad core 3Ghz+",
+        "memory": "8 GB RAM",
+        "graphics": "DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 DirectX 版本: 11",
+        "storage": "需要 5 GB 可用空间",
+        "directx": "",
+        "notes": "Normal sprite resolution, Low quality compression, 1080p resolution",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 11, 10",
+        "processor": "Quad core 4Ghz+ from 2020 or newer",
+        "memory": "16 GB RAM",
+        "graphics": "DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc DirectX 版本: 11",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "High sprite resolution, High quality compression",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.1920x1080.jpg?t=1792752343",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.1920x1080.jpg?t=1792752343",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.1920x1080.jpg?t=1792752343",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/427520/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/1946-factorio.html",
+      "sourceVersion": "v 2.1.26 + DLC [Новая версия]",
+      "sourceUpdatedAt": "3 декабря 2026, 13:32",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "新星球上应该具备一切条件，以确保人们能够过上舒适、安宁的生活。异星工厂是一款2D沙盒游戏，在游戏中，您必须为人类未来的生活全面打造一个新星球。刚抵达新地点，我们就需要开采资源，用它们来组装部件，建造设施，以便将来人们能够在此定居并安然生活。别忘了，这颗星球对殖民者有着强烈的敌意。",
+        "自由游戏模式（即剧情模式）让您能够根据自己的需要使用角色。他可以在地图上畅行无阻，而地图的大小由您事先确定。待探索的星球蕴藏着丰富的自然资源——水、植被、矿产和建筑资源，但要获得这些资源，必须使用特殊的设备，而这些设备不会马上出现。您可以徒手开采，也可以使用专用设备。无论如何，在未来，您都必须建造采矿设施，以及与之配套的加工站。当您的角色无法同时处理所有事情（即加工产品）时，游戏本身会提示您是时候建造新的加工站了。在Factorio中，您需要建立加工链，记录结果，并不断升级您的流程。",
+        "建造能够加工资源的实用建筑；",
+        "建立将这些物资运送到基地的路线；",
+        "别忘了那些节肢动物，它们正试图因地球污染而摧毁您的生产。必须用石墙、炮塔和地雷来抵御它们的攻击。您可以用坦克、重型火炮和其他武器来摧毁它们的巢穴。",
+        "简短的剧情讲述了我们是一名宇航员，在这颗星球上遭遇了坠机事故。幸好他是一位工程领域的专家，能够制造外骨骼、输电线路、炼油厂……他能应付得来吗？您可以以合作模式游玩，还可以在编辑器中创建地图和场景。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
+      "tags": [
+        "休闲",
+        "独立",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Wube Software LTD. 开发、Wube Software LTD. 发行，2020 年 8 月 14 日 发售的休闲作品。",
+      "coverAlt": "异星工厂（Factorio）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "1290",
+      "appid": "457140",
+      "title": "Oxygen Not Included",
+      "url": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "downloads": 358757,
+      "topRank": null,
+      "maxDownloadGb": 4.36,
+      "releaseDate": "2019-07-30",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 3,
+      "reasonCodes": [
+        "list-entry"
+      ],
+      "reasons": [
+        "已正式发售的 PC 游戏，进入每日采集队列"
+      ],
+      "year": 2019,
+      "sizeText": "3.04 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+      "detail": {
+        "title": "Oxygen Not Included",
+        "url": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "sourceVersion": "v 766087 + DLC | Complete Bundle [Новая версия]",
+        "sourceUpdatedAt": "5 декабря 2026, 16:42",
+        "developer": "Klei Entertainment",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr8.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr8.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-logo.webp",
+        "descriptionParagraphs": [
+          "Задача игрока в Oxygen Not Included — добыча еды, воды, кислорода, ценных ресурсов и счастья для дупликантов — жителей его колонии. Мир расселился по разным частям, из-за этого половина людей отправилась на другие планеты, а вторая часть прозвала себя дубликантами и решила путешествовать по космосу, летая между астероидами.",
+          "Идея самого хардкорного симулятора выживания в стратегической оболочке - Oxygen Not Included — показывает, что содержание собственной базы и нескольких человек на ней — это невероятно сложно. Чем ниже счастье наших поселенцем, тем больше они протестуют, тем хуже работают и справляются со своими задачами. Важно, что большинство поселенцев обладают индивидуальным характером. Благо, что разработчики сделали не несколько сотен игроков, а всего десяток.",
+          "Реальность симулятора зашкаливает. Например, чтобы ваши люди спокойно чувствовали себя на новом астероиде, который вы выбираете в начале, им нужна полноценная база. Чтобы прокачать её, необходимо вылезать из здания и лезть в ущелья, чтобы добыть ископаемые. После этого поселенцы захотят достаточное количество еды с «запасом», а потом потребуют машину для отдыха. Как только они начинают поглощать всё на своём пути, у вас появляются отходы, которые ведут к череде заболеваний. Таким образом в игре мы будем справляться с одной проблемой, которая тут же порождает другую.",
+          "У колонистов будет свой навык, определяющийся во время выполнения работ. Например, кто-то будет легко обучаться и строить планы; кто-то легко заниматься рытьем, потому что применение инструмента для него не ново; кто-то отлично справится с созданием креативных решений проблем. Каждый делает свою работу, но вы должны внимательно следить за наполнением мочевого пузыря, стрессом и «загруженностью» своих поселенцев."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "downloadSizes": [
+          "3.04 ГБ",
+          "1.45 ГБ",
+          "4.36 ГБ",
+          "1.79 ГБ",
+          "1.72 ГБ"
+        ],
+        "releaseText": "30 июля 2019",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "缺氧",
+      "nameEn": "Oxygen Not Included",
+      "developer": "Klei Entertainment",
+      "publisher": "Klei Entertainment",
+      "releaseText": "2019 年 7 月 30 日",
+      "releaseYear": 2019,
+      "criticRating": 85,
+      "steamRating": 97.3,
+      "steamReviewCount": 47409,
+      "genres": [
+        "独立",
+        "模拟"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "简体中文",
+          "韩语",
+          "俄语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "简体中文",
+          "韩语",
+          "俄语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "简体中文",
+          "韩语",
+          "俄语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "《缺氧》 是一款太空殖民模拟游戏。 在外太空岩深处，你手下的勤劳开拓者们需要熟练掌握科技，战胜新的陌生生命形式，以及利用难以置信的太空技术来生存。甚至，还有可能繁荣起来。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10 version 21H1 or later",
+        "processor": "Dual Core 2 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD 4600 (AMD or NVIDIA equivalent) DirectX 版本: 11",
+        "storage": "需要 3 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 11",
+        "processor": "Intel Core i7-8700K or equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "Dedicated graphic card with 2GB VRAM DirectX 版本: 11",
+        "storage": "需要 3 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header_schinese.jpg?t=1795119151",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_78d1c92edeecc7b17cafa9248867fe7d4390a0a0.1920x1080.jpg?t=1795119151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_67ab224dd8c781d5a27ee52657173298873d439a.1920x1080.jpg?t=1795119151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_ba2b8c362327add29b08182d13b04bf502e065cd.1920x1080.jpg?t=1795119151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_c5e20abaf2c82f9156da9c80b2ec7c0aefc46254.1920x1080.jpg?t=1795119151"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/457140/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "sourceVersion": "v 766087 + DLC | Complete Bundle [Новая версия]",
+      "sourceUpdatedAt": "5 декабря 2026, 16:42",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "在缺氧中，玩家的任务是为复制人（其殖民地的居民）获取食物、水、氧气、宝贵的资源和幸福。世界分散在不同的地方，因此有一半的人去了其他星球，而另一半人则自称为复制人，并决定在太空中旅行，在小行星之间飞行。",
+        "最硬核的生存模拟游戏缺氧以策略游戏的包装形式呈现，它表明，维持自己的基地以及基地中的几个人是极其困难的。我们的定居者的幸福感越低，他们就越抗议，工作和完成任务的效率就越差。重要的是，大多数居民都有自己的个性。幸运的是，开发人员没有制作几百个角色，而是只制作了十几个。",
+        "模拟器的真实性超乎想象。例如，为了让您的人在您一开始选择的新小行星上感到安心，他们需要一个功能齐全的基地。为了升级基地，您必须走出建筑物，进入峡谷开采矿物。之后，定居者会想要有“储备”的充足食物，然后会要求一辆用于休闲的汽车。一旦他们开始吞噬沿途的一切，您就会产生废物，进而导致一系列疾病。因此，在游戏中，我们将解决一个问题，而这个问题又会立即引发另一个问题。",
+        "殖民者将拥有自己的技能，这些技能将在工作过程中确定。例如，有人会很容易学习和制定计划；有人会很容易进行挖掘，因为使用工具对他来说并不陌生；有人会非常擅长提出创造性的问题解决方案。每个人都在做自己的工作，但您必须密切关注定居者的膀胱充盈情况、压力和“工作负荷”。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "tags": [
+        "独立",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Klei Entertainment 开发、Klei Entertainment 发行，2019 年 7 月 30 日 发售的独立作品。",
+      "coverAlt": "缺氧（Oxygen Not Included）官方封面图",
       "reviewReasons": []
     },
     {
@@ -6026,7 +5836,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "生化危机村庄",
+      "nameCn": "生化危机：村庄",
       "nameEn": "Resident Evil Village",
       "developer": "CAPCOM Co., Ltd.",
       "publisher": "CAPCOM Co., Ltd.",
@@ -6133,7 +5943,7 @@
         "游戏库"
       ],
       "deckLine": "CAPCOM Co., Ltd. 开发、CAPCOM Co., Ltd. 发行，2021 年 5 月 6 日 发售的动作作品。",
-      "coverAlt": "生化危机村庄（Resident Evil Village）官方封面图",
+      "coverAlt": "生化危机：村庄（Resident Evil Village）官方封面图",
       "reviewReasons": [
         "pc-minimum",
         "pc-recommended"
@@ -6346,7 +6156,8 @@
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-euro-truck-simulator-2.md",
-      "sourceId": "2392"
+      "sourceId": "2392",
+      "appid": "227300"
     },
     "239140": {
       "slug": "game-dying-light",
@@ -6426,7 +6237,8 @@
       "postedAt": "2026-11-28",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-factorio.md",
-      "sourceId": "1946"
+      "sourceId": "1946",
+      "appid": "427520"
     },
     "451340": {
       "slug": "game-gold-mining-simulator",
@@ -6443,7 +6255,8 @@
       "postedAt": "2026-11-28",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-oxygen-not-included.md",
-      "sourceId": "1290"
+      "sourceId": "1290",
+      "appid": "457140"
     },
     "534380": {
       "slug": "game-dying-light-2-stay-human",
@@ -6483,12 +6296,11 @@
     },
     "1174180": {
       "slug": "game-red-dead-redemption-2",
-      "hash": "1b18a88eddb339f86d0b0cde6ccb93e71ec3f6b3b8a5d1070d40251b168658c0",
+      "hash": "86171a5d3e69d946b1923af3effb510ce71ca83727d7930cb6d969a5d87200f1",
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-red-dead-redemption-2.md",
-      "sourceId": "17",
-      "appid": "1174180"
+      "sourceId": "17"
     },
     "1245620": {
       "slug": "game-elden-ring",
@@ -6519,16 +6331,15 @@
     },
     "1332010": {
       "slug": "game-stray",
-      "hash": "e1dff0c6f62216662b2fa348549a09a89e5f03ad0191ea8ab133be5510f3c60b",
+      "hash": "ea50e6550438a0eb085ddf08d87baed87e5209eb2d61760a5b1a68e796d662ab",
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-stray.md",
-      "sourceId": "7848",
-      "appid": "1332010"
+      "sourceId": "7848"
     },
     "1465360": {
       "slug": "game-snowrunner",
-      "hash": "d53dad207b20fb645987f7c97d280ccd0175436aa033635d5b1ef8f752551201",
+      "hash": "6c782f1fb06e957fd5831a084ffb03c8cb59f2fd43cc7c71370f599ebc517e0f",
       "postedAt": "2026-12-03",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-snowrunner.md",
@@ -6536,7 +6347,7 @@
     },
     "1551360": {
       "slug": "game-forza-horizon-5",
-      "hash": "15dfd958ab3af3dcd0cc7fbffdf5d08c997aac53260c6d5223d64f4063cb7743",
+      "hash": "8f882eb06904a097ddae3c4ef4c7913443b423e919fc51c4001d7167bfa53d52",
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-forza-horizon-5.md",
@@ -6797,11 +6608,6 @@
       "reason": "name-cn",
       "transient": true
     },
-    "1746860": {
-      "count": 2,
-      "title": "The Elder Scrolls 5 Skyrim Anniversary Edition",
-      "reason": "图片采集失败：cover.webp 缺图或处理失败，画廊进入待审（https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-poster.webp: 图片宽度 293px 低于 1920px；https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/library_hero.jpg: HTTP 404 for https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/library_hero.jpg；https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/header.jpg: 图片宽度 460px 低于 1920px；https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/capsule_616x353.jpg: 图片宽度 616px 低于 1920px；https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/capsule_231x87.jpg?t=1726757961: 图片宽度 231px 低于 1920px；https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/header.jpg?t=1726757961: 图片宽度 460px 低于 1920px）"
-    },
     "1817070": {
       "count": 0,
       "title": "Marvel's Spider-Man Remastered",
@@ -6851,6 +6657,12 @@
       "title": "Days Gone",
       "reason": "description,简介待审：forbidden-content",
       "abandonedAt": "2026-12-01"
+    },
+    "1746860": {
+      "count": 3,
+      "title": "The Elder Scrolls 5 Skyrim Anniversary Edition",
+      "reason": "图片采集失败：cover.webp 缺图或处理失败，画廊进入待审（https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-poster.webp: 图片宽度 293px 低于 1920px；https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/library_hero.jpg: HTTP 404 for https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/library_hero.jpg；https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/header.jpg: 图片宽度 460px 低于 1920px；https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/capsule_616x353.jpg: 图片宽度 616px 低于 1920px；https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/capsule_231x87.jpg?t=1726757961: 图片宽度 231px 低于 1920px；https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/header.jpg?t=1726757961: 图片宽度 460px 低于 1920px）",
+      "abandonedAt": "2026-12-06"
     },
     "2208920": {
       "count": 3,

@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2019-12-05'
 criticRating: 93
 steamRating: 90.6
-steamReviewCount: 245617
+steamReviewCount: 245623
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西"],"subtitlesSource":"steam"}
 version: "v 1491.50 | Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "2 мая 2024, 17:19"

@@ -7750,6 +7750,33 @@
       "updatedAt": "2026-12-01"
     },
     {
+      "appid": "2872640",
+      "nameEn": "The Digital Void",
+      "nameCn": "The Digital Void",
+      "releaseDate": "2026-12-05",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-06"
+    },
+    {
       "appid": "2873610",
       "nameEn": "Hope Timbre",
       "nameCn": "Hope Timbre",
