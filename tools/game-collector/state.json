@@ -7,7 +7,7 @@
       "appid": "1245620",
       "title": "Elden Ring",
       "url": "https://byrutgame.org/16609-elden-ring.html",
-      "downloads": 5117638,
+      "downloads": 5118123,
       "topRank": 20,
       "maxDownloadGb": 68.17,
       "releaseDate": "2022-02-24",
@@ -18,12 +18,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 20 名）",
-        "任一下载规格达到 68.17GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 20 名）"
       ],
       "year": 2022,
       "sizeText": "68.17 ГБ",
@@ -87,7 +85,7 @@
       "releaseYear": 2022,
       "criticRating": 94,
       "steamRating": 90.6,
-      "steamReviewCount": 184033,
+      "steamReviewCount": 184037,
       "genres": [
         "动作",
         "角色扮演"
@@ -206,11 +204,200 @@
       "reviewReasons": []
     },
     {
+      "sourceId": "17",
+      "appid": "1174180",
+      "title": "Red Dead Redemption 2",
+      "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
+      "downloads": 3746749,
+      "topRank": 7,
+      "maxDownloadGb": 119.25,
+      "releaseDate": "2019-12-05",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 7 名）"
+      ],
+      "year": 2019,
+      "sizeText": "108.11 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
+      "detail": {
+        "title": "Red Dead Redemption 2",
+        "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
+        "sourceVersion": "v 1491.50 | Ultimate Edition [Новая версия]",
+        "sourceUpdatedAt": "2 мая 2024, 17:19",
+        "developer": "Rockstar Games",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr5.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr5.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-logo.webp",
+        "descriptionParagraphs": [
+          "Red Dead Redemption 2 – приключенческий шутер от третьего лица, сюжет которого разворачивается в 1899 году на Диком Западе. Действия затрагивают банду Датча Ван Дер Линде, которую преследуют законники после неудачного ограбления парома. Игрок возьмет управление над Артуром Морганом, одним из участников банды.",
+          "Спустя некоторое время после неудачной выходки банда решает, что пора отправиться на покой и прожить остаток жизни, как обычные люди, а не бандиты. Время беззакония подходит к концу и все участники это понимают. Одной из главных задач – сбор большого количества денег, которых хватит, чтобы переехать в новое место и начать новую жизнь. Артуру предстоит грабить, убивать и выполнять жестокие задания, чтобы собрать достаточно средств.",
+          "Шкала чести — важный аспект в прохождении. Чем больше хороших поступков совершает главный герой: помощь второстепенным персонажам, самоотверженность и др., то честь повышается. Если протагонист будет часто убивать, устраивать дебоши, либо жестоко относиться к незнакомцам, то шкала понижается. Благодаря хорошей репутации к вам будут хорошо относится, делать скидки в магазинах или предоставлять уникальные задания. Если вы будете иметь репутацию бандита, то на вас могут охотиться, разыскивать, а некоторые квесты потеряются из виду.",
+          "Игровой процесс предоставляет полную свободу действий, огромный открытый мир, вмещающий более 15 городов, большие локации с зимним, тропическим и умеренным климатом. Путешествуйте по территории, занимайтесь изучением или охотой на животных, сбором растений или поиском редких и уникальных животных. С каждого убитого зверя можно получить шкуру и мясо разного уровня качества.",
+          "После первой главы, вам будет доступен лагерь банды, в который вы можете вкладывать средства, еду или строить новые постройки, открывающие больше возможностей. Протагонист способен менять одежду, бриться, стричься и принимать ванну. В городах и окрестностях Артур часто будет встречать людей, нуждающихся в помощи. Если он поможет незнакомцу, то получит плюс к репутации, а если откажется, то потеряет.",
+          "Геймплей имеет потрясающую графическую визуализацию, свободу выбора и большое количество возможностей. Выполняйте сюжетные и второстепенные задачи, играйте в покер или домино, участвуйте на скачках, дуэлях или ставках. Морган может торговать, покупая необходимые вещи и продавая лишние. Исследуйте невероятных размеров мир и открывайте все больше уникальных вещей в игровом процессе!"
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
+        "downloadSizes": [
+          "108.11 ГБ",
+          "79.86 ГБ",
+          "112.78 ГБ",
+          "119.25 ГБ",
+          "119 ГБ"
+        ],
+        "releaseText": "5 дек. 2019",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "《荒野大镖客：救赎 2》(Red Dead Redemption 2)",
+      "nameEn": "Red Dead Redemption 2",
+      "developer": "Rockstar Games",
+      "publisher": "Rockstar Games",
+      "releaseText": "2019 年 12 月 5 日",
+      "releaseYear": 2019,
+      "criticRating": 93,
+      "steamRating": 90.6,
+      "steamReviewCount": 245615,
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "葡萄牙语 - 巴西"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "葡萄牙语 - 巴西"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "葡萄牙语 - 巴西"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
+      "platforms": [
+        "PC"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10 - 64-bit",
+        "processor": "Intel® Core™ i5-2500K / AMD FX-6300",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB 网络: 宽带互联网连接",
+        "storage": "需要 150 GB 可用空间 声卡: Direct X Compatible",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10 - 64-bit",
+        "processor": "Intel® Core™ i7-4770K / AMD Ryzen 5 1500X",
+        "memory": "12 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB 网络: 宽带互联网连接",
+        "storage": "需要 150 GB 可用空间 声卡: Direct X Compatible",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1174180/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
+      "sourceVersion": "v 1491.50 | Ultimate Edition [Новая версия]",
+      "sourceUpdatedAt": "2 мая 2024, 17:19",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-request-failed",
+      "tags": [
+        "动作",
+        "冒险",
+        "游戏库"
+      ],
+      "deckLine": "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。",
+      "coverAlt": "《荒野大镖客：救赎 2》(Red Dead Redemption 2)（Red Dead Redemption 2）官方封面图",
+      "reviewReasons": []
+    },
+    {
       "sourceId": "2363",
       "appid": "271590",
       "title": "Grand Theft Auto 5",
       "url": "https://byrutgame.org/2363-grand-theft-auto-5.html",
-      "downloads": 3289944,
+      "downloads": 3292625,
       "topRank": 2,
       "maxDownloadGb": 120.21,
       "releaseDate": "2015-04-13",
@@ -221,12 +408,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 2 名）",
-        "任一下载规格达到 120.21GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 2 名）"
       ],
       "year": 2015,
       "sizeText": "120.21 ГБ",
@@ -294,7 +479,7 @@
       "releaseYear": 2015,
       "criticRating": 96,
       "steamRating": 87.2,
-      "steamReviewCount": 483419,
+      "steamReviewCount": 483420,
       "genres": [
         "动作",
         "冒险"
@@ -411,7 +596,7 @@
       "appid": "1551360",
       "title": "Forza Horizon 5",
       "url": "https://byrutgame.org/11763-forza-horizon-5.html",
-      "downloads": 2927156,
+      "downloads": 2927444,
       "topRank": 90,
       "maxDownloadGb": 176.95,
       "releaseDate": "2021-11-08",
@@ -422,12 +607,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 90 名）",
-        "任一下载规格达到 176.95GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 90 名）"
       ],
       "year": 2021,
       "sizeText": "176.68 ГБ",
@@ -496,7 +679,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 86.6,
-      "steamReviewCount": 66988,
+      "steamReviewCount": 66994,
       "genres": [
         "动作",
         "冒险",
@@ -626,7 +809,7 @@
       "appid": "534380",
       "title": "Dying Light 2: Stay Human",
       "url": "https://byrutgame.org/2566-dying-light-2-stay-human.html",
-      "downloads": 2675174,
+      "downloads": 2675368,
       "topRank": 142,
       "maxDownloadGb": 121.29,
       "releaseDate": "2022-02-03",
@@ -637,12 +820,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 142 名）",
-        "任一下载规格达到 121.29GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 142 名）"
       ],
       "year": 2022,
       "sizeText": "121.29 ГБ",
@@ -707,7 +888,7 @@
       "releaseYear": 2022,
       "criticRating": null,
       "steamRating": 68.8,
-      "steamReviewCount": 26619,
+      "steamReviewCount": 26620,
       "genres": [
         "动作",
         "冒险",
@@ -838,7 +1019,7 @@
       "appid": "292030",
       "title": "The Witcher 3: Wild Hunt - Remastered",
       "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
-      "downloads": 2136192,
+      "downloads": 2137040,
       "topRank": 18,
       "maxDownloadGb": 133.53,
       "releaseDate": "2015-05-18",
@@ -849,12 +1030,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 18 名）",
-        "任一下载规格达到 133.53GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 18 名）"
       ],
       "year": 2015,
       "sizeText": "97.37 ГБ",
@@ -930,7 +1109,7 @@
       "releaseYear": 2015,
       "criticRating": 93,
       "steamRating": 94.8,
-      "steamReviewCount": 195492,
+      "steamReviewCount": 195495,
       "genres": [
         "角色扮演"
       ],
@@ -1056,11 +1235,233 @@
       "reviewReasons": []
     },
     {
+      "sourceId": "2392",
+      "appid": "227300",
+      "title": "Euro Truck Simulator 2",
+      "url": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
+      "downloads": 1986533,
+      "topRank": 14,
+      "maxDownloadGb": 38.88,
+      "releaseDate": "2012-10-12",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 14 名）"
+      ],
+      "year": 2012,
+      "sizeText": "38.88 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/d74ae2fa49_euro-truck-simulator-2.webp",
+      "detail": {
+        "title": "Euro Truck Simulator 2",
+        "url": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
+        "sourceVersion": "v 1.62.3.3s Build 26644872 + DLC | Ultimate Edition [Новая версия]",
+        "sourceUpdatedAt": "14 ноября 2026, 20:10",
+        "developer": "SCS Software",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/d74ae2fa49_euro-truck-simulator-2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/euro-truck-simulator-2-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/d74ae2fa49_euro-truck-simulator-2.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/euro-truck-simulator-2-logo.webp",
+        "descriptionParagraphs": [
+          "Основа Euro Truck Simulator 2 — постоянные контракты, которые будут у вас из под носа воровать более опытные игроки, управляемые искусственным интеллектом. Длинные маршруты до столицы Германии, Нидерландов, Англии, Франции и Бельгии — ваша основная дорога во время поездки с опасным или просто дорогим грузом. Основная задача водителя — доставить вовремя, доставить в хорошем состоянии и не вляпаться на штраф.",
+          "Дорога не так проста, как вам кажется. Управляя легковым автомобилем легко попасться на гололеде или в дождливую погоду. Когда вы за рулем огромного грузовика с прицепом, для вас дорожные трудности будут ощущаться в стократ. Не забывайте, что на территории разных стран и городов могут быть другие правила дорожного движения. Выезжая из Польши на вас может действовать одно ограничение, и при въезде в Германию — другое. Путешествие для вас открыто только на промышленных дорогах, поэтому модернизация грузовика будет затруднительной — придется делать перерывы между контрактами и приезжать в город. Покупать детали к своей фуре можно в разных странах. Вы сразу заметите разницу Английской или Немецкой группы.",
+          "Игрок сможет сделать свой бизнес в ETS 2. Доставка грузов по всей западной Европе доступна не только вам. Вы сможете нанять водителей, которые будут работать также, как и вы, но часть их прибыли будет идти вам: в гораздо меньшем объеме, однако пассивный доход есть. И он немного озадачит вас покупкой транспортных средств для других игроков, оплату их ремонта, дизельного топлива и прочее. Симулятор вождения фуры — ETS – это стратегический и экономический симулятор про настоящего дальнобойщика, который ночует у мотелях у дороги, ест в придорожных кафе, а потом везет деньги домой."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
+        "downloadSizes": [
+          "38.88 ГБ",
+          "16.97 ГБ",
+          "17.69 ГБ",
+          "38.43 ГБ",
+          "38 ГБ"
+        ],
+        "releaseText": "18 окт. 2012",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "SCS Software",
+      "nameEn": "Euro Truck Simulator 2",
+      "developer": "SCS Software",
+      "publisher": "SCS Software",
+      "releaseText": "2012 年 10 月 12 日",
+      "releaseYear": 2012,
+      "criticRating": 79,
+      "steamRating": 96,
+      "steamReviewCount": 53378,
+      "genres": [
+        "独立",
+        "模拟"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "德语",
+          "法语",
+          "意大利语",
+          "韩语",
+          "西班牙语 - 西班牙",
+          "简体中文",
+          "俄语",
+          "日语",
+          "葡萄牙语 - 葡萄牙",
+          "波兰语",
+          "丹麦语",
+          "荷兰语",
+          "芬兰语",
+          "挪威语",
+          "瑞典语",
+          "匈牙利语",
+          "捷克语",
+          "罗马尼亚语",
+          "土耳其语",
+          "葡萄牙语 - 巴西",
+          "保加利亚语",
+          "希腊语",
+          "乌克兰语",
+          "繁体中文",
+          "加泰罗尼亚语",
+          "立陶宛语",
+          "塞尔维亚语",
+          "斯洛伐克语",
+          "斯洛文尼亚语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "德语",
+          "法语",
+          "意大利语",
+          "韩语",
+          "西班牙语 - 西班牙",
+          "简体中文",
+          "俄语",
+          "日语",
+          "葡萄牙语 - 葡萄牙",
+          "波兰语",
+          "丹麦语",
+          "荷兰语",
+          "芬兰语",
+          "挪威语",
+          "瑞典语",
+          "匈牙利语",
+          "捷克语",
+          "罗马尼亚语",
+          "土耳其语",
+          "葡萄牙语 - 巴西",
+          "保加利亚语",
+          "希腊语",
+          "乌克兰语",
+          "繁体中文",
+          "加泰罗尼亚语",
+          "立陶宛语",
+          "塞尔维亚语",
+          "斯洛伐克语",
+          "斯洛文尼亚语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "像公路之王一样在欧洲穿行， 将价值不菲的货物完美送抵远方！往返于英国，比利时，德国，意大利，荷兰，波兰等众多城市；您的耐力，技巧，速度都被您发挥到了极致！",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-6400 or AMD Ryzen 3 1200 or similar",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM)",
+        "storage": "25 GB available space (Euro Truck Simulator 2 base game)",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10 64-bit",
+        "processor": "Intel Core i5-9600 or AMD Ryzen 5 3600 or similar",
+        "memory": "12 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 590 (2GB VRAM)",
+        "storage": "25 GB available space (Euro Truck Simulator 2 base game)",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/da84d11d3ddd817e0cca299608b469a854d75ba5/capsule_231x87.jpg?t=1796222631",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1796222631",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/227300/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/da84d11d3ddd817e0cca299608b469a854d75ba5/capsule_231x87.jpg?t=1796222631"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/e040f74641ac21f15e3ec7c2415fc8b4de0b6bf9/ss_e040f74641ac21f15e3ec7c2415fc8b4de0b6bf9.1920x1080.jpg?t=1796222631",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/edbff61a062a49d1d97269e53b8afbffde05bb24/ss_edbff61a062a49d1d97269e53b8afbffde05bb24.1920x1080.jpg?t=1796222631",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/c610d985eb21cc22c26507b53cd843cfa0b3a00d/ss_c610d985eb21cc22c26507b53cd843cfa0b3a00d.1920x1080.jpg?t=1796222631",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/a944c7f801629bfa0cfb91fa7b23b4ff95e11753/ss_a944c7f801629bfa0cfb91fa7b23b4ff95e11753.1920x1080.jpg?t=1796222631"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/227300/?l=schinese",
+      "nameSource": "wiki",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
+      "sourceVersion": "v 1.62.3.3s Build 26644872 + DLC | Ultimate Edition [Новая версия]",
+      "sourceUpdatedAt": "14 ноября 2026, 20:10",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-request-failed",
+      "tags": [
+        "独立",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "SCS Software 开发、SCS Software 发行，2012 年 10 月 12 日 发售的独立作品。",
+      "coverAlt": "SCS Software（Euro Truck Simulator 2）官方封面图",
+      "reviewReasons": []
+    },
+    {
       "sourceId": "9129",
       "appid": "2208920",
       "title": "Assassins Creed Valhalla",
       "url": "https://byrutgame.org/9129-assassins-creed-valhalla.html",
-      "downloads": 1811915,
+      "downloads": 1812196,
       "topRank": 172,
       "maxDownloadGb": 144.96,
       "releaseDate": "2022-12-06",
@@ -1071,12 +1472,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 172 名）",
-        "任一下载规格达到 144.96GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 172 名）"
       ],
       "year": 2022,
       "sizeText": "69.01 ГБ",
@@ -1252,7 +1651,7 @@
       "appid": "412020",
       "title": "Metro Exodus: Gold Edition",
       "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-      "downloads": 1741639,
+      "downloads": 1741956,
       "topRank": 102,
       "maxDownloadGb": 98.54,
       "releaseDate": "2020-02-14",
@@ -1263,12 +1662,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 102 名）",
-        "任一下载规格达到 98.54GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 102 名）"
       ],
       "year": 2019,
       "sizeText": "98.54 ГБ",
@@ -1457,7 +1854,7 @@
       "appid": "1643320",
       "title": "STALKER 2: Heart of Chornobyl",
       "url": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
-      "downloads": 1667547,
+      "downloads": 1669459,
       "topRank": 6,
       "maxDownloadGb": 201.87,
       "releaseDate": "2024-11-20",
@@ -1468,12 +1865,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 6 名）",
-        "任一下载规格达到 201.87GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 6 名）"
       ],
       "year": 2024,
       "sizeText": "201.87 ГБ",
@@ -1675,7 +2070,7 @@
       "appid": "1465360",
       "title": "SnowRunner",
       "url": "https://byrutgame.org/6949-snowrunner.html",
-      "downloads": 1531976,
+      "downloads": 1532318,
       "topRank": 39,
       "maxDownloadGb": 70.85,
       "releaseDate": "2021-05-17",
@@ -1686,12 +2081,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 39 名）",
-        "任一下载规格达到 70.85GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 39 名）"
       ],
       "year": 2021,
       "sizeText": "70.85 ГБ",
@@ -1856,7 +2249,7 @@
       "appid": "1332010",
       "title": "Stray",
       "url": "https://byrutgame.org/7848-stray.html",
-      "downloads": 1418276,
+      "downloads": 1418426,
       "topRank": 218,
       "maxDownloadGb": 6.2,
       "releaseDate": "2022-07-19",
@@ -1922,7 +2315,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "迷失",
+      "nameCn": "迷途",
       "nameEn": "Stray",
       "developer": "BlueTwelve Studio",
       "publisher": "Annapurna Interactive",
@@ -1930,7 +2323,7 @@
       "releaseYear": 2022,
       "criticRating": 82,
       "steamRating": 93.7,
-      "steamReviewCount": 14187,
+      "steamReviewCount": 14190,
       "genres": [
         "冒险",
         "独立"
@@ -2018,7 +2411,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_3fdd04a5418293864bf82d33c75f833121e63804.1920x1080.jpg?t=1785424330"
       ],
       "storeUrl": "https://store.steampowered.com/app/1332010/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/7848-stray.html",
@@ -2032,7 +2425,7 @@
         "游戏库"
       ],
       "deckLine": "BlueTwelve Studio 开发、Annapurna Interactive 发行，2022 年 7 月 19 日 发售的冒险作品。",
-      "coverAlt": "迷失（Stray）官方封面图",
+      "coverAlt": "迷途（Stray）官方封面图",
       "reviewReasons": []
     },
     {
@@ -2040,7 +2433,7 @@
       "appid": "377160",
       "title": "Fallout 4",
       "url": "https://byrutgame.org/6176-fallout-4.html",
-      "downloads": 1367878,
+      "downloads": 1368238,
       "topRank": 72,
       "maxDownloadGb": 219.33,
       "releaseDate": "2015-11-09",
@@ -2051,12 +2444,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 72 名）",
-        "任一下载规格达到 219.33GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 72 名）"
       ],
       "year": 2015,
       "sizeText": "125.72 ГБ",
@@ -2123,7 +2514,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "辐射4",
+      "nameCn": "異塵餘生4",
       "nameEn": "Fallout 4",
       "developer": "Bethesda Game Studios",
       "publisher": "Bethesda Softworks",
@@ -2216,7 +2607,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/ss_c310f858e6a7b02ffa21db984afb0dd1b24c1423.1920x1080.jpg?t=1786648137"
       ],
       "storeUrl": "https://store.steampowered.com/app/377160/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/6176-fallout-4.html",
@@ -2229,7 +2620,7 @@
         "游戏库"
       ],
       "deckLine": "Bethesda Game Studios 开发、Bethesda Softworks 发行，2015 年 11 月 9 日 发售的角色扮演作品。",
-      "coverAlt": "辐射4（Fallout 4）官方封面图",
+      "coverAlt": "異塵餘生4（Fallout 4）官方封面图",
       "reviewReasons": []
     },
     {
@@ -2237,8 +2628,8 @@
       "appid": "1293830",
       "title": "Forza Horizon 4",
       "url": "https://byrutgame.org/3472-forza-horizon-4.html",
-      "downloads": 1354931,
-      "topRank": 170,
+      "downloads": 1355091,
+      "topRank": 168,
       "maxDownloadGb": 94.95,
       "releaseDate": "2021-03-09",
       "detailError": "",
@@ -2248,12 +2639,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 170 名）",
-        "任一下载规格达到 94.95GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 168 名）"
       ],
       "year": 2021,
       "sizeText": "94.67 ГБ",
@@ -2443,11 +2832,231 @@
       "reviewReasons": []
     },
     {
+      "sourceId": "6443",
+      "appid": "239140",
+      "title": "Dying Light",
+      "url": "https://byrutgame.org/6443-dying-light.html",
+      "downloads": 1313132,
+      "topRank": 124,
+      "maxDownloadGb": 44.48,
+      "releaseDate": "2015-01-26",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 124 名）"
+      ],
+      "year": 2015,
+      "sizeText": "44.48 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
+      "detail": {
+        "title": "Dying Light",
+        "url": "https://byrutgame.org/6443-dying-light.html",
+        "sourceVersion": "v 1.55.1 + DLC - Definitive Edition [Новая версия]",
+        "sourceUpdatedAt": "8 июля 2026, 14:27",
+        "developer": "Techland",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/196167b96c_dying-light-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/0f1cd45560_dying-light-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/762bfc5e7c_dying-light-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/db1047c308_dying-light-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/217d8dba43_dying-light-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/f98b7ea5ec_dying-light-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/b355165bf8_dying-light-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/3a2146fa31_dying-light-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/901ac3e6f1_dying-light-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/ab0d39a5d0_dying-light-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/fc4f9bc7da_dying-light-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/thumbs/0a473c18fb_dying-light-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/ec38946691_dying-light.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-12/196167b96c_dying-light-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/0f1cd45560_dying-light-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/762bfc5e7c_dying-light-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/db1047c308_dying-light-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/217d8dba43_dying-light-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/f98b7ea5ec_dying-light-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/b355165bf8_dying-light-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/3a2146fa31_dying-light-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/901ac3e6f1_dying-light-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/ab0d39a5d0_dying-light-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/fc4f9bc7da_dying-light-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-12/0a473c18fb_dying-light-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/fe187642bf702f05e552_logo-6443.webp",
+        "descriptionParagraphs": [
+          "Страшный вирус перерастает в проблему мирового масштаба в Dying Light. Начиная с города Харран, что в Латинской Америке, зараза косит весь мир, превращая заразившихся в ходящих мертвецов. Герой должен выживать в таких обстоятельствах и попробовать исправить ситуацию. Будучи оперативником под прикрытием, Кайл Крейн получает самое ответственное задание. Ему нужно отыскать парня по имени Сулейман, чтобы забрать у него важный файл, который тот украл. Это поможет спасти Землю от ужасной катастрофы. Отправившись выполнять задачу, Крейн цепляется парашютом за здание, упав на Землю. Здесь его поджидает пара бандитов, от которых спасает пистолет. Внезапно налетают зомби, убежать от которых Кайлу помогают парень и девушка.",
+          "Ролевая система разделена на уровни с отдельной веткой развития, сюда входит:",
+          "Выживаемость - нужно выполнять миссии, помогая остальным выжившим спасаться.",
+          "Ловкость - это карабканье по стенах и выполнение трюков.",
+          "Сила - истребление недругов.",
+          "Спустя время протагонист приходит чувства и видит незнакомую простую обстановку. Здесь он освоит навыки паркура и сможет крафтить предметы, найдя чертеж и собрав нужные элементы. Отправившись в город, герой сможет карабкаться по вертикальным поверхностям, оставаясь вне зоны доступа монстров. Их на улицах просто целые толпы. Для сражения с противником геймер будет преимущественно использовать подручные средства, например, трубы, хотя оружие здесь тоже есть.",
+          "В сумерках в городе становится еще опаснее, ведь в Харран приходят более страшные мутанты. Их местонахождение отмечается на мини-карте. Опыт, полученный за выживание днем, ночью удваивается, поэтому можно стараться обходить врагом. В городке есть две противоположные группы людей, которые также ведут войну между собой. Осторожность здесь не будет лишней."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/6443-dying-light.html",
+        "downloadSizes": [
+          "44.48 ГБ",
+          "27.53 ГБ",
+          "28.96 ГБ",
+          "18.22 ГБ",
+          "19 ГБ"
+        ],
+        "releaseText": "26 янв. 2015",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "灭明",
+      "nameEn": "Dying Light",
+      "developer": "Techland",
+      "publisher": "Techland",
+      "releaseText": "2015 年 1 月 26 日",
+      "releaseYear": 2015,
+      "criticRating": 87,
+      "steamRating": 94.3,
+      "steamReviewCount": 90874,
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "荷兰语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "日语",
+          "泰语",
+          "繁体中文",
+          "土耳其语",
+          "捷克语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "荷兰语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "日语",
+          "泰语",
+          "繁体中文",
+          "土耳其语",
+          "捷克语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "荷兰语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "日语",
+          "泰语",
+          "繁体中文",
+          "土耳其语",
+          "捷克语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "以丧尸横行的末世为背景的开放世界第一人称动作生存游戏。在一个被神秘病毒摧残过后的城市里漫游。收集物资，制作武器并迎战成群的感染者。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
+        "processor": "Intel® Core™ i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz",
+        "memory": "4 GB RAM DDR3",
+        "graphics": "NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
+        "storage": "40 GB free space",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit",
+        "processor": "Intel® Core™ i5-4670K @3.4 GHz / AMD FX-8350 @4.0 GHz",
+        "memory": "8 GB RAM DDR3",
+        "graphics": "NVIDIA® GeForce® GTX 780 / AMD Radeon™ R9 290 (2GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)",
+        "storage": "40 GB free space",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/034d83f36118d362162c6da74ea3f90b9a965d83/capsule_231x87_schinese.jpg?t=1793627304",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/header_schinese.jpg?t=1793627304",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/239140/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/034d83f36118d362162c6da74ea3f90b9a965d83/capsule_231x87_schinese.jpg?t=1793627304"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_1f0dc94f46fa1a953827188188887f6a12911ec2.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_e31d8536ca5c947c8cbf6486473f50c3c27ee255.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_37f8192f3bf85359ddee0b5c2e9a58eaaf6c4026.1920x1080.jpg?t=1793627304",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg?t=1793627304"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/239140/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/6443-dying-light.html",
+      "sourceVersion": "v 1.55.1 + DLC - Definitive Edition [Новая версия]",
+      "sourceUpdatedAt": "8 июля 2026, 14:27",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-request-failed",
+      "tags": [
+        "动作",
+        "冒险",
+        "角色扮演",
+        "游戏库"
+      ],
+      "deckLine": "Techland 开发、Techland 发行，2015 年 1 月 26 日 发售的动作作品。",
+      "coverAlt": "灭明（Dying Light）官方封面图",
+      "reviewReasons": []
+    },
+    {
       "sourceId": "997",
       "appid": "275850",
       "title": "No Man's Sky",
       "url": "https://byrutgame.org/997-no-mans-sky.html",
-      "downloads": 870025,
+      "downloads": 870212,
       "topRank": 178,
       "maxDownloadGb": 31.48,
       "releaseDate": "2016-08-12",
@@ -2458,12 +3067,10 @@
       "needsReview": true,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 178 名）",
-        "任一下载规格达到 31.48GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 178 名）"
       ],
       "year": 2016,
       "sizeText": "31.48 ГБ",
@@ -2539,7 +3146,7 @@
       "releaseYear": 2016,
       "criticRating": 61,
       "steamRating": 88,
-      "steamReviewCount": 47777,
+      "steamReviewCount": 47778,
       "genres": [
         "动作",
         "冒险"
@@ -2652,7 +3259,7 @@
       "appid": "294100",
       "title": "RimWorld",
       "url": "https://byrutgame.org/4659-rimworld.html",
-      "downloads": 820826,
+      "downloads": 821159,
       "topRank": 41,
       "maxDownloadGb": 0.822265625,
       "releaseDate": "2018-10-17",
@@ -2850,11 +3457,408 @@
       ]
     },
     {
+      "sourceId": "1946",
+      "appid": "427520",
+      "title": "Factorio",
+      "url": "https://byrutgame.org/1946-factorio.html",
+      "downloads": 521779,
+      "topRank": 94,
+      "maxDownloadGb": 8.56,
+      "releaseDate": "2020-08-14",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 94 名）"
+      ],
+      "year": 2020,
+      "sizeText": "4.26 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+      "detail": {
+        "title": "Factorio",
+        "url": "https://byrutgame.org/1946-factorio.html",
+        "sourceVersion": "v 2.1.26 + DLC [Новая версия]",
+        "sourceUpdatedAt": "3 декабря 2026, 13:32",
+        "developer": "Wube Software LTD.",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/factorio-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/6c1ab6ea17_factorio.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/factorio-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/factorio-logo.webp",
+        "descriptionParagraphs": [
+          "На новой планете должно быть всё, чтобы обеспечить людям комфортное, спокойное существование. Factorio - это песочница в 2D графике, где бы должно полностью оборудовать новую планету для будущей жизни людей. Только прибыв в новое место, нам надо добывать ресурсы, компоновать из них элементы, строить сооружения, чтобы люди в будущем могли заселиться и спокойно существовать. Не забывайте, что планета агрессивно реагирует на колонизаторов.",
+          "Свободный режим игры - он же сюжетный - предлагает вам использовать персонажа для своих нужд. Он беспрепятственно перемещается по карте, размер которой вы регламентируете заранее. Исследуемая планета богата природными ресурсами - водой, растительностью, полезными ископаемыми и строительными ресурсами, но для этого необходимо добраться до них на специальной технике, которая появляется не сразу. Добывать вы можете руками, а можете с помощью специальной техники. В будущем, так или иначе, вам придется ставить добывающие сооружения, а к ним дополнительно перерабатывающие станции. Игра сама даст вам понять, что пришло время устанавливать новые перерабатывающие станции, когда ваш персонаж не сможет заниматься сразу всем, в смысле переработки продукции. В Factorio вам предстоит создать перерабатывающие цепочки, зафиксировать результат и заниматься постоянной модернизацией своих процессов.",
+          "Стройте функциональные строения, способные переработать ресурсы;",
+          "Создавайте пути доставки этих материалов на базу;",
+          "Не забывайте про членистоногих, которые пытаются уничтожить ваше производство из-за загрязнения планеты. Их атаки надо отражать с помощью каменных стен, турелей и мин. Можно уничтожить их логово с помощью танков, тяжелой артиллерии и прочего вооружения.",
+          "Короткий сюжет рассказывает, что мы - астронавт, который потерпел крушение на этой планете. Хорошо, что он является специалистом в области инженерии, и способен создать экзоскетет, ЛЭП, нефтеперерабатывающую фабрику… Справится? Можно играть в кооперативном режиме, а также создавать карты и сценарии в редакторе."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/1946-factorio.html",
+        "downloadSizes": [
+          "4.26 ГБ",
+          "6.29 ГБ",
+          "8.56 ГБ",
+          "4.35 ГБ",
+          "1.49 ГБ",
+          "4.13 ГБ"
+        ],
+        "releaseText": "14 авг. 2020",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "《异星工厂》",
+      "nameEn": "Factorio",
+      "developer": "Wube Software LTD.",
+      "publisher": "Wube Software LTD.",
+      "releaseText": "2020 年 8 月 14 日",
+      "releaseYear": 2020,
+      "criticRating": 90,
+      "steamRating": 94.6,
+      "steamReviewCount": 11729,
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "匈牙利语",
+          "荷兰语",
+          "挪威语",
+          "波兰语",
+          "葡萄牙语 - 葡萄牙",
+          "葡萄牙语 - 巴西",
+          "罗马尼亚语",
+          "芬兰语",
+          "瑞典语",
+          "捷克语",
+          "俄语",
+          "乌克兰语",
+          "日语",
+          "简体中文",
+          "繁体中文",
+          "韩语",
+          "土耳其语",
+          "希腊语",
+          "西班牙语 - 拉丁美洲",
+          "泰语",
+          "越南语",
+          "白俄罗斯语",
+          "加泰罗尼亚语",
+          "哈萨克语",
+          "格鲁吉亚语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "匈牙利语",
+          "荷兰语",
+          "挪威语",
+          "波兰语",
+          "葡萄牙语 - 葡萄牙",
+          "葡萄牙语 - 巴西",
+          "罗马尼亚语",
+          "芬兰语",
+          "瑞典语",
+          "捷克语",
+          "俄语",
+          "乌克兰语",
+          "日语",
+          "简体中文",
+          "繁体中文",
+          "韩语",
+          "土耳其语",
+          "希腊语",
+          "西班牙语 - 拉丁美洲",
+          "泰语",
+          "越南语",
+          "白俄罗斯语",
+          "加泰罗尼亚语",
+          "哈萨克语",
+          "格鲁吉亚语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "「异星工厂」Factorio 是一款2D生产建设模拟游戏，在这里你需要设计并建设出不同的自动生产流水线，不断生产出愈加复杂的工业品。尽情开动你的想象力，将传送带、机械臂、组装机等简单的设备精密结合，创造出属于你自己的自动化流水生产建筑群。同时别忘了在异星虫子的威胁下保护好你的工业帝国。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows 11, 10",
+        "processor": "Quad core 3Ghz+",
+        "memory": "8 GB RAM",
+        "graphics": "DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 DirectX 版本: 11",
+        "storage": "需要 5 GB 可用空间",
+        "directx": "",
+        "notes": "Normal sprite resolution, Low quality compression, 1080p resolution",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 11, 10",
+        "processor": "Quad core 4Ghz+ from 2020 or newer",
+        "memory": "16 GB RAM",
+        "graphics": "DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc DirectX 版本: 11",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "High sprite resolution, High quality compression",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/427520/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/2dca545120676172d4b6db984d210a7fdc387a1e/capsule_231x87.jpg?t=1792752343"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_36e4d8e5540805f5ed492d24d784ed9ba661752b.1920x1080.jpg?t=1792752343",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_171f398a8e347fad650a9c1b6c3b77c612781510.1920x1080.jpg?t=1792752343",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_0bf814493f247b6baa093511b46c352cf9e98435.1920x1080.jpg?t=1792752343",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/427520/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/1946-factorio.html",
+      "sourceVersion": "v 2.1.26 + DLC [Новая версия]",
+      "sourceUpdatedAt": "3 декабря 2026, 13:32",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-request-failed",
+      "tags": [
+        "休闲",
+        "独立",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Wube Software LTD. 开发、Wube Software LTD. 发行，2020 年 8 月 14 日 发售的休闲作品。",
+      "coverAlt": "《异星工厂》（Factorio）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "1290",
+      "appid": "457140",
+      "title": "Oxygen Not Included",
+      "url": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "downloads": 358744,
+      "topRank": null,
+      "maxDownloadGb": 4.36,
+      "releaseDate": "2019-07-30",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 3,
+      "reasonCodes": [
+        "list-entry"
+      ],
+      "reasons": [
+        "已正式发售的 PC 游戏，进入每日采集队列"
+      ],
+      "year": 2019,
+      "sizeText": "3.04 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+      "detail": {
+        "title": "Oxygen Not Included",
+        "url": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "sourceVersion": "v 766087 + DLC | Complete Bundle [Новая версия]",
+        "sourceUpdatedAt": "5 декабря 2026, 16:42",
+        "developer": "Klei Entertainment",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/oxygen-not-included-scr8.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/74948f874c_oxygen-not-included.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-scr8.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/oxygen-not-included-logo.webp",
+        "descriptionParagraphs": [
+          "Задача игрока в Oxygen Not Included — добыча еды, воды, кислорода, ценных ресурсов и счастья для дупликантов — жителей его колонии. Мир расселился по разным частям, из-за этого половина людей отправилась на другие планеты, а вторая часть прозвала себя дубликантами и решила путешествовать по космосу, летая между астероидами.",
+          "Идея самого хардкорного симулятора выживания в стратегической оболочке - Oxygen Not Included — показывает, что содержание собственной базы и нескольких человек на ней — это невероятно сложно. Чем ниже счастье наших поселенцем, тем больше они протестуют, тем хуже работают и справляются со своими задачами. Важно, что большинство поселенцев обладают индивидуальным характером. Благо, что разработчики сделали не несколько сотен игроков, а всего десяток.",
+          "Реальность симулятора зашкаливает. Например, чтобы ваши люди спокойно чувствовали себя на новом астероиде, который вы выбираете в начале, им нужна полноценная база. Чтобы прокачать её, необходимо вылезать из здания и лезть в ущелья, чтобы добыть ископаемые. После этого поселенцы захотят достаточное количество еды с «запасом», а потом потребуют машину для отдыха. Как только они начинают поглощать всё на своём пути, у вас появляются отходы, которые ведут к череде заболеваний. Таким образом в игре мы будем справляться с одной проблемой, которая тут же порождает другую.",
+          "У колонистов будет свой навык, определяющийся во время выполнения работ. Например, кто-то будет легко обучаться и строить планы; кто-то легко заниматься рытьем, потому что применение инструмента для него не ново; кто-то отлично справится с созданием креативных решений проблем. Каждый делает свою работу, но вы должны внимательно следить за наполнением мочевого пузыря, стрессом и «загруженностью» своих поселенцев."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+        "downloadSizes": [
+          "3.04 ГБ",
+          "1.45 ГБ",
+          "4.36 ГБ",
+          "1.79 ГБ",
+          "1.72 ГБ"
+        ],
+        "releaseText": "30 июля 2019",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "缺氧",
+      "nameEn": "Oxygen Not Included",
+      "developer": "Klei Entertainment",
+      "publisher": "Klei Entertainment",
+      "releaseText": "2019 年 7 月 30 日",
+      "releaseYear": 2019,
+      "criticRating": 85,
+      "steamRating": 97.3,
+      "steamReviewCount": 47409,
+      "genres": [
+        "独立",
+        "模拟"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "简体中文",
+          "韩语",
+          "俄语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "简体中文",
+          "韩语",
+          "俄语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "简体中文",
+          "韩语",
+          "俄语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "《缺氧》 是一款太空殖民模拟游戏。 在外太空岩深处，你手下的勤劳开拓者们需要熟练掌握科技，战胜新的陌生生命形式，以及利用难以置信的太空技术来生存。甚至，还有可能繁荣起来。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10 version 21H1 or later",
+        "processor": "Dual Core 2 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "Intel HD 4600 (AMD or NVIDIA equivalent) DirectX 版本: 11",
+        "storage": "需要 3 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 11",
+        "processor": "Intel Core i7-8700K or equivalent",
+        "memory": "16 GB RAM",
+        "graphics": "Dedicated graphic card with 2GB VRAM DirectX 版本: 11",
+        "storage": "需要 3 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header_schinese.jpg?t=1795119151",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/457140/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/capsule_231x87_schinese.jpg?t=1795119151"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_78d1c92edeecc7b17cafa9248867fe7d4390a0a0.1920x1080.jpg?t=1795119151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_67ab224dd8c781d5a27ee52657173298873d439a.1920x1080.jpg?t=1795119151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_ba2b8c362327add29b08182d13b04bf502e065cd.1920x1080.jpg?t=1795119151",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/ss_c5e20abaf2c82f9156da9c80b2ec7c0aefc46254.1920x1080.jpg?t=1795119151"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/457140/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/1290-oxygen-not-included.html",
+      "sourceVersion": "v 766087 + DLC | Complete Bundle [Новая версия]",
+      "sourceUpdatedAt": "5 декабря 2026, 16:42",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-request-failed",
+      "tags": [
+        "独立",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Klei Entertainment 开发、Klei Entertainment 发行，2019 年 7 月 30 日 发售的独立作品。",
+      "coverAlt": "缺氧（Oxygen Not Included）官方封面图",
+      "reviewReasons": []
+    },
+    {
       "sourceId": "4476",
       "appid": "1593500",
       "title": "God of War (2022)",
       "url": "https://byrutgame.org/4476-god-of-war-2022-pc.html",
-      "downloads": 3022337,
+      "downloads": 3022660,
       "topRank": 98,
       "maxDownloadGb": 40.03,
       "releaseDate": "2022-01-14",
@@ -2865,12 +3869,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 98 名）",
-        "任一下载规格达到 40.03GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 98 名）"
       ],
       "year": 2022,
       "sizeText": "26.83 ГБ",
@@ -3067,7 +4069,7 @@
       "appid": "1817070",
       "title": "Marvel's Spider-Man Remastered",
       "url": "https://byrutgame.org/25527-marvels-spider-man-remastered-pc.html",
-      "downloads": 2641646,
+      "downloads": 2642071,
       "topRank": 51,
       "maxDownloadGb": 78.9,
       "releaseDate": "2022-08-12",
@@ -3078,12 +4080,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 51 名）",
-        "任一下载规格达到 78.9GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 51 名）"
       ],
       "year": 2022,
       "sizeText": "78.9 ГБ",
@@ -3293,8 +4293,8 @@
       "appid": "1222670",
       "title": "Симс 4",
       "url": "https://byrutgame.org/608-sims-4.html",
-      "downloads": 2262114,
-      "topRank": 169,
+      "downloads": 2262247,
+      "topRank": 170,
       "maxDownloadGb": 93.48,
       "releaseDate": "2020-06-18",
       "detailError": "",
@@ -3304,12 +4304,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 169 名）",
-        "任一下载规格达到 93.48GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 170 名）"
       ],
       "year": 2014,
       "sizeText": "78.94 ГБ",
@@ -3364,7 +4362,7 @@
       "releaseYear": 2020,
       "criticRating": null,
       "steamRating": 72.6,
-      "steamReviewCount": 16845,
+      "steamReviewCount": 16846,
       "genres": [
         "冒险",
         "休闲",
@@ -3480,7 +4478,7 @@
       "appid": "261550",
       "title": "Mount and Blade 2: Bannerlord",
       "url": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-      "downloads": 2166189,
+      "downloads": 2166625,
       "topRank": 36,
       "maxDownloadGb": 90,
       "releaseDate": "2022-10-25",
@@ -3491,12 +4489,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 36 名）",
-        "任一下载规格达到 90GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 36 名）"
       ],
       "year": 2022,
       "sizeText": "90 ГБ",
@@ -3683,7 +4679,7 @@
       "appid": "2369390",
       "title": "Far Cry 6",
       "url": "https://byrutgame.org/16598-far-kraj-6.html",
-      "downloads": 1988131,
+      "downloads": 1988474,
       "topRank": 105,
       "maxDownloadGb": 134.15,
       "releaseDate": "2023-05-11",
@@ -3694,12 +4690,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 105 名）",
-        "任一下载规格达到 134.15GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 105 名）"
       ],
       "year": 2023,
       "sizeText": "45.91 ГБ",
@@ -3872,7 +4866,7 @@
       "appid": "976310",
       "title": "Mortal Kombat 11: Ultimate Edition",
       "url": "https://byrutgame.org/4106-mortal-kombat-11-ultimate-edition.html",
-      "downloads": 1841804,
+      "downloads": 1841975,
       "topRank": 176,
       "maxDownloadGb": 145.85,
       "releaseDate": "2019-04-23",
@@ -3883,12 +4877,10 @@
       "needsReview": true,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 176 名）",
-        "任一下载规格达到 145.85GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 176 名）"
       ],
       "year": 2019,
       "sizeText": "69.53 ГБ",
@@ -3946,7 +4938,7 @@
       "releaseYear": 2019,
       "criticRating": 82,
       "steamRating": 85.2,
-      "steamReviewCount": 11844,
+      "steamReviewCount": 11845,
       "genres": [
         "动作"
       ],
@@ -4041,7 +5033,7 @@
       "appid": "1348661",
       "title": "Hearts of Iron 4",
       "url": "https://byrutgame.org/4129-hearts-of-iron-4.html",
-      "downloads": 1493689,
+      "downloads": 1494026,
       "topRank": 27,
       "maxDownloadGb": 6.73,
       "releaseDate": "2021-11-23",
@@ -4211,7 +5203,7 @@
       "appid": "12210",
       "title": "GTA 4",
       "url": "https://byrutgame.org/6177-gta-4.html",
-      "downloads": 1420684,
+      "downloads": 1421935,
       "topRank": 8,
       "maxDownloadGb": 22.43,
       "releaseDate": "2020-03-24",
@@ -4222,12 +5214,10 @@
       "needsReview": true,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 8 名）",
-        "任一下载规格达到 22.43GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 8 名）"
       ],
       "year": 2020,
       "sizeText": "22.43 ГБ",
@@ -4297,7 +5287,7 @@
       "releaseYear": 2020,
       "criticRating": 90,
       "steamRating": 79.8,
-      "steamReviewCount": 15151,
+      "steamReviewCount": 15152,
       "genres": [
         "动作",
         "冒险"
@@ -4373,7 +5363,7 @@
       "appid": "1222670",
       "title": "The Sims 4",
       "url": "https://byrutgame.org/14439-the-sims-4.html",
-      "downloads": 1412794,
+      "downloads": 1413568,
       "topRank": 10,
       "maxDownloadGb": 93.48,
       "releaseDate": "2020-06-18",
@@ -4384,12 +5374,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 10 名）",
-        "任一下载规格达到 93.48GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 10 名）"
       ],
       "year": 2020,
       "sizeText": "78.94 ГБ",
@@ -4451,7 +5439,7 @@
       "releaseYear": 2020,
       "criticRating": null,
       "steamRating": 72.6,
-      "steamReviewCount": 16845,
+      "steamReviewCount": 16846,
       "genres": [
         "冒险",
         "休闲",
@@ -4567,7 +5555,7 @@
       "appid": "2000950",
       "title": "Call of Duty: Modern Warfare 2019",
       "url": "https://byrutgame.org/30-call-of-duty-modern-warfare-2019-pc.html",
-      "downloads": 1397237,
+      "downloads": 1397803,
       "topRank": 21,
       "maxDownloadGb": 210.94,
       "releaseDate": "2023-03-08",
@@ -4578,12 +5566,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 21 名）",
-        "任一下载规格达到 210.94GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 21 名）"
       ],
       "year": 2023,
       "sizeText": "210.94 ГБ",
@@ -4760,12 +5746,194 @@
       "reviewReasons": []
     },
     {
+      "sourceId": "8702",
+      "appid": "1196590",
+      "title": "Resident Evil Village",
+      "url": "https://byrutgame.org/8702-resident-evil-village.html",
+      "downloads": 1370271,
+      "topRank": 113,
+      "maxDownloadGb": 38.44,
+      "releaseDate": "2021-05-06",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": true,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 113 名）"
+      ],
+      "year": 2021,
+      "sizeText": "24.5 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/8e9d815e5b_resident-evil-village.webp",
+      "detail": {
+        "title": "Resident Evil Village",
+        "url": "https://byrutgame.org/8702-resident-evil-village.html",
+        "sourceVersion": "v Build 22373341 + DLC - Gold Edition [Новая версия]",
+        "sourceUpdatedAt": "1 апреля 2026, 12:33",
+        "developer": "CAPCOM Co., Ltd.",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/8e9d815e5b_resident-evil-village.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/resident-evil-village-scr10.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/8e9d815e5b_resident-evil-village.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-scr10.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/resident-evil-village-logo.webp",
+        "descriptionParagraphs": [
+          "Resident Evil Village продолжает приключения Итана из семерки. Спрятанная в названии на постерах римская цифра намекает, что это не ответвление, а восьмая часть серии. В основной линейке это уже десятый по счету проект. Уинтерс смог сбежать из особняка каннибалов и спасти супругу Мию. Они убрались из американской глубинки и решили жить обычной жизнью. Однако через несколько лет Итан снова оказывается в глуши, только на этот раз в заснеженной местности. Его попаданию в мистическую деревню поспособствовал сам Крис Редфилд – легендарный персонаж RE.",
+          "Поэкспериментировав с ремейками, создатели снова вернули в серию вид от первого лица. Раньше локации служили только фоном, пусть и качественно выполненным, для историй о противостоянии монстрам корпорации Umbrella. В Resident Evil Village антураж проработан настолько, что деревню можно расценивать в качестве полноценного персонажа. Протагонист Resident Evil 8 столкнется с прошлым, настоящим и будущим загадочного поселения, расположенного у замка. Кроме чудовищ ему повстречаются и нормальные люди. Герцог-торговец (The Duke), например. У этого вежливого и обходительного обитателя Деревни можно выпытывать слухи и покупать предметы.",
+          "Холодное оружие теперь ломается во время использования. Исключение было сделано только для ножа главного героя. Из классического огнестрельного вооружения тут есть пистолет и дробовик. Большой упор сделан на исследование локаций, поиск полезных вещей и ключей, решение пазлов, менеджмент инвентаря. Противники здесь могут пользоваться оружием и носить броню."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/8702-resident-evil-village.html",
+        "downloadSizes": [
+          "24.5 ГБ",
+          "34.45 ГБ",
+          "26.16 ГБ",
+          "38.44 ГБ"
+        ],
+        "releaseText": "6 мая 2021",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "惡靈古堡 村莊",
+      "nameEn": "Resident Evil Village",
+      "developer": "CAPCOM Co., Ltd.",
+      "publisher": "CAPCOM Co., Ltd.",
+      "releaseText": "2021 年 5 月 6 日",
+      "releaseYear": 2021,
+      "criticRating": 83,
+      "steamRating": 95.1,
+      "steamReviewCount": 16533,
+      "genres": [
+        "动作"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文",
+          "阿拉伯语",
+          "泰语",
+          "西班牙语 - 拉丁美洲",
+          "波兰语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文",
+          "阿拉伯语",
+          "泰语",
+          "西班牙语 - 拉丁美洲",
+          "波兰语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文",
+          "阿拉伯语",
+          "泰语",
+          "西班牙语 - 拉丁美洲",
+          "波兰语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "在《Resident Evil》系列最新游戏中展开令人毛骨悚然的绝命拚搏。 伊森一家的平静生活因克里斯·雷德菲尔德而又陷入混乱之中，他再次身陷无法逃离的梦魇中。 这款系列第8部主要作品由日益成熟的游戏引擎“RE ENGINE”创造，将带来最新生存“动作”恐怖游戏体验。",
+      "platforms": [
+        "PC"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_231x87.jpg?t=1776927117",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/header.jpg?t=1776927117",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_231x87.jpg?t=1776927117"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_d25704b01be292d1337df4fea0fba2aab322b58a.1920x1080.jpg?t=1776927117",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_8113ec993ec474055c4cdce5ee86f91f7cf6663f.1920x1080.jpg?t=1776927117",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_50283e6df9d2f3f24ff4a1a36a94ae307e21cee8.1920x1080.jpg?t=1776927117",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1196590/ss_363d9c05ee0a974b766938610a3352e7a89b9c92.1920x1080.jpg?t=1776927117"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1196590/?l=schinese",
+      "nameSource": "wiki",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/8702-resident-evil-village.html",
+      "sourceVersion": "v Build 22373341 + DLC - Gold Edition [Новая версия]",
+      "sourceUpdatedAt": "1 апреля 2026, 12:33",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-request-failed",
+      "tags": [
+        "动作",
+        "游戏库"
+      ],
+      "deckLine": "CAPCOM Co., Ltd. 开发、CAPCOM Co., Ltd. 发行，2021 年 5 月 6 日 发售的动作作品。",
+      "coverAlt": "惡靈古堡 村莊（Resident Evil Village）官方封面图",
+      "reviewReasons": [
+        "pc-minimum",
+        "pc-recommended"
+      ]
+    },
+    {
       "sourceId": "21898",
       "appid": "1746860",
       "title": "The Elder Scrolls 5 Skyrim Anniversary Edition",
       "url": "https://byrutgame.org/21898-the-elder-scrolls-5-skyrim-anniversary-edition.html",
-      "downloads": 1313237,
-      "topRank": 132,
+      "downloads": 1313398,
+      "topRank": 133,
       "maxDownloadGb": 33.59,
       "releaseDate": "2021-11-10",
       "detailError": "",
@@ -4775,12 +5943,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 132 名）",
-        "任一下载规格达到 33.59GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 133 名）"
       ],
       "year": 2021,
       "sizeText": "33.59 ГБ",
@@ -4949,7 +6115,7 @@
       "appid": "812140",
       "title": "Assassins Creed Odyssey",
       "url": "https://byrutgame.org/4231-assassins-creed-odyssey.html",
-      "downloads": 1248197,
+      "downloads": 1248417,
       "topRank": 139,
       "maxDownloadGb": 100.62,
       "releaseDate": "2018-10-05",
@@ -4961,12 +6127,10 @@
       "priority": 1,
       "reasonCodes": [
         "top-250",
-        "download-size",
         "description-invalid"
       ],
       "reasons": [
         "进入来源站 TOP 250（第 139 名）",
-        "任一下载规格达到 100.62GB，进入 8GB 候选",
         ".game_desc 简介包含禁止内容或解析异常，待人工复核"
       ],
       "year": 2018,
@@ -5027,7 +6191,7 @@
       "releaseYear": 2018,
       "criticRating": null,
       "steamRating": 86.6,
-      "steamReviewCount": 53447,
+      "steamReviewCount": 53448,
       "genres": [
         "动作",
         "冒险",
@@ -5152,7 +6316,7 @@
       "appid": "47890",
       "title": "The Sims 3",
       "url": "https://byrutgame.org/3007-the-sims-3.html",
-      "downloads": 1232800,
+      "downloads": 1233033,
       "topRank": 42,
       "maxDownloadGb": 20.79,
       "releaseDate": "2011-01-27",
@@ -5163,12 +6327,10 @@
       "needsReview": true,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 42 名）",
-        "任一下载规格达到 20.79GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 42 名）"
       ],
       "year": 2009,
       "sizeText": "15.36 ГБ",
@@ -5326,12 +6488,211 @@
       ]
     },
     {
+      "sourceId": "4514",
+      "appid": "648800",
+      "title": "Raft",
+      "url": "https://byrutgame.org/4514-raft.html",
+      "downloads": 1195653,
+      "topRank": 99,
+      "maxDownloadGb": 2.75,
+      "releaseDate": "2022-06-20",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 99 名）"
+      ],
+      "year": 2022,
+      "sizeText": "2.75 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/643164e9d7_raft.webp",
+      "detail": {
+        "title": "Raft",
+        "url": "https://byrutgame.org/4514-raft.html",
+        "sourceVersion": "v 1.1.01 / Build 22312909 | The Final Chapter [Новая версия]",
+        "sourceUpdatedAt": "5 июля 2026, 11:54",
+        "developer": "Redbeet Interactive",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/643164e9d7_raft.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/raft-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/643164e9d7_raft.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/raft-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/raft-logo.webp",
+        "descriptionParagraphs": [
+          "Raft – песочница на выживание от первого лица, в которой игроку предстоит выживать на небольшом плоту и исследовать новые земли. Главный герой начнет свое путешествие, очнувшись голодным и обезвоженным на небольшом обломке корабля. Добудьте пищу и питье, вылавливая мусор, плавающий мимо героя по волнам. Чтобы выловить предмет, вы сможете использовать крюк. Находите полезные предметы и материалы, чтобы создать кружку, разжечь костер и профильтровать морскую воду.",
+          "Одной из начальных задач геймера в Рафт – обеспечить себя защитой от водных хищников и добыть наибольшее количество продовольствия. По мере нахождения ресурсов, плот можно увеличивать, а также строить дополнительные верхние этажи. Акула, плавающая в окрестностях территории протагониста, способна убить героя, если он упадет в воду или подойдет слишком близко к краю. Также она может сломать большой кусок от плота, из-за чего придется его чинить и тратить лишние материалы.",
+          "Древесину можно добывать путем выращивания пальм или других деревьев. Добывайте пищу, вылавливая рыбу, либо выращивая разнообразные овощи. Создавайте предметы, например, топоры или молоты, чтобы добывать больше материалов. В первой главе игроку открывается возможность попасть на необитаемый остров. На нем находятся медведи и другие опасные звери. Самый главный плюс суши – огромное количество ресурсов и возможность облегчить свое выживание."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/4514-raft.html",
+        "downloadSizes": [
+          "2.75 ГБ",
+          "2.11 ГБ",
+          "1.94 ГБ",
+          "1.56 ГБ",
+          "2.32 ГБ"
+        ],
+        "releaseText": "20 июня 2022",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "沙盒类游戏",
+      "nameEn": "Raft",
+      "developer": "Redbeet Interactive",
+      "publisher": "Axolot Games",
+      "releaseText": "2022 年 6 月 20 日",
+      "releaseYear": 2022,
+      "criticRating": null,
+      "steamRating": 86.6,
+      "steamReviewCount": 41881,
+      "genres": [
+        "冒险",
+        "独立",
+        "模拟"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "瑞典语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "瑞典语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "瑞典语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "Raft™ throws you and your friends into an epic oceanic adventure! Alone or together, players battle to survive a perilous voyage across a vast sea! Gather debris, scavenge reefs and build your own floating home, but be wary of the man-eating sharks!",
+      "platforms": [
+        "PC"
+      ],
+      "pcMinimum": {
+        "os": "Windows 7 or later",
+        "processor": "Intel Core i5 2.6GHz or similar",
+        "memory": "6 GB RAM",
+        "graphics": "GeForce GTX 700 series or similar DirectX 版本: 11 网络: 宽带互联网连接",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "64-bit operating system is required",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 7 or later",
+        "processor": "Intel Core i5-6600 3.3GHz or similar",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1050 series or similar DirectX 版本: 11 网络: 宽带互联网连接",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "64-bit operating system is required",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/capsule_231x87.jpg?t=1727184011",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/648800/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/648800/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/648800/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/capsule_231x87.jpg?t=1727184011"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_c22b2ff5ba5609f74e61b5feaa5b7a1d7fd1dbd3.1920x1080.jpg?t=1727184011",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_2adb248f4d501cf58344d9af1d8a9e56c74647ee.1920x1080.jpg?t=1727184011",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_56914c026da8c8411974bd0e2e8cb81a0331ba99.1920x1080.jpg?t=1727184011",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/ss_ef26440dc87e4d571139f5c64a22035d86723442.1920x1080.jpg?t=1727184011"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/648800/?l=schinese",
+      "nameSource": "wiki",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/4514-raft.html",
+      "sourceVersion": "v 1.1.01 / Build 22312909 | The Final Chapter [Новая версия]",
+      "sourceUpdatedAt": "5 июля 2026, 11:54",
+      "descriptionStatus": "pending-review",
+      "descriptionReviewReason": "translation-request-failed",
+      "tags": [
+        "冒险",
+        "独立",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Redbeet Interactive 开发、Axolot Games 发行，2022 年 6 月 20 日 发售的冒险作品。",
+      "coverAlt": "沙盒类游戏（Raft）官方封面图",
+      "reviewReasons": []
+    },
+    {
       "sourceId": "5258",
       "appid": "1888930",
       "title": "The Last of Us Part 1",
       "url": "https://byrutgame.org/5258-the-last-of-us-part-1-pc.html",
-      "downloads": 1193729,
-      "topRank": 23,
+      "downloads": 1194420,
+      "topRank": 22,
       "maxDownloadGb": 80.93,
       "releaseDate": "2023-03-28",
       "detailError": "",
@@ -5341,12 +6702,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 23 名）",
-        "任一下载规格达到 80.93GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 22 名）"
       ],
       "year": 2023,
       "sizeText": "40.64 ГБ",
@@ -5416,7 +6775,7 @@
       "releaseYear": 2023,
       "criticRating": null,
       "steamRating": 79.3,
-      "steamReviewCount": 7839,
+      "steamReviewCount": 7841,
       "genres": [
         "动作",
         "冒险"
@@ -5569,7 +6928,7 @@
       "appid": "990080",
       "title": "Hogwarts Legacy",
       "url": "https://byrutgame.org/16756-hogwarts-legacy.html",
-      "downloads": 1150889,
+      "downloads": 1151589,
       "topRank": 43,
       "maxDownloadGb": 88.52,
       "releaseDate": "2023-02-10",
@@ -5580,12 +6939,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 43 名）",
-        "任一下载规格达到 88.52GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 43 名）"
       ],
       "year": 2023,
       "sizeText": "88.52 ГБ",
@@ -5640,7 +6997,7 @@
       "releaseYear": 2023,
       "criticRating": 83,
       "steamRating": 80.3,
-      "steamReviewCount": 26890,
+      "steamReviewCount": 26893,
       "genres": [
         "动作",
         "冒险",
@@ -5762,8 +7119,8 @@
       "appid": "1030840",
       "title": "Mafia: Definitive Edition",
       "url": "https://byrutgame.org/6944-mafia-definitive-edition.html",
-      "downloads": 1130548,
-      "topRank": 133,
+      "downloads": 1130845,
+      "topRank": 132,
       "maxDownloadGb": 34.5,
       "releaseDate": "2020-09-24",
       "detailError": "",
@@ -5773,12 +7130,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 133 名）",
-        "任一下载规格达到 34.5GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 132 名）"
       ],
       "year": 2020,
       "sizeText": "34.5 ГБ",
@@ -5966,7 +7321,7 @@
       "appid": "41700",
       "title": "Сталкер Зов Припяти",
       "url": "https://byrutgame.org/3009-stalker-zov-pripjati.html",
-      "downloads": 1125857,
+      "downloads": 1126137,
       "topRank": 35,
       "maxDownloadGb": 6.55,
       "releaseDate": "2010-02-11",
@@ -6136,7 +7491,7 @@
       "appid": "3595230",
       "title": "Call of Duty: Modern Warfare 2",
       "url": "https://byrutgame.org/2192-call-of-duty-modern-warfare-2.html",
-      "downloads": 1098369,
+      "downloads": 1098685,
       "topRank": 34,
       "maxDownloadGb": 22.8,
       "releaseDate": "2022-10-22",
@@ -6147,12 +7502,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 34 名）",
-        "任一下载规格达到 22.8GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 34 名）"
       ],
       "year": 2009,
       "sizeText": "22.8 ГБ",
@@ -6340,7 +7693,7 @@
       "appid": "814380",
       "title": "Sekiro: Shadows Die Twice",
       "url": "https://byrutgame.org/1889-sekiro-shadows-die-twice.html",
-      "downloads": 1096960,
+      "downloads": 1097127,
       "topRank": 96,
       "maxDownloadGb": 15.07,
       "releaseDate": "2019-03-21",
@@ -6351,12 +7704,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 96 名）",
-        "任一下载规格达到 15.07GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 96 名）"
       ],
       "year": 2019,
       "sizeText": "11.4 ГБ",
@@ -6413,7 +7764,7 @@
       "releaseYear": 2019,
       "criticRating": 88,
       "steamRating": 96.3,
-      "steamReviewCount": 103260,
+      "steamReviewCount": 103261,
       "genres": [
         "动作",
         "冒险"
@@ -6530,7 +7881,7 @@
       "appid": "3932890",
       "title": "Escape from Tarkov",
       "url": "https://byrutgame.org/632-escape-from-tarkov.html",
-      "downloads": 1078741,
+      "downloads": 1078980,
       "topRank": 159,
       "maxDownloadGb": 57.64,
       "releaseDate": "2025-11-15",
@@ -6541,12 +7892,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 159 名）",
-        "任一下载规格达到 57.64GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 159 名）"
       ],
       "year": 2025,
       "sizeText": "27.31 ГБ",
@@ -6613,8 +7962,8 @@
       "releaseText": "2025 年 11 月 15 日",
       "releaseYear": 2025,
       "criticRating": null,
-      "steamRating": 26.3,
-      "steamReviewCount": 14365,
+      "steamRating": 26.4,
+      "steamReviewCount": 14371,
       "genres": [
         "动作",
         "大型多人在线",
@@ -6734,7 +8083,7 @@
       "appid": "1222140",
       "title": "Detroit Become Human",
       "url": "https://byrutgame.org/5103-detroit-become-human.html",
-      "downloads": 1078304,
+      "downloads": 1078483,
       "topRank": 166,
       "maxDownloadGb": 58.8,
       "releaseDate": "2020-06-18",
@@ -6745,12 +8094,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 166 名）",
-        "任一下载规格达到 58.8GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 166 名）"
       ],
       "year": 2020,
       "sizeText": "40.89 ГБ",
@@ -6823,7 +8170,7 @@
       "releaseYear": 2020,
       "criticRating": 80,
       "steamRating": 96.5,
-      "steamReviewCount": 75335,
+      "steamReviewCount": 75340,
       "genres": [
         "动作",
         "冒险"
@@ -6973,7 +8320,7 @@
       "appid": "50130",
       "title": "Mafia 2",
       "url": "https://byrutgame.org/1410-mafia-2.html",
-      "downloads": 1070988,
+      "downloads": 1071577,
       "topRank": 32,
       "maxDownloadGb": 7.544,
       "releaseDate": "2011-03-22",
@@ -7139,7 +8486,7 @@
       "appid": "1158310",
       "title": "Crusader Kings 3",
       "url": "https://byrutgame.org/9404-crusader-kings-3-pc.html",
-      "downloads": 1066761,
+      "downloads": 1067164,
       "topRank": 53,
       "maxDownloadGb": 9.85,
       "releaseDate": "2020-09-01",
@@ -7150,12 +8497,10 @@
       "needsReview": false,
       "priority": 1,
       "reasonCodes": [
-        "top-250",
-        "download-size"
+        "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 53 名）",
-        "任一下载规格达到 9.85GB，进入 8GB 候选"
+        "进入来源站 TOP 250（第 53 名）"
       ],
       "year": 2020,
       "sizeText": "7.96 ГБ",
@@ -7657,12 +9002,6 @@
       "reason": "pc-minimum,pc-recommended,name-cn,description,简介待审：translation-request-failed",
       "transient": true
     },
-    "14439": {
-      "count": 0,
-      "title": "The Sims 4",
-      "reason": "Steam 解析失败",
-      "transient": true
-    },
     "14450": {
       "count": 0,
       "title": "ГТА 6",
@@ -7708,13 +9047,13 @@
     "227300": {
       "count": 0,
       "title": "Euro Truck Simulator 2",
-      "reason": "Steam 解析失败",
+      "reason": "name-cn,description,简介待审：translation-request-failed",
       "transient": true
     },
     "239140": {
       "count": 1,
       "title": "Dying Light",
-      "reason": "Steam 解析失败",
+      "reason": "description,简介待审：translation-request-failed",
       "transient": true
     },
     "261550": {
@@ -7768,13 +9107,19 @@
     "427520": {
       "count": 0,
       "title": "Factorio",
-      "reason": "Steam 解析失败",
+      "reason": "description,简介待审：translation-request-failed",
       "transient": true
     },
     "451340": {
       "count": 0,
       "title": "Gold Mining Simulator",
       "reason": "重新入队：description,简介待审：translation-unavailable",
+      "transient": true
+    },
+    "457140": {
+      "count": 0,
+      "title": "Oxygen Not Included",
+      "reason": "description,简介待审：translation-request-failed",
       "transient": true
     },
     "534380": {
@@ -7786,7 +9131,7 @@
     "648800": {
       "count": 0,
       "title": "Raft",
-      "reason": "Steam 解析失败",
+      "reason": "description,简介待审：translation-request-failed",
       "transient": true
     },
     "812140": {
@@ -7828,13 +9173,13 @@
     "1174180": {
       "count": 0,
       "title": "Red Dead Redemption 2",
-      "reason": "Steam 解析失败",
+      "reason": "description,简介待审：translation-request-failed",
       "transient": true
     },
     "1196590": {
       "count": 2,
       "title": "Resident Evil Village",
-      "reason": "Steam 解析失败",
+      "reason": "pc-minimum,pc-recommended,description,简介待审：translation-request-failed",
       "transient": true
     },
     "1222140": {

@@ -21,24 +21,6 @@
       "matchStatus": "matched"
     },
     {
-      "appid": "3309160",
-      "nameEn": "Chronocracy",
-      "nameCn": "拓荒世界",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/chronocracy/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "3681610",
-      "nameEn": "DRAGON QUEST MONSTERS: The Withered World",
-      "nameCn": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/dragon-quest-monsters-the-withered-world/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
       "appid": "3915840",
       "nameEn": "",
       "nameCn": "Steel Ark",
@@ -46,69 +28,6 @@
       "gamerskyUrl": "https://www.gamersky.com/z/steel-ark/",
       "updatedAt": "2026-12-06",
       "matchStatus": "matched"
-    },
-    {
-      "appid": "3955960",
-      "nameEn": "Chant Wizard",
-      "nameCn": "叨叨巫师",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/chant-wizard/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "3960600",
-      "nameEn": "Warrior Cats: Clans of the Forest",
-      "nameCn": "Warrior Cats: Clans of the Forest",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/warrior-cats-clans-of-the-forest/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "4084710",
-      "nameEn": "Rayman Legends Retold",
-      "nameCn": "雷曼：传奇再叙",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/rayman-legends-retold/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "4115450",
-      "nameEn": "Phantom Blade Zero",
-      "nameCn": "影之刃零",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/dbzero/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "4252340",
-      "nameEn": "CPM 2",
-      "nameCn": "CPM 2",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/cpm-2/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "4262460",
-      "nameEn": "ROB RUN",
-      "nameCn": "ROB RUN",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/rob-run2026/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
-    },
-    {
-      "appid": "4304900",
-      "nameEn": "Big Dig",
-      "nameCn": "考古致富：挖出个博物馆",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/big-dig/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-12-05"
     },
     {
       "appid": "4348910",
