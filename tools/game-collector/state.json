@@ -3,14 +3,14 @@
   "seeded": true,
   "pool": [
     {
-      "sourceId": "4483",
-      "appid": "292030",
-      "title": "The Witcher 3: Wild Hunt - Remastered",
-      "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
-      "downloads": 2137040,
-      "topRank": 18,
-      "maxDownloadGb": 133.53,
-      "releaseDate": "2015-05-18",
+      "sourceId": "17",
+      "appid": "1174180",
+      "title": "Red Dead Redemption 2",
+      "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
+      "downloads": 3746749,
+      "topRank": 7,
+      "maxDownloadGb": 119.25,
+      "releaseDate": "2019-12-05",
       "detailError": "",
       "isConfirmed3A": false,
       "confirmation": null,
@@ -21,85 +21,68 @@
         "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 18 名）"
+        "进入来源站 TOP 250（第 7 名）"
       ],
-      "year": 2015,
-      "sizeText": "97.37 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
+      "year": 2019,
+      "sizeText": "108.11 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
       "detail": {
-        "title": "The Witcher 3: Wild Hunt - Remastered",
-        "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
-        "sourceVersion": "v 5.02 Build 26940956 + DLC [Новая версия]",
-        "sourceUpdatedAt": "27 ноября 2026, 15:12",
-        "developer": "CD PROJEKT RED",
+        "title": "Red Dead Redemption 2",
+        "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
+        "sourceVersion": "v 1491.50 | Ultimate Edition [Новая версия]",
+        "sourceUpdatedAt": "2 мая 2024, 17:19",
+        "developer": "Rockstar Games",
         "publisher": "",
         "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/60da75dab7_scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/5d39ffd9bd_scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/f84c466965_scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/416d5a7510_scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/795ff8af33_scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/1590d94fa1_scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/d71a8798a5_scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/f88fa14b75_scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/c3b83d8d8a_scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/6d09fd1aa3_scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/09b131c40c_scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/aad604fc5d_scr12.webp"
+          "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr5.webp"
         ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
         "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/60da75dab7_scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/5d39ffd9bd_scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/f84c466965_scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/416d5a7510_scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/795ff8af33_scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/1590d94fa1_scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/d71a8798a5_scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/f88fa14b75_scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/c3b83d8d8a_scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/6d09fd1aa3_scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/09b131c40c_scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/aad604fc5d_scr12.webp"
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr5.webp"
         ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/598e034b80_the-witcher-3-wild-hunt-remastered-logo.webp",
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-logo.webp",
         "descriptionParagraphs": [
-          "The Witcher 3: Wild Hunt Remastered — обновленное издание культовой ролевой саги, объединяющее графические улучшения и переработку базовых систем. Разработчики существенно переосмыслили визуальную составляющую виртуального мира, добавив продвинутые алгоритмы трассировки лучей, улучшенное освещение и детализированные текстуры окружения. Проект предлагает игрокам не просто косметические правки, а глубокую перестройку игрового опыта на актуальных аппаратных платформах.",
-          "Боевая система и перемещение персонажа подверглись серьезной оптимизации, благодаря чему управление стало более отзывчивым. Путешествуя по мрачным землям, игроки получают доступ к измененному древу навыков, системе трансмогрификации и расширенному фоторежиму для запечатления эпических моментов. Примечательно, что владельцы оригинальной игры на поддерживаемых платформах получают доступ к расширениям Hearts of Stone и Blood and Wine без дополнительных затрат, что делает The Witcher 3: Wild Hunt - Remastered комплексным изданием для всех поклонников темного фэнтези.",
-          "Помимо базового приключения, создатели готовят совершенно новое сюжетное ответвление под названием Songs of the Past. Данное дополнение отправит протагониста в идиллический, но скрывающий мрачные тайны регион Леттен, где предстоит столкнуться с невиданными ранее монстрами и использовать новое снаряжение для нейтрализации смертельных опасностей.",
-          "Значимые обновления и улучшения мира Ведьмак 3 Обновленное издание:",
-          "Улучшенная графика — продвинутые шейдеры листвы и трассировка лучей.",
-          "Сражения — переработанные анимации атак и знаков ведьмака.",
-          "Система прокачки — полностью обновленное древо умений персонажа.",
-          "Кастомизация снаряжения — функция трансмогрификации внешнего вида экипировки.",
-          "Новое вооружение — цепь, расширяющая боевой набор в стычках.",
-          "Платформенная интеграция — поддержка современных графических технологий и облачных сервисов."
+          "Red Dead Redemption 2 – приключенческий шутер от третьего лица, сюжет которого разворачивается в 1899 году на Диком Западе. Действия затрагивают банду Датча Ван Дер Линде, которую преследуют законники после неудачного ограбления парома. Игрок возьмет управление над Артуром Морганом, одним из участников банды.",
+          "Спустя некоторое время после неудачной выходки банда решает, что пора отправиться на покой и прожить остаток жизни, как обычные люди, а не бандиты. Время беззакония подходит к концу и все участники это понимают. Одной из главных задач – сбор большого количества денег, которых хватит, чтобы переехать в новое место и начать новую жизнь. Артуру предстоит грабить, убивать и выполнять жестокие задания, чтобы собрать достаточно средств.",
+          "Шкала чести — важный аспект в прохождении. Чем больше хороших поступков совершает главный герой: помощь второстепенным персонажам, самоотверженность и др., то честь повышается. Если протагонист будет часто убивать, устраивать дебоши, либо жестоко относиться к незнакомцам, то шкала понижается. Благодаря хорошей репутации к вам будут хорошо относится, делать скидки в магазинах или предоставлять уникальные задания. Если вы будете иметь репутацию бандита, то на вас могут охотиться, разыскивать, а некоторые квесты потеряются из виду.",
+          "Игровой процесс предоставляет полную свободу действий, огромный открытый мир, вмещающий более 15 городов, большие локации с зимним, тропическим и умеренным климатом. Путешествуйте по территории, занимайтесь изучением или охотой на животных, сбором растений или поиском редких и уникальных животных. С каждого убитого зверя можно получить шкуру и мясо разного уровня качества.",
+          "После первой главы, вам будет доступен лагерь банды, в который вы можете вкладывать средства, еду или строить новые постройки, открывающие больше возможностей. Протагонист способен менять одежду, бриться, стричься и принимать ванну. В городах и окрестностях Артур часто будет встречать людей, нуждающихся в помощи. Если он поможет незнакомцу, то получит плюс к репутации, а если откажется, то потеряет.",
+          "Геймплей имеет потрясающую графическую визуализацию, свободу выбора и большое количество возможностей. Выполняйте сюжетные и второстепенные задачи, играйте в покер или домино, участвуйте на скачках, дуэлях или ставках. Морган может торговать, покупая необходимые вещи и продавая лишние. Исследуйте невероятных размеров мир и открывайте все больше уникальных вещей в игровом процессе!"
         ],
         "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+        "descriptionSourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
         "downloadSizes": [
-          "97.37 ГБ",
-          "133.53 ГБ",
-          "38.55 ГБ",
-          "47.15 ГБ",
-          "59.7 ГБ"
+          "108.11 ГБ",
+          "79.86 ГБ",
+          "112.78 ГБ",
+          "119.25 ГБ",
+          "119 ГБ"
         ],
-        "releaseText": "18 мая 2015",
+        "releaseText": "5 дек. 2019",
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "巫师3：狂猎 — 重制版",
-      "nameEn": "The Witcher 3: Wild Hunt - Remastered",
-      "developer": "CD PROJEKT RED",
-      "publisher": "CD PROJEKT RED",
-      "releaseText": "2015 年 5 月 18 日",
-      "releaseYear": 2015,
+      "nameCn": "荒野大镖客：救赎 2(Red Dead Redemption 2)",
+      "nameEn": "Red Dead Redemption 2",
+      "developer": "Rockstar Games",
+      "publisher": "Rockstar Games",
+      "releaseText": "2019 年 12 月 5 日",
+      "releaseYear": 2019,
       "criticRating": 93,
-      "steamRating": 94.8,
-      "steamReviewCount": 195495,
+      "steamRating": 90.6,
+      "steamReviewCount": 245617,
       "genres": [
-        "角色扮演"
+        "动作",
+        "冒险"
       ],
       "languages": {
         "interface": [
@@ -108,19 +91,14 @@
           "意大利语",
           "德语",
           "西班牙语 - 西班牙",
-          "阿拉伯语",
-          "捷克语",
-          "匈牙利语",
           "日语",
           "韩语",
           "波兰语",
-          "葡萄牙语 - 巴西",
           "俄语",
-          "繁体中文",
-          "土耳其语",
           "简体中文",
           "西班牙语 - 拉丁美洲",
-          "乌克兰语"
+          "繁体中文",
+          "葡萄牙语 - 巴西"
         ],
         "interfaceSource": "steam",
         "audio": [
@@ -129,19 +107,14 @@
           "意大利语",
           "德语",
           "西班牙语 - 西班牙",
-          "阿拉伯语",
-          "捷克语",
-          "匈牙利语",
           "日语",
           "韩语",
           "波兰语",
-          "葡萄牙语 - 巴西",
           "俄语",
-          "繁体中文",
-          "土耳其语",
           "简体中文",
           "西班牙语 - 拉丁美洲",
-          "乌克兰语"
+          "繁体中文",
+          "葡萄牙语 - 巴西"
         ],
         "audioSource": "steam",
         "subtitles": [
@@ -150,89 +123,81 @@
           "意大利语",
           "德语",
           "西班牙语 - 西班牙",
-          "阿拉伯语",
-          "捷克语",
-          "匈牙利语",
           "日语",
           "韩语",
           "波兰语",
-          "葡萄牙语 - 巴西",
           "俄语",
-          "繁体中文",
-          "土耳其语",
           "简体中文",
           "西班牙语 - 拉丁美洲",
-          "乌克兰语"
+          "繁体中文",
+          "葡萄牙语 - 巴西"
         ],
         "subtitlesSource": "steam"
       },
-      "shortDescription": "《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。",
+      "shortDescription": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
       "platforms": [
         "PC"
       ],
       "pcMinimum": {
-        "os": "64-bit Windows 11",
-        "processor": "Core i5-8400 / Ryzen 5 2600",
-        "memory": "12 GB RAM",
-        "graphics": "GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580",
-        "storage": "需要 60 SSD GB 可用空间",
+        "os": "Windows 10 - 64-bit",
+        "processor": "Intel® Core™ i5-2500K / AMD FX-6300",
+        "memory": "8 GB RAM",
+        "graphics": "Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB 网络: 宽带互联网连接",
+        "storage": "需要 150 GB 可用空间 声卡: Direct X Compatible",
         "directx": "",
-        "notes": "VRAM 6 GB",
+        "notes": "",
         "source": "steam"
       },
       "pcRecommended": {
-        "os": "64-bit Windows 11",
-        "processor": "Intel Core i7 8700K / AMD Ryzen 5 3600X",
-        "memory": "16 GB RAM",
-        "graphics": "RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580",
-        "storage": "需要 60 SSD GB 可用空间",
+        "os": "Windows 10 - 64-bit",
+        "processor": "Intel® Core™ i7-4770K / AMD Ryzen 5 1500X",
+        "memory": "12 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB 网络: 宽带互联网连接",
+        "storage": "需要 150 GB 可用空间 声卡: Direct X Compatible",
         "directx": "",
-        "notes": "VRAM 8 GB",
+        "notes": "",
         "source": "steam"
       },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/b51c7ae40dfd95c9af348b0f488df9519ad9b6fe/capsule_231x87_schinese.jpg?t=1793900434",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/595b56d6f2e468777cf038121983f6409291157d/header_schinese.jpg?t=1793900434",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "isFree": false,
       "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/b51c7ae40dfd95c9af348b0f488df9519ad9b6fe/capsule_231x87_schinese.jpg?t=1793900434"
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961"
       ],
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/0a38e4d0d57f15934772dbe09b322d08132d5518/ss_0a38e4d0d57f15934772dbe09b322d08132d5518.1920x1080.jpg?t=1793900434",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0/ss_19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0.1920x1080.jpg?t=1793900434",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e/ss_3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e.1920x1080.jpg?t=1793900434"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
       ],
-      "storeUrl": "https://store.steampowered.com/app/292030/?l=schinese",
-      "nameSource": "steam",
+      "storeUrl": "https://store.steampowered.com/app/1174180/?l=schinese",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
-      "sourceVersion": "v 5.02 Build 26940956 + DLC [Новая версия]",
-      "sourceUpdatedAt": "27 ноября 2026, 15:12",
+      "sourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
+      "sourceVersion": "v 1491.50 | Ultimate Edition [Новая версия]",
+      "sourceUpdatedAt": "2 мая 2024, 17:19",
       "descriptionStatus": "ready",
       "descriptionReviewReason": "",
       "descriptionParagraphs": [
-        "巫师 3：狂猎重制版是这款标志性角色扮演史诗的升级版，融合了图形改进和对核心系统的重制。开发人员对虚拟世界的视觉元素进行了彻底的重新设计，增加了先进的光线追踪算法、改进的照明效果和细节丰富的环境纹理。该项目为玩家提供的不仅仅是外观上的改进，而是对当前硬件平台上游戏体验的深度重构。",
-        "战斗系统和角色移动得到了大幅优化，使操作更加灵敏。在黑暗的土地上游历时，玩家可以访问经过修改的技能树、幻化系统和增强的拍照模式，以捕捉史诗般的时刻。值得注意的是，在受支持平台上拥有原版游戏的用户无需额外付费即可获得石之心和血与酒扩展包，这使得巫师 3：狂猎 - 重制版成为所有黑暗奇幻爱好者的一款完整版游戏。",
-        "除了主线剧情外，开发人员还在准备一个全新的剧情分支，名为过去的歌谣（Songs of the Past）。该DLC将把主角送往风景如画但隐藏着黑暗秘密的莱滕地区，在那里他将面对前所未见的怪物，并使用新装备来化解致命的危险。",
-        "巫师 3：狂猎年度完整版的重大更新和改进：",
-        "改进的图形效果——先进的叶片着色器和光线追踪。",
-        "战斗——经过改进的攻击和巫师标志动画。",
-        "升级系统——角色技能树的全面更新。",
-        "装备定制是一项改变装备外观的变形功能。",
-        "新武器——链条，可扩展遭遇战中的战斗装备。",
-        "平台集成——支持现代图形技术和云服务。"
+        "荒野大镖客2是一款第三人称冒险射击游戏，故事发生在1899年的美国西部。故事围绕着达奇·范德林德的团伙展开，他们在一次渡轮抢劫失败后被执法人员追捕。玩家将控制该团伙的成员之一亚瑟·摩根。",
+        "在一次失败的行动之后不久，该团伙决定是时候金盆洗手，像普通人一样度过余生，而不是像匪徒一样。无法无天的日子即将结束，所有成员都明白这一点。其中一项主要任务是筹集大量钱财，足以让他们搬到新地方并开始新生活。亚瑟必须抢劫、杀戮并完成残酷的任务，以筹集足够的资金。",
+        "荣誉值是通关过程中的一个重要方面。主角所做的善事越多，例如帮助次要角色、表现出无私奉献的精神等，荣誉值就会越高。如果主角经常杀人、闹事或对陌生人施以暴行，那么荣誉值就会下降。由于声望良好，人们会善待您，在商店为您提供折扣，或为您提供独特的任务。如果您有匪徒的名声，那么可能会有人追捕您、通缉您，而某些任务也会消失不见。",
+        "游戏过程提供完全的行动自由，一个拥有15座以上城市、具有冬季、热带和温带气候的广阔开放世界。在领土上游历，探索或猎杀动物，采集植物或寻找稀有和独特的动物。从每只被猎杀的动物身上，都可以获得不同质量等级的皮和肉。",
+        "在第一章之后，您将可以使用帮派营地，您可以在那里投入资金、食物或建造新的建筑，从而开辟更多可能性。主角可以换衣服、刮胡子、理发和洗澡。在城镇和周边地区，亚瑟经常会遇到需要帮助的人。如果他帮助陌生人，那么他的声望就会增加，如果他拒绝，那么他的声望就会下降。",
+        "游戏具有令人惊叹的图形可视化效果、自由选择权和大量可能性。完成主线和支线任务，玩扑克或多米诺骨牌，参加赛马、决斗或投注。摩根可以进行交易，购买必需品并出售多余的物品。探索一个规模庞大的世界，在游戏过程中发现越来越多的独特事物！"
       ],
-      "descriptionSourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+      "descriptionSourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
       "tags": [
-        "角色扮演",
+        "动作",
+        "冒险",
         "游戏库"
       ],
-      "deckLine": "CD PROJEKT RED 开发、CD PROJEKT RED 发行，2015 年 5 月 18 日 发售的角色扮演作品。",
-      "coverAlt": "巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）官方封面图",
+      "deckLine": "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。",
+      "coverAlt": "荒野大镖客：救赎 2(Red Dead Redemption 2)（Red Dead Redemption 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -315,7 +280,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "SCS Software",
+      "nameCn": "欧洲卡车模拟 2",
       "nameEn": "Euro Truck Simulator 2",
       "developer": "SCS Software",
       "publisher": "SCS Software",
@@ -440,7 +405,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/a944c7f801629bfa0cfb91fa7b23b4ff95e11753/ss_a944c7f801629bfa0cfb91fa7b23b4ff95e11753.1920x1080.jpg?t=1796222631"
       ],
       "storeUrl": "https://store.steampowered.com/app/227300/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
@@ -460,7 +425,7 @@
         "游戏库"
       ],
       "deckLine": "SCS Software 开发、SCS Software 发行，2012 年 10 月 12 日 发售的独立作品。",
-      "coverAlt": "SCS Software（Euro Truck Simulator 2）官方封面图",
+      "coverAlt": "欧洲卡车模拟 2（Euro Truck Simulator 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -642,7 +607,7 @@
       "sourceVersion": "v 1.7.0 + DLC [Новая версия]",
       "sourceUpdatedAt": "14 апреля 2023, 10:27",
       "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionReviewReason": "untranslated-content",
       "tags": [
         "动作",
         "冒险",
@@ -651,214 +616,6 @@
       ],
       "deckLine": "Ubisoft Montreal 开发、Ubisoft 发行，2022 年 12 月 6 日 发售的动作作品。",
       "coverAlt": "刺客信条：英灵殿（Assassins Creed Valhalla）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "467",
-      "appid": "412020",
-      "title": "Metro Exodus: Gold Edition",
-      "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-      "downloads": 1741990,
-      "topRank": 102,
-      "maxDownloadGb": 98.54,
-      "releaseDate": "2020-02-14",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 102 名）"
-      ],
-      "year": 2019,
-      "sizeText": "98.54 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
-      "detail": {
-        "title": "Metro Exodus: Gold Edition",
-        "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-        "sourceVersion": "v 1.0.8.39 (62346) [Новая версия]",
-        "sourceUpdatedAt": "9 марта 2023, 21:21",
-        "developer": "4A Games",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr12.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr10.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr11.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr12.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-logo.webp",
-        "descriptionParagraphs": [
-          "События Metro Exodus — шутера от первого лица с элементами стелса и хоррора — разворачиваются в тех же краях, что и предыдущие части. Российская Федерация и Республика Казахстан до сих пор ведет внутри, на подземных территориях, ожесточенную войну за жизнь с представителями враждебных кланов, группировок и монстрами, пожирающими, а не убивающими свою добычу. Артем после битвы за Д6 покидает Орден. Жизнь людей в метро становится более-менее банальной, рутина убийств и нагнетания превращается в нечто простое и стандартное, до того обиходное, что главный герой успевает пожениться на Анне. В то время Мельник не отступает от принципов и готовится к восстановлению Ордена.",
-          "Артема не покидает надежда на то, что за пределами Москвы тоже кто-то выжил. В последний раз, когда он забирался на Останскинскую телебашню, он слышал голоса и переговоры других кланов. Именно в тот момент, когда пускал ракету на логово Черных. Никто из Ордена, а в частности Мельников и жена Артема не одобряет эту идею, заставляя его забыть и жить привычной жизнью, отбиваясь от мутантов и прокачивая оружие. Крафт-система в Метро: Исход совершенствована не лучше, чем графика, а картинка сделана на высшем уровне реализма. Добавить к оружию новый прицел, поменять ресивер, обойму, даже калибр можно изменить. Типы пуль также не ограничились в семействе. Были добавлены новые. По сюжету мы продолжаем совершать вылазки на башню с целью поймать тот же сигнал. Артема не покидает надежда, но в один момент на него нападает целый отряд Стражей. Герой получает настолько сильные ранения, что его находит отряд «Спарта»."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-        "downloadSizes": [
-          "98.54 ГБ",
-          "49.39 ГБ",
-          "56.87 ГБ"
-        ],
-        "releaseText": "14 февр. 2019",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "地铁：离乡",
-      "nameEn": "Metro Exodus: Gold Edition",
-      "developer": "4A Games",
-      "publisher": "Deep Silver",
-      "releaseText": "2020 年 2 月 14 日",
-      "releaseYear": 2020,
-      "criticRating": 85,
-      "steamRating": 84.8,
-      "steamReviewCount": 21557,
-      "genres": [
-        "动作"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "韩语",
-          "简体中文",
-          "繁体中文",
-          "乌克兰语",
-          "日语",
-          "西班牙语 - 拉丁美洲"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "韩语",
-          "简体中文",
-          "繁体中文",
-          "乌克兰语",
-          "日语",
-          "西班牙语 - 拉丁美洲"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "捷克语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "韩语",
-          "简体中文",
-          "繁体中文",
-          "乌克兰语",
-          "日语",
-          "西班牙语 - 拉丁美洲"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "逃出支离破碎的莫斯科地铁废墟，在后启示录的俄罗斯荒野中，踏上横跨大陆的史诗之旅。探索广袤无际的关卡，沉浸在沙盒式生存体验中，在有史以来最精彩的地铁系列故事中历经长达一年的宏大冒险。",
-      "platforms": [
-        "PC",
-        "macOS",
-        "Linux"
-      ],
-      "pcMinimum": {
-        "os": "Windows 7/8/10",
-        "processor": "Intel Core i5-4440 or equivalent",
-        "memory": "8 GB RAM",
-        "graphics": "GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870 DirectX 版本: 11",
-        "storage": "需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card",
-        "directx": "",
-        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 10",
-        "processor": "Intel Core i7-4770k or equivalent",
-        "memory": "8 GB RAM",
-        "graphics": "GeForce GTX 1070 / GeForce RTX 2060 / AMD RX VEGA 56 DirectX 版本: 12",
-        "storage": "需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card",
-        "directx": "",
-        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1750772804",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1750772804",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1750772804"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_f0297eacbfb4266f311a8cb4137e4ef8b7cdd00b.1920x1080.jpg?t=1750772804",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_bd875dbf865e70cda73a7cd6b132cadacfdb768b.1920x1080.jpg?t=1750772804",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_7ef17676a804b0d646c38583ba0f68f33b3f3d9e.1920x1080.jpg?t=1750772804",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_23815433fdd4a63064da79222fdefb569eeafaba.1920x1080.jpg?t=1750772804"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/412020/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-      "sourceVersion": "v 1.0.8.39 (62346) [Новая версия]",
-      "sourceUpdatedAt": "9 марта 2023, 21:21",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "地铁：离乡（Metro Exodus）是一款融合了潜行和恐怖元素的FPS游戏，其剧情发生在与前作相同的地区。俄罗斯联邦和哈萨克斯坦共和国至今仍在地下区域与敌对的部落、团伙以及吞噬而非杀死猎物的怪物进行着一场殊死的生存战争。在D6之战后，阿尔乔姆离开了教团。人们在地铁里的生活变得或多或少有些平庸，杀戮和紧张的日常变得简单而常规，甚至变得司空见惯，以至于主人公还有时间与安娜结婚。与此同时，梅利尼克没有背离自己的原则，并为重建骑士团做好了准备。",
-        "阿尔乔姆一直希望，在莫斯科以外也有人幸存下来。上次他爬上奥斯坦金诺电视塔时，他听到了其他部落的声音和对话。就在他向黑帮的老巢发射火箭的时候。骑士团中没有人，特别是梅利尼科夫和阿尔乔姆的妻子，都不赞同这个想法，他们让他忘掉这件事，过着惯常的生活，与变种人搏斗并升级武器。地铁：离去中的合成系统没有像画面那样得到改进，而画面则达到了最高水平的逼真度。为武器添加一个新的瞄准镜，更换枪机、弹匣，甚至可以更换口径。子弹的种类也不局限于一个系列。还添加了新的子弹类型。根据剧情，我们继续突袭塔楼，以捕捉同样的信号。阿尔乔姆没有放弃希望，但有一次他遭到了一整支游侠部队的袭击。主人公受了重伤，以至于“斯巴达”小队找到了他。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-      "tags": [
-        "动作",
-        "游戏库"
-      ],
-      "deckLine": "4A Games 开发、Deep Silver 发行，2020 年 2 月 14 日 发售的动作作品。",
-      "coverAlt": "地铁：离乡（Metro Exodus: Gold Edition）官方封面图",
       "reviewReasons": []
     },
     {
@@ -1065,8 +822,16 @@
       "sourceUrl": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
       "sourceVersion": "v 2.1 Build 26123434 + DLC | Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "27 октября 2026, 13:11",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "潜行者2：切尔诺贝利之心是一款以末日后世界为背景的第一人称射击游戏。游戏的故事发生在切尔诺贝利核电站灾难后形成的禁区。2006年，又发生了一场新的灾难，引发了各种物理、化学和生物过程，形成了许多异常现象和神器，并产生了大量变异体。从那时起，潜行者、雇佣兵和科学家就纷纷涌入禁区，而绰号为“斯基夫”的主角也随之而来。",
+        "游戏玩法是一款经典的FPS游戏，融合了角色扮演、沉浸式模拟和恐怖元素。有广阔的区域可供探索。您可以与其他“潜行者”和许多其他角色进行交流。您需要完成许多主线和支线任务。在潜行者2：切尔诺贝利之心中，有大量各种各样的武器和辅助装备。",
+        "禁区里有形形色色的神器猎人、雇佣兵以及由异常现象产生的各种怪物。玩家在游历过程中会去到许多地方，这些地方代表着现实中存在的普里皮亚季或红树林。在游戏过程中，玩家将遇到违反物理定律的现象，以及赋予各种能力的神器，这些能力从减缓时间到治愈伤口不等。然而，有些神器可能会造成伤害。这款游戏灵感源自斯特鲁加茨基兄弟和安德烈·塔尔科夫斯基的作品。",
+        "潜行者2：切尔诺贝利之心的故事情节具有非线性特点。随着剧情的推进，绰号为“斯基夫”的主角可以做出影响剧情整体走向的决定。非玩家角色和禁区的命运都取决于主角的行动。普里皮亚季、切尔诺贝利-2、杜加地平线雷达站等城市和其他地点均可供探索。玩家还将与主角一起参观阴森的实验室以及冒险第一部分中的一些旧区域，例如沼泽或警戒线。敌人既有该系列中此前从未出现过的新变种人，也有需要与熟悉的怪物进行对抗。",
+        "2.0更新是游戏发布以来的最大更新，剧情扩展包希望的代价（Cost of Hope）也随之发布。该DLC通过新的任务、角色和地点延续了“禁区”的故事，需要2.0版或更高版本的主游戏。本页面上的下载内容为终极版（Ultimate Edition）的最新版本，其中包含所有已发布的扩展包，包括希望的代价。发布后的补丁包将单独发布，因此无需重新下载整个游戏即可从旧版本更新。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
       "tags": [
         "动作",
         "冒险",
@@ -1149,7 +914,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "Game Source Entertainment",
+      "nameCn": "SnowRunner",
       "nameEn": "SnowRunner",
       "developer": "Saber Interactive",
       "publisher": "Focus Entertainment",
@@ -1239,21 +1004,217 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_b1bb888101b715fa25f730741ab044afb4858ce6.1920x1080.jpg?t=1792504894"
       ],
       "storeUrl": "https://store.steampowered.com/app/1465360/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/6949-snowrunner.html",
       "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
       "sourceUpdatedAt": "3 ноября 2026, 13:54",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "雪地越野与许多其他卡车运输模拟游戏的主要区别在于，这里没有平坦的道路、高速公路和国道。只有雪、泥泞和无法逾越的障碍。游戏中有各种各样有趣的任务、广阔的地图，最重要的是，有多种多样的车辆可供选择：越野车、牵引车、全地形车和卡车。选择货物和车辆后，您就该上路了，而这条路并不轻松。在雪地奔驰中，车辆会陷入泥潭、穿越泛滥的河流、在山坡上打滑、陷入雪地等。绞盘往往会成为您的忠实伙伴。",
+        "如果道路看起来完全无法通行，那么您可以随时传送回车库，然后从那里重新开始运输，不再犯之前的错误。在单人游戏模式下，可以快进白天和黑夜。游戏的目标是带来乐趣，因此它总是迎合玩家的喜好。场景由彼此紧密相连的区域组成。雪地奔驰从密歇根州开始，从那里您可以前往其他州。有时会发生这样的情况，即穿过邻近的地区要划算得多。4张秋季地图代表密歇根州，阿拉斯加州则提供4个雪景。",
+        "游戏过程力求尽可能多样化，具备一款完整角色扮演游戏的功能。这里有当地居民的任务和大型公司的委托。赚取的经验值用于升级和购买新车。最早的任务之一是修理一座桥。为此，您需要运送必要的材料。需要清理瓦砾，将倒塌的输电线从该区域清理掉。游戏中共有200多项任务，至少需要100个小时的游戏时间。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
       "tags": [
         "冒险",
         "模拟",
         "游戏库"
       ],
       "deckLine": "Saber Interactive 开发、Focus Entertainment 发行，2021 年 5 月 17 日 发售的冒险作品。",
-      "coverAlt": "Game Source Entertainment（SnowRunner）官方封面图",
+      "coverAlt": "SnowRunner（SnowRunner）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "7848",
+      "appid": "1332010",
+      "title": "Stray",
+      "url": "https://byrutgame.org/7848-stray.html",
+      "downloads": 1418441,
+      "topRank": 218,
+      "maxDownloadGb": 6.2,
+      "releaseDate": "2022-07-19",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 218 名）"
+      ],
+      "year": 2022,
+      "sizeText": "4.57 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+      "detail": {
+        "title": "Stray",
+        "url": "https://byrutgame.org/7848-stray.html",
+        "sourceVersion": "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]",
+        "sourceUpdatedAt": "16 августа 2023, 15:54",
+        "developer": "BlueTwelve Studio",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr8.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr8.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/stray-logo.webp",
+        "descriptionParagraphs": [
+          "Stray переносит игрока в далекое будущее, мир киберпанка. История рассказывает о приключениях потерявшегося кота, который ищет дорогу домой. Бродячее животное очутилось в городе-крепости Коулун, из которого не просто найти выход. Здесь давно не живут люди, и улицы заполнены роботами. Узнайте секреты давно покинутого поселения. Подружитесь с летающим дроном B12, который станет верным спутником и помощников в странствиях.",
+          "Вы станете исследовать город в кошачьем обличье, которое значительно повлияет на игровой процесс. Небольшой зверек может быть незаметным и проворным, чтобы избежать нежелательных встреч с опасными обитателями трущоб. Если нужно обратить внимание на себя, достаточно громко и протяжно мяукать, и тогда перед усатым путешественником откроют дверь.",
+          "Персонаж побывает в таких местах, куда проблематично добраться человеку. Прячьтесь под машинами, проникайте в подвалы, гуляйте по заборам и грациозно балансируйте на карнизах. Путешествуйте по улицам, которые завалены мусором и освещены неоновыми вывесками. Если взобраться повыше, откроется отличный вид на действия роботов, суетящихся внизу."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/7848-stray.html",
+        "downloadSizes": [
+          "4.57 ГБ",
+          "6.2 ГБ",
+          "4.68 ГБ",
+          "5.9 ГБ"
+        ],
+        "releaseText": "19 июля 2022",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "迷途",
+      "nameEn": "Stray",
+      "developer": "BlueTwelve Studio",
+      "publisher": "Annapurna Interactive",
+      "releaseText": "2022 年 7 月 19 日",
+      "releaseYear": 2022,
+      "criticRating": 82,
+      "steamRating": 93.7,
+      "steamReviewCount": 14190,
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "土耳其语",
+          "荷兰语",
+          "葡萄牙语 - 葡萄牙"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "土耳其语",
+          "荷兰语",
+          "葡萄牙语 - 葡萄牙"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "一只孤身离群的流浪猫迷失在了一座被遗忘的网络城市里，它必须解开一个古老的谜团才能逃离出去，找到回家的路。",
+      "platforms": [
+        "PC",
+        "macOS"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2300 | AMD FX-6350",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB DirectX 版本: 12",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-8400 | AMD Ryzen 5 2600",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB DirectX 版本: 12",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/01489897d641b7f2e734a436dfabdd74afd4c677/capsule_231x87.jpg?t=1785424330",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/01489897d641b7f2e734a436dfabdd74afd4c677/capsule_231x87.jpg?t=1785424330"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_88e209a90c2039fa76bca6fa08c641365be38d50.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_e8f0cbd5efdba352e89c4cfcee3fe991a1e1be8a.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_2221af260c64362fdc835a9dca65f6f1d1192b25.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_3fdd04a5418293864bf82d33c75f833121e63804.1920x1080.jpg?t=1785424330"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1332010/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/7848-stray.html",
+      "sourceVersion": "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]",
+      "sourceUpdatedAt": "16 августа 2023, 15:54",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "流浪（Stray）将玩家带入遥远的未来，一个赛博朋克的世界。故事讲述了一只迷路的小猫寻找回家的路的冒险经历。这只流浪猫来到了九龙城寨，而要从这里找到出路并不容易。这里很久没有人类居住，街道上到处都是机器人。揭开这座早已被遗弃的城市的秘密。与飞行无人机B12成为朋友，它将成为您旅途中的忠实伴侣和助手。",
+        "您将以猫的形态探索这座城市，这将对游戏过程产生重大影响。小动物可以悄无声息、灵活敏捷，从而避免与贫民窟中危险的居民发生不必要的遭遇。如果需要引起别人的注意，只需大声且绵长地喵喵叫，那么就会有人为这位胡须旅行者打开大门。",
+        "角色将去到一些人难以到达的地方。躲在汽车下面，潜入地下室，在围栏上行走，在檐口上优雅地保持平衡。穿行在垃圾成堆、霓虹灯闪烁的街道上。如果爬得更高一些，就可以很好地观察到下面忙碌的机器人。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/7848-stray.html",
+      "tags": [
+        "冒险",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "BlueTwelve Studio 开发、Annapurna Interactive 发行，2022 年 7 月 19 日 发售的冒险作品。",
+      "coverAlt": "迷途（Stray）官方封面图",
       "reviewReasons": []
     },
     {
@@ -1342,7 +1303,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "辐射4",
+      "nameCn": "異塵餘生4",
       "nameEn": "Fallout 4",
       "developer": "Bethesda Game Studios",
       "publisher": "Bethesda Softworks",
@@ -1435,20 +1396,31 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/ss_c310f858e6a7b02ffa21db984afb0dd1b24c1423.1920x1080.jpg?t=1786648137"
       ],
       "storeUrl": "https://store.steampowered.com/app/377160/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/6176-fallout-4.html",
       "sourceVersion": "v 1.11.240.0 / Build 24564252 | Anniversary Edition [Новая версия]",
       "sourceUpdatedAt": "18 августа 2026, 19:11",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "辐射4是著名角色扮演游戏系列的续作，背景设定在后启示录时代。玩家从冷冻睡眠中醒来，发现自己是111号避难所中唯一幸存的人。他来到地面上，发现自己身处荒原——一个被核战争摧毁的世界。",
+        "游戏玩法包括：",
+        "一个自由的开放世界，有数百个可探索的地点、大量NPC、同伴和任务，以及与包括学院、钢铁兄弟会、民兵和“地下组织”特工在内的多个派系的互动；",
+        "S.P.E.C.I.A.L！——灵活的角色技能系统，通过该系统您可以打造一台杀戮机器或世界上最优秀的谈判专家；",
+        "许多独特的区域：波士顿的遗迹、联邦的烧毁森林、废弃的大都市、空荡荡的地铁站等；",
+        "V.A.T.S.！——由“避难所科技”公司开发的精确瞄准系统，允许在慢动作模式下对敌人身体的特定部位进行射击；",
+        "丰富的合成和基地建造系统，包含数以千计的材料和物品，可用于建造自己的庇护所，随后还可以建造整个聚居地。合成意味着打造独特的武器或盔甲。",
+        "在同伴中，有一只忠诚的狗可以作为个人宠物。至于异性同伴，您可以与他们中的每个人建立各种关系，甚至包括浪漫关系。荒原的居民可以自由地去他想去的任何地方。您可以误入辐射沼泽，听到当地警察局发出的无线电信号，并赶到发出遇险信号的地方，目睹一场血腥的屠杀，从而开启一系列神秘的任务。这只是辐射4中赋予玩家自由和广阔空间的随机活动中的少数几个例子之一。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6176-fallout-4.html",
       "tags": [
         "角色扮演",
         "游戏库"
       ],
       "deckLine": "Bethesda Game Studios 开发、Bethesda Softworks 发行，2015 年 11 月 9 日 发售的角色扮演作品。",
-      "coverAlt": "辐射4（Fallout 4）官方封面图",
+      "coverAlt": "異塵餘生4（Fallout 4）官方封面图",
       "reviewReasons": []
     },
     {
@@ -1649,8 +1621,15 @@
       "sourceUrl": "https://byrutgame.org/3472-forza-horizon-4.html",
       "sourceVersion": "v 1.478.564.0 + DLC - Ultimate Edition [Новая версия]",
       "sourceUpdatedAt": "9 сентября 2025, 12:51",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "极限竞速：地平线4是一款逼真的赛车模拟游戏，拥有开放的游戏世界，玩家有机会探索众多城市，参加各种赛事并与其他玩家互动。在英国的赛道上驰骋，解锁新车，并参加锦标赛和比赛。",
+        "游戏玩法侧重于玩家之间的互动。要参加某些比赛，您需要找到合适的场地，并将所有参赛者聚集在一个大厅中。用户可以驾驶各种各样的车辆参加环形赛道比赛、漂移比赛、越野比赛和许多其他比赛。",
+        "解锁超过400辆不同级别和品牌的汽车。在维修车间，您可以对它们进行升级和定制。更换发动机、悬架、离合器，提升操控性和速度。或者改变外观，安装扰流板，更换新的保险杠，并在车上贴上各种图案。跑车、超级跑车、赛车、越野车、卡车、吉普车以及许多其他类型的车辆。",
+        "探索广阔的地域，体验四季的动态变化。雪、湿路或泥泞都可能使驾驶变得困难，并使车辆的操控性变差。在夜间道路、雨天、雪山、平原或海滩上驾驶。这款游戏获得了众多奖项，并被许多网站评为最佳街机赛车游戏。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/3472-forza-horizon-4.html",
       "tags": [
         "竞速",
         "游戏库"
@@ -1743,7 +1722,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "消逝的光芒2 人與仁之戰",
+      "nameCn": "灭明",
       "nameEn": "Dying Light",
       "developer": "Techland",
       "publisher": "Techland",
@@ -1861,14 +1840,24 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/ss_488226f013287012e0feaed2fb7799dbe038fd00.1920x1080.jpg?t=1793627304"
       ],
       "storeUrl": "https://store.steampowered.com/app/239140/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/6443-dying-light.html",
       "sourceVersion": "v 1.55.1 + DLC - Definitive Edition [Новая версия]",
       "sourceUpdatedAt": "8 июля 2026, 14:27",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "在消逝的光芒中，一种可怕的病毒演变为一个全球性问题。从位于拉丁美洲的哈兰市开始，病毒席卷全球，将感染者变成行尸走肉。主角必须在这种情况下生存下来，并设法扭转局面。作为一名卧底特工，凯尔·克雷恩（Kyle Crane）接到了最艰巨的任务。他需要找到一个名叫苏莱曼的家伙，从他那里拿回他偷走的重要文件。这将有助于拯救地球免遭可怕的灾难。在执行任务时，克雷恩的降落伞挂在了一栋建筑物上，然后他摔到了地上。在这里，有几个歹徒在等着他，他用一把手枪救了自己。突然，一群僵尸袭来，一位男士和一位女士帮助凯尔逃脱。",
+        "角色系统分为多个等级，每个等级都有独立的发展分支，其中包括：",
+        "生存——需要完成任务，帮助其他幸存者逃生。",
+        "敏捷就是攀爬墙壁和表演特技。",
+        "力量就是消灭敌人。",
+        "过了一段时间，主角恢复了知觉，看到一个陌生的简单环境。在这里，他将掌握跑酷技能，并通过找到图纸和收集所需材料来制作物品。进入城市后，主角将能够攀爬垂直表面，同时远离怪物的活动范围。街上到处都是它们。为了与敌人战斗，玩家将主要使用手边的工具，例如管道，不过这里也有武器。",
+        "黄昏时分，这座城市变得更加危险，因为更可怕的变异体来到了哈兰。它们的位置在迷你地图上标出。白天获得的生存经验在夜间会翻倍，因此您可以尽量避开敌人。小镇上有两伙对立的人，他们也在相互交战。在这里，谨慎行事并不过分。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6443-dying-light.html",
       "tags": [
         "动作",
         "冒险",
@@ -1876,7 +1865,7 @@
         "游戏库"
       ],
       "deckLine": "Techland 开发、Techland 发行，2015 年 1 月 26 日 发售的动作作品。",
-      "coverAlt": "消逝的光芒2 人與仁之戰（Dying Light）官方封面图",
+      "coverAlt": "灭明（Dying Light）官方封面图",
       "reviewReasons": []
     },
     {
@@ -2069,8 +2058,21 @@
       "sourceUrl": "https://byrutgame.org/997-no-mans-sky.html",
       "sourceVersion": "v 7.16 187408 (VR supported) [Новая версия]",
       "sourceUpdatedAt": "5 декабря 2026, 16:39",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "无人深空是一款宏大的探索者模拟游戏，其中算法计算形成了180亿亿个具有独特生态系统的天体。游戏玩法使您能够在轨道空间和星球表面之间无缝切换，无需等待场景加载。20世纪70年代经典科幻小说的美学贯穿视觉风格的方方面面，将矿物研究变成了一次艺术之旅。故事情节逐步推动玩家揭开银河系中心的秘密，同时保留在个人发展方向上的完全自由选择权。",
+        "多方面的升级系统使您可以修改宇航服的防护性能，并扩展个人飞船的功能。在无人深空中，成功与否取决于您是否具备寻找稀有同位素并在星际市场上以有利价格出售它们的能力。经济因素与风险密切相关，因为运输贵重货物总会引起太空海盗的注意。通过安装先进的炮塔模块来增强战斗力，可确保舰队在深空遭遇战中得到保护。",
+        "社交互动已不再局限于简单地观察他人的基地，而是可以组织联合探险并建造大型定居点。完整的虚拟现实模式和对跨平台存档的支持，使任何设备的用户都能尽可能轻松地获得游戏体验。内容的不断丰富催生了深度机制，涵盖了捕鱼、舰队管理，甚至还有对宠物的基因实验。",
+        "拓展功能视野：",
+        "建造活体飞船——通过完成一系列任务来培育有机飞船。",
+        "建造地面哨所——使用250个零件来设计独特的建筑。",
+        "驯化动物群——驯化外星生物以协助移动。",
+        "指挥货运舰队——指挥庞大的航空母舰并派遣护卫舰执行任务。",
+        "探索废弃车站——清理空荡走廊中的危险生物污染。",
+        "水下殖民——建造密封实验室并使用潜艇进行潜水。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/997-no-mans-sky.html",
       "tags": [
         "动作",
         "冒险",
@@ -2270,8 +2272,13 @@
       "sourceUrl": "https://byrutgame.org/4659-rimworld.html",
       "sourceVersion": "v 1.7.5028 rev1140 + DLC [Новая версия]",
       "sourceUpdatedAt": "5 декабря 2026, 14:44",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "环世界的玩家必须建造一个基地，人类最后的有生力量集中于此。生存、获取食物、研究科技树并弄清楚星球对您的要求——这是玩家的主要任务。该项目本身的特点是所构建的机制具有极大的深度，您可以将其应用于您的建筑和整个基地。如果您能够在被殖民的星球上生存下来，那么游戏会给您一个新目标：离开这个地方。",
+        "每个任务的情节都是随机生成的。在随机生成的地图上，玩家将完成一些简短的任务，包括采集资源、建造特定建筑、消除人们的恐慌以及在精神上战胜恐惧。游戏中还存在对科技树的研究。玩家的初始地图是由玩家构建的地图，其中包含随机数量的资源和物体。因此，气候条件由您自己来设定。否则，环世界的人工智能将为您完成所有工作。地图上将有海洋、河流、山脉、大海、种植园、定居点和许多其他可供探索的地点。一开始，您要选择一个方格，在那里开始建造您的殖民地，然后游戏就开始了。游戏涉及所选剧情的发展、角色的塑造、角色对职业的掌握、社会关系、重要建筑物的建造等等。您能在这样一个完全不欢迎您的星球上生存下来吗？"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/4659-rimworld.html",
       "tags": [
         "独立",
         "模拟",
@@ -2368,7 +2375,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "建造與經營模擬遊戲",
+      "nameCn": "异星工厂",
       "nameEn": "Factorio",
       "developer": "Wube Software LTD.",
       "publisher": "Wube Software LTD.",
@@ -2495,7 +2502,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ss_2533e54b0bd90a29adbedb60108ed277536ad445.1920x1080.jpg?t=1792752343"
       ],
       "storeUrl": "https://store.steampowered.com/app/427520/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/1946-factorio.html",
@@ -2510,7 +2517,7 @@
         "游戏库"
       ],
       "deckLine": "Wube Software LTD. 开发、Wube Software LTD. 发行，2020 年 8 月 14 日 发售的休闲作品。",
-      "coverAlt": "建造與經營模擬遊戲（Factorio）官方封面图",
+      "coverAlt": "异星工厂（Factorio）官方封面图",
       "reviewReasons": []
     },
     {
@@ -2885,204 +2892,6 @@
       ],
       "deckLine": "FromSoftware, Inc. 开发、FromSoftware, Inc. 发行，2022 年 2 月 24 日 发售的动作作品。",
       "coverAlt": "艾尔登法环（Elden Ring）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "17",
-      "appid": "1174180",
-      "title": "Red Dead Redemption 2",
-      "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
-      "downloads": 3746749,
-      "topRank": 7,
-      "maxDownloadGb": 119.25,
-      "releaseDate": "2019-12-05",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 7 名）"
-      ],
-      "year": 2019,
-      "sizeText": "108.11 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
-      "detail": {
-        "title": "Red Dead Redemption 2",
-        "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
-        "sourceVersion": "v 1491.50 | Ultimate Edition [Новая версия]",
-        "sourceUpdatedAt": "2 мая 2024, 17:19",
-        "developer": "Rockstar Games",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/red-dead-redemption-2-scr5.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/29768a5fb5_red-dead-redemption-2.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-scr5.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/red-dead-redemption-2-logo.webp",
-        "descriptionParagraphs": [
-          "Red Dead Redemption 2 – приключенческий шутер от третьего лица, сюжет которого разворачивается в 1899 году на Диком Западе. Действия затрагивают банду Датча Ван Дер Линде, которую преследуют законники после неудачного ограбления парома. Игрок возьмет управление над Артуром Морганом, одним из участников банды.",
-          "Спустя некоторое время после неудачной выходки банда решает, что пора отправиться на покой и прожить остаток жизни, как обычные люди, а не бандиты. Время беззакония подходит к концу и все участники это понимают. Одной из главных задач – сбор большого количества денег, которых хватит, чтобы переехать в новое место и начать новую жизнь. Артуру предстоит грабить, убивать и выполнять жестокие задания, чтобы собрать достаточно средств.",
-          "Шкала чести — важный аспект в прохождении. Чем больше хороших поступков совершает главный герой: помощь второстепенным персонажам, самоотверженность и др., то честь повышается. Если протагонист будет часто убивать, устраивать дебоши, либо жестоко относиться к незнакомцам, то шкала понижается. Благодаря хорошей репутации к вам будут хорошо относится, делать скидки в магазинах или предоставлять уникальные задания. Если вы будете иметь репутацию бандита, то на вас могут охотиться, разыскивать, а некоторые квесты потеряются из виду.",
-          "Игровой процесс предоставляет полную свободу действий, огромный открытый мир, вмещающий более 15 городов, большие локации с зимним, тропическим и умеренным климатом. Путешествуйте по территории, занимайтесь изучением или охотой на животных, сбором растений или поиском редких и уникальных животных. С каждого убитого зверя можно получить шкуру и мясо разного уровня качества.",
-          "После первой главы, вам будет доступен лагерь банды, в который вы можете вкладывать средства, еду или строить новые постройки, открывающие больше возможностей. Протагонист способен менять одежду, бриться, стричься и принимать ванну. В городах и окрестностях Артур часто будет встречать людей, нуждающихся в помощи. Если он поможет незнакомцу, то получит плюс к репутации, а если откажется, то потеряет.",
-          "Геймплей имеет потрясающую графическую визуализацию, свободу выбора и большое количество возможностей. Выполняйте сюжетные и второстепенные задачи, играйте в покер или домино, участвуйте на скачках, дуэлях или ставках. Морган может торговать, покупая необходимые вещи и продавая лишние. Исследуйте невероятных размеров мир и открывайте все больше уникальных вещей в игровом процессе!"
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
-        "downloadSizes": [
-          "108.11 ГБ",
-          "79.86 ГБ",
-          "112.78 ГБ",
-          "119.25 ГБ",
-          "119 ГБ"
-        ],
-        "releaseText": "5 дек. 2019",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "Rockstar Games",
-      "nameEn": "Red Dead Redemption 2",
-      "developer": "Rockstar Games",
-      "publisher": "Rockstar Games",
-      "releaseText": "2019 年 12 月 5 日",
-      "releaseYear": 2019,
-      "criticRating": 93,
-      "steamRating": 90.6,
-      "steamReviewCount": 245617,
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "日语",
-          "韩语",
-          "波兰语",
-          "俄语",
-          "简体中文",
-          "西班牙语 - 拉丁美洲",
-          "繁体中文",
-          "葡萄牙语 - 巴西"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "日语",
-          "韩语",
-          "波兰语",
-          "俄语",
-          "简体中文",
-          "西班牙语 - 拉丁美洲",
-          "繁体中文",
-          "葡萄牙语 - 巴西"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "日语",
-          "韩语",
-          "波兰语",
-          "俄语",
-          "简体中文",
-          "西班牙语 - 拉丁美洲",
-          "繁体中文",
-          "葡萄牙语 - 巴西"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "亚瑟·摩根和范德林德帮众是一群逃亡在外的亡命之徒。联邦侦探和赏金猎人在他们的身后穷追不舍，亚瑟一行人必须在广袤蛮荒的腹地上四处劫掠、挣扎求生。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows 10 - 64-bit",
-        "processor": "Intel® Core™ i5-2500K / AMD FX-6300",
-        "memory": "8 GB RAM",
-        "graphics": "Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB 网络: 宽带互联网连接",
-        "storage": "需要 150 GB 可用空间 声卡: Direct X Compatible",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 10 - 64-bit",
-        "processor": "Intel® Core™ i7-4770K / AMD Ryzen 5 1500X",
-        "memory": "12 GB RAM",
-        "graphics": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB 网络: 宽带互联网连接",
-        "storage": "需要 150 GB 可用空间 声卡: Direct X Compatible",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/1174180/?l=schinese",
-      "nameSource": "wiki",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
-      "sourceVersion": "v 1491.50 | Ultimate Edition [Новая версия]",
-      "sourceUpdatedAt": "2 мая 2024, 17:19",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "荒野大镖客2是一款第三人称冒险射击游戏，故事发生在1899年的美国西部。故事围绕着达奇·范德林德的团伙展开，他们在一次渡轮抢劫失败后被执法人员追捕。玩家将控制该团伙的成员之一亚瑟·摩根。",
-        "在一次失败的行动之后不久，该团伙决定是时候金盆洗手，像普通人一样度过余生，而不是像匪徒一样。无法无天的日子即将结束，所有成员都明白这一点。其中一项主要任务是筹集大量钱财，足以让他们搬到新地方并开始新生活。亚瑟必须抢劫、杀戮并完成残酷的任务，以筹集足够的资金。",
-        "荣誉值是通关过程中的一个重要方面。主角所做的善事越多，例如帮助次要角色、表现出无私奉献的精神等，荣誉值就会越高。如果主角经常杀人、闹事或对陌生人施以暴行，那么荣誉值就会下降。由于声望良好，人们会善待您，在商店为您提供折扣，或为您提供独特的任务。如果您有匪徒的名声，那么可能会有人追捕您、通缉您，而某些任务也会消失不见。",
-        "游戏过程提供完全的行动自由，一个拥有15座以上城市、具有冬季、热带和温带气候的广阔开放世界。在领土上游历，探索或猎杀动物，采集植物或寻找稀有和独特的动物。从每只被猎杀的动物身上，都可以获得不同质量等级的皮和肉。",
-        "在第一章之后，您将可以使用帮派营地，您可以在那里投入资金、食物或建造新的建筑，从而开辟更多可能性。主角可以换衣服、刮胡子、理发和洗澡。在城镇和周边地区，亚瑟经常会遇到需要帮助的人。如果他帮助陌生人，那么他的声望就会增加，如果他拒绝，那么他的声望就会下降。",
-        "游戏具有令人惊叹的图形可视化效果、自由选择权和大量可能性。完成主线和支线任务，玩扑克或多米诺骨牌，参加赛马、决斗或投注。摩根可以进行交易，购买必需品并出售多余的物品。探索一个规模庞大的世界，在游戏过程中发现越来越多的独特事物！"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
-      "tags": [
-        "动作",
-        "冒险",
-        "游戏库"
-      ],
-      "deckLine": "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。",
-      "coverAlt": "Rockstar Games（Red Dead Redemption 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -3722,6 +3531,447 @@
       ],
       "deckLine": "Techland 开发、Techland 发行，2022 年 2 月 3 日 发售的动作作品。",
       "coverAlt": "消逝的光芒2: 重装上阵版（Dying Light 2: Stay Human）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "4483",
+      "appid": "292030",
+      "title": "The Witcher 3: Wild Hunt - Remastered",
+      "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+      "downloads": 2137040,
+      "topRank": 18,
+      "maxDownloadGb": 133.53,
+      "releaseDate": "2015-05-18",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 18 名）"
+      ],
+      "year": 2015,
+      "sizeText": "97.37 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
+      "detail": {
+        "title": "The Witcher 3: Wild Hunt - Remastered",
+        "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+        "sourceVersion": "v 5.02 Build 26940956 + DLC [Новая версия]",
+        "sourceUpdatedAt": "27 ноября 2026, 15:12",
+        "developer": "CD PROJEKT RED",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/60da75dab7_scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/5d39ffd9bd_scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/f84c466965_scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/416d5a7510_scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/795ff8af33_scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/1590d94fa1_scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/d71a8798a5_scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/f88fa14b75_scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/c3b83d8d8a_scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/6d09fd1aa3_scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/09b131c40c_scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/aad604fc5d_scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-11/52a91ef8df_the-witcher-3-wild-hunt-remastered.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/60da75dab7_scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/5d39ffd9bd_scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/f84c466965_scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/416d5a7510_scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/795ff8af33_scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/1590d94fa1_scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/d71a8798a5_scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/f88fa14b75_scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/c3b83d8d8a_scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/6d09fd1aa3_scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/09b131c40c_scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/aad604fc5d_scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/598e034b80_the-witcher-3-wild-hunt-remastered-logo.webp",
+        "descriptionParagraphs": [
+          "The Witcher 3: Wild Hunt Remastered — обновленное издание культовой ролевой саги, объединяющее графические улучшения и переработку базовых систем. Разработчики существенно переосмыслили визуальную составляющую виртуального мира, добавив продвинутые алгоритмы трассировки лучей, улучшенное освещение и детализированные текстуры окружения. Проект предлагает игрокам не просто косметические правки, а глубокую перестройку игрового опыта на актуальных аппаратных платформах.",
+          "Боевая система и перемещение персонажа подверглись серьезной оптимизации, благодаря чему управление стало более отзывчивым. Путешествуя по мрачным землям, игроки получают доступ к измененному древу навыков, системе трансмогрификации и расширенному фоторежиму для запечатления эпических моментов. Примечательно, что владельцы оригинальной игры на поддерживаемых платформах получают доступ к расширениям Hearts of Stone и Blood and Wine без дополнительных затрат, что делает The Witcher 3: Wild Hunt - Remastered комплексным изданием для всех поклонников темного фэнтези.",
+          "Помимо базового приключения, создатели готовят совершенно новое сюжетное ответвление под названием Songs of the Past. Данное дополнение отправит протагониста в идиллический, но скрывающий мрачные тайны регион Леттен, где предстоит столкнуться с невиданными ранее монстрами и использовать новое снаряжение для нейтрализации смертельных опасностей.",
+          "Значимые обновления и улучшения мира Ведьмак 3 Обновленное издание:",
+          "Улучшенная графика — продвинутые шейдеры листвы и трассировка лучей.",
+          "Сражения — переработанные анимации атак и знаков ведьмака.",
+          "Система прокачки — полностью обновленное древо умений персонажа.",
+          "Кастомизация снаряжения — функция трансмогрификации внешнего вида экипировки.",
+          "Новое вооружение — цепь, расширяющая боевой набор в стычках.",
+          "Платформенная интеграция — поддержка современных графических технологий и облачных сервисов."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+        "downloadSizes": [
+          "97.37 ГБ",
+          "133.53 ГБ",
+          "38.55 ГБ",
+          "47.15 ГБ",
+          "59.7 ГБ"
+        ],
+        "releaseText": "18 мая 2015",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "巫师3：狂猎 — 重制版",
+      "nameEn": "The Witcher 3: Wild Hunt - Remastered",
+      "developer": "CD PROJEKT RED",
+      "publisher": "CD PROJEKT RED",
+      "releaseText": "2015 年 5 月 18 日",
+      "releaseYear": 2015,
+      "criticRating": 93,
+      "steamRating": 94.8,
+      "steamReviewCount": 195495,
+      "genres": [
+        "角色扮演"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "阿拉伯语",
+          "捷克语",
+          "匈牙利语",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "繁体中文",
+          "土耳其语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "乌克兰语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "阿拉伯语",
+          "捷克语",
+          "匈牙利语",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "繁体中文",
+          "土耳其语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "乌克兰语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "阿拉伯语",
+          "捷克语",
+          "匈牙利语",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "繁体中文",
+          "土耳其语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "乌克兰语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "《巫师 3：狂猎 — 重制版》为这款广受好评的角色扮演游戏带来了全方位的升级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。",
+      "platforms": [
+        "PC"
+      ],
+      "pcMinimum": {
+        "os": "64-bit Windows 11",
+        "processor": "Core i5-8400 / Ryzen 5 2600",
+        "memory": "12 GB RAM",
+        "graphics": "GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580",
+        "storage": "需要 60 SSD GB 可用空间",
+        "directx": "",
+        "notes": "VRAM 6 GB",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "64-bit Windows 11",
+        "processor": "Intel Core i7 8700K / AMD Ryzen 5 3600X",
+        "memory": "16 GB RAM",
+        "graphics": "RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580",
+        "storage": "需要 60 SSD GB 可用空间",
+        "directx": "",
+        "notes": "VRAM 8 GB",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/b51c7ae40dfd95c9af348b0f488df9519ad9b6fe/capsule_231x87_schinese.jpg?t=1793900434",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/595b56d6f2e468777cf038121983f6409291157d/header_schinese.jpg?t=1793900434",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/b51c7ae40dfd95c9af348b0f488df9519ad9b6fe/capsule_231x87_schinese.jpg?t=1793900434"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/f7f564ecedd09b3e503b071a637aeefdedbeedd8/ss_f7f564ecedd09b3e503b071a637aeefdedbeedd8.1920x1080.jpg?t=1793900434",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/0a38e4d0d57f15934772dbe09b322d08132d5518/ss_0a38e4d0d57f15934772dbe09b322d08132d5518.1920x1080.jpg?t=1793900434",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0/ss_19c03c2b997d3a393fc629fd42f55ddb4a3d8dd0.1920x1080.jpg?t=1793900434",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e/ss_3a3f430982cc3bccac1633d3ea60a30bf3d1ae9e.1920x1080.jpg?t=1793900434"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/292030/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+      "sourceVersion": "v 5.02 Build 26940956 + DLC [Новая версия]",
+      "sourceUpdatedAt": "27 ноября 2026, 15:12",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "巫师 3：狂猎重制版是这款标志性角色扮演史诗的升级版，融合了图形改进和对核心系统的重制。开发人员对虚拟世界的视觉元素进行了彻底的重新设计，增加了先进的光线追踪算法、改进的照明效果和细节丰富的环境纹理。该项目为玩家提供的不仅仅是外观上的改进，而是对当前硬件平台上游戏体验的深度重构。",
+        "战斗系统和角色移动得到了大幅优化，使操作更加灵敏。在黑暗的土地上游历时，玩家可以访问经过修改的技能树、幻化系统和增强的拍照模式，以捕捉史诗般的时刻。值得注意的是，在受支持平台上拥有原版游戏的用户无需额外付费即可获得石之心和血与酒扩展包，这使得巫师 3：狂猎 - 重制版成为所有黑暗奇幻爱好者的一款完整版游戏。",
+        "除了主线剧情外，开发人员还在准备一个全新的剧情分支，名为过去的歌谣（Songs of the Past）。该DLC将把主角送往风景如画但隐藏着黑暗秘密的莱滕地区，在那里他将面对前所未见的怪物，并使用新装备来化解致命的危险。",
+        "巫师 3：狂猎年度完整版的重大更新和改进：",
+        "改进的图形效果——先进的叶片着色器和光线追踪。",
+        "战斗——经过改进的攻击和巫师标志动画。",
+        "升级系统——角色技能树的全面更新。",
+        "装备定制是一项改变装备外观的变形功能。",
+        "新武器——链条，可扩展遭遇战中的战斗装备。",
+        "平台集成——支持现代图形技术和云服务。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
+      "tags": [
+        "角色扮演",
+        "游戏库"
+      ],
+      "deckLine": "CD PROJEKT RED 开发、CD PROJEKT RED 发行，2015 年 5 月 18 日 发售的角色扮演作品。",
+      "coverAlt": "巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "467",
+      "appid": "412020",
+      "title": "Metro Exodus: Gold Edition",
+      "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+      "downloads": 1741990,
+      "topRank": 102,
+      "maxDownloadGb": 98.54,
+      "releaseDate": "2020-02-14",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 102 名）"
+      ],
+      "year": 2019,
+      "sizeText": "98.54 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
+      "detail": {
+        "title": "Metro Exodus: Gold Edition",
+        "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+        "sourceVersion": "v 1.0.8.39 (62346) [Новая версия]",
+        "sourceUpdatedAt": "9 марта 2023, 21:21",
+        "developer": "4A Games",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-logo.webp",
+        "descriptionParagraphs": [
+          "События Metro Exodus — шутера от первого лица с элементами стелса и хоррора — разворачиваются в тех же краях, что и предыдущие части. Российская Федерация и Республика Казахстан до сих пор ведет внутри, на подземных территориях, ожесточенную войну за жизнь с представителями враждебных кланов, группировок и монстрами, пожирающими, а не убивающими свою добычу. Артем после битвы за Д6 покидает Орден. Жизнь людей в метро становится более-менее банальной, рутина убийств и нагнетания превращается в нечто простое и стандартное, до того обиходное, что главный герой успевает пожениться на Анне. В то время Мельник не отступает от принципов и готовится к восстановлению Ордена.",
+          "Артема не покидает надежда на то, что за пределами Москвы тоже кто-то выжил. В последний раз, когда он забирался на Останскинскую телебашню, он слышал голоса и переговоры других кланов. Именно в тот момент, когда пускал ракету на логово Черных. Никто из Ордена, а в частности Мельников и жена Артема не одобряет эту идею, заставляя его забыть и жить привычной жизнью, отбиваясь от мутантов и прокачивая оружие. Крафт-система в Метро: Исход совершенствована не лучше, чем графика, а картинка сделана на высшем уровне реализма. Добавить к оружию новый прицел, поменять ресивер, обойму, даже калибр можно изменить. Типы пуль также не ограничились в семействе. Были добавлены новые. По сюжету мы продолжаем совершать вылазки на башню с целью поймать тот же сигнал. Артема не покидает надежда, но в один момент на него нападает целый отряд Стражей. Герой получает настолько сильные ранения, что его находит отряд «Спарта»."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+        "downloadSizes": [
+          "98.54 ГБ",
+          "49.39 ГБ",
+          "56.87 ГБ"
+        ],
+        "releaseText": "14 февр. 2019",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "地铁：离乡",
+      "nameEn": "Metro Exodus: Gold Edition",
+      "developer": "4A Games",
+      "publisher": "Deep Silver",
+      "releaseText": "2020 年 2 月 14 日",
+      "releaseYear": 2020,
+      "criticRating": 85,
+      "steamRating": 84.8,
+      "steamReviewCount": 21557,
+      "genres": [
+        "动作"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "日语",
+          "西班牙语 - 拉丁美洲"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "日语",
+          "西班牙语 - 拉丁美洲"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "日语",
+          "西班牙语 - 拉丁美洲"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "逃出支离破碎的莫斯科地铁废墟，在后启示录的俄罗斯荒野中，踏上横跨大陆的史诗之旅。探索广袤无际的关卡，沉浸在沙盒式生存体验中，在有史以来最精彩的地铁系列故事中历经长达一年的宏大冒险。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i5-4440 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870 DirectX 版本: 11",
+        "storage": "需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card",
+        "directx": "",
+        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7-4770k or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1070 / GeForce RTX 2060 / AMD RX VEGA 56 DirectX 版本: 12",
+        "storage": "需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card",
+        "directx": "",
+        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1750772804",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1750772804",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1750772804"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_f0297eacbfb4266f311a8cb4137e4ef8b7cdd00b.1920x1080.jpg?t=1750772804",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_bd875dbf865e70cda73a7cd6b132cadacfdb768b.1920x1080.jpg?t=1750772804",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_7ef17676a804b0d646c38583ba0f68f33b3f3d9e.1920x1080.jpg?t=1750772804",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_23815433fdd4a63064da79222fdefb569eeafaba.1920x1080.jpg?t=1750772804"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/412020/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+      "sourceVersion": "v 1.0.8.39 (62346) [Новая версия]",
+      "sourceUpdatedAt": "9 марта 2023, 21:21",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "地铁：离乡（Metro Exodus）是一款融合了潜行和恐怖元素的FPS游戏，其剧情发生在与前作相同的地区。俄罗斯联邦和哈萨克斯坦共和国至今仍在地下区域与敌对的部落、团伙以及吞噬而非杀死猎物的怪物进行着一场殊死的生存战争。在D6之战后，阿尔乔姆离开了教团。人们在地铁里的生活变得或多或少有些平庸，杀戮和紧张的日常变得简单而常规，甚至变得司空见惯，以至于主人公还有时间与安娜结婚。与此同时，梅利尼克没有背离自己的原则，并为重建骑士团做好了准备。",
+        "阿尔乔姆一直希望，在莫斯科以外也有人幸存下来。上次他爬上奥斯坦金诺电视塔时，他听到了其他部落的声音和对话。就在他向黑帮的老巢发射火箭的时候。骑士团中没有人，特别是梅利尼科夫和阿尔乔姆的妻子，都不赞同这个想法，他们让他忘掉这件事，过着惯常的生活，与变种人搏斗并升级武器。地铁：离去中的合成系统没有像画面那样得到改进，而画面则达到了最高水平的逼真度。为武器添加一个新的瞄准镜，更换枪机、弹匣，甚至可以更换口径。子弹的种类也不局限于一个系列。还添加了新的子弹类型。根据剧情，我们继续突袭塔楼，以捕捉同样的信号。阿尔乔姆没有放弃希望，但有一次他遭到了一整支游侠部队的袭击。主人公受了重伤，以至于“斯巴达”小队找到了他。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+      "tags": [
+        "动作",
+        "游戏库"
+      ],
+      "deckLine": "4A Games 开发、Deep Silver 发行，2020 年 2 月 14 日 发售的动作作品。",
+      "coverAlt": "地铁：离乡（Metro Exodus: Gold Edition）官方封面图",
       "reviewReasons": []
     },
     {
@@ -4809,7 +5059,7 @@
       "releaseYear": 2019,
       "criticRating": 82,
       "steamRating": 85.2,
-      "steamReviewCount": 11845,
+      "steamReviewCount": 11846,
       "genres": [
         "动作"
       ],
@@ -5797,189 +6047,6 @@
         "pc-minimum",
         "pc-recommended"
       ]
-    },
-    {
-      "sourceId": "21898",
-      "appid": "1746860",
-      "title": "The Elder Scrolls 5 Skyrim Anniversary Edition",
-      "url": "https://byrutgame.org/21898-the-elder-scrolls-5-skyrim-anniversary-edition.html",
-      "downloads": 1313414,
-      "topRank": 133,
-      "maxDownloadGb": 33.59,
-      "releaseDate": "2021-11-10",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 133 名）"
-      ],
-      "year": 2021,
-      "sizeText": "33.59 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-poster.webp",
-      "detail": {
-        "title": "The Elder Scrolls 5 Skyrim Anniversary Edition",
-        "url": "https://byrutgame.org/21898-the-elder-scrolls-5-skyrim-anniversary-edition.html",
-        "sourceVersion": "v 1.7.104.0.8 / Build 24914197 [Новая версия]",
-        "sourceUpdatedAt": "27 августа 2026, 19:35",
-        "developer": "Bethesda Game Studios",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-poster.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-elder-scrolls-5-skyrim-anniversary-edition-scr10.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-poster.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-scr10.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/the-elder-scrolls-5-skyrim-anniversary-edition-logo.webp",
-        "descriptionParagraphs": [
-          "The Elder Scrolls V: Skyrim Anniversary Edition - юбилейное переиздание в честь 10-летия знаменитой ролевой игры. Древние свитки 5: Скайрим включает в себя порядка 500 лучших модификаций, созданных как сообществом, так и самими разработчиками. Немного улучшена графика и эффекты. Несмотря на то, что сюжетная линия и геймплей не претерпели изменений, благодаря многочисленным аддонам в игре представлены новые квесты, подземелья, боссы, оружие, заклинания и многое другое.",
-          "История The Elder Scrolls V: Skyrim Anniversary Edition рассказывает про героя, которого называют Драконорожденный, он же Довакин. Ему предстоит сразить легендарного дракона по прозвищу Алдуин. В начале приключения можно создать своего персонажа, выбрав пол, расу и внешность. Доступны такие расы, как имперец, бритонец, каджит и т.д. Деления на классы нет. Чем чаще игрок использует способность или занимается каким-либо ремеслом, те навыки постепенно прокачиваются.",
-          "В отличие от предыдущих игр серии главный герой может одновременно вступать в самые разные гильдии, будь-то Коллегия Винтерхолда, Темное Братство, Соратники, Имперский Легион, Братья Бури, Клинки, Стражи Рассвета, Коллегия Бардов и Гильдия Воров. Представлено три основные характеристики: Здоровье, Магия и Запас Сил. Изучив специальные Крики - способности, доступные лишь Довакину, можно отбрасывать врагов при помощи крика Фус Ро Да, совершать стремительный рывок и т.п. Для того, чтобы вновь воспользоваться криком, требуется перезарядка способности.",
-          "Арсенал состоит как из вооружения ближнего боя, так и стрелкового оружия. Можно использовать парные клинки, вооружаться щитом и мечом, взять одноручный меч в одну руку, а в другую - магию, либо же использовать заклинания, сражая противников с двух рук - геймплей ни в чем не ограничивает игрока. Карта Скайрима представлена огромным количеством данжей, лагерей, поселений и т.д. Всего предстоит посетить 9 крупных городов провинции: Солитьюд (Хаафингар), Рифтен (Рифт), Морфал (Хьялмарк), Данстар (Белый Берег), Виндхельм (Истмарк), Винтерхолд (Винтерхолд), Вайтран (Вайтран), Фолкрит (Фолкрит) и Маркарт (Предел). В состав юбилейного переиздания включены все ранее выходившие дополнения: Dawnguard, Hearthfire и Dragonborn."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/21898-the-elder-scrolls-5-skyrim-anniversary-edition.html",
-        "downloadSizes": [
-          "33.59 ГБ",
-          "12.02 ГБ",
-          "26.69 ГБ",
-          "22.61 ГБ",
-          "17.82 ГБ"
-        ],
-        "releaseText": "10 нояб. 2021",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "《The Elder Scrolls V: Skyrim》Anniversary升级",
-      "nameEn": "The Elder Scrolls 5 Skyrim Anniversary Edition",
-      "developer": "Bethesda Game Studios",
-      "publisher": "Bethesda Softworks",
-      "releaseText": "2021 年 11 月 10 日",
-      "releaseYear": 2021,
-      "criticRating": null,
-      "steamRating": 22.4,
-      "steamReviewCount": 584,
-      "genres": [
-        "角色扮演"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "波兰语",
-          "繁体中文",
-          "俄语",
-          "日语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "波兰语",
-          "繁体中文",
-          "俄语",
-          "日语"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "波兰语",
-          "繁体中文",
-          "俄语",
-          "日语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "Anniversary升级包括现有和新增Creation Club内容，内含任务、地牢、头目、武器和法术等等。通过Creation，有更多好物等您发现。需要拥有《Skyrim》特别版才能使用这些内容。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows 7/8.1/10 (64-bit Version)",
-        "processor": "Intel i5-750/AMD Phenom II X4-945",
-        "memory": "8 GB RAM",
-        "graphics": "NVIDIA GTX 470 1GB /AMD HD 7870 2GB",
-        "storage": "需要 12 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 7/8.1/10 (64-bit Version)",
-        "processor": "Intel i5-2400/AMD FX-8320",
-        "memory": "8 GB RAM",
-        "graphics": "NVIDIA GTX 780 3GB /AMD R9 290 4GB",
-        "storage": "需要 12 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/capsule_231x87.jpg?t=1726757961",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/header.jpg?t=1726757961",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/1746860/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/capsule_231x87.jpg?t=1726757961"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/ss_ea4d71cbc9d36ef3bcf0e86c7d75d2d4dfec56b8.1920x1080.jpg?t=1726757961",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/ss_e28f5e3ad356a1850d86b6cc43ca60afc365de65.1920x1080.jpg?t=1726757961",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/ss_ff16ecb553491d621feced2267c76b4083287dbb.1920x1080.jpg?t=1726757961",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746860/ss_b0c417d87a84655710f2ec094719ac9bdb6b9a01.1920x1080.jpg?t=1726757961"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/1746860/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/21898-the-elder-scrolls-5-skyrim-anniversary-edition.html",
-      "sourceVersion": "v 1.7.104.0.8 / Build 24914197 [Новая версия]",
-      "sourceUpdatedAt": "27 августа 2026, 19:35",
-      "descriptionStatus": "pending-review",
-      "descriptionReviewReason": "translation-request-failed",
-      "tags": [
-        "角色扮演",
-        "游戏库"
-      ],
-      "deckLine": "Bethesda Game Studios 开发、Bethesda Softworks 发行，2021 年 11 月 10 日 发售的角色扮演作品。",
-      "coverAlt": "《The Elder Scrolls V: Skyrim》Anniversary升级（The Elder Scrolls 5 Skyrim Anniversary Edition）官方封面图",
-      "reviewReasons": []
     }
   ],
   "games": {
@@ -5994,21 +6061,19 @@
     },
     "227300": {
       "slug": "game-euro-truck-simulator-2",
-      "hash": "9984251aa3ac57ce5d6262fefc897bc3125fca53b31f57da67f2becbf27cadfe",
+      "hash": "4ef75a90c78e83e0ce76e8f869964c85923836e0fa99d380d18837d6ec13e9ef",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-euro-truck-simulator-2.md",
-      "sourceId": "2392",
-      "appid": "227300"
+      "sourceId": "2392"
     },
     "239140": {
       "slug": "game-dying-light",
-      "hash": "5bc17a548499026e45119b5c4ea59f8768ee5d6db3507baf1c29b81ab3a0bcbc",
+      "hash": "77cbf07e09369a580a65c2fffa66b68b649cf6e0613af9b633d0d3fea6f32578",
       "postedAt": "2026-12-02",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-dying-light.md",
-      "sourceId": "6443",
-      "appid": "239140"
+      "sourceId": "6443"
     },
     "271590": {
       "slug": "game-grand-theft-auto-5",
@@ -6016,7 +6081,8 @@
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-grand-theft-auto-5.md",
-      "sourceId": "2363"
+      "sourceId": "2363",
+      "appid": "271590"
     },
     "275850": {
       "slug": "game-no-mans-sky",
@@ -6033,7 +6099,8 @@
       "postedAt": "2026-11-28",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-the-witcher-3-wild-hunt-remastered.md",
-      "sourceId": "4483"
+      "sourceId": "4483",
+      "appid": "292030"
     },
     "294100": {
       "slug": "game-rimworld",
@@ -6046,12 +6113,11 @@
     },
     "377160": {
       "slug": "game-fallout-4",
-      "hash": "628a161d8ff80bdf4f804d6e2685ac182532d42d73895851b4488428ab066825",
+      "hash": "1825b57371678f9cb7dc5467d23eeac8b3ad05ee698d3a3f24ebf0db129a24d7",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-fallout-4.md",
-      "sourceId": "6176",
-      "appid": "377160"
+      "sourceId": "6176"
     },
     "391540": {
       "slug": "game-undertale",
@@ -6068,7 +6134,8 @@
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-metro-exodus-gold-edition.md",
-      "sourceId": "467"
+      "sourceId": "467",
+      "appid": "412020"
     },
     "427520": {
       "slug": "game-factorio",
@@ -6103,7 +6170,8 @@
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-dying-light-2-stay-human.md",
-      "sourceId": "2566"
+      "sourceId": "2566",
+      "appid": "534380"
     },
     "560130": {
       "slug": "game-pillars-of-eternity-2-deadfire",
@@ -6134,12 +6202,11 @@
     },
     "1174180": {
       "slug": "game-red-dead-redemption-2",
-      "hash": "1b28111114755a8f9631d33b45dc57167949fa10187849fb43700b0f71815b46",
+      "hash": "1b18a88eddb339f86d0b0cde6ccb93e71ec3f6b3b8a5d1070d40251b168658c0",
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-red-dead-redemption-2.md",
-      "sourceId": "17",
-      "appid": "1174180"
+      "sourceId": "17"
     },
     "1245620": {
       "slug": "game-elden-ring",
@@ -6147,7 +6214,8 @@
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-elden-ring.md",
-      "sourceId": "16609"
+      "sourceId": "16609",
+      "appid": "1245620"
     },
     "1275890": {
       "slug": "game-baldis-basics-plus",
@@ -6160,21 +6228,19 @@
     },
     "1293830": {
       "slug": "game-forza-horizon-4",
-      "hash": "a19e9ba2d349b729de3b130d114935deeb3f56b98c392d240952144d2b55134b",
+      "hash": "ef5bd655e6710568d39c73facda97fe4d27b9cd99e19190dc6d3c249ab038467",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-forza-horizon-4.md",
-      "sourceId": "3472",
-      "appid": "1293830"
+      "sourceId": "3472"
     },
     "1332010": {
       "slug": "game-stray",
-      "hash": "e42d048406d24f5f49eb1560f4ee0e44ca421eb31d3ed1767439b1066f750856",
+      "hash": "e1dff0c6f62216662b2fa348549a09a89e5f03ad0191ea8ab133be5510f3c60b",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-stray.md",
-      "sourceId": "7848",
-      "appid": "1332010"
+      "sourceId": "7848"
     },
     "1465360": {
       "slug": "game-snowrunner",
@@ -6191,16 +6257,16 @@
       "postedAt": "2026-12-01",
       "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-forza-horizon-5.md",
-      "sourceId": "11763"
+      "sourceId": "11763",
+      "appid": "1551360"
     },
     "1643320": {
       "slug": "game-stalker-2-heart-of-chornobyl",
-      "hash": "9a6b650c0a8e7aac74df3198ca52020924f0b7de75d902dbb2911e6e68a35a76",
+      "hash": "57ab5c6176a43d549bafe384bc7f432a9ecff72669e5ea06735eacea204495e0",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-06",
       "file": "site/src/content/articles/game-stalker-2-heart-of-chornobyl.md",
-      "sourceId": "9692",
-      "appid": "1643320"
+      "sourceId": "9692"
     },
     "2208920": {
       "slug": "game-assassins-creed-valhalla",
@@ -6346,18 +6412,6 @@
       "reason": "name-cn",
       "transient": true
     },
-    "227300": {
-      "count": 0,
-      "title": "Euro Truck Simulator 2",
-      "reason": "name-cn",
-      "transient": true
-    },
-    "239140": {
-      "count": 1,
-      "title": "Dying Light",
-      "reason": "description,简介待审：translation-request-failed",
-      "transient": true
-    },
     "261550": {
       "count": 0,
       "title": "Mount and Blade 2: Bannerlord",
@@ -6367,19 +6421,13 @@
     "275850": {
       "count": 0,
       "title": "No Man's Sky",
-      "reason": "pc-recommended,description,简介待审：translation-request-failed",
+      "reason": "pc-recommended",
       "transient": true
     },
     "294100": {
       "count": 0,
       "title": "RimWorld",
-      "reason": "pc-recommended,description,简介待审：translation-request-failed",
-      "transient": true
-    },
-    "377160": {
-      "count": 0,
-      "title": "Fallout 4",
-      "reason": "description,简介待审：translation-request-failed",
+      "reason": "pc-recommended",
       "transient": true
     },
     "394360": {
@@ -6448,12 +6496,6 @@
       "reason": "name-cn,description,简介待审：translation-request-failed",
       "transient": true
     },
-    "1174180": {
-      "count": 0,
-      "title": "Red Dead Redemption 2",
-      "reason": "name-cn",
-      "transient": true
-    },
     "1196590": {
       "count": 2,
       "title": "Resident Evil Village",
@@ -6472,18 +6514,6 @@
       "reason": "name-cn,description,简介待审：translation-request-failed",
       "transient": true
     },
-    "1293830": {
-      "count": 0,
-      "title": "Forza Horizon 4",
-      "reason": "description,简介待审：translation-request-failed",
-      "transient": true
-    },
-    "1332010": {
-      "count": 0,
-      "title": "Stray",
-      "reason": "Steam 解析失败",
-      "transient": true
-    },
     "1348661": {
       "count": 0,
       "title": "Hearts of Iron 4",
@@ -6493,19 +6523,13 @@
     "1465360": {
       "count": 0,
       "title": "SnowRunner",
-      "reason": "name-cn,description,简介待审：translation-request-failed",
+      "reason": "name-cn",
       "transient": true
     },
     "1593500": {
       "count": 0,
       "title": "God of War (2022)",
       "reason": "name-cn,description,简介待审：translation-request-failed",
-      "transient": true
-    },
-    "1643320": {
-      "count": 0,
-      "title": "STALKER 2: Heart of Chornobyl",
-      "reason": "description,简介待审：translation-request-failed",
       "transient": true
     },
     "1746860": {
@@ -6533,10 +6557,9 @@
       "transient": true
     },
     "2208920": {
-      "count": 1,
+      "count": 2,
       "title": "Assassins Creed Valhalla",
-      "reason": "description,简介待审：translation-request-failed",
-      "transient": true
+      "reason": "description,简介待审：untranslated-content"
     },
     "2369390": {
       "count": 0,
@@ -6618,6 +6641,64 @@
     "a0be86400f7c391b0e24fa95cb4b013e27576d356120026cb217b7f4cd5d989d": [
       "地铁：离乡（Metro Exodus）是一款融合了潜行和恐怖元素的FPS游戏，其剧情发生在与前作相同的地区。俄罗斯联邦和哈萨克斯坦共和国至今仍在地下区域与敌对的部落、团伙以及吞噬而非杀死猎物的怪物进行着一场殊死的生存战争。在D6之战后，阿尔乔姆离开了教团。人们在地铁里的生活变得或多或少有些平庸，杀戮和紧张的日常变得简单而常规，甚至变得司空见惯，以至于主人公还有时间与安娜结婚。与此同时，梅利尼克没有背离自己的原则，并为重建骑士团做好了准备。",
       "阿尔乔姆一直希望，在莫斯科以外也有人幸存下来。上次他爬上奥斯坦金诺电视塔时，他听到了其他部落的声音和对话。就在他向黑帮的老巢发射火箭的时候。骑士团中没有人，特别是梅利尼科夫和阿尔乔姆的妻子，都不赞同这个想法，他们让他忘掉这件事，过着惯常的生活，与变种人搏斗并升级武器。地铁：离去中的合成系统没有像画面那样得到改进，而画面则达到了最高水平的逼真度。为武器添加一个新的瞄准镜，更换枪机、弹匣，甚至可以更换口径。子弹的种类也不局限于一个系列。还添加了新的子弹类型。根据剧情，我们继续突袭塔楼，以捕捉同样的信号。阿尔乔姆没有放弃希望，但有一次他遭到了一整支游侠部队的袭击。主人公受了重伤，以至于“斯巴达”小队找到了他。"
+    ],
+    "6947a9d046773dea9baa332ceb66220c615dc9b09dd7c4e768a047bf59bbf252": [
+      "潜行者2：切尔诺贝利之心是一款以末日后世界为背景的第一人称射击游戏。游戏的故事发生在切尔诺贝利核电站灾难后形成的禁区。2006年，又发生了一场新的灾难，引发了各种物理、化学和生物过程，形成了许多异常现象和神器，并产生了大量变异体。从那时起，潜行者、雇佣兵和科学家就纷纷涌入禁区，而绰号为“斯基夫”的主角也随之而来。",
+      "游戏玩法是一款经典的FPS游戏，融合了角色扮演、沉浸式模拟和恐怖元素。有广阔的区域可供探索。您可以与其他“潜行者”和许多其他角色进行交流。您需要完成许多主线和支线任务。在潜行者2：切尔诺贝利之心中，有大量各种各样的武器和辅助装备。",
+      "禁区里有形形色色的神器猎人、雇佣兵以及由异常现象产生的各种怪物。玩家在游历过程中会去到许多地方，这些地方代表着现实中存在的普里皮亚季或红树林。在游戏过程中，玩家将遇到违反物理定律的现象，以及赋予各种能力的神器，这些能力从减缓时间到治愈伤口不等。然而，有些神器可能会造成伤害。这款游戏灵感源自斯特鲁加茨基兄弟和安德烈·塔尔科夫斯基的作品。",
+      "潜行者2：切尔诺贝利之心的故事情节具有非线性特点。随着剧情的推进，绰号为“斯基夫”的主角可以做出影响剧情整体走向的决定。非玩家角色和禁区的命运都取决于主角的行动。普里皮亚季、切尔诺贝利-2、杜加地平线雷达站等城市和其他地点均可供探索。玩家还将与主角一起参观阴森的实验室以及冒险第一部分中的一些旧区域，例如沼泽或警戒线。敌人既有该系列中此前从未出现过的新变种人，也有需要与熟悉的怪物进行对抗。",
+      "2.0更新是游戏发布以来的最大更新，剧情扩展包希望的代价（Cost of Hope）也随之发布。该DLC通过新的任务、角色和地点延续了“禁区”的故事，需要2.0版或更高版本的主游戏。本页面上的下载内容为终极版（Ultimate Edition）的最新版本，其中包含所有已发布的扩展包，包括希望的代价。发布后的补丁包将单独发布，因此无需重新下载整个游戏即可从旧版本更新。"
+    ],
+    "2c98f011cd6010653f66336564168e5d918575198dd55986a387ecfa76163317": [
+      "雪地越野与许多其他卡车运输模拟游戏的主要区别在于，这里没有平坦的道路、高速公路和国道。只有雪、泥泞和无法逾越的障碍。游戏中有各种各样有趣的任务、广阔的地图，最重要的是，有多种多样的车辆可供选择：越野车、牵引车、全地形车和卡车。选择货物和车辆后，您就该上路了，而这条路并不轻松。在雪地奔驰中，车辆会陷入泥潭、穿越泛滥的河流、在山坡上打滑、陷入雪地等。绞盘往往会成为您的忠实伙伴。",
+      "如果道路看起来完全无法通行，那么您可以随时传送回车库，然后从那里重新开始运输，不再犯之前的错误。在单人游戏模式下，可以快进白天和黑夜。游戏的目标是带来乐趣，因此它总是迎合玩家的喜好。场景由彼此紧密相连的区域组成。雪地奔驰从密歇根州开始，从那里您可以前往其他州。有时会发生这样的情况，即穿过邻近的地区要划算得多。4张秋季地图代表密歇根州，阿拉斯加州则提供4个雪景。",
+      "游戏过程力求尽可能多样化，具备一款完整角色扮演游戏的功能。这里有当地居民的任务和大型公司的委托。赚取的经验值用于升级和购买新车。最早的任务之一是修理一座桥。为此，您需要运送必要的材料。需要清理瓦砾，将倒塌的输电线从该区域清理掉。游戏中共有200多项任务，至少需要100个小时的游戏时间。"
+    ],
+    "817a1623552be7af5825773510f3ab0801260efdb7a0d282ee63feddd9b14126": [
+      "流浪（Stray）将玩家带入遥远的未来，一个赛博朋克的世界。故事讲述了一只迷路的小猫寻找回家的路的冒险经历。这只流浪猫来到了九龙城寨，而要从这里找到出路并不容易。这里很久没有人类居住，街道上到处都是机器人。揭开这座早已被遗弃的城市的秘密。与飞行无人机B12成为朋友，它将成为您旅途中的忠实伴侣和助手。",
+      "您将以猫的形态探索这座城市，这将对游戏过程产生重大影响。小动物可以悄无声息、灵活敏捷，从而避免与贫民窟中危险的居民发生不必要的遭遇。如果需要引起别人的注意，只需大声且绵长地喵喵叫，那么就会有人为这位胡须旅行者打开大门。",
+      "角色将去到一些人难以到达的地方。躲在汽车下面，潜入地下室，在围栏上行走，在檐口上优雅地保持平衡。穿行在垃圾成堆、霓虹灯闪烁的街道上。如果爬得更高一些，就可以很好地观察到下面忙碌的机器人。"
+    ],
+    "f46d2fe219a5835c976eb42e5e4dae750fffc83e60a1f3bdb665bc59738d5adf": [
+      "辐射4是著名角色扮演游戏系列的续作，背景设定在后启示录时代。玩家从冷冻睡眠中醒来，发现自己是111号避难所中唯一幸存的人。他来到地面上，发现自己身处荒原——一个被核战争摧毁的世界。",
+      "游戏玩法包括：",
+      "一个自由的开放世界，有数百个可探索的地点、大量NPC、同伴和任务，以及与包括学院、钢铁兄弟会、民兵和“地下组织”特工在内的多个派系的互动；",
+      "S.P.E.C.I.A.L！——灵活的角色技能系统，通过该系统您可以打造一台杀戮机器或世界上最优秀的谈判专家；",
+      "许多独特的区域：波士顿的遗迹、联邦的烧毁森林、废弃的大都市、空荡荡的地铁站等；",
+      "V.A.T.S.！——由“避难所科技”公司开发的精确瞄准系统，允许在慢动作模式下对敌人身体的特定部位进行射击；",
+      "丰富的合成和基地建造系统，包含数以千计的材料和物品，可用于建造自己的庇护所，随后还可以建造整个聚居地。合成意味着打造独特的武器或盔甲。",
+      "在同伴中，有一只忠诚的狗可以作为个人宠物。至于异性同伴，您可以与他们中的每个人建立各种关系，甚至包括浪漫关系。荒原的居民可以自由地去他想去的任何地方。您可以误入辐射沼泽，听到当地警察局发出的无线电信号，并赶到发出遇险信号的地方，目睹一场血腥的屠杀，从而开启一系列神秘的任务。这只是辐射4中赋予玩家自由和广阔空间的随机活动中的少数几个例子之一。"
+    ],
+    "977209e101d8193c0c326836b319bd44a054d18f85e9d1258f73a9a17268dd5e": [
+      "极限竞速：地平线4是一款逼真的赛车模拟游戏，拥有开放的游戏世界，玩家有机会探索众多城市，参加各种赛事并与其他玩家互动。在英国的赛道上驰骋，解锁新车，并参加锦标赛和比赛。",
+      "游戏玩法侧重于玩家之间的互动。要参加某些比赛，您需要找到合适的场地，并将所有参赛者聚集在一个大厅中。用户可以驾驶各种各样的车辆参加环形赛道比赛、漂移比赛、越野比赛和许多其他比赛。",
+      "解锁超过400辆不同级别和品牌的汽车。在维修车间，您可以对它们进行升级和定制。更换发动机、悬架、离合器，提升操控性和速度。或者改变外观，安装扰流板，更换新的保险杠，并在车上贴上各种图案。跑车、超级跑车、赛车、越野车、卡车、吉普车以及许多其他类型的车辆。",
+      "探索广阔的地域，体验四季的动态变化。雪、湿路或泥泞都可能使驾驶变得困难，并使车辆的操控性变差。在夜间道路、雨天、雪山、平原或海滩上驾驶。这款游戏获得了众多奖项，并被许多网站评为最佳街机赛车游戏。"
+    ],
+    "e8d861f7f4bc4530bbdcc91635232525e9d1e7928027194abca139bcf33464e9": [
+      "在消逝的光芒中，一种可怕的病毒演变为一个全球性问题。从位于拉丁美洲的哈兰市开始，病毒席卷全球，将感染者变成行尸走肉。主角必须在这种情况下生存下来，并设法扭转局面。作为一名卧底特工，凯尔·克雷恩（Kyle Crane）接到了最艰巨的任务。他需要找到一个名叫苏莱曼的家伙，从他那里拿回他偷走的重要文件。这将有助于拯救地球免遭可怕的灾难。在执行任务时，克雷恩的降落伞挂在了一栋建筑物上，然后他摔到了地上。在这里，有几个歹徒在等着他，他用一把手枪救了自己。突然，一群僵尸袭来，一位男士和一位女士帮助凯尔逃脱。",
+      "角色系统分为多个等级，每个等级都有独立的发展分支，其中包括：",
+      "生存——需要完成任务，帮助其他幸存者逃生。",
+      "敏捷就是攀爬墙壁和表演特技。",
+      "力量就是消灭敌人。",
+      "过了一段时间，主角恢复了知觉，看到一个陌生的简单环境。在这里，他将掌握跑酷技能，并通过找到图纸和收集所需材料来制作物品。进入城市后，主角将能够攀爬垂直表面，同时远离怪物的活动范围。街上到处都是它们。为了与敌人战斗，玩家将主要使用手边的工具，例如管道，不过这里也有武器。",
+      "黄昏时分，这座城市变得更加危险，因为更可怕的变异体来到了哈兰。它们的位置在迷你地图上标出。白天获得的生存经验在夜间会翻倍，因此您可以尽量避开敌人。小镇上有两伙对立的人，他们也在相互交战。在这里，谨慎行事并不过分。"
+    ],
+    "0d6cd35c90d1b205dbb4e8663e9c9994022ee9cf2e192fd163e35209ed01b5a1": [
+      "无人深空是一款宏大的探索者模拟游戏，其中算法计算形成了180亿亿个具有独特生态系统的天体。游戏玩法使您能够在轨道空间和星球表面之间无缝切换，无需等待场景加载。20世纪70年代经典科幻小说的美学贯穿视觉风格的方方面面，将矿物研究变成了一次艺术之旅。故事情节逐步推动玩家揭开银河系中心的秘密，同时保留在个人发展方向上的完全自由选择权。",
+      "多方面的升级系统使您可以修改宇航服的防护性能，并扩展个人飞船的功能。在无人深空中，成功与否取决于您是否具备寻找稀有同位素并在星际市场上以有利价格出售它们的能力。经济因素与风险密切相关，因为运输贵重货物总会引起太空海盗的注意。通过安装先进的炮塔模块来增强战斗力，可确保舰队在深空遭遇战中得到保护。",
+      "社交互动已不再局限于简单地观察他人的基地，而是可以组织联合探险并建造大型定居点。完整的虚拟现实模式和对跨平台存档的支持，使任何设备的用户都能尽可能轻松地获得游戏体验。内容的不断丰富催生了深度机制，涵盖了捕鱼、舰队管理，甚至还有对宠物的基因实验。",
+      "拓展功能视野：",
+      "建造活体飞船——通过完成一系列任务来培育有机飞船。",
+      "建造地面哨所——使用250个零件来设计独特的建筑。",
+      "驯化动物群——驯化外星生物以协助移动。",
+      "指挥货运舰队——指挥庞大的航空母舰并派遣护卫舰执行任务。",
+      "探索废弃车站——清理空荡走廊中的危险生物污染。",
+      "水下殖民——建造密封实验室并使用潜艇进行潜水。"
+    ],
+    "00eeebec15ef37b932694ed1482a8335edad6c3b468af8ac5a083ae636882800": [
+      "环世界的玩家必须建造一个基地，人类最后的有生力量集中于此。生存、获取食物、研究科技树并弄清楚星球对您的要求——这是玩家的主要任务。该项目本身的特点是所构建的机制具有极大的深度，您可以将其应用于您的建筑和整个基地。如果您能够在被殖民的星球上生存下来，那么游戏会给您一个新目标：离开这个地方。",
+      "每个任务的情节都是随机生成的。在随机生成的地图上，玩家将完成一些简短的任务，包括采集资源、建造特定建筑、消除人们的恐慌以及在精神上战胜恐惧。游戏中还存在对科技树的研究。玩家的初始地图是由玩家构建的地图，其中包含随机数量的资源和物体。因此，气候条件由您自己来设定。否则，环世界的人工智能将为您完成所有工作。地图上将有海洋、河流、山脉、大海、种植园、定居点和许多其他可供探索的地点。一开始，您要选择一个方格，在那里开始建造您的殖民地，然后游戏就开始了。游戏涉及所选剧情的发展、角色的塑造、角色对职业的掌握、社会关系、重要建筑物的建造等等。您能在这样一个完全不欢迎您的星球上生存下来吗？"
     ]
   }
 }
