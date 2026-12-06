@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
-contentUpdatedAt: '2026-11-28'
+contentUpdatedAt: '2026-12-06'
 hero: '../../assets/games/game-oxygen-not-included/cover.webp'
 heroAlt: "缺氧（Oxygen Not Included）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2019-07-30'
 criticRating: 85
 steamRating: 97.3
-steamReviewCount: 47242
+steamReviewCount: 47409
 languages: {"interface":["英语","简体中文","韩语","俄语"],"interfaceSource":"steam","audio":["英语","简体中文","韩语","俄语"],"audioSource":"steam","subtitles":["英语","简体中文","韩语","俄语"],"subtitlesSource":"steam"}
-version: "v 763796 Build 26935396 + DLC | Complete Bundle [Новая версия]"
-sourceUpdatedAt: "28 ноября 2026, 13:57"
+version: "v 766087 + DLC | Complete Bundle [Новая версия]"
+sourceUpdatedAt: "5 декабря 2026, 16:42"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "模拟"]
@@ -32,7 +32,7 @@ storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/a
 pcMinimum: {"os":"Windows 10 version 21H1 or later","processor":"Dual Core 2 GHz","memory":"8 GB RAM","graphics":"Intel HD 4600 (AMD or NVIDIA equivalent) DirectX 版本: 11","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i7-8700K or equivalent","memory":"16 GB RAM","graphics":"Dedicated graphic card with 2GB VRAM DirectX 版本: 11","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/1290-oxygen-not-included.html"
-descriptionParagraphs: ["在缺氧（Oxygen Not Included）中，玩家的任务是为复制人——他殖民地的居民——获取食物、水、氧气、宝贵资源和快乐。由于人类分散到了不同的地方，一半人前往了其他行星，而另一半则自称为复制人，决定踏上太空之旅，在小行星之间飞行。","披着战略外衣的最硬核生存模拟游戏——缺氧——的理念表明，维持一座属于自己的基地，并维持其中几个人的生活，是极其困难的事。我们的定居者的幸福度越低，他们抗议得就越多，工作表现和完成自身任务的能力也越差。重要的是，大多数定居者都有独特的性格。幸运的是，开发者没有做出数百名角色，而只做了十几名。","这款模拟器的真实感爆棚。例如，为了让你的人在你于开局选择的新小行星上安心生活，他们需要一座功能完备的基地。为了升级它，必须离开建筑，钻进峡谷开采矿物。此后，定居者会想要有充足储备的食物，随后还会要求一台用于休息的机器。一旦他们开始消耗掉沿途的一切，你就会有废弃物，进而引发一连串疾病。因此，在游戏中我们将解决一个问题，而它马上又会催生另一个问题。","殖民者会拥有一项在完成工作时练就的技能。例如，有人会很容易学习并制定计划；有人会轻松从事挖掘，因为使用工具对他而言并不陌生；有人则能出色地想出解决问题的创造性方案。每个人各司其职，但你必须密切关注自己定居者的膀胱充盈程度、压力和“忙碌程度”。"]
+descriptionParagraphs: ["在缺氧中，玩家的任务是为复制人（其殖民地的居民）获取食物、水、氧气、宝贵的资源和幸福。世界分散在不同的地方，因此有一半的人去了其他星球，而另一半人则自称为复制人，并决定在太空中旅行，在小行星之间飞行。","最硬核的生存模拟游戏缺氧以策略游戏的包装形式呈现，它表明，维持自己的基地以及基地中的几个人是极其困难的。我们的定居者的幸福感越低，他们就越抗议，工作和完成任务的效率就越差。重要的是，大多数居民都有自己的个性。幸运的是，开发人员没有制作几百个角色，而是只制作了十几个。","模拟器的真实性超乎想象。例如，为了让您的人在您一开始选择的新小行星上感到安心，他们需要一个功能齐全的基地。为了升级基地，您必须走出建筑物，进入峡谷开采矿物。之后，定居者会想要有“储备”的充足食物，然后会要求一辆用于休闲的汽车。一旦他们开始吞噬沿途的一切，您就会产生废物，进而导致一系列疾病。因此，在游戏中，我们将解决一个问题，而这个问题又会立即引发另一个问题。","殖民者将拥有自己的技能，这些技能将在工作过程中确定。例如，有人会很容易学习和制定计划；有人会很容易进行挖掘，因为使用工具对他来说并不陌生；有人会非常擅长提出创造性的问题解决方案。每个人都在做自己的工作，但您必须密切关注定居者的膀胱充盈情况、压力和“工作负荷”。"]
 descriptionSourceUrl: "https://byrutgame.org/1290-oxygen-not-included.html"
 tags: ["独立", "模拟", "游戏库", "3A 候选"]
 ---

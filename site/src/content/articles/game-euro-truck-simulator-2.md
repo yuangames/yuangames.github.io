@@ -1,5 +1,5 @@
 ---
-title: "欧洲卡车模拟 2"
+title: "欧洲卡车模拟2"
 subtitle: "Euro Truck Simulator 2"
 deck: "SCS Software 开发、SCS Software 发行，2012 年 10 月 12 日 发售的独立作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-01'
 contentUpdatedAt: '2026-12-06'
 hero: '../../assets/games/game-euro-truck-simulator-2/cover.webp'
-heroAlt: "欧洲卡车模拟 2（Euro Truck Simulator 2）官方封面图"
+heroAlt: "欧洲卡车模拟2（Euro Truck Simulator 2）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-euro-truck-simulator-2/logo.webp","screenshots":["../../assets/games/game-euro-truck-simulator-2/shot-1.webp","../../assets/games/game-euro-truck-simulator-2/shot-2.webp","../../assets/games/game-euro-truck-simulator-2/shot-3.webp","../../assets/games/game-euro-truck-simulator-2/shot-4.webp"],"logoAlt":"欧洲卡车模拟 2（Euro Truck Simulator 2）游戏 Logo","screenshotAlts":["欧洲卡车模拟 2（Euro Truck Simulator 2）游戏截图 1","欧洲卡车模拟 2（Euro Truck Simulator 2）游戏截图 2","欧洲卡车模拟 2（Euro Truck Simulator 2）游戏截图 3","欧洲卡车模拟 2（Euro Truck Simulator 2）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-euro-truck-simulator-2/logo.webp","screenshots":["../../assets/games/game-euro-truck-simulator-2/shot-1.webp","../../assets/games/game-euro-truck-simulator-2/shot-2.webp","../../assets/games/game-euro-truck-simulator-2/shot-3.webp","../../assets/games/game-euro-truck-simulator-2/shot-4.webp"],"logoAlt":"欧洲卡车模拟2（Euro Truck Simulator 2）游戏 Logo","screenshotAlts":["欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 1","欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 2","欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 3","欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
