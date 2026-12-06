@@ -1,16 +1,16 @@
 ---
-title: "迷途"
+title: "迷失"
 subtitle: "Stray"
 deck: "BlueTwelve Studio 开发、Annapurna Interactive 发行，2022 年 7 月 19 日 发售的冒险作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-06'
+contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-stray/cover.webp'
-heroAlt: "迷途（Stray）官方封面图"
+heroAlt: "迷失（Stray）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-stray/logo.webp","screenshots":["../../assets/games/game-stray/shot-1.webp","../../assets/games/game-stray/shot-2.webp","../../assets/games/game-stray/shot-3.webp","../../assets/games/game-stray/shot-4.webp"],"logoAlt":"迷途（Stray）游戏 Logo","screenshotAlts":["迷途（Stray）游戏截图 1","迷途（Stray）游戏截图 2","迷途（Stray）游戏截图 3","迷途（Stray）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-stray/logo.webp","screenshots":["../../assets/games/game-stray/shot-1.webp","../../assets/games/game-stray/shot-2.webp","../../assets/games/game-stray/shot-3.webp","../../assets/games/game-stray/shot-4.webp"],"logoAlt":"迷失（Stray）游戏 Logo","screenshotAlts":["迷失（Stray）游戏截图 1","迷失（Stray）游戏截图 2","迷失（Stray）游戏截图 3","迷失（Stray）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

@@ -1,16 +1,16 @@
 ---
-title: "灭明"
+title: "消逝的光芒2 人與仁之戰"
 subtitle: "Dying Light"
 deck: "Techland 开发、Techland 发行，2015 年 1 月 26 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-02'
-contentUpdatedAt: '2026-12-06'
+contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-dying-light/cover.webp'
-heroAlt: "灭明（Dying Light）官方封面图"
+heroAlt: "消逝的光芒2 人與仁之戰（Dying Light）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-dying-light/logo.webp","screenshots":["../../assets/games/game-dying-light/shot-1.webp","../../assets/games/game-dying-light/shot-2.webp","../../assets/games/game-dying-light/shot-3.webp","../../assets/games/game-dying-light/shot-4.webp"],"logoAlt":"灭明（Dying Light）游戏 Logo","screenshotAlts":["灭明（Dying Light）游戏截图 1","灭明（Dying Light）游戏截图 2","灭明（Dying Light）游戏截图 3","灭明（Dying Light）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-dying-light/logo.webp","screenshots":["../../assets/games/game-dying-light/shot-1.webp","../../assets/games/game-dying-light/shot-2.webp","../../assets/games/game-dying-light/shot-3.webp","../../assets/games/game-dying-light/shot-4.webp"],"logoAlt":"消逝的光芒2 人與仁之戰（Dying Light）游戏 Logo","screenshotAlts":["消逝的光芒2 人與仁之戰（Dying Light）游戏截图 1","消逝的光芒2 人與仁之戰（Dying Light）游戏截图 2","消逝的光芒2 人與仁之戰（Dying Light）游戏截图 3","消逝的光芒2 人與仁之戰（Dying Light）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2015-01-26'
 criticRating: 87
 steamRating: 94.3
-steamReviewCount: 90874
+steamReviewCount: 90882
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","西班牙语 - 拉丁美洲","日语","泰语","繁体中文","土耳其语","捷克语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","西班牙语 - 拉丁美洲","日语","泰语","繁体中文","土耳其语","捷克语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","西班牙语 - 拉丁美洲","日语","泰语","繁体中文","土耳其语","捷克语"],"subtitlesSource":"steam"}
 version: "v 1.55.1 + DLC - Definitive Edition [Новая версия]"
 sourceUpdatedAt: "8 июля 2026, 14:27"

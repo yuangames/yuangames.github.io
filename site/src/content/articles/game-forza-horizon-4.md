@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-06'
+contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-forza-horizon-4/cover.webp'
 heroAlt: "极限竞速：地平线 4（Forza Horizon 4）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2021-03-09'
 criticRating: null
 steamRating: 90.7
-steamReviewCount: 108692
+steamReviewCount: 108702
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语"],"subtitlesSource":"steam"}
 version: "v 1.478.564.0 + DLC - Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "9 сентября 2025, 12:51"

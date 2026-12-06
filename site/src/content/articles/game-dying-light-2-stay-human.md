@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-06'
+contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-dying-light-2-stay-human/cover.webp'
 heroAlt: "消逝的光芒2: 重装上阵版（Dying Light 2: Stay Human）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-02-03'
 criticRating: null
 steamRating: 68.8
-steamReviewCount: 26620
+steamReviewCount: 26621
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","阿拉伯语","捷克语","日语","葡萄牙语 - 葡萄牙","简体中文","繁体中文","土耳其语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","阿拉伯语","捷克语","日语","葡萄牙语 - 葡萄牙","简体中文","繁体中文","土耳其语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","阿拉伯语","捷克语","日语","葡萄牙语 - 葡萄牙","简体中文","繁体中文","土耳其语"],"subtitlesSource":"steam"}
 version: "v 1.30.3 Build 26889205 + DLC - Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "1 декабря 2026, 12:09"

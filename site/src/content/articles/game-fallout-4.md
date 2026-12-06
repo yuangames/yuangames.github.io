@@ -1,16 +1,16 @@
 ---
-title: "異塵餘生4"
+title: "辐射4"
 subtitle: "Fallout 4"
 deck: "Bethesda Game Studios 开发、Bethesda Softworks 发行，2015 年 11 月 9 日 发售的角色扮演作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-06'
+contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-fallout-4/cover.webp'
-heroAlt: "異塵餘生4（Fallout 4）官方封面图"
+heroAlt: "辐射4（Fallout 4）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-fallout-4/logo.webp","screenshots":["../../assets/games/game-fallout-4/shot-1.webp","../../assets/games/game-fallout-4/shot-2.webp","../../assets/games/game-fallout-4/shot-3.webp","../../assets/games/game-fallout-4/shot-4.webp"],"logoAlt":"異塵餘生4（Fallout 4）游戏 Logo","screenshotAlts":["異塵餘生4（Fallout 4）游戏截图 1","異塵餘生4（Fallout 4）游戏截图 2","異塵餘生4（Fallout 4）游戏截图 3","異塵餘生4（Fallout 4）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-fallout-4/logo.webp","screenshots":["../../assets/games/game-fallout-4/shot-1.webp","../../assets/games/game-fallout-4/shot-2.webp","../../assets/games/game-fallout-4/shot-3.webp","../../assets/games/game-fallout-4/shot-4.webp"],"logoAlt":"辐射4（Fallout 4）游戏 Logo","screenshotAlts":["辐射4（Fallout 4）游戏截图 1","辐射4（Fallout 4）游戏截图 2","辐射4（Fallout 4）游戏截图 3","辐射4（Fallout 4）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2015-11-09'
 criticRating: 84
 steamRating: 78.8
-steamReviewCount: 23798
+steamReviewCount: 23801
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","日语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","日语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","日语"],"subtitlesSource":"steam"}
 version: "v 1.11.240.0 / Build 24564252 | Anniversary Edition [Новая версия]"
 sourceUpdatedAt: "18 августа 2026, 19:11"
