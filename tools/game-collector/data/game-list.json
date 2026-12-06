@@ -58402,7 +58402,7 @@
       "nameCn": "我带过的最差一届",
       "nameCnSource": "steam",
       "gamerskyUrl": "https://www.gamersky.com/z/worst-class-ever/",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-06",
       "releaseDate": "2026-11-09",
       "platforms": [
         "Windows"
@@ -61822,7 +61822,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "https://www.gamersky.com/z/the-first-pixel/",
       "delisted": false,
-      "updatedAt": "2026-12-04"
+      "updatedAt": "2026-12-06"
     },
     {
       "appid": "5220670",
@@ -63139,7 +63139,7 @@
       "nameCn": "ForgeTax",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/forgetax/",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-06",
       "releaseDate": "2026-09-29",
       "platforms": [
         "Windows",
@@ -65234,7 +65234,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "https://www.gamersky.com/z/quiet-bloom/",
       "delisted": false,
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-06"
     },
     {
       "appid": "5283270",
@@ -68771,7 +68771,95 @@
       "nameCn": "Moon Sweepers",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/moon-sweepers/",
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-06",
+      "releaseDate": "2026-10-23",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 73,
+          "description": "聊天文字转语音"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 59,
+          "description": "Steam 输入 API 支持"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "delisted": false
     },
     {
       "appid": "5335560",
@@ -80344,7 +80432,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "https://www.gamersky.com/z/tidy-mall-together/",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-06"
     },
     {
       "appid": "5451660",
@@ -81536,6 +81624,72 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": "5459660",
+      "nameEn": "Stock Den",
+      "nameCn": "柑仔店后面",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-05",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 15,
+          "description": "统计数据"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-06"
     },
     {
       "appid": "5460310",
