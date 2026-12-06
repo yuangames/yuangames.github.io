@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import { gameClassification, gameRatingRows, gameSpecRows, gameLanguageRows, gameDescriptionAttribution } from '../src/lib/game-meta.ts';
 import zhCN from '../src/i18n/zh-CN.ts';
 
-test('基础资料页区分正式 3A 与 3A 候选', () => {
-  assert.equal(gameClassification({ platforms: ['PC'], isConfirmed3A: true }), 'PC · 3A');
-  assert.equal(gameClassification({ platforms: ['PC'], isConfirmed3A: false }), 'PC · 3A 候选');
+test('基础资料页只按平台显示分类，不再显示 3A 标签', () => {
+  assert.equal(gameClassification({ platforms: ['PC'], isConfirmed3A: true }), 'PC');
+  assert.equal(gameClassification({ platforms: ['PC'], isConfirmed3A: false }), 'PC');
 });
 
 test('评分行展示 Metacritic 与 Steam 数量，缺失 Metacritic 显示暂无', () => {
@@ -91,9 +91,9 @@ test('中文简介透明标注使用规格要求的原文', () => {
   assert.equal(zhCN.descriptionTranslationNotice, '简介译自 byrutgame，中文为自动翻译');
 });
 
-test('旧文章缺少确认字段时沿用标签，且不补出空分类', () => {
-  assert.equal(gameClassification({ platforms: ['PC'], tags: ['3A'] }), 'PC · 3A');
-  assert.equal(gameClassification({ platforms: ['PC'], tags: ['3A 候选'] }), 'PC · 3A 候选');
-  assert.equal(gameClassification({ platforms: ['PC'], tags: ['角色扮演'] }), undefined);
+test('旧文章缺少平台外字段时忽略 3A 标签且不补出空分类', () => {
+  assert.equal(gameClassification({ platforms: ['PC'], tags: ['3A'] }), 'PC');
+  assert.equal(gameClassification({ platforms: ['PC'], tags: ['3A 候选'] }), 'PC');
+  assert.equal(gameClassification({ platforms: ['PC'], tags: ['角色扮演'] }), 'PC');
   assert.equal(gameClassification({ platforms: ['Windows'], isConfirmed3A: true }), undefined);
 });
