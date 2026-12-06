@@ -284,6 +284,7 @@ export async function resolveGame(entry, options = {}) {
       } catch (error) {
         // 账号/余额类故障不会自愈，直接冒泡让整轮失败，避免静默产出 0 条。
         if (error.code === 'translation-provider-unavailable') throw error;
+        console.warn(`[translate] ${entry.title} 简介翻译失败：${error.code || 'translation-failed'} ${error.message}`);
         descriptionReviewReason = error.code || 'translation-failed';
       }
     }

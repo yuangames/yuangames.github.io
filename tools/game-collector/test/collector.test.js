@@ -1100,8 +1100,11 @@ test('game_desc 段落通过免费翻译接口完整翻译并保持顺序', asyn
   const translations = ['玩家探索广阔的开放世界和古老遗迹。', '第二段讲述战斗和角色成长。'];
   const result = await translateDescriptionParagraphs(source, {
     translatorUrl: 'https://api.example/get',
-    fetchImpl: async (_url, init) => {
-      requests.push(Object.fromEntries(init.body));
+    fetchImpl: async (url, init) => {
+      const params = init?.method === 'GET'
+        ? Object.fromEntries(new URL(url).searchParams)
+        : Object.fromEntries(init.body);
+      requests.push(params);
       return new Response(JSON.stringify({
         responseStatus: 200,
         responseData: { translatedText: translations[requests.length - 1] },
@@ -1121,9 +1124,11 @@ test('超长段落按免费接口查询上限分块，不静默截断', async ()
   const sizes = [];
   const result = await translateDescriptionParagraphs(source, {
     translatorUrl: 'https://api.example/get',
-    fetchImpl: async (_url, init) => {
-      const q = Object.fromEntries(init.body).q;
-      sizes.push(q.length);
+    fetchImpl: async (url, init) => {
+      const params = init?.method === 'GET'
+        ? Object.fromEntries(new URL(url).searchParams)
+        : Object.fromEntries(init.body);
+      sizes.push(params.q.length);
       return new Response(JSON.stringify({
         responseStatus: 200,
         responseData: { translatedText: '中文翻译。' },

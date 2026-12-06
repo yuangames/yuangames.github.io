@@ -51,6 +51,27 @@ async function post(url, body, headers, form, fetchImpl) {
   return response.json();
 }
 
+/** MyMemory 文档要求 GET；部分镜像/代理会丢弃 POST 表单体并报 NO QUERY SPECIFIED。 */
+async function get(url, text, source, target, fetchImpl) {
+  const endpoint = new URL(url);
+  endpoint.searchParams.set('q', text);
+  endpoint.searchParams.set('langpair', `${source}|${target}`);
+  const response = await fetchImpl(endpoint.toString(), {
+    method: 'GET',
+    signal: AbortSignal.timeout(TIMEOUT_MS),
+  });
+  if (!response.ok) {
+    if (FATAL_STATUS.has(response.status)) {
+      throw translationError(
+        'translation-provider-unavailable',
+        `免费翻译接口不可用（HTTP ${response.status}）：请检查 COLLECTOR_TRANSLATOR_URL 的额度与权限`,
+      );
+    }
+    throw new Error(`HTTP ${response.status}`);
+  }
+  return response.json();
+}
+
 /** 解析公共接口响应；MyMemory 用 responseStatus 表达额度与长度错误，HTTP 仍为 200。 */
 function readTranslatedText(data) {
   if (!data || typeof data !== 'object') throw new Error('返回内容不是 JSON 对象');
@@ -76,6 +97,7 @@ function readTranslatedText(data) {
 async function requestTranslation(text, { source, target, url = translatorUrl(), fetchImpl = fetch } = {}) {
   if (!url) throw translationError('translation-unavailable', '未配置 COLLECTOR_TRANSLATOR_URL');
   const attempts = [
+    () => get(url, text, source, target, fetchImpl).then(readTranslatedText),
     () =>
       post(
         url,
