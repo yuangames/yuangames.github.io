@@ -112,6 +112,9 @@ const DESCRIPTION_SYSTEM = [
 
 const translationError = (code, message) => Object.assign(new Error(message), { code });
 
+// 401/402/403 是账号、余额或权限问题，重试与降级都不会自愈，必须显式失败而不是静默待审。
+const FATAL_PROVIDER_STATUS = new Set([401, 402, 403]);
+
 /** 按段落切块，单段异常超长进入待审；多段长文分块翻译，不设总字数硬上限。 */
 export function chunkDescriptionParagraphs(paragraphs, maxChunkChars = 6000) {
   if (!Number.isInteger(maxChunkChars) || maxChunkChars <= 0) {
@@ -215,9 +218,18 @@ export async function translateDescriptionParagraphs(sourceParagraphs, options =
         }),
         signal: AbortSignal.timeout(config.llm.timeoutMs),
       });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      if (!response.ok) {
+        if (FATAL_PROVIDER_STATUS.has(response.status)) {
+          throw translationError(
+            'translation-provider-unavailable',
+            `简介翻译接口不可用（HTTP ${response.status}）：请检查 COLLECTOR_LLM_BASE_URL / COLLECTOR_LLM_API_KEY 的余额与权限`,
+          );
+        }
+        throw new Error(`HTTP ${response.status}`);
+      }
       data = await response.json();
     } catch (error) {
+      if (error.code === 'translation-provider-unavailable') throw error;
       throw translationError('translation-request-failed', `简介翻译请求失败：${error.message}`);
     }
     translated.push(...parseTranslation(data, chunk));

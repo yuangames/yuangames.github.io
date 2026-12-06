@@ -262,6 +262,8 @@ export async function resolveGame(entry, options = {}) {
         descriptionStatus = 'ready';
         descriptionReviewReason = '';
       } catch (error) {
+        // 账号/余额类故障不会自愈，直接冒泡让整轮失败，避免静默产出 0 条。
+        if (error.code === 'translation-provider-unavailable') throw error;
         descriptionReviewReason = error.code || 'translation-failed';
       }
     }
@@ -518,7 +520,9 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
       if (game) {
         state.pool.push(game);
         if (!publicationReady(game)) {
-          recordFailure(state, game, resolutionFailureReason(game, '资料待审'));
+          const reason = resolutionFailureReason(game, '资料待审');
+          recordFailure(state, game, reason);
+          console.warn(`[publish] ${game.nameCn} 资料待审，本轮不发布：${reason}`);
           result.failed += 1;
           if (state.abandoned[gameKey(game)]) result.abandoned += 1;
           await wait(350);
@@ -532,6 +536,7 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
         return;
       }
     } catch (error) {
+      if (error.code === 'translation-provider-unavailable') throw error;
       recordFailure(state, game ?? entry, error.message);
       result.failed += 1;
       if (state.abandoned[gameKey(game ?? entry)]) result.abandoned += 1;

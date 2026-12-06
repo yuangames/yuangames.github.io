@@ -1158,6 +1158,18 @@ test('简介翻译请求失败时进入待审而不是回退俄文', async () =>
   );
 });
 
+test('简介翻译接口返回 402 时按账号故障抛出，不降级为普通待审', async () => {
+  for (const status of [401, 402, 403]) {
+    await assert.rejects(
+      translateDescriptionParagraphs(['俄文简介。'], {
+        llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
+        fetchImpl: async () => new Response('insufficient balance', { status }),
+      }),
+      (error) => error.code === 'translation-provider-unavailable' && error.message.includes(String(status)),
+    );
+  }
+});
+
 test('模型截断或单段异常超长的简介进入待审', async () => {
   const options = {
     llm: { baseUrl: 'https://llm.example', apiKey: 'test', model: 'test-model' },
@@ -1966,6 +1978,15 @@ test('每日运行优先补偿待重试条目并在发布成功后销账', async
   assert.equal(result.retried, 1);
   assert.equal(result.added, 2);
   assert.equal(state.retry['2'], undefined);
+});
+
+test('翻译接口账号故障时整轮显式失败，不静默产出 0 新增', async () => {
+  const entry = { sourceId: '1', appid: '1', title: 'Game', detail: { releaseText: '1 января 2020' } };
+  const report = buildCandidateReport([entry], [], { today: '2026-11-29' });
+  await assert.rejects(runDaily(report, [entry], { games: {}, retry: {}, abandoned: {}, aliases: {} }, { confirmed: {}, pending: {} }, {
+    resolveGame: async () => { throw Object.assign(new Error('HTTP 402'), { code: 'translation-provider-unavailable' }); },
+    sleep: async () => {},
+  }), (error) => error.code === 'translation-provider-unavailable');
 });
 
 test('连续失败保留旧文章：暂时性失败不弃用，永久性失败第三次放弃', async () => {

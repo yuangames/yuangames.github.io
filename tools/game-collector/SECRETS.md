@@ -12,7 +12,7 @@
 | `COLLECTOR_LLM_MODEL` | 自动翻译简介时必需 | 上述接口使用的模型名称。 |
 | `COLLECTOR_TRANSLATOR_URL` | 可选 | 公共译名服务地址；留空即关闭该降级层，不影响其他中文名来源。 |
 
-`COLLECTOR_LLM_BASE_URL`、`COLLECTOR_LLM_API_KEY`、`COLLECTOR_LLM_MODEL` 必须齐备才能自动翻译 `.game_desc`。缺失时，需要新简介的条目进入待审，保留旧内容；不得回退为原创模板正文。该接口同时可作为中文译名的可选辅助层，但简介翻译不因“译名层可选”而跳过。
+`COLLECTOR_LLM_BASE_URL`、`COLLECTOR_LLM_API_KEY`、`COLLECTOR_LLM_MODEL` 必须齐备才能自动翻译 `.game_desc`。缺失时，需要新简介的条目进入待审，保留旧内容；不得回退为原创模板正文。接口返回 401/402/403（密钥失效、余额不足或权限问题）时整轮采集显式失败并触发失败通知，不静默产出 0 条。该接口同时可作为中文译名的可选辅助层，但简介翻译不因“译名层可选”而跳过。
 
 Steam 公开商店接口与官方素材不需要 API 密钥。
 
@@ -20,7 +20,7 @@ Steam 公开商店接口与官方素材不需要 API 密钥。
 
 | 名称 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIMIT` | `10` | 单轮最多新增或更新篇数；正整数。每日仍扫描 TOP 250 与配置窗口内全部列表页；已发布条目每轮刷新，未发布候选的深度解析不超过剩余额度。 |
+| `COLLECTOR_LIMIT` | `20` | 单轮最多新增或更新篇数；正整数。每日仍扫描 TOP 250 与配置窗口内全部列表页；已发布条目每轮刷新，未发布候选的深度解析不超过剩余额度。 |
 | `COLLECTOR_MAPPING_PAGES` | `3` | 每日映射扫描 Steam 发售列表的页数（单页 100 条）。 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | `200` | 单周回补条目上限。 |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | `20` | 单轮补齐游民条目英文名的上限。 |
