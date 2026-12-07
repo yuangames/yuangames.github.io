@@ -1,5 +1,5 @@
 ---
-title: "迷失"
+title: "流浪"
 subtitle: "Stray"
 deck: "BlueTwelve Studio 开发、Annapurna Interactive 发行，2022 年 7 月 19 日 发售的冒险作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-01'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-stray/cover.webp'
-heroAlt: "迷失（Stray）官方封面图"
+heroAlt: "流浪（Stray）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-stray/logo.webp","screenshots":["../../assets/games/game-stray/shot-1.webp","../../assets/games/game-stray/shot-2.webp","../../assets/games/game-stray/shot-3.webp","../../assets/games/game-stray/shot-4.webp"],"logoAlt":"迷失（Stray）游戏 Logo","screenshotAlts":["迷失（Stray）游戏截图 1","迷失（Stray）游戏截图 2","迷失（Stray）游戏截图 3","迷失（Stray）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-stray/logo.webp","screenshots":["../../assets/games/game-stray/shot-1.webp","../../assets/games/game-stray/shot-2.webp","../../assets/games/game-stray/shot-3.webp","../../assets/games/game-stray/shot-4.webp"],"logoAlt":"流浪（Stray）游戏 Logo","screenshotAlts":["流浪（Stray）游戏截图 1","流浪（Stray）游戏截图 2","流浪（Stray）游戏截图 3","流浪（Stray）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-07-19'
 criticRating: 82
 steamRating: 93.7
-steamReviewCount: 14191
+steamReviewCount: 14192
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语","荷兰语","葡萄牙语 - 葡萄牙"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语","荷兰语","葡萄牙语 - 葡萄牙"],"subtitlesSource":"steam"}
 version: "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]"
 sourceUpdatedAt: "16 августа 2023, 15:54"

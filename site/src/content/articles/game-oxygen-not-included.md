@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2019-07-30'
 criticRating: 85
 steamRating: 97.3
-steamReviewCount: 47422
+steamReviewCount: 47425
 languages: {"interface":["英语","简体中文","韩语","俄语"],"interfaceSource":"steam","audio":["英语","简体中文","韩语","俄语"],"audioSource":"steam","subtitles":["英语","简体中文","韩语","俄语"],"subtitlesSource":"steam"}
 version: "v 766087 + DLC | Complete Bundle [Новая версия]"
 sourceUpdatedAt: "5 декабря 2026, 16:42"

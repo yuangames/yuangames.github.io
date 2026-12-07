@@ -813,6 +813,4079 @@
       "publishedAt": "2026-12-01",
       "retries": 0,
       "abandonedReason": null
+    },
+    "game-fallout-4|215588": {
+      "slug": "mod-fallout-4-215588",
+      "title": "新维加斯技能系统 （更新）",
+      "modAuthor": "yoyoma3010",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/215588"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_c2cb7948fcdf69f1bbb665d58734b6dd.zip",
+          "size": "2.69MB",
+          "version": "2.26"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/22944021_68f2cc6fec8921f8504000cd2ad8b357.zip",
+          "size": "2.69MB",
+          "version": "2.25"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261009124101_69779.zip",
+          "size": "2.67MB",
+          "version": "2.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260912111831_20805.zip",
+          "size": "2.77MB",
+          "version": "2.0.5"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260907100724_10749.zip",
+          "size": "2.78MB",
+          "version": "2.0.4"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202608/_20260828100206_87071.7z",
+          "size": "2.62MB",
+          "version": "2.0.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202608/_20260825104916_57747.zip",
+          "size": "2.72MB",
+          "version": "2.0.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202501/22944021_20250113222119_84186.zip",
+          "size": "2.68MB",
+          "version": "1.0.4"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6a8d01900296e.png",
+      "hash": "0bdfb8786d4bda2d8bc51ed85f8ff8c02daf0568a1a44d41568ea59a4f372803",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|203606": {
+      "slug": "mod-fallout-4-203606",
+      "title": "寂静岭 - 辐射4恐怖大修（更新）",
+      "modAuthor": "Mangaclub",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/203606"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_90c7766dd425c8081ce707726f6d8113.zip",
+          "size": "829.35MB",
+          "version": "8.05"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/22944021_70b93e35704349b2ffe6ba35f08e5153.zip",
+          "size": "829.32MB",
+          "version": "8.04"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202605/_20260512130133_67362.zip",
+          "size": "633.28MB",
+          "version": "7.05"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202312/22944021_20231203215033_85079.zip",
+          "size": "629.74MB",
+          "version": "7.04"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6546570beaf47.jpg",
+      "hash": "e6ef9391108db5928f667c358b58c13da01ad40d5ea4512cab1b171c37394b2c",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-red-dead-redemption-2|253286": {
+      "slug": "mod-red-dead-redemption-2-253286",
+      "title": "荒野大镖客2：西部拓展",
+      "modAuthor": "goddamn",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/253286"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/36255795_39d39a4959dfd27aa6c56999bc915773.zip",
+          "size": "19.65MB",
+          "version": "2026稳定版"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘下载",
+          "url": "https://pan.baidu.com/s/1_XY4QhK-uCZiGHVmE85cVg?pwd=2585",
+          "code": "2585",
+          "size": "2GB",
+          "version": "2026稳定版"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_69fdf2c5d7ba1.png",
+      "hash": "15147d40bff9455a426ec8cc046035eed28593ad43d55f66c75e3340472e899b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|206234": {
+      "slug": "mod-fallout-4-206234",
+      "title": "联邦随机遭遇包（更新）",
+      "modAuthor": "Glitchfinder",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/206234"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_4cdd174f656fa4363f9597067121996a.zip",
+          "size": "9.31MB",
+          "version": "1.04"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_89cc73210c1b1e1416916132a23352d4.zip",
+          "size": "9.22MB",
+          "version": "1.04"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202608/_20260803095019_69226.zip",
+          "size": "9.31MB",
+          "version": "1.03"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202608/_20260803095019_25238.zip",
+          "size": "9.22MB",
+          "version": "1.03"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202604/_20260424092803_44087.zip",
+          "size": "9.31MB",
+          "version": "1.02"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202604/_20260424092803_87998.zip",
+          "size": "9.22MB",
+          "version": "1.02"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202402/22944021_20240204224650_62882.zip",
+          "size": "1.96MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_65bfa26e6bcbb.jpg",
+      "hash": "e0a7895c31eb217c8dfd8dcc24f35f86262d5693a2396d8c53d23c75419e3fe0",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|258760": {
+      "slug": "mod-fallout-4-258760",
+      "title": "自定义升频 - DLSS 5 FSR XeSS FG 全 ENB 支持（更新）",
+      "modAuthor": "jarari",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/258760"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_cb6f3dec17a339570467afdc7e705321.7z",
+          "size": "263.46MB",
+          "version": "1.8.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261010100101_71134.7z",
+          "size": "191.11MB",
+          "version": "1.72"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260923115131_70613.7z",
+          "size": "191.05MB",
+          "version": "1.7"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260917213545_38748.7z",
+          "size": "155.25MB",
+          "version": "1.65"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260912095048_60619.7z",
+          "size": "153.63MB",
+          "version": "1.63"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260911122906_44196.7z",
+          "size": "153.73MB",
+          "version": "1.62"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260910093929_33932.7z",
+          "size": "153.68MB",
+          "version": "1.61"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260909104610_75078.7z",
+          "size": "153.68MB",
+          "version": "1.6"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6aa0b9f9c3bc3.png",
+      "hash": "f9c401dc813841c5cb2556047e4d86c32d46311a5bfa94b93f9bb311dc8213f7",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|209954": {
+      "slug": "mod-fallout-4-209954",
+      "title": "88号避难所基本要素（更新）",
+      "modAuthor": "sethnorris23",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/209954"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_1b6e6f642a22ea3a21feb7c79e5dc030.zip",
+          "size": "2.07MB",
+          "version": "1.2.2.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202405/22944021_20240521225331_11623.zip",
+          "size": "63.69MB",
+          "version": "1.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250713221340_58757.zip",
+          "size": "36.91MB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250713221046_74305.rar",
+          "size": "17.22MB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250713221041_30556.rar",
+          "size": "10.56MB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250715225207_97708.zip",
+          "size": "36.91MB",
+          "version": "1.2.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250715225151_69841.rar",
+          "size": "17.22MB",
+          "version": "1.2.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250715225142_52566.rar",
+          "size": "10.56MB",
+          "version": "1.2.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250717221018_43342.zip",
+          "size": "36.92MB",
+          "version": "1.2.2.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250717220823_55488.rar",
+          "size": "17.22MB",
+          "version": "1.2.2.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/22944021_20250717220749_88143.rar",
+          "size": "10.56MB",
+          "version": "1.2.2.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_664cb2b20def9.jpg",
+      "hash": "57674d6fc46bb7957a67c1585c3f034f8ea2871d3991b004a8c26e4c2e494bee",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262294": {
+      "slug": "mod-stellar-blade-262294",
+      "title": "完全可定制的Raven",
+      "modAuthor": "njcdshucidhscuibsd",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262294"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_729a159950c45a307b603857c7887bea.zip",
+          "size": "12.41KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD427a24fba681cb9097ab1edcb6c66aff.png",
+      "hash": "4aabcfa19779555ccb37008ff82ae86cf6de01dfc92baa84fd892c154e29378d",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-hollow-knight-silksong|262255": {
+      "slug": "mod-hollow-knight-silksong-262255",
+      "title": "长椅传送（BenchWarp）",
+      "modAuthor": "浮生真君",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262255"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/40122570_b45c7fd132a09c27ea88b26acb9d901b.zip",
+          "size": "16.39MB",
+          "version": "0.8.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/40122570_7d2de3b17d6f2dc208defcf483432182.zip",
+          "size": "16.39MB",
+          "version": "0.8.0"
+        }
+      ],
+      "cover": "",
+      "hash": "e682bc1a4887d3af908f16b3cbafad8cc294c8ec974bffc3cba32b58b9eed664",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262286": {
+      "slug": "mod-stellar-blade-262286",
+      "title": "黑魔伤替换伊芙武器外观cns",
+      "modAuthor": "wyanzu",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262286"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22417036_41b4bb929967d35e27d44a494e7673e2.zip",
+          "size": "15.32MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD7eea3270c3cb4b49e1b9725f960203be.png",
+      "hash": "87294a75d4b4a22ef2b6ac7fc04a7ecbfc5f46cff2764466e1b513ef2e01a00a",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262263": {
+      "slug": "mod-stellar-blade-262263",
+      "title": "少女套装",
+      "modAuthor": "EldenEddy",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262263"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_d952280e9755abda5835a0c8ba6c11f1.zip",
+          "size": "79.20MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD8d4e910cc97849c4887066a48630b5c4.png",
+      "hash": "b2e03b0a42521c5879539b9cfd0b253ad72c42e02ada105383ac8efe71aced62",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-hollow-knight-silksong|262254": {
+      "slug": "mod-hollow-knight-silksong-262254",
+      "title": "地图长椅传送（Map Bench Warp）",
+      "modAuthor": "浮生真君",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262254"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/40122570_c692bd690bdb9f43f34e86006383f90e.zip",
+          "size": "59.28KB",
+          "version": "0.1.0"
+        }
+      ],
+      "cover": "",
+      "hash": "83be85ee29bda12f7f1e5b48fc24e50da64d062b5dad0366e77c0cd7c4c29894",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262235": {
+      "slug": "mod-stellar-blade-262235",
+      "title": "Stellar衣橱-服装经理",
+      "modAuthor": "SchizoEffective",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262235"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_187959dda4d8286c6457b4abb0be5fba.zip",
+          "size": "1.38MB",
+          "version": "0.1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODb33547a8dfe56e7f29e942f4512a765d.png",
+      "hash": "b3118056f65456d8213725915561364dd5841c64f4552183d5a280e3116d2fe1",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262234": {
+      "slug": "mod-stellar-blade-262234",
+      "title": "发光的Blood Edge",
+      "modAuthor": "KTPixelWorks",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262234"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_987df1e2bc490a4ac10de0921fb207f6.zip",
+          "size": "1.34MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD1f6b2c96953e535e1896a353e7a6ac4f.png",
+      "hash": "a3652bd7b8729ceeb8b634e0a3701426a38b0db4d1e4e3527ab4ddb553956535",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|259211": {
+      "slug": "mod-fallout-4-259211",
+      "title": "真实反射 - 镜子（更新）",
+      "modAuthor": "Asciim0v",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/259211"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_3bf74cef7a3a7ee4c1da3a5e55a641a4.zip",
+          "size": "2.13MB",
+          "version": "1.3"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261006095439_58066.zip",
+          "size": "1.98MB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261006095429_89652.zip",
+          "size": "194.96KB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260925100536_54727.7z",
+          "size": "8.19MB",
+          "version": "1.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260924105745_19635.zip",
+          "size": "1.91MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6ab49128dee37.png",
+      "hash": "a968cba8e4dc7edcb015a13799814a4645513d46883b9d988ced5ee7621dcbc6",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262230": {
+      "slug": "mod-fallout-4-262230",
+      "title": "滑行与闪避 - 又一个没有F4SE的闪避模组",
+      "modAuthor": "cyan49",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262230"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_889e37e4dc465ee62d4d710828c88df9.zip",
+          "size": "191.63KB",
+          "version": "1.5"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD04a973f3d97afb3c0569ae13ba926bab.png",
+      "hash": "92c0d102cf90c08788836e10adbefe18ef7907387e8380d11d20b74612a8b73c",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|259457": {
+      "slug": "mod-fallout-4-259457",
+      "title": "Maya - 女性自定义种族预设（更新）",
+      "modAuthor": "lomocon",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/259457"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_994c27352c730a3afd613086eeb44bc6.zip",
+          "size": "40.00MB",
+          "version": "1.51"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261006110806_85926.zip",
+          "size": "40.00MB",
+          "version": "1.4"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘下载",
+          "url": "https://pan.baidu.com/s/1kjWdc9ICwl-prVAbcILxfQ",
+          "code": "6qcf",
+          "size": "400.23MB",
+          "version": "1.5"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6ac461358a914.png",
+      "hash": "130d4c2a2bd8998a63d40480fc5d3698c82ba90756b143231b5dbae9cd151c3b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262228": {
+      "slug": "mod-fallout-4-262228",
+      "title": "GR-V7脉冲与合成中继手雷替换（1K - 2K）",
+      "modAuthor": "Sano0000",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262228"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_a579c28fe5e647d7999036a1f269a035.7z",
+          "size": "11.88MB",
+          "version": "1.0.18"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_5e768a7150108943fd3cd311e6eca1d6.7z",
+          "size": "2.36MB",
+          "version": "1.0.18"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD6ab758cf9fe87e17562dfc8fdd8b788c.png",
+      "hash": "3f2cd54614f15341d770e1986324336576689fc4781fe6f47e58dd26a3f4e04d",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|205878": {
+      "slug": "mod-fallout-4-205878",
+      "title": "改进的核子世界掠夺者帮派（更新）",
+      "modAuthor": "Warsaw2135",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/205878"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_4faa844fc6db8bc403e57545f2af260b.zip",
+          "size": "25.54MB",
+          "version": "2.1.1-1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202607/_20260728111439_52599.zip",
+          "size": "25.54MB",
+          "version": "2.1.0"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202604/_20260417092928_53699.zip",
+          "size": "25.33MB",
+          "version": "2.0.4"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202510/_20251019233135_21539.zip",
+          "size": "25.33MB",
+          "version": "2.0.3"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202502/22944021_20250215093716_23435.zip",
+          "size": "22.97MB",
+          "version": "1.1.8-1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202504/22944021_20250407222513_43508.zip",
+          "size": "25.09MB",
+          "version": "2.0.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202505/22944021_20250511223653_18935.zip",
+          "size": "25.10MB",
+          "version": "2.0.1-1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202506/22944021_20250615204417_28109.zip",
+          "size": "25.10MB",
+          "version": "2.0.2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_65ae7d9184a12.jpg",
+      "hash": "d6d5370ce5a13eb9ce2d56f76300857c2490b24e384e7e6bdf72b01047ec4fb7",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262227": {
+      "slug": "mod-fallout-4-262227",
+      "title": "MW2022 - 马林 1895（洛克伍德 MK2）现代化杠杆式步枪（更新）",
+      "modAuthor": "BlueeeenMoonEater",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262227"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/1225643_9240ab7365b14bf8d242604bca462e3a.7z",
+          "size": "527.40MB",
+          "version": "v1.3"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/1225643_bbda1b720cdad143874a368f663b0caa.7z",
+          "size": "527.37MB",
+          "version": "v1.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODe85afd5f9ab0431d7e79652b9e9973f7.png",
+      "hash": "e13ef54913b37c9f0311701bc140ad55aae445900e2a673706665b97f72dbfdc",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262226": {
+      "slug": "mod-fallout-4-262226",
+      "title": "喷气背包防坠制动器",
+      "modAuthor": "Quoteproxy",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262226"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/1225643_507097a74d618021ee0c45d76de06c08.7z",
+          "size": "165.33KB",
+          "version": "v1.1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODa5356ede2fb9e79b5e65cbd4dd55b488.png",
+      "hash": "0374fa3f5561f07d9c1b53c36d57d5b5bc2f64b7b665708071c8a77ef22e7203",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262224": {
+      "slug": "mod-fallout-4-262224",
+      "title": "翼装",
+      "modAuthor": "Likipufenger",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262224"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/1225643_97e1bd7106dca4bc937339765e38222d.rar",
+          "size": "67.84MB",
+          "version": "v0.6"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD415abd01b58dda3a0cc8dd98fc6f9e78.png",
+      "hash": "a963f35f611dec2126e1b685217ea33c716105618e5618c2bd489cdc31773f2a",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|261295": {
+      "slug": "mod-fallout-4-261295",
+      "title": "FIS 分拣机（更新）",
+      "modAuthor": "MrBeard8",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261295"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/1225643_7dfcf768b52583ed1ebe99a1ffd9821d.zip",
+          "size": "259.82KB",
+          "version": "v1.8.3"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/1225643_57dc18126d8f721ab5997ae19822acd7.zip",
+          "size": "121.40KB",
+          "version": "v1.4.4"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202611/MODe749d714b741894ec936075f3c2a3d4d.png",
+      "hash": "7e3d55a86d401979328aa89b78fc811d6583d0ff418214abb2f24f473a94ee4f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262206": {
+      "slug": "mod-stellar-blade-262206",
+      "title": "Mod配置菜单-框架",
+      "modAuthor": "Milyc",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262206"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_25514ac6491397063e6360b0f2480ec6.zip",
+          "size": "152.29KB",
+          "version": "0.1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD811331044a9d33f3da40b528f1171afb.png",
+      "hash": "3e6ba48127ece7bf3cf039d9df8849e22c4afce702f9f2b6c1af98d4a5f363d8",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262205": {
+      "slug": "mod-stellar-blade-262205",
+      "title": "眼睛和头部追踪",
+      "modAuthor": "Yukikasa",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262205"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_fae1d4c37daede266edcf34e679fce00.zip",
+          "size": "377.63KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD31cd84f927b4566627750f406f40fe60.png",
+      "hash": "30142db84d595e034d0845cabf4718248193e3b2214f69c5e140fffebf729488",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262174": {
+      "slug": "mod-fallout-4-262174",
+      "title": "Once Human发型包 - FSMP",
+      "modAuthor": "popsiclefishie",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262174"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_6409923c54489d1aed03ce92e9079c02.zip",
+          "size": "27.53MB",
+          "version": "2.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD13249a3d6bcc200558e3a2793bbbcb7d.png",
+      "hash": "5c7eee9f7a0c14c23b1d73fbb8a2ac314daa59ec1326efd62eb637629abf3001",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262168": {
+      "slug": "mod-fallout-4-262168",
+      "title": "MadGax的霓虹之夜",
+      "modAuthor": "MadGax",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262168"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_0b20c978c09566d4a77add2fdfced086.zip",
+          "size": "745.97KB",
+          "version": "2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD3eac3b14a1fa155b34449b09a191ea03.png",
+      "hash": "661684e7e6766200146f6daa320ee15da5a5c3f6ca39dc698b11c90596ddb09a",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262167": {
+      "slug": "mod-fallout-4-262167",
+      "title": "76地图（BETA）",
+      "modAuthor": "BerryDangerous",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262167"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_b265a37730d63422f5e7b7389f39c33f.zip",
+          "size": "4.14MB",
+          "version": "0.9.13"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD69d6afa5787eb76d715472a60dedb342.png",
+      "hash": "b2410329d1158df974d906b30d4aea4fa56ef8b1f5ce103c71832654a8604799",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262166": {
+      "slug": "mod-fallout-4-262166",
+      "title": "真实视频",
+      "modAuthor": "EvoDube",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262166"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_08a5ae13f3888b741faa9d666dee66f6.rar",
+          "size": "5.05MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD571dc4fec09c1f08ecda229936621e1e.png",
+      "hash": "9d8351418b675b2415183d317844c6a5a8c79382d6aa355032c5743dd1bb0f7b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262165": {
+      "slug": "mod-fallout-4-262165",
+      "title": "13号避难所编年史 - 辐射1在辐射4中的重现",
+      "modAuthor": "jesusconde",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262165"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_adcb3cc275e935aaadf75d5be07d776a.zip",
+          "size": "181.34MB",
+          "version": "2.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD6163bf44bbc93c243fd3080cb83bfb3e.png",
+      "hash": "5c23d342d2e95aab7b392e717e8ad8bc26783ee5592e640c1e1a6e5ce241591c",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262163": {
+      "slug": "mod-stellar-blade-262163",
+      "title": "白色罪恶（4个服装级别）-CNS",
+      "modAuthor": "rakuyos2",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262163"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_8c568a37c534c9aab07a82dc109542ce.zip",
+          "size": "57.13MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD1878598e17de9e8264c63a4f49ae3b47.png",
+      "hash": "579009998ea8428cef39f22842da6a09f453b15cf0f70ea9e4b6b7654dda8a24",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262162": {
+      "slug": "mod-stellar-blade-262162",
+      "title": "Novesky N4（无人机更换）",
+      "modAuthor": "ROKDSOG",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262162"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "网盘下载",
+          "url": "https://www.nexusmods.com/stellarblade/mods/4249?tab=files&file_id=18902",
+          "size": "250MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD1cf77b89bf53fca5aa99de99f1d7df28.png",
+      "hash": "5c5e11d2b9c382d2923f867a54fee9e65ac33f62a809cc4af437da8923349ed4",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262159": {
+      "slug": "mod-fallout-4-262159",
+      "title": "头部与身体颜色匹配",
+      "modAuthor": "mrtony",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262159"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_378d86b094a9e9537b8a90b86fd333f2.zip",
+          "size": "342.24KB",
+          "version": "1.1.2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD953e5d03cb1d9a6d34aa22c0a3532e15.png",
+      "hash": "5b4a694ef0c39e2f0bfbb03d95d7a52ee45dd62c12a30d037109112f7fe305c9",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262146": {
+      "slug": "mod-stellar-blade-262146",
+      "title": "荒原-大沙漠敌人随机化",
+      "modAuthor": "KYD88",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262146"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_4eb69313c7ef434d5883d1229192c5af.zip",
+          "size": "358.53KB",
+          "version": "V27"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD9efc13d18f74e25e7f42c9afc6765cb5.png",
+      "hash": "86579be895c70de02a8da397298600bc39c2ec4c03efb7e76f51554c6b1ba3a6",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262144": {
+      "slug": "mod-stellar-blade-262144",
+      "title": "Arche Age-Lordly Iceraven长袍（CNS）",
+      "modAuthor": "AlomX",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262144"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_58a3910c9ffb9d7ac12b685314426a63.rar",
+          "size": "40.54MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODeb57b836645e27cd92a18b3f9eacc28b.png",
+      "hash": "e08829b11ea20ff4ae2f549acffe5729902d0ba9400e136f6dffccdae1b370eb",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262321": {
+      "slug": "mod-fallout-4-262321",
+      "title": "LooksMenu搜索",
+      "modAuthor": "JohnDongSilvers",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262321"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_607a620de7e815832818dc7197d3566f.zip",
+          "size": "297.18KB",
+          "version": "1.3"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD0af714ff4990f29cdda2027abff6faa7.png",
+      "hash": "a266e44757eebaac2836297d272e64dc1457f422ef6422f4675fa7d2f7deb67b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|217971": {
+      "slug": "mod-fallout-4-217971",
+      "title": "服装工作台（更新）",
+      "modAuthor": "Exoclyps",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/217971"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_4a9fccb3c8928cc5ebcae7dc378b063b.7z",
+          "size": "397.38KB",
+          "version": "1.0.4"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202503/22944021_20250307235700_16740.7z",
+          "size": "397.00KB",
+          "version": "1.0.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_67c712016bae3.jpg",
+      "hash": "1b01c4866ecd3ecb13aed323f8979307ec4f2ba923e0ec259459f1cc8fe83c67",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262320": {
+      "slug": "mod-fallout-4-262320",
+      "title": "小小妖精",
+      "modAuthor": "wally321654",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262320"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_80423fda1d1e96b23db5911f64635809.7z",
+          "size": "2.54KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD8db056e06c4fbcf22f7124de10037165.png",
+      "hash": "fa7ccb7fd45e078338efe39d3bdb17671a4a5d8875ffb67a8a6330a532cba813",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262318": {
+      "slug": "mod-fallout-4-262318",
+      "title": "ZP的原版天气重做",
+      "modAuthor": "zlostnypopolnik",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262318"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_7dd8b46c8dc50ac706c9b9ff88c65023.zip",
+          "size": "20.23MB",
+          "version": "13a"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_2ae985b8795b73bb7fe5236b4126f213.zip",
+          "size": "19.20MB",
+          "version": "13a"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_53b7fa1854a947eb3131ecfdcc523f38.zip",
+          "size": "28.63KB",
+          "version": "13a"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODd2ecf03a6ee2707bc380ed613f04e766.png",
+      "hash": "1f00076fca6a60884e9173f6a61bc82500009e873c3e4f3ea97fddf4f65ce142",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262317": {
+      "slug": "mod-fallout-4-262317",
+      "title": "真实第三人称 - F4SE",
+      "modAuthor": "GetRektOG",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262317"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_56dd7947e24000e215079cfd897953ea.zip",
+          "size": "604.63KB",
+          "version": "1.4.5"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD54414a770fe81d96007142e6ba5bafc6.png",
+      "hash": "0c19cbf760fb4e35fcae6d3e93e8b8fc618a56264dd94888ef92496ae3d35dde",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262316": {
+      "slug": "mod-fallout-4-262316",
+      "title": "Trepang2抓取",
+      "modAuthor": "80x08",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262316"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_9342f089fe70ab7335ba3c013ea21068.zip",
+          "size": "410.22KB",
+          "version": "1.0.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODaa082d37838a90810399fac9c672e465.png",
+      "hash": "b4ce226d97cbbf4f561b79218ec70c9ae687136f8dfa38aefd38879b2ac41f74",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262315": {
+      "slug": "mod-fallout-4-262315",
+      "title": "Looksmenu镜头",
+      "modAuthor": "Mikey4300",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262315"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_ec1fe3a8a8152a77ed78ca28d72b263f.zip",
+          "size": "34.97KB",
+          "version": "1.4.5"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD1155236b400d0aa43b4afb1ab03afebc.png",
+      "hash": "78dc8f75f658928b4c336f320193eeabe5359a84afc91f70cf76145498854cee",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262314": {
+      "slug": "mod-fallout-4-262314",
+      "title": "eXofied芳邻镇",
+      "modAuthor": "Exoclyps",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262314"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_aec00020052ac920fa2b6475372fffd4.7z",
+          "size": "26.42MB",
+          "version": "1.1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD10684b721f42dd4577e6aa66ee73724f.png",
+      "hash": "2af8f7e6c3865d0d764bff08c404d35f287b8600b5af8c2e9befa4b320fe5b47",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|257807": {
+      "slug": "mod-fallout-4-257807",
+      "title": "Tint Fix （更新）",
+      "modAuthor": "MasterShrew",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/257807"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_1da831017473f89f621634547273f31f.zip",
+          "size": "424.51KB",
+          "version": "1.6"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260908110913_27299.zip",
+          "size": "419.70KB",
+          "version": "1.5"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202608/_20260831105607_47959.zip",
+          "size": "418.71KB",
+          "version": "1.4"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202608/_20260827110726_28224.zip",
+          "size": "417.43KB",
+          "version": "1.2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6a8fa99e85f1d.png",
+      "hash": "01050d530fde132735b14b65bbf12028027fcc7da97284782d6cd9606fcd5f06",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262313": {
+      "slug": "mod-fallout-4-262313",
+      "title": "首都废土破片手雷替换（1K - 2K）",
+      "modAuthor": "Sano0000",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262313"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_ad5dbb9a8d581657999c18f63b116d0c.7z",
+          "size": "5.26MB",
+          "version": "1.0.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_d02748fcbdbad97450b8eb78eea40fae.7z",
+          "size": "783.83KB",
+          "version": "1.0.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD4d593818cc6eac95286142830e811138.png",
+      "hash": "64a9b1d475546f9cf8eed406da592098f7b8186b22f3e0db6d5e2d901d62869c",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-red-dead-redemption-2|259731": {
+      "slug": "mod-red-dead-redemption-2-259731",
+      "title": "荒野大镖客2（纯净中文版）+修改器+整合包",
+      "modAuthor": "R",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/259731"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/7715845_8b47cc75a868a9bf8ec5b949178ab460.zip",
+          "size": "408B",
+          "version": "v1491.50"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202610/MODac222fe4c7d397591aa403738335b44d.png",
+      "hash": "912cc786fdf9ac5dafee23b9677d27641fb2b7b0918022bc5b1fd8ae049bb30a",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|210453": {
+      "slug": "mod-fallout-4-210453",
+      "title": "军用步枪 - 非官方更新 - STS修复（更新）",
+      "modAuthor": "STR4NGERxD4NGER",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/210453"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_38c8d108af1c60f6744af149aa98f1e6.rar",
+          "size": "1.13KB",
+          "version": "2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_7e6555e49569882daf7853bd9580d2d3.rar",
+          "size": "1.22KB",
+          "version": "2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202406/22944021_20240609215853_62688.rar",
+          "size": "1.11KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6665b40e31da9.jpg",
+      "hash": "1f0fddc4352361c470b73b8e7f9047ab74b4e36a27a0651786d2c8e459e809ef",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262229": {
+      "slug": "mod-fallout-4-262229",
+      "title": "动态布娃娃系统",
+      "modAuthor": "80x08",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262229"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_31d24990d219a83ca9d9ed9e9e2cec1c.zip",
+          "size": "554.94KB",
+          "version": "1.3.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODdb932f6c50d2af8b04457889e36b8a2f.png",
+      "hash": "ecda63d76755bbf1c6d093c35ce275737c9f675b72f8a29ca978d141427fed98",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262225": {
+      "slug": "mod-fallout-4-262225",
+      "title": "Kortex - 通用染料系统（更新）",
+      "modAuthor": "ItsKortex",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262225"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/1225643_d2855a9192c0788b50a59b6fc7764744.zip",
+          "size": "97.13MB",
+          "version": "v0.8.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD13c43e492e6723c83253efaa49ee3bcb.png",
+      "hash": "7504ef250d6fbe4f35e3bde01d189178f6e3041b0705249527af02ae3d2b7418",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262215": {
+      "slug": "mod-stellar-blade-262215",
+      "title": "伊芙午夜杀手",
+      "modAuthor": "Dekod",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262215"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/37084504_3b277b24bfe5bdf4910226e7a72ac1ce.rar",
+          "size": "202.68KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD15cfba3078eae10330fe450bdf9e600e.png",
+      "hash": "0299e2839ebbcb7af43c4352f5d6e64070a1c8b2c849bd4ff0b18ea7af036e96",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262212": {
+      "slug": "mod-fallout-4-262212",
+      "title": "同伴感知战斗增强",
+      "modAuthor": "huangx001033",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262212"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/1225643_5d14fcc5b7a23ac4c23bdaf085d5d74f.zip",
+          "size": "157.76KB",
+          "version": "v1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODf7437d765867cbb1ae536c94d0587043.png",
+      "hash": "eb960480b17af5cf3c7398bffe96fdd76ce331bda00999a18b76e09f0d5a2eba",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262194": {
+      "slug": "mod-fallout-4-262194",
+      "title": "更快的归档",
+      "modAuthor": "Asciim0v",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262194"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_e150ab6785a3a56e363d5e1c38f17047.7z",
+          "size": "2.64MB",
+          "version": "1.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD710f7eb78e9a0e95ac0651a8cd9efa89.png",
+      "hash": "824a7b0d2c6413d4a25391c6fcef9eb96e5ef4391bccd08274fd730e1451d89c",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262164": {
+      "slug": "mod-stellar-blade-262164",
+      "title": "控制超级冲刺",
+      "modAuthor": "xMrMisterX",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262164"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_0f2df59c4451a5c936546df9ca95543c.zip",
+          "size": "2.59KB",
+          "version": "0.9"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD65e06be9fec4c5761ca9f7662d13d4ee.png",
+      "hash": "6a2034674d29a456a9419a20ed5b734debe764e9e25b11f450d249c146ee10df",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|262145": {
+      "slug": "mod-stellar-blade-262145",
+      "title": "简化版仲夏爱丽丝",
+      "modAuthor": "VikingOneSoul",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262145"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_7d079e2c689e54f25c021ae96d0e0420.7z",
+          "size": "16.77MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD316bdac490e47301a5e1dedf7b9ffb57.png",
+      "hash": "1899cfc024624216aa2485bf054b8693b284c3993f91f15390097e267256d58d",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-euro-truck-simulator-2|248592": {
+      "slug": "mod-euro-truck-simulator-2-248592",
+      "title": "欧卡2 帕萨特小车mod",
+      "modAuthor": "GodBeCrazy",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/248592"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "网盘下载",
+          "url": "https://pan.baidu.com/s/1VSOeaEtbwAoSfzgGCiXCyA?pwd=1wh3",
+          "code": "1wh3",
+          "size": "200",
+          "version": "1.62"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6946d0fb269d8.png",
+      "hash": "113ac2f8b551927b15e126e7ae3047d1e2143dc357b7c46486c1a9c095d7854d",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-red-dead-redemption-2|262139": {
+      "slug": "mod-red-dead-redemption-2-262139",
+      "title": "禁止打开挎包时自动收枪",
+      "modAuthor": "ZzivV",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262139"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/31109493_f54f5764c5bf594b379539b4feb64c1f.zip",
+          "size": "17.70KB",
+          "version": "1.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD099134f7f31887e1cfc1593af43cf6c9.png",
+      "hash": "dcd3bf7ac9ba19e20e47375c92bd9481ac769239573ee3329492a4ee897d1e60",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-red-dead-redemption-2|261491": {
+      "slug": "mod-red-dead-redemption-2-261491",
+      "title": "终极搜刮战利品过滤器",
+      "modAuthor": "ZzivV",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261491"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/31109493_d77ab7a715c0a84a4d8fdd4fdb82ebb1.zip",
+          "size": "68.17KB",
+          "version": "1.3"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/31109493_9db6afb6c1d8a3581713e4a05b89ffde.7z",
+          "size": "55.50KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202611/MODe361b0069685e28e5c1444c43bbc11c2.png",
+      "hash": "a849552d8c47643700ec7ddf226ce2836f1f48f0f4cb626b4ada7135196bb355",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-red-dead-redemption-2|261410": {
+      "slug": "mod-red-dead-redemption-2-261410",
+      "title": "降低马匹排泄欲望（包括狗）",
+      "modAuthor": "ZzivV",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261410"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/31109493_e357bd7eebc5f26c68e2a677d7e0b8bc.zip",
+          "size": "54.51KB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/31109493_7c18b79d1f0bde6fd6713a1e40f45fb0.zip",
+          "size": "42.72KB",
+          "version": "1.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202611/MODbcc46a3ab9234e0ca145600a940ad4c7.png",
+      "hash": "b447e6a26668480d5744f4619767213fdb7c42108b184bfc02b5559b3f5f9930",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-red-dead-redemption-2|261406": {
+      "slug": "mod-red-dead-redemption-2-261406",
+      "title": "无限制的马匹货物容量",
+      "modAuthor": "ZzivV",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261406"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/31109493_78627b1d3d3df1485709d4f9da35799e.7z",
+          "size": "189.02KB",
+          "version": "3.4.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/31109493_f1eefeabc05580d23df61e618844df9a.7z",
+          "size": "192.02KB",
+          "version": "3.4.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202611/MOD3a56caa1c6435fd04019f899e3609e61.png",
+      "hash": "292a4e569d546976d441abfb2c5926fc2e4b8c69e5f127da04dd1ba2850fdd20",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-baldurs-gate-3|261942": {
+      "slug": "mod-baldurs-gate-3-261942",
+      "title": "【转载】博德之门3 终极删减内容还原",
+      "modAuthor": "MaxStrengthWizard",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261942"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Ultimate Cut Content Restoration Mod.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_e9e73dbfb2648b99cfd923eea2a14325.zip",
+          "size": "0.28MB",
+          "version": "1.7.3.15"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7XsMSZXcDCELpmscYaLHQgA1",
+          "code": "4v4g",
+          "size": "0.28MB",
+          "version": "1.7.3.15"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODda9241253a2a9e226cd6b94334f4647a.png@webp",
+      "hash": "ea7bcd8af1a5e4128b4722f2a147b2af315e804e807bd3eb26c1424dbfbf15f4",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-new-vegas|261901": {
+      "slug": "mod-fallout-new-vegas-261901",
+      "title": "【转载】辐射：新维加斯 指挥官汉克护甲",
+      "modAuthor": "ArmorKing44",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261901"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "RE9 The Commander.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_871d4b0b23953d8f7da51495b2fc25c1.zip",
+          "size": "51.46MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7WnFC2K4uSxlqDfnId593KA1",
+          "code": "dfnd",
+          "size": "51.46MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD6a3a4a965a9aa74435a1f2e3def4b4ea.png@webp",
+      "hash": "a6b8e8c59fdc953a1f113abb9ef3e8d33175df4c452ecaacaa3ffd2c25b7bcaf",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-7-days-to-die|262092": {
+      "slug": "mod-7-days-to-die-262092",
+      "title": "【转载】七日杀 狐仙农场扩建与奶牛料理",
+      "modAuthor": "AdaInTheLab",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262092"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Kitsune Farm Expanded.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_409a7af93a01c4d6cf37f746d60167e1.zip",
+          "size": "10.66MB",
+          "version": "0.2.3"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7gIJIIoNBcXiwyfnBVBQq4A1",
+          "code": "3xkm",
+          "size": "10.66MB",
+          "version": "0.2.3"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD166cf07bb32439784c3104c99aa2cf02.png@webp",
+      "hash": "ced7d2728c389049000fe4950e97875faaf0087a35b175a41c96cbd35898cb22",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stalker-2-heart-of-chornobyl|262074": {
+      "slug": "mod-stalker-2-heart-of-chornobyl-262074",
+      "title": "【转载】潜行者2：切尔诺贝利之心 禁区圣诞树狩猎抽奖",
+      "modAuthor": "Kab0tyn",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262074"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Zone Christmas Lottery.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_cd1027d67166dc2dc86e9fd93439f55b.zip",
+          "size": "35.71MB",
+          "version": "1.0.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7g29I-Ovrd4X4kJQhVLFfCA1",
+          "code": "vds5",
+          "size": "35.71MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD328f6065a7e1810472a1d2fadbdbb2bf.png@webp",
+      "hash": "7a893158cad7eb318af6a9a80e86ea5320e98c92b5a1a483be9596371c6b3c16",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-kingdom-come-deliverance-2|256687": {
+      "slug": "mod-kingdom-come-deliverance-2-256687",
+      "title": "天国拯救2 12个mod＋Re环境预设＋存档合集！！！",
+      "modAuthor": "小l枫",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/256687"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "网盘下载",
+          "url": "https://1811686672.share.123pan.cn/123pan/bP8RVv-XKv8d?pwd=30N1",
+          "size": "2.5g",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6a75c42c511bc.png",
+      "hash": "b068bf418a231f6109052c9cc55c935cc4cd43598295bf88e5636a598fa9a9f9",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-palworld|262006": {
+      "slug": "mod-palworld-262006",
+      "title": "【转载】凯丝贝尔角色替换",
+      "modAuthor": "TomADiana",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262006"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Play as Cathbelle from Azur Promilia.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_cb83d529bd4c6fdf8442e01ec55ffa58.zip",
+          "size": "58.12MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7b3UlRXcDCELpmscYeAQqRA1",
+          "code": "5syx",
+          "size": "58.12MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD675aa610e4b3953202b3ba7178f2cdeb.png@webp",
+      "hash": "aa350cd225656155617c48f56aabd9f49bad77e776943af70987e0e1378606f5",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-valheim|261956": {
+      "slug": "mod-valheim-261956",
+      "title": "【转载】英灵神殿 无限锤建造规则解除工具",
+      "modAuthor": "Jere Kuusela",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261956"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Infinity Hammer.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_884ccc2a1a81a83c47b3db73aa9d8865.zip",
+          "size": "0.13MB",
+          "version": "1.96"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7Y6oh6tuQFB9-g9DFkZSvdA1",
+          "code": "ysnn",
+          "size": "0.13MB",
+          "version": "1.96"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD2ec980bfc4b9dee64c59179d38b902b8.png@webp",
+      "hash": "4217b964d0c07b60d955e4c2eb341e88fb151a8c3d1ad8e230e171f4abbc974f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-black-myth-wukong|258318": {
+      "slug": "mod-black-myth-wukong-258318",
+      "title": "楮白枪升级为神珍并增强攻击和暴击率",
+      "modAuthor": "亭儿姐姐在微笑",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/258318"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260901140032_22496.rar",
+          "size": "46.83KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6a96698c68ef7.png",
+      "hash": "2e90043ae6d6a60ef88c8679bd18f950a5c82b6c1284602fb96239ce6edfa3f4",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-left-4-dead-2|261212": {
+      "slug": "mod-left-4-dead-2-261212",
+      "title": "中国武器包集成脚本修改版",
+      "modAuthor": "小宇怀旧mod",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261212"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/31146010_5146dc2f434265a353ed8b4a78cb2812.rar",
+          "size": "127.14MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202611/MOD76826d6bd849c17a49700e5a26095ca8.png",
+      "hash": "b88fd1b396ed340b93db910f6c9a73c3a774bd8ebb1ca4f3c46b4f275a8702b0",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-my-summer-car|260990": {
+      "slug": "mod-my-summer-car-260990",
+      "title": "【转载】我的夏季汽车 玩法扩展 Race Satsuma Mod",
+      "modAuthor": "ELS122",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/260990"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Race Satsuma Mod v2.4b-306-2-4b-1648472775.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_3a037b100d476e911a37e4ba7830a73c.zip",
+          "size": "0.01MB",
+          "version": "2.4b"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP6AdJczS7C5MwNLWvP2XKn_A1",
+          "code": "tz63",
+          "size": "0.01MB",
+          "version": "2.4b"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODcb565ca02baa1609c45228e6c8492786.png@webp",
+      "hash": "2ec2d703310f05c455950cef1b57e33dc43ec31e514d0d18662879373fe7c9ed",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-mortal-kombat-1|260802": {
+      "slug": "mod-mortal-kombat-1-260802",
+      "title": "【转载】真人快打 1 兼容修复补丁 MK12TTH - Mod Loader",
+      "modAuthor": "thethiny",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/260802"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "MK12TTH 62 10 HW5qpp3GO.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_92c21fbf83fe64bfa5e1cfb922064141.zip",
+          "size": "0.47MB",
+          "version": "10"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP6-260lVcmnayKqbnd1CZGwA1",
+          "code": "8ft4",
+          "size": "0.47MB",
+          "version": "10"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD76bce19e254b7ec1d066848a7bef3f3b.png@webp",
+      "hash": "51bd141d41ff53d1438d767f1f14755a73bead66970aad32cb95997ceec122ac",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-hogwarts-legacy|256100": {
+      "slug": "mod-hogwarts-legacy-256100",
+      "title": "【转载】霍格沃茨之遗 Hogwarts Legacy - Thai Voice Mod 兵种与战斗体系调整",
+      "modAuthor": "DreamVoiceStudio",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/256100"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Hogwarts Legacy Thai Voice Mod DEMO 2529 0.1 2026-07-12T07-55Z VWVJpg4ug.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202607/_20260713131640_76861.zip",
+          "size": "20.35MB",
+          "version": "0.1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VOxOu6LWI8zM0dJFvR9cvgagA1",
+          "code": "hhti",
+          "size": "20.35MB",
+          "version": "0.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202607/MOD6a5474b56fc49@webp",
+      "hash": "e0e4af7ed163306b044a0ee528545c2823087b865c31fdafdabf3f1ee06a9e19",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellaris|211482": {
+      "slug": "mod-stellaris-211482",
+      "title": "群星自用BGM包模板，支持一键添加BGM，附Python一键执行程序",
+      "modAuthor": "jxb12306",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/211482"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260913104723_27465.7z",
+          "size": "12.21MB",
+          "version": "1.5"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202411/8890736_20241127210026_81044.7z",
+          "size": "13.48MB",
+          "version": "1.3"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202505/8890736_20250506224814_79994.7z",
+          "size": "13.48MB",
+          "version": "1.4"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6693c05399d14.jpg",
+      "hash": "1d0e6a3acd1819f3e51bc445cadaf80dcbc4abe1de8bf53d25bdba9056501bba",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-farming-simulator-22|221281": {
+      "slug": "mod-farming-simulator-22-221281",
+      "title": "丰田 Hilux",
+      "modAuthor": "RTXJOHTAJA94",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/221281"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/33495055_20250713154057_41197.zip",
+          "size": "45.74MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_687362913e9b0.jpg",
+      "hash": "19249d5600a4f6f6fa86fefaa71fd8ba5f0aa73139fd5501216f0dda7522a458",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-red-dead-redemption|220988": {
+      "slug": "mod-red-dead-redemption-220988",
+      "title": "约翰穿着栗色西装",
+      "modAuthor": "JnopiMercury",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/220988"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/33495055_20250707163112_21254.zip",
+          "size": "1.73MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_686b85bd591e1.jpg",
+      "hash": "3f02edb31f1ac700a045c5b605dd51ab82cef88f01f45a8d11da5f31790c85d9",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-cities-skylines|218705": {
+      "slug": "mod-cities-skylines-218705",
+      "title": "精密建造汉化版",
+      "modAuthor": "LoongLy",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/218705"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202605/_20260510172201_62999.zip",
+          "size": "24.03KB",
+          "version": "2.2.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202605/_20260508170058_44404.zip",
+          "size": "21.79KB",
+          "version": "2.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202605/_20260508122320_67567.zip",
+          "size": "21.70KB",
+          "version": "2.0"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202505/23059615_20250505213616_52980.zip",
+          "size": "20.43KB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202504/23059615_20250407144941_12952.zip",
+          "size": "20.36KB",
+          "version": "1.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202504/23059615_20250404002142_69215.zip",
+          "size": "20.36KB",
+          "version": "1.0"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202508/23059615_20250806024046_98119.zip",
+          "size": "20.62KB",
+          "version": "1.2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_67f3754f34a6d.jpg",
+      "hash": "44d38a48e53ea3c0b842ec970ef4eb2fdcf3099adbad9d3858553af0dc845a44",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-satisfactory|221355": {
+      "slug": "mod-satisfactory-221355",
+      "title": "Industrial Drift Inc. ReShade",
+      "modAuthor": "Foggypath",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/221355"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202507/33495055_20250714174213_40188.zip",
+          "size": "21.98MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6874d0751df0a.jpg",
+      "hash": "b79eb9838e0ce0f57e9ecdda17a843feabc935ac37799e6529c7a2afd27a566f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-clair-obscur-expedition-33|258548": {
+      "slug": "mod-clair-obscur-expedition-33-258548",
+      "title": "【转载】光与影：33号远征队 性能与卡顿优化 Optimized Tweaks COE33",
+      "modAuthor": "VynnGfx",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/258548"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Optimized Tweaks BOOST2-4-1-41-1762183446.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260905172417_39190.zip",
+          "size": "0.00MB",
+          "version": "1.41"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP0ksd23ActjBVdcb0x75IajA1",
+          "code": "2gvk",
+          "size": "0.00MB",
+          "version": "1.41"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202609/MOD6a9bdfbe2f746@webp",
+      "hash": "e5fdd0ba8c0680d0b9331f59863e221b6b6cc410abbf465ea332b585f8187575",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-victoria-3|253930": {
+      "slug": "mod-victoria-3-253930",
+      "title": "钢铁雄心IV报纸式通知",
+      "modAuthor": "bamcat",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/253930"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202605/_20260512013109_88351.zip",
+          "size": "3.64MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6a02121cf046b.png",
+      "hash": "9965b015b571c4073b8af69e2739aabb5a115f7fe85cc77b707add0d1bac1095",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-hollow-knight|258881": {
+      "slug": "mod-hollow-knight-258881",
+      "title": "【转载】空洞骑士 玩法扩展 Save File 118 completion",
+      "modAuthor": "DarkHacker572015",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/258881"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Save File For HK 282 1 2026-09-10T08-31Z A6up5ZeY6.rar",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260910182440_98499.rar",
+          "size": "0.16MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP19qPLbsMXr4XJ2ihM5S6_lA1",
+          "code": "t5vn",
+          "size": "0.16MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202609/MOD6aa285673f091@webp",
+      "hash": "87be922b1062bcaef283bbce1f201c4b470ccdd56576bcfcc7102c4b6ff271c2",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-enshrouded|260077": {
+      "slug": "mod-enshrouded-260077",
+      "title": "【转载】雾锁王国 地图任务扩展 Auto Doors",
+      "modAuthor": "SellTheWorldGames",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/260077"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Auto Doors 298 1 2026-11-04T00-07Z 8ZQS75XOb.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/4795349_0fda7e4a16c4041bbd314463103be97c.zip",
+          "size": "0.22MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP5ZL_6QT2ZKo0i_AKb2Sgd8A1",
+          "code": "6ybv",
+          "size": "0.22MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD28350ec0e5dd2096b8b67a3e845fd22a.png@webp",
+      "hash": "d099108080ec6eabcd36ca453ed64e067047460e4134f44f06953e4a6642989e",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-terraria|196008": {
+      "slug": "mod-terraria-196008",
+      "title": "邪恶冥刻泰拉瑞亚mod汉化",
+      "modAuthor": "Cevin2006",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/196008"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地",
+          "url": "https://dmod.3dmgame.com/static/upload/resource/202304/16011416_20230404194427_15271.rar",
+          "size": "18.42MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_642c0d5befb41.jpg",
+      "hash": "1c9e0aee8db01fd539ba1d514ba425b1c95ef40e9ad9becb9323a074a28657ed",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-valheim|164495": {
+      "slug": "mod-valheim-164495",
+      "title": "《英灵神殿》魔法战利品附魔MOD",
+      "modAuthor": "RandyKnapp",
+      "sources": [
+        {
+          "name": "游侠网",
+          "url": "https://patch.ali213.net/showpatch/164495.html"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "游侠下载页",
+          "url": "https://patch.ali213.net/showpatch/164495.html",
+          "size": "177K"
+        }
+      ],
+      "cover": "https://imgs.ali213.net/oday/uploadfile/2024/11/10/2024111050314722.jpg",
+      "hash": "0099e035889c33306e6d161765173e5f31352d68dec4e105a10a74f6880aa1d6",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-valheim|157289": {
+      "slug": "mod-valheim-157289",
+      "title": "《英灵神殿》翅膀飞行解锁MOD",
+      "modAuthor": "DontShoot",
+      "sources": [
+        {
+          "name": "游侠网",
+          "url": "https://patch.ali213.net/showpatch/157289.html"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "游侠下载页",
+          "url": "https://patch.ali213.net/showpatch/157289.html",
+          "size": "4.2M"
+        }
+      ],
+      "cover": "https://imgs.ali213.net/oday/uploadfile/2024/11/10/2024111050314722.jpg",
+      "hash": "ccf3170513e7c64baef2398552a8742bc4748e677f3419d95e7d436a8dea70c3",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-valheim|147483": {
+      "slug": "mod-valheim-147483",
+      "title": "《英灵神殿》掉落物翻倍MOD",
+      "modAuthor": "Lareins",
+      "sources": [
+        {
+          "name": "游侠网",
+          "url": "https://patch.ali213.net/showpatch/147483.html"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "游侠下载页",
+          "url": "https://patch.ali213.net/showpatch/147483.html",
+          "size": "102K"
+        }
+      ],
+      "cover": "https://imgs.ali213.net/oday/uploadfile/2024/11/10/2024111050314722.jpg",
+      "hash": "b21e31b0bc15a38865975149913217fab8a3f5fecc671f5869f27822d82bf364",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-valheim|158993": {
+      "slug": "mod-valheim-158993",
+      "title": "《英灵神殿》商人合约解锁MOD",
+      "modAuthor": "DontShoot",
+      "sources": [
+        {
+          "name": "游侠网",
+          "url": "https://patch.ali213.net/showpatch/158993.html"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "游侠下载页",
+          "url": "https://patch.ali213.net/showpatch/158993.html",
+          "size": "86K"
+        }
+      ],
+      "cover": "https://imgs.ali213.net/oday/uploadfile/2024/11/10/2024111050314722.jpg",
+      "hash": "915cc49f26322fefb762226318bfc52e3a7f5c6ba4f35f6b05186d408216dbb7",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2129996": {
+      "slug": "mod-stellar-blade-2129996",
+      "title": "《剑星》伊芙的第一后裔温泉比基尼MOD",
+      "modAuthor": "SrPoolStrange",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2129996.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2129996",
+          "size": "59.6M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2129996",
+          "size": "59.6M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2129996",
+          "code": "GamerSky",
+          "size": "59.6M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "d7c818391dc67a018431c8c07ad92cd3b57e65500cc3b857620038c9b35ea605",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2129989": {
+      "slug": "mod-stellar-blade-2129989",
+      "title": "《剑星》赛博朋克风头盔和眼镜包MOD",
+      "modAuthor": "reqbiue",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2129989.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2129989",
+          "size": "20.7M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2129989",
+          "size": "20.7M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2129989",
+          "code": "GamerSky",
+          "size": "20.7M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "99e12df0cd071ff5b3098710d8b19aa2164d6dd52ff0b8109e8b4c83b5de35c1",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2128621": {
+      "slug": "mod-stellar-blade-2128621",
+      "title": "《剑星》伊芙的第一后裔舞蹈之夜裙装MOD",
+      "modAuthor": "Miroboku",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2128621.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2128621",
+          "size": "38.0M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2128621",
+          "size": "38.0M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2128621",
+          "code": "GamerSky",
+          "size": "38.0M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "e96726b10b75d0fa3871ab5c69f8afa6e6ad198db8ff622fa65700611847ad9c",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2128615": {
+      "slug": "mod-stellar-blade-2128615",
+      "title": "《剑星》伊芙的第一后裔轻纱透明裙装MOD",
+      "modAuthor": "songeda",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2128615.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2128615",
+          "size": "29.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2128615",
+          "size": "29.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2128615",
+          "code": "GamerSky",
+          "size": "29.9M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "062f80e25bf64d487d9094b0c2eb5c6af60b95d8c3fdbb77e66bc6293ca629ea",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2128607": {
+      "slug": "mod-stellar-blade-2128607",
+      "title": "《剑星》终极伊芙MOD",
+      "modAuthor": "awndja67",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2128607.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2128607",
+          "size": "1.4M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2128607",
+          "size": "1.4M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2128607",
+          "code": "GamerSky",
+          "size": "1.4M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "269834327c7d62d0a329c6c959756f0da0594317dc2dec01bfaacf73b2547151",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2127031": {
+      "slug": "mod-stellar-blade-2127031",
+      "title": "《剑星》更瘦的2B服装外观MOD",
+      "modAuthor": "smk2460",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2127031.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2127031",
+          "size": "1.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2127031",
+          "size": "1.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2127031",
+          "code": "GamerSky",
+          "size": "1.9M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "852ca769bedf1a03098b934c913415ec8a1601bfb29f7c50467f7100c71cc14f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2127028": {
+      "slug": "mod-stellar-blade-2127028",
+      "title": "《剑星》更甜美的废铁机械服MOD",
+      "modAuthor": "SealionTTV",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2127028.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2127028",
+          "size": "49.0M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2127028",
+          "size": "49.0M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2127028",
+          "code": "GamerSky",
+          "size": "49.0M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "ca62b3de5bd288867a870e1f18f363b87f351b6d1c502e90dd113750b8e0cd81",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2127026": {
+      "slug": "mod-stellar-blade-2127026",
+      "title": "《剑星》山色牡丹旗袍外观MOD",
+      "modAuthor": "AlomX",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2127026.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2127026",
+          "size": "2 K"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2127026",
+          "size": "2 K"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2127026",
+          "code": "GamerSky",
+          "size": "2 K"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "ff83de7b59aede95e6b78841d23d1a89572e17329d06f7a112490266bebe140b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2127018": {
+      "slug": "mod-stellar-blade-2127018",
+      "title": "《剑星》伊芙的神圣奇美拉服装MOD",
+      "modAuthor": "ItsRokaya",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2127018.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2127018",
+          "size": "62.6M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2127018",
+          "size": "62.6M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2127018",
+          "code": "GamerSky",
+          "size": "62.6M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "268523baa92c0200323ed6c59010ca495ad04bc07e07c85eff74367b831d2fa3",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2127017": {
+      "slug": "mod-stellar-blade-2127017",
+      "title": "《剑星》伊芙的母主领域连衣裙MOD",
+      "modAuthor": "NickMochi",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2127017.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2127017",
+          "size": "6.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2127017",
+          "size": "6.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2127017",
+          "code": "GamerSky",
+          "size": "6.9M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "6595576104ed09d595533b3bf5121ef151f6aed126e7c10c2ad0dff48eb65290",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2125244": {
+      "slug": "mod-stellar-blade-2125244",
+      "title": "《剑星》CNS妆容加怪物纹理替换器运动装MOD",
+      "modAuthor": "SealionTTV",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2125244.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2125244",
+          "size": "87.7M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2125244",
+          "size": "87.7M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2125244",
+          "code": "GamerSky",
+          "size": "87.7M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "1cad5d80b52bc9ec62d785c65e6c978a0356b001c66a1014f12045be960ce65b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2125215": {
+      "slug": "mod-stellar-blade-2125215",
+      "title": "《剑星》相机控制预设MOD",
+      "modAuthor": "2Wwords",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2125215.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2125215",
+          "size": "3.2M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2125215",
+          "size": "3.2M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2125215",
+          "code": "GamerSky",
+          "size": "3.2M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "b98634d56f2e01268da51f6186af3083b96999a06899b48e6003720aacb5f05e",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|2125203": {
+      "slug": "mod-stellar-blade-2125203",
+      "title": "《剑星》伊芙的国家队02紧身衣MOD",
+      "modAuthor": "JOPS444",
+      "sources": [
+        {
+          "name": "游民星空",
+          "url": "https://down.gamersky.com/pc/202604/2125203.shtml"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "迅雷网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=0&id=2125203",
+          "size": "35.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "夸克网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=1&id=2125203",
+          "size": "35.9M"
+        },
+        {
+          "type": "netdisk",
+          "label": "城通网盘高速下载",
+          "url": "http://db4.gamersky.com/Common/ShowDownloadUrl.aspx?urlid=2&id=2125203",
+          "code": "GamerSky",
+          "size": "35.9M"
+        }
+      ],
+      "cover": "https://imgs.gamersky.com/upimg/new_preview/2024/03/11/origin_b_202403111747131291.jpg",
+      "hash": "6ab2d06a6475072708ce3dfb492ff691e6c23efb1d4a7136e0d77fd2fb35be6b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|246563": {
+      "slug": "mod-stellar-blade-246563",
+      "title": "移除内置衣物",
+      "modAuthor": "我是太阳1",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/246563"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/246563",
+          "size": "157.4 KB",
+          "version": "4"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/fe1ed6727dde28df6314f1c9f4623fe7ce8ffc0.webp",
+      "hash": "ad9a96b6a8356ed82c047debadbd9de689d893552e4445e0d971c0a585c07dbb",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-black-myth-wukong|278139": {
+      "slug": "mod-black-myth-wukong-278139",
+      "title": "NPC降温服装【美化】",
+      "modAuthor": "塔克熊",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/278139"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/278139",
+          "size": "1.4 MB",
+          "version": "25.11.29号更新"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/80f2ec048a378f6ad6d4ec4ae87ef5a3451d0b4.png",
+      "hash": "ee5bde38582c29863347389e7171ab471a09bb85702bcc0d0420e2863e45c45c",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-black-myth-wukong|216215": {
+      "slug": "mod-black-myth-wukong-216215",
+      "title": "真超级大圣融合版",
+      "modAuthor": "塔克熊",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/216215"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/216215",
+          "size": "134 B",
+          "version": "无格挡版无筋斗云超级大圣 26.7.3号更新"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/e0c9db2f9aa367fd7624b97b42deaee94cbebc3.png",
+      "hash": "11eb578a7f6205c4b1eea39596a762af632d2197e8c3734895b1b13334b29b70",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-7-days-to-die|322358": {
+      "slug": "mod-7-days-to-die-322358",
+      "title": "大背包200格子[1.4]-forV3.4",
+      "modAuthor": "老罗菜玩",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/322358"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/322358",
+          "size": "7 B",
+          "version": "1.4-forV3.4"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/c6a08eb9a6b0143e987415bb6927b170f846410.jpg",
+      "hash": "74aae51844e182b37caf4d9469cfc78219ce50c2665c4e354f8ff18cdef38630",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-black-myth-wukong|210628": {
+      "slug": "mod-black-myth-wukong-210628",
+      "title": "100%掉宝率、百分百爆率",
+      "modAuthor": "塔克熊",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/210628"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/210628",
+          "size": "9 B",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/69d35fee771dfce7722475787e91c2429b4e192.jpg",
+      "hash": "45d0829cae13cec9228728449f45c42986c6f4fd29484f471b2d9a462815ef16",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-7-days-to-die|332459": {
+      "slug": "mod-7-days-to-die-332459",
+      "title": "亡灵遗产扩展包本体",
+      "modAuthor": "大大大步不走",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/332459"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/332459",
+          "size": "3.1 MB",
+          "version": "游戏版本2.6，模组版本2.7.35"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/1d864a339ffc82fc76141859e82429e84f151d8.png",
+      "hash": "5d7978a5baf4784dee457c16d523b7a2c765af450f3ec32e84ccb2512931c7be",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-black-myth-wukong|250236": {
+      "slug": "mod-black-myth-wukong-250236",
+      "title": "残躯大圣模式(数值完全平衡)(不影响天命人)(手感已做调整不拖沓，实战和观感并存)",
+      "modAuthor": "B站雲烈",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/250236"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/250236",
+          "size": "13.0 KB",
+          "version": "6.20"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/4240969f9706dc188d147cba3804483540d46e8.png",
+      "hash": "a680d381b847725983279d4f5dc1f682242a1e15d4aba827e213f392e8ab5b5f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-black-myth-wukong|60084": {
+      "slug": "mod-black-myth-wukong-60084",
+      "title": "全地图筋斗云",
+      "modAuthor": "zys5945",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/60084"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/60084",
+          "size": "10 B",
+          "version": "2.1.1"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/d35229ce649157e4abf47f48f7b70ef18f360f8.webp",
+      "hash": "c29247c7136f967ad56116c2ce483a2c9f201b188b29530abcb64422b6d20d3b",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-american-truck-simulator|93756": {
+      "slug": "mod-american-truck-simulator-93756",
+      "title": "定制高分辨率 Peterbilt 379 内饰 1.41",
+      "modAuthor": "不解风情的老妖怪223",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/93756"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/93756",
+          "size": "77.7 KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/639247ca6959ab7b26d416189e0d881d4702e70.webp",
+      "hash": "f783ebbe32a8829fe1abb53d02e9e8960d8e4914b730002011a53b2fc04dd6b0",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-2-deluxe-edition|92288": {
+      "slug": "mod-assassins-creed-2-deluxe-edition-92288",
+      "title": "刺客信条2阿圭拉电影服装mod",
+      "modAuthor": "维度浪客",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/92288"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/92288",
+          "size": "145.1 KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/4c9b9b2f692fdc8f5aa4d7c9cb43384d173f76b.jpeg",
+      "hash": "de8b977d550b881367098cd23a0066bebe03f58f691bef405cb773504411c48a",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-odyssey|7663": {
+      "slug": "mod-assassins-creed-odyssey-7663",
+      "title": "NPC 的性别更改为女性",
+      "modAuthor": "泥梅是巴",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/7663"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/7663",
+          "size": "14 B",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/23bda3c3441f71d42f34fb39f04aebae5b85a52.webp",
+      "hash": "9b6aa38df7270fb7d8e75fccd1c0adc0277e51efb5eeead5ce666d43e1e97e37",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-shadows|198574": {
+      "slug": "mod-assassins-creed-shadows-198574",
+      "title": "减少游戏卡顿【TKX】",
+      "modAuthor": "塔克熊",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/198574"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/198574",
+          "size": "888 B",
+          "version": "1.0版"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/eb677834758b56295954bf1bfab8781a2f6f4cf.jpg",
+      "hash": "b78b57cc91d7be83af1c3bc094713a30313646bdb6e7fb4a07a684745f423065",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-valhalla|208695": {
+      "slug": "mod-assassins-creed-valhalla-208695",
+      "title": "地图雾气消除器",
+      "modAuthor": "断桥殇1",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/208695"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/208695",
+          "size": "2 B",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/0bdb054776f051e05b84a9c92c9c1f688c54661.webp",
+      "hash": "7bbd235e3dfaf599d8dc6c679cf0d2222d2b4d6a240f7aa33efaca1f74df79f0",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-atomic-heart|169608": {
+      "slug": "mod-atomic-heart-169608",
+      "title": "更快的能量再生",
+      "modAuthor": "Null993",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/169608"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/169608",
+          "size": "3 B",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/f71012a4704e3e5d3be4ceabb684bb4e1b094e3.jpeg",
+      "hash": "729bfa89a5244df271132782e7bd02fed22aed4a52b686459b403439ff9ef73f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-baldurs-gate-3|16162": {
+      "slug": "mod-baldurs-gate-3-16162",
+      "title": "非常美的新女性头部",
+      "modAuthor": "蒲公英骑士",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/16162"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/16162",
+          "size": "40.1 KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/9cf283654d012b76fde401f97f014aae8d60bae.webp",
+      "hash": "bff9a287085786bb941a30cde7cf0b2b5f2b7907ac33894e7af15dabd0a03569",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-battlefield-6|269937": {
+      "slug": "mod-battlefield-6-269937",
+      "title": "Reshade前置",
+      "modAuthor": "tainiubilexiaomi",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/269937"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/269937",
+          "size": "3.7 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/9f4946f387802539adc43468871865c726d2a34.webp",
+      "hash": "f4234d1e3f7a400d46b73a32c3e0164519f1fe833261ad7e226e7c9d23a9bdb6",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-cities-skylines|19081": {
+      "slug": "mod-cities-skylines-19081",
+      "title": "交通优化",
+      "modAuthor": "马达啦~",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/19081"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/19081",
+          "size": "7.2 KB",
+          "version": "2"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/3cb287bd4f8d077ee4f448ab42700f1a32ceba1.png",
+      "hash": "1546aa98eb950f778ea122a2e9bc9baeb977a06fe0c8c8c35df45d0ec707f0dd",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-clair-obscur-expedition-33|281852": {
+      "slug": "mod-clair-obscur-expedition-33-281852",
+      "title": "右上角迷你小地图【核心】",
+      "modAuthor": "塔克熊",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/281852"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/281852",
+          "size": "6.1 KB",
+          "version": "26.1.11号更新"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/6642f9598b7a637dfe648abba1715b92d32b36b.jpg",
+      "hash": "483555220bc77f2fbc122a126b64531cbac5f2b13c2e5c002af3c4939776e3bd",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-crimson-desert|330713": {
+      "slug": "mod-crimson-desert-330713",
+      "title": "全域储物扩容‑732 格",
+      "modAuthor": "时光能..不..能倒流",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/330713"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/330713",
+          "size": "2 B",
+          "version": "2.06.00"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/97896a849f2e5a8a7c040ba82497b9694775be1.webp",
+      "hash": "73fe6acdb91fc53dc284d63aa4b3d3607477a8bd4e9a7ff7018304338d1367dd",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-crusader-kings-3|4805": {
+      "slug": "mod-crusader-kings-3-4805",
+      "title": "东方王朝大型扩展",
+      "modAuthor": "郝哥",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/4805"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/4805",
+          "size": "36.6 KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/c0d4d01442dffdba05046a2a82a99dff284dd33.jpeg",
+      "hash": "f19b5bdc0dc1f94ee427ddf60a18e14fef6ccd18da238e5de5b0d012a9f734a2",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-dark-souls-3|939": {
+      "slug": "mod-dark-souls-3-939",
+      "title": "黑魂4级别的画质强化补丁",
+      "modAuthor": "天天爱玩游戏",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/939"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/939",
+          "size": "21.7 KB",
+          "version": "4"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/c5fa7fd43cb7a1ee3ba4cbebf1d52003c6e1305.webp",
+      "hash": "699d1201dc5f6274e58ba75ece221972d652e1f61dbf27b752783a89b6ccfb3a",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-dark-souls-remastered|141171": {
+      "slug": "mod-dark-souls-remastered-141171",
+      "title": "更好的篝火（传送到任何篝火）",
+      "modAuthor": "梅狸猫2.5",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/141171"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/141171",
+          "size": "5.3 KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/a3cbfe806de2832f545445786a587820d780c4b.webp",
+      "hash": "a38d92a0c1d7c7f4532eca74bcceb89f62e7c017cd7d59b710ca440a43b689f0",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-doom-the-dark-ages|281693": {
+      "slug": "mod-doom-the-dark-ages-281693",
+      "title": "战利品磁铁",
+      "modAuthor": "街头的黎明",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/281693"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/281693",
+          "size": "6 B",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/dbef6e538b75d05dc334f18a437562d04559ab6.webp",
+      "hash": "ad6cb72e4f738a9e7c7ec03660e8431dc6842f0f8faf5c6bb9cd77afd47275c0",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-dragons-dogma-2|24146": {
+      "slug": "mod-dragons-dogma-2-24146",
+      "title": "战斗之外的无限耐力",
+      "modAuthor": "你干嘛哈哈哎呦~！",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/24146"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/24146",
+          "size": "2 B",
+          "version": "1.1"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/339529fe57cd53459f44c6c9c35d323ef4e5db1.webp",
+      "hash": "91f872498b3a70c2ed3077a114d829e0ac916cb82da55a27ff87b7697aea0032",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-dying-light-the-beast|285281": {
+      "slug": "mod-dying-light-the-beast-285281",
+      "title": "【困兽】大鹅的商店MOD",
+      "modAuthor": "飞天大鹅",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/285281"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/285281",
+          "size": "213 B",
+          "version": "1.5.0_v1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/0b776a058cb30c0c52c479c97c730783c94f750.jpg",
+      "hash": "fa3bf2589395db12d85dbe8c3328f3ab57fa1c020517e5975742a5d1022830d1",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-dying-light|175990": {
+      "slug": "mod-dying-light-175990",
+      "title": "商家与军需官 - 所有物品",
+      "modAuthor": "春白",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/175990"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/175990",
+          "size": "51 B",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/03eba750721649b9c6b464cb583791c0c9f0aad.webp",
+      "hash": "7eefcc4ea010a76bbae15e65f1f39a3cc2b133fdefef31ddf3e6baa3e325a009",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-elden-ring|34537": {
+      "slug": "mod-elden-ring-34537",
+      "title": "死亡不再掉落卢恩",
+      "modAuthor": "阿米诺斯物业",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/34537"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/34537",
+          "size": "134 B",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/9ab7710a5ecae446ab042bcb962f741be3f730d.webp",
+      "hash": "5c23ce043d49a338e471fa7085f57ff7f4cfefe3887e63ec8c2865bed6e06504",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-enshrouded|347344": {
+      "slug": "mod-enshrouded-347344",
+      "title": "可堆叠物品上限9999",
+      "modAuthor": "YUKU010",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/347344"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/347344",
+          "size": "2 B",
+          "version": "1.1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/9a458837a63f66e805e472f9b793f0efe39719a.jpg",
+      "hash": "64129f8a29d82a32e9f215e91bcedd0befd9fcef3d6ae4dcf2935cbc0d409baf",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-euro-truck-simulator-2|353362": {
+      "slug": "mod-euro-truck-simulator-2-353362",
+      "title": "2023款揽胜运动版SE",
+      "modAuthor": "海阔天空1",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/353362"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/353362",
+          "size": "77.5 KB",
+          "version": "1.61"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/b4a7ea4da826ef9c2b949cb8dbb4ab050aeeae0.jpg",
+      "hash": "ccf5d9fbf45a7f26d4c4621fdf860f00fe3ed436d32c6daee2da0f7242a8adbb",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|26381": {
+      "slug": "mod-fallout-4-26381",
+      "title": "视觉效果优化",
+      "modAuthor": "tiYGNAylJS",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/26381"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/26381",
+          "size": "690 B",
+          "version": "1.10.4"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/1b6754e55a4601062564cb489e9aa6399de9480.webp",
+      "hash": "f14d06d21a12f002d4cf0bbad25a1314ded50faacf4d773e33650999ca7abe1f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-new-vegas|162844": {
+      "slug": "mod-fallout-new-vegas-162844",
+      "title": "辐射新维加斯的伤害抗性",
+      "modAuthor": "春白",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/162844"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/162844",
+          "size": "10 B",
+          "version": "1"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/64afe7d76fb7d5661db43bb9308e3a3acab3ee3.webp",
+      "hash": "5b4400db008317dadcf73c18ff30ee755ba33d97c49eb91ad0a96a8506dd4b15",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-farming-simulator-22|165777": {
+      "slug": "mod-farming-simulator-22-165777",
+      "title": "FS22 芬特 Trisix 拖拉机",
+      "modAuthor": "我的世界的方块",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/165777"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/165777",
+          "size": "97.1 KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/0b42145d7005f45fc884bddaa505133c8827d7d.webp",
+      "hash": "5820a06b1fdd5cb0839cf02e13f2daa1364ab98759acf3207517cc1d6c296f62",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-forza-horizon-5|312303": {
+      "slug": "mod-forza-horizon-5-312303",
+      "title": "高级声浪全面改版修复版",
+      "modAuthor": "游戏高手123",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/312303"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/312303",
+          "size": "2.2 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/ca683bdf96ac88ba65a4ba58dc2f6c903808cbf.webp",
+      "hash": "ef69dd68ac4b627fcab146e57b3bd3fe9482b99e80a05114c8b9499c44e9e12d",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-garrys-mod|8482": {
+      "slug": "mod-garrys-mod-8482",
+      "title": "原神角色大集合",
+      "modAuthor": "快快快加速",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/8482"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/8482",
+          "size": "334.6 KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/77e431a64547ee91ed049ac92190cc25e9e7be3.png",
+      "hash": "238392189679f1dc6027f9b2da740b409b313955390e024e056013996ee7bd74",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-ghost-of-tsushima-directors-cut|32455": {
+      "slug": "mod-ghost-of-tsushima-directors-cut-32455",
+      "title": "消除战争迷雾",
+      "modAuthor": "猿神铠甲",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/32455"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/32455",
+          "size": "10.4 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/f17d50775d79b7e86924927af41097156f5600c.webp",
+      "hash": "0d6147d7704e17b29634cd502a79815d75275b2767903a791b61755240c4c2e6",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-god-of-war-2022|5656": {
+      "slug": "mod-god-of-war-2022-5656",
+      "title": "《战神》的视觉逼真效果",
+      "modAuthor": "哔哔机",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/5656"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/5656",
+          "size": "1.4 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/aa1d2dfb4330a73db234a21956661ed23146f27.webp",
+      "hash": "06f2c08451ad34f71aab9f598b50358b3f828811679a6bc25345cb06e8e2c65f",
+      "publishedAt": "2026-12-07",
+      "retries": 0,
+      "abandonedReason": null
     }
   },
   "retry": {
@@ -917,6 +4990,246 @@
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "title": "game-rimworld|70587",
       "updatedAt": "2026-12-01"
+    },
+    "game-stellar-blade|259729": {
+      "count": 2,
+      "reason": "质量门未过：cover-missing",
+      "title": "game-stellar-blade|259729",
+      "updatedAt": "2026-12-07"
+    },
+    "game-elden-ring|261894": {
+      "count": 1,
+      "reason": "质量门未过：cover-missing",
+      "title": "game-elden-ring|261894",
+      "updatedAt": "2026-12-07"
+    },
+    "game-dying-light-the-beast|256523": {
+      "count": 1,
+      "reason": "质量门未过：description-empty",
+      "title": "game-dying-light-the-beast|256523",
+      "updatedAt": "2026-12-07"
+    },
+    "game-assassins-creed-shadows|256588": {
+      "count": 1,
+      "reason": "质量门未过：description-empty",
+      "title": "game-assassins-creed-shadows|256588",
+      "updatedAt": "2026-12-07"
+    },
+    "game-scrap-mechanic|221874": {
+      "count": 1,
+      "reason": "质量门未过：description-empty",
+      "title": "game-scrap-mechanic|221874",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|323999": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|323999",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|323997": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|323997",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|323993": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|323993",
+      "updatedAt": "2026-12-07"
+    },
+    "game-my-summer-car|324931": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-my-summer-car|324931",
+      "updatedAt": "2026-12-07"
+    },
+    "game-kingdom-come-deliverance-2|324995": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-kingdom-come-deliverance-2|324995",
+      "updatedAt": "2026-12-07"
+    },
+    "game-valheim|324921": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-valheim|324921",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|323991": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|323991",
+      "updatedAt": "2026-12-07"
+    },
+    "game-valheim|324923": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-valheim|324923",
+      "updatedAt": "2026-12-07"
+    },
+    "game-my-summer-car|324933": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-my-summer-car|324933",
+      "updatedAt": "2026-12-07"
+    },
+    "game-7-days-to-die|325007": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-7-days-to-die|325007",
+      "updatedAt": "2026-12-07"
+    },
+    "game-red-dead-redemption-2|324205": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-red-dead-redemption-2|324205",
+      "updatedAt": "2026-12-07"
+    },
+    "game-my-summer-car|324925": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-my-summer-car|324925",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|323995": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|323995",
+      "updatedAt": "2026-12-07"
+    },
+    "game-7-days-to-die|325011": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-7-days-to-die|325011",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stalker-2-heart-of-chornobyl|324909": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stalker-2-heart-of-chornobyl|324909",
+      "updatedAt": "2026-12-07"
+    },
+    "game-my-summer-car|324927": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-my-summer-car|324927",
+      "updatedAt": "2026-12-07"
+    },
+    "game-7-days-to-die|325005": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-7-days-to-die|325005",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|324005": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|324005",
+      "updatedAt": "2026-12-07"
+    },
+    "game-7-days-to-die|325009": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-7-days-to-die|325009",
+      "updatedAt": "2026-12-07"
+    },
+    "game-red-dead-redemption-2|324207": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-red-dead-redemption-2|324207",
+      "updatedAt": "2026-12-07"
+    },
+    "game-the-witcher-3-wild-hunt-remastered|323895": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-the-witcher-3-wild-hunt-remastered|323895",
+      "updatedAt": "2026-12-07"
+    },
+    "game-kingdom-come-deliverance-2|325003": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-kingdom-come-deliverance-2|325003",
+      "updatedAt": "2026-12-07"
+    },
+    "game-valheim|324919": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-valheim|324919",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stalker-2-heart-of-chornobyl|324907": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stalker-2-heart-of-chornobyl|324907",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|324003": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|324003",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|324001": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|324001",
+      "updatedAt": "2026-12-07"
+    },
+    "game-kingdom-come-deliverance-2|324997": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-kingdom-come-deliverance-2|324997",
+      "updatedAt": "2026-12-07"
+    },
+    "game-7-days-to-die|325013": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-7-days-to-die|325013",
+      "updatedAt": "2026-12-07"
+    },
+    "game-red-dead-redemption-2|324175": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-red-dead-redemption-2|324175",
+      "updatedAt": "2026-12-07"
+    },
+    "game-my-summer-car|324929": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-my-summer-car|324929",
+      "updatedAt": "2026-12-07"
+    },
+    "game-kingdom-come-deliverance-2|325001": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-kingdom-come-deliverance-2|325001",
+      "updatedAt": "2026-12-07"
+    },
+    "game-kingdom-come-deliverance-2|324999": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-kingdom-come-deliverance-2|324999",
+      "updatedAt": "2026-12-07"
+    },
+    "game-stellar-blade|323961": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-stellar-blade|323961",
+      "updatedAt": "2026-12-07"
+    },
+    "game-elden-ring|324753": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-elden-ring|324753",
+      "updatedAt": "2026-12-07"
+    },
+    "game-the-witcher-3-wild-hunt-remastered|324693": {
+      "count": 1,
+      "reason": "质量门未过：missing:modAuthor",
+      "title": "game-the-witcher-3-wild-hunt-remastered|324693",
+      "updatedAt": "2026-12-07"
     }
   },
   "abandoned": {

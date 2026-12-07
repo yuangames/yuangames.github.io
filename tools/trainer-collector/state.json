@@ -257,8 +257,8 @@
       "sourceId": "dave-the-diver-trainer",
       "slug": "trainer-dave-the-diver-dave-the-diver-trainer",
       "publishedAt": "2026-11-30",
-      "contentUpdatedAt": "2026-12-01",
-      "hash": "ce850c636cdd6dac1707abe660ef3a7967c3220654066c81b087b8aa474aa0a1"
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "3b4b1e6b228b77c1b542d036ec1cff7edca2b1e8e7e21acda3e2b5558fff0999"
     },
     "sunkenland-trainer": {
       "sourceId": "sunkenland-trainer",
@@ -560,17 +560,717 @@
       "publishedAt": "2026-12-02",
       "contentUpdatedAt": "2026-12-02",
       "hash": "d2c980814a2a43eacaf1a2efd95e03f9a6bb48f1dc628c137a56b04574679263"
+    },
+    "total-war-three-kingdoms-trainer": {
+      "sourceId": "total-war-three-kingdoms-trainer",
+      "slug": "trainer-total-war-three-kingdoms-total-war-three-kingdoms-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "cb9f872f141b2cfb574895f63c6c92ab137d23d1c36a5a4cdcad870103ec0e49"
+    },
+    "disco-elysium-trainer": {
+      "sourceId": "disco-elysium-trainer",
+      "slug": "trainer-disco-elysium-disco-elysium-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "19061669ceb0057bfa020b11991406faecb9ef876aecfa7a4a726e34fa565ca8"
+    },
+    "age-of-empires-ii-definitive-edition-trainer": {
+      "sourceId": "age-of-empires-ii-definitive-edition-trainer",
+      "slug": "trainer-age-of-empires-ii-definitive-edition-age-of-empires-ii-defin",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "20bbc95600c380cbe3dc6b03ce820097342745782150625969ee69dbcdd8b527"
+    },
+    "sands-of-salzaar-trainer": {
+      "sourceId": "sands-of-salzaar-trainer",
+      "slug": "trainer-sands-of-salzaar-sands-of-salzaar-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "519e2bf0b516fa17e9d73eb495b423241a10b30cd0f9c005350cc17bcadd169a"
+    },
+    "generation-zero-trainer": {
+      "sourceId": "generation-zero-trainer",
+      "slug": "trainer-generation-zero-generation-zero-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "fa419385a1951fe8e50f7aa65ef3294fbf2ffe58dd79a49b051c8b86729d5240"
+    },
+    "raft-trainer": {
+      "sourceId": "raft-trainer",
+      "slug": "trainer-raft-raft-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "ae479eff27000cf37a252ef41336b34f69eb713c41b15ffa4eb601a6ed865293"
+    },
+    "gunfire-reborn-trainer": {
+      "sourceId": "gunfire-reborn-trainer",
+      "slug": "trainer-gunfire-reborn-gunfire-reborn-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "1a40f03cd2cf76263710e8f0cdb44702dbc993e64b31b21605e2aa6d2c26c143"
+    },
+    "baldurs-gate-3-trainer": {
+      "sourceId": "baldurs-gate-3-trainer",
+      "slug": "trainer-baldurs-gate-3-baldurs-gate-3-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "feefe4596260d0266d95ea7ca599582b8b735ef64b775661afe7094d2dcec4bc"
+    },
+    "graveyard-keeper-trainer": {
+      "sourceId": "graveyard-keeper-trainer",
+      "slug": "trainer-graveyard-keeper-graveyard-keeper-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "4ffac9e5da1c00e9f0876119fe41311a339557114b8b20f839a32a3e7c8a37da"
+    },
+    "project-wingman-trainer": {
+      "sourceId": "project-wingman-trainer",
+      "slug": "trainer-project-wingman-project-wingman-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "c7265927997cefcaf7879d04ee1e1e1fd2792e90a617e52b66633305410c19cf"
+    },
+    "stoneshard-trainer": {
+      "sourceId": "stoneshard-trainer",
+      "slug": "trainer-stoneshard-stoneshard-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "f58acd9cce5894bc2ab979bdf9cb3cf3cb1f945ebbab843d026594f2a3f52be3"
+    },
+    "dyson-sphere-program-trainer": {
+      "sourceId": "dyson-sphere-program-trainer",
+      "slug": "trainer-dyson-sphere-program-dyson-sphere-program-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "2916115880ec6c063f895650e78841b9ba6fe9bd3ea4438b887ea875705a8846"
+    },
+    "everspace-2-trainer": {
+      "sourceId": "everspace-2-trainer",
+      "slug": "trainer-everspace-2-everspace-2-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "768baa4296f3c5a4e905f8d9030753db8609d60ffbad6a8e999085ce40ace7bf"
+    },
+    "gui-gu-ba-huang-trainer": {
+      "sourceId": "gui-gu-ba-huang-trainer",
+      "slug": "trainer-tale-of-immortal-tale-of-immortal-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "bcc8156a2b1370a5e7b03317f4654555f15d3142abd6614148d87608ab29155d"
+    },
+    "resident-evil-village-trainer": {
+      "sourceId": "resident-evil-village-trainer",
+      "slug": "trainer-resident-evil-village-resident-evil-village-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "817121b75061b9e723aada6f6bd92e5d2b9413ec3785fe188b86e0fdb7d60a9d"
+    },
+    "days-gone-trainer-20210518": {
+      "sourceId": "days-gone-trainer-20210518",
+      "slug": "trainer-days-gone-days-gone-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "4c7b889757b7beb3b07911034c3052c0d2b9d568ae123efd315b9e0284f78fc8"
+    },
+    "powerwash-simulator-trainer": {
+      "sourceId": "powerwash-simulator-trainer",
+      "slug": "trainer-powerwash-simulator-powerwash-simulator-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "a2a7bf8b4b94963b89bd644a3801213dcf21b643ed2bf621438bb3c2257426b1"
+    },
+    "going-medieval-trainer": {
+      "sourceId": "going-medieval-trainer",
+      "slug": "trainer-going-medieval-going-medieval-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "94c11c233da100f1c6f46d60cf36ea98bd3c75127954d184afadf2db4b07d31f"
+    },
+    "sniper-ghost-warrior-contracts-2-trainer": {
+      "sourceId": "sniper-ghost-warrior-contracts-2-trainer",
+      "slug": "trainer-sniper-ghost-warrior-contracts-2-sniper-ghost-warrior-contra",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "d8c795d52321e8bfeed28c6607a3fb1c7d4091d2084efce9890c5b7573e2fd66"
+    },
+    "the-last-spell-trainer": {
+      "sourceId": "the-last-spell-trainer",
+      "slug": "trainer-the-last-spell-the-last-spell-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "2702ad3f2aa91114743fc7984a690235da2e416af838ff56f6309dc48603ea56"
+    },
+    "red-solstice-2-survivors-trainer": {
+      "sourceId": "red-solstice-2-survivors-trainer",
+      "slug": "trainer-red-solstice-2-survivors-red-solstice-2-survivors-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "46b64b1b377c44fe82849bbb31da1b9e8e762d1d10c72b9c8c7d90e98cef1562"
+    },
+    "tribes-of-midgard-trainer": {
+      "sourceId": "tribes-of-midgard-trainer",
+      "slug": "trainer-tribes-of-midgard-tribes-of-midgard-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "40723dc553cfd6cf8f810ec789c23305665d32a06cf430cd305947b174e5979f"
+    },
+    "final-fantasy-iii-pixel-remaster-trainer": {
+      "sourceId": "final-fantasy-iii-pixel-remaster-trainer",
+      "slug": "trainer-final-fantasy-iii-pixel-remaster-final-fantasy-iii-pixel-rem",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "343294223d4ab5825f5979331327400e4e1383af9ff675fbba3784c100fe6370"
+    },
+    "humankind-trainer": {
+      "sourceId": "humankind-trainer",
+      "slug": "trainer-humankind-humankind-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "714acb3d579e2920da5b9a26bba8fee4f17f903f521804012b962c85e5305cb8"
+    },
+    "gas-station-simulator-trainer": {
+      "sourceId": "gas-station-simulator-trainer",
+      "slug": "trainer-gas-station-simulator-gas-station-simulator-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "befeb976358c81d0ad868e63b8df5f0f2b77aa7a2ce18c0f0aa905021ef561a6"
+    },
+    "the-riftbreaker-trainer": {
+      "sourceId": "the-riftbreaker-trainer",
+      "slug": "trainer-the-riftbreaker-the-riftbreaker-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "25e816792a0deea53945ece1875b27910b3bbf39072027e9711ea7a408b957c5"
+    },
+    "darkest-dungeon-ii-trainer": {
+      "sourceId": "darkest-dungeon-ii-trainer",
+      "slug": "trainer-darkest-dungeon-ii-darkest-dungeon-ii-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "aabae6599750e0a2172d296c3cd58db3af48fafd22647e0ed4ea0ba1ba0b24f4"
+    },
+    "outward-definitive-edition-trainer": {
+      "sourceId": "outward-definitive-edition-trainer",
+      "slug": "trainer-outward-definitive-edition-outward-definitive-edition-traine",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "e1b32b7bdec459fd78fe539ee834c765357434764ed405b550f0677323945641"
+    },
+    "nobunagas-ambition-shinsei-trainer": {
+      "sourceId": "nobunagas-ambition-shinsei-trainer",
+      "slug": "trainer-nobunagas-ambition-awakening-nobunagas-ambition-awakening-tr",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "56aa4d2b64cfc5a622be1caf07a4189218791f67c45d4c1a2621cbf00636f2c8"
+    },
+    "the-legend-of-heroes-kuro-no-kiseki-trainer": {
+      "sourceId": "the-legend-of-heroes-kuro-no-kiseki-trainer",
+      "slug": "trainer-the-legend-of-heroes-trails-through-daybreak-the-legend-of-h",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "5c7b490c5fa2ac7d03b5ad613e1d7884635b40291772a01c1ec6b24cade2c5f7"
+    },
+    "soulstone-survivors-trainer": {
+      "sourceId": "soulstone-survivors-trainer",
+      "slug": "trainer-soulstone-survivors-soulstone-survivors-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "50df49afbdc07714796d8487788729b380063849106c189307fdfdaab3f7df6c"
+    },
+    "hogwarts-legacy-trainers": {
+      "sourceId": "hogwarts-legacy-trainers",
+      "slug": "trainer-hogwarts-legacy-hogwarts-legacy-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "1866bb0780d8f249010e26c4fc7724740b3d7e94ea8981a79b015d5167a0b4d2"
+    },
+    "resident-evil-4-trainer": {
+      "sourceId": "resident-evil-4-trainer",
+      "slug": "trainer-resident-evil-4-resident-evil-4-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "dac3645a35b89958c17e3173c37365e06cfbb6717069a5f4f38fc76d4b5760ab"
+    },
+    "fatal-frame-project-zero-mask-of-the-lunar-eclipse-trainer": {
+      "sourceId": "fatal-frame-project-zero-mask-of-the-lunar-eclipse-trainer",
+      "slug": "trainer-fatal-frame-project-zero-mask-of-the-lunar-eclipse-fatal-fra",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "38c44b1ad052886300b5230d6f7b80d6e571ef98bdf9438ebbb1364d0ca05e5b"
+    },
+    "dredge-trainer": {
+      "sourceId": "dredge-trainer",
+      "slug": "trainer-dredge-dredge-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "ae40e5871b195cad0ff649a0b6e34a3a58c7016153f55942804f6967ca325062"
+    },
+    "thriving-city-song-trainer": {
+      "sourceId": "thriving-city-song-trainer",
+      "slug": "trainer-thriving-city-song-thriving-city-song-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "895e2d56e86018afef4a5417456cd2027a569e3450bf442a0d26b3fd4ea5f8b7"
+    },
+    "sengoku-dynasty-trainer": {
+      "sourceId": "sengoku-dynasty-trainer",
+      "slug": "trainer-sengoku-dynasty-sengoku-dynasty-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "e2e24e7b2d7be2f3ff3bfaffdd0a4e2129b6893158ecfc100855c08336c81b1f"
+    },
+    "greedland-trainer": {
+      "sourceId": "greedland-trainer",
+      "slug": "trainer-greedland-greedland-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "f530d02d10ab1028ad0c76757525a68ac4f220b5961e5aee1666ce540d8e8c9a"
+    },
+    "starfield-trainer": {
+      "sourceId": "starfield-trainer",
+      "slug": "trainer-starfield-starfield-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "a4c196a4450fa1b8385d9cf0c5d5a0d49e41d2a0fa32969384bea2d68c035933"
+    },
+    "trine-5-a-clockwork-conspiracy-trainer": {
+      "sourceId": "trine-5-a-clockwork-conspiracy-trainer",
+      "slug": "trainer-trine-5-a-clockwork-conspiracy-trine-5-a-clockwork-conspirac",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "b3dd0bd27a97f0de297f4b4e357ab2af7b3ee6652f6fd672fa07bacf26026be8"
+    },
+    "wandering-sword-trainer": {
+      "sourceId": "wandering-sword-trainer",
+      "slug": "trainer-wandering-sword-wandering-sword-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "3fc5f558fab942e626a7e2718937b2c4ff54c19106009beea32c1e0d565f0fca"
+    },
+    "lies-of-p-trainer": {
+      "sourceId": "lies-of-p-trainer",
+      "slug": "trainer-lies-of-p-lies-of-p-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "b66a790df34d080250cefe9627f7fea4e871e7704b3b69696b154329e5125963"
+    },
+    "robocop-rogue-city-trainer": {
+      "sourceId": "robocop-rogue-city-trainer",
+      "slug": "trainer-robocop-rogue-city-robocop-rogue-city-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "755aa06a9d60c5357fd6dbdb028306c2736bc758b34141324530a65369e446c1"
+    },
+    "stronghold-definitive-edition-trainer": {
+      "sourceId": "stronghold-definitive-edition-trainer",
+      "slug": "trainer-stronghold-definitive-edition-stronghold-definitive-edition-",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "59418c00cf99acc95980bf268d7d5a5228ecdd3474b26580f824c8f345df854d"
+    },
+    "dungeons-4-trainer": {
+      "sourceId": "dungeons-4-trainer",
+      "slug": "trainer-dungeons-4-dungeons-4-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "9e8928bb831f4e585c2964ff9f9cb02e460c0c0cb3f8e0cde2be145459650654"
+    },
+    "blazblue-entropy-effect-trainer": {
+      "sourceId": "blazblue-entropy-effect-trainer",
+      "slug": "trainer-blazblue-entropy-effect-blazblue-entropy-effect-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "dc78806d9d87aaaf7395465643b72f83fcd56c5603ef9c58d61b62f49935973e"
+    },
+    "immortal-life-trainer": {
+      "sourceId": "immortal-life-trainer",
+      "slug": "trainer-immortal-life-immortal-life-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "e939740e2bc85b8d03e204dc17e0ece2b08d2feeadc9df84d1b7d45cf97173b3"
+    },
+    "avatar-frontiers-of-pandora-trainer": {
+      "sourceId": "avatar-frontiers-of-pandora-trainer",
+      "slug": "trainer-avatar-frontiers-of-pandora-avatar-frontiers-of-pandora-trai",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "36ccc8a751d5dfd2f409708c9571525d9cd48103d598bcf705cbfab6e812954f"
+    },
+    "deep-rock-galactic-survivor-trainer": {
+      "sourceId": "deep-rock-galactic-survivor-trainer",
+      "slug": "trainer-deep-rock-galactic-survivor-deep-rock-galactic-survivor-trai",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "30e752b48ab65b40bc570da898b4bded4a866b79bb512d276898d107416a7e61"
+    },
+    "terminator-dark-fate-defiance-trainer": {
+      "sourceId": "terminator-dark-fate-defiance-trainer",
+      "slug": "trainer-terminator-dark-fate-defiance-terminator-dark-fate-defiance-",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "005863061e7b20667c7e474ee5c9cdac84e87950df65ba176272581c1773c4c4"
+    },
+    "myth-of-empires-trainer": {
+      "sourceId": "myth-of-empires-trainer",
+      "slug": "trainer-myth-of-empires-myth-of-empires-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "7c2ba915158c28db18f1823a8f1cd942077dba9d030abd016c45f4daea60b9db"
+    },
+    "pacific-drive-trainer": {
+      "sourceId": "pacific-drive-trainer",
+      "slug": "trainer-pacific-drive-pacific-drive-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "68da64901c20f976181db65a9d9377885a2bb1868b1a8e446ca1834d077ff3ed"
+    },
+    "magicraft-trainer": {
+      "sourceId": "magicraft-trainer",
+      "slug": "trainer-magicraft-magicraft-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "059965bbfdc86ef3c797d8dee7a41e263f2fe4d70306aa3e428a3fd13c8e2bf9"
+    },
+    "mortal-kombat-1-trainer": {
+      "sourceId": "mortal-kombat-1-trainer",
+      "slug": "trainer-mortal-kombat-1-mortal-kombat-1-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "5099f822ee869b7affe87d5cd79d19a5bd477665a8c983527b38e00f450c3e2d"
+    },
+    "millennia-trainer": {
+      "sourceId": "millennia-trainer",
+      "slug": "trainer-millennia-millennia-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "0f268c9c8f9f127a5c4023ccbcbe4925b2cba3b34c9a8181887882243e46b702"
+    },
+    "angel-at-dusk-trainer": {
+      "sourceId": "angel-at-dusk-trainer",
+      "slug": "trainer-angel-at-dusk-angel-at-dusk-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "bd88bd8fa6374b40f240ee6e8a049b436bafe4b1b4b802c7c239f4e702434c6b"
+    },
+    "no-rest-for-the-wicked-trainer": {
+      "sourceId": "no-rest-for-the-wicked-trainer",
+      "slug": "trainer-no-rest-for-the-wicked-no-rest-for-the-wicked-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "8ce7509f5405d72433da2662d1cd143228e51ea46361704c31bf7cf239c253c9"
+    },
+    "next-jianghu-ii-trainer": {
+      "sourceId": "next-jianghu-ii-trainer",
+      "slug": "trainer-next-jianghu-ii-next-jianghu-ii-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "a24efe5c742e291b9bc0d9f53678a6052ea9074c3f02a329c083fd8bc562a5ba"
+    },
+    "v-rising-trainer": {
+      "sourceId": "v-rising-trainer",
+      "slug": "trainer-v-rising-v-rising-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "f3d11be09356374de70613f79b8c643b80fb95ede46ce40b27510a5457791f74"
+    },
+    "cluckmech-oasis-trainer": {
+      "sourceId": "cluckmech-oasis-trainer",
+      "slug": "trainer-cluckmech-oasis-cluckmech-oasis-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "8bb54ac4c03d62aca79c7dc6e48eec01f1f20e5a300035005bec2e2689816591"
+    },
+    "fabledom-trainer": {
+      "sourceId": "fabledom-trainer",
+      "slug": "trainer-fabledom-fabledom-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "4c8a7c204b6fd98bf5b22014809a21aa414ae2b8bc3381895e5289bfae9d3973"
+    },
+    "esports-godfather-trainer": {
+      "sourceId": "esports-godfather-trainer",
+      "slug": "trainer-esports-godfather-esports-godfather-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "eccc12a39fcea43d4e567b54019381b081e3ef7a953cdb31cb23c94cbc6bddc6"
+    },
+    "office-life-trainer": {
+      "sourceId": "office-life-trainer",
+      "slug": "trainer-office-life-office-life-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "6eec7a14c579881f5cbf3e263c5754706a264d55034625fde3c086b64696e87a"
+    },
+    "shin-megami-tensei-v-vengeance-trainer": {
+      "sourceId": "shin-megami-tensei-v-vengeance-trainer",
+      "slug": "trainer-shin-megami-tensei-v-vengeance-shin-megami-tensei-v-vengeanc",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "5287021d848c1d982f14701387f3be6128645346fce7c9fa465a727008d1e4c8"
+    },
+    "crime-boss-rockay-city-trainer": {
+      "sourceId": "crime-boss-rockay-city-trainer",
+      "slug": "trainer-crime-boss-rockay-city-crime-boss-rockay-city-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "e88e2ac4e60e82404c16be1e00007d8552de783a62105f666c2ee5ba8d23742e"
+    },
+    "kunitsu-gami-path-of-the-goddess-trainer": {
+      "sourceId": "kunitsu-gami-path-of-the-goddess-trainer",
+      "slug": "trainer-kunitsu-gami-path-of-the-goddess-kunitsu-gami-path-of-the-go",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "be6a9cb449e2fa796e887613862e95c326ec1bdfa85b7a3ed9064d9c9765f8bb"
+    },
+    "norland-trainer": {
+      "sourceId": "norland-trainer",
+      "slug": "trainer-norland-norland-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "30fec86fd3369104882341353c867dff0f5b12f53689efcf7a81e5fe15809391"
+    },
+    "total-war-pharaoh-dynasties-trainer": {
+      "sourceId": "total-war-pharaoh-dynasties-trainer",
+      "slug": "trainer-total-war-pharaoh-dynasties-total-war-pharaoh-dynasties-trai",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "e6a02ed8fa5877ddfdf9a6f25b6029391b105f18b3860df469629ff0c6f38c20"
+    },
+    "star-wars-outlaws-trainer": {
+      "sourceId": "star-wars-outlaws-trainer",
+      "slug": "trainer-star-wars-outlaws-star-wars-outlaws-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "5cdcc2071aa734b8ff3d99040d3b0d4ef60efe079920b921a4b4a37e10b1cd7d"
+    },
+    "endzone-2-trainer": {
+      "sourceId": "endzone-2-trainer",
+      "slug": "trainer-endzone-2-endzone-2-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "d2bd2bc7117821b47dae117f810fb69783ff0ab74ded2d5701b4639e9561816d"
+    },
+    "path-of-kung-fu-trainer": {
+      "sourceId": "path-of-kung-fu-trainer",
+      "slug": "trainer-path-of-kung-fu-path-of-kung-fu-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "f8a05d5053ccce5275bd1e9614a7cd118fe18877c1064d7788af0704be3ebd33"
+    },
+    "ara-history-untold-trainer": {
+      "sourceId": "ara-history-untold-trainer",
+      "slug": "trainer-ara-history-untold-ara-history-untold-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "409a54b712f6439e033c0890f474776059a12cc3f45dfa97ea3aa436d122edd0"
+    },
+    "dragon-ball-sparking-zero-trainer": {
+      "sourceId": "dragon-ball-sparking-zero-trainer",
+      "slug": "trainer-dragon-ball-sparking-zero-dragon-ball-sparking-zero-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "6d8da4900f7b274fbbad8d37ebe93964d1b924d3f936a06b5084701be2e5f825"
+    },
+    "sword-art-online-fractured-daydream-trainer": {
+      "sourceId": "sword-art-online-fractured-daydream-trainer",
+      "slug": "trainer-sword-art-online-fractured-daydream-sword-art-online-fractur",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "2c3f8bab88cd7dc1259c61e291b03ed26a84d256355710ead7d9c65c4d1b6a5f"
+    },
+    "romance-of-the-three-kingdoms-8-remake-trainer": {
+      "sourceId": "romance-of-the-three-kingdoms-8-remake-trainer",
+      "slug": "trainer-romance-of-the-three-kingdoms-8-remake-romance-of-the-three-",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "82a995ca6c717a74b8e49215bce7b9e93868dfa6cf972881934d32da7434f3a7"
+    },
+    "worshippers-of-cthulhu-trainer": {
+      "sourceId": "worshippers-of-cthulhu-trainer",
+      "slug": "trainer-worshippers-of-cthulhu-worshippers-of-cthulhu-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "2caf3290ed5276e13f169458c5182e6e9999ea2f60551ca95083e95c424cd2f9"
+    },
+    "empire-of-the-ants-trainer": {
+      "sourceId": "empire-of-the-ants-trainer",
+      "slug": "trainer-empire-of-the-ants-empire-of-the-ants-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "a09660182516dcbdd34c5ce5ce4bf8e8c50b56b9a10f1a28cb40f39288a3d3fd"
+    },
+    "romancing-saga-2-revenge-of-the-seven-trainer": {
+      "sourceId": "romancing-saga-2-revenge-of-the-seven-trainer",
+      "slug": "trainer-romancing-saga-2-revenge-of-the-seven-romancing-saga-2-reven",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "4298eaac3c4bc2426b0e88da0697a1b71799b3cd8aa5af3eaa719141af7237d3"
+    },
+    "dynasty-warriors-origins-trainer": {
+      "sourceId": "dynasty-warriors-origins-trainer",
+      "slug": "trainer-dynasty-warriors-origins-dynasty-warriors-origins-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "2d4d0258165e6a59871a758ad30f53dd3d069e9f9f8ca3f2c605a1518ba83fd5"
+    },
+    "the-legend-of-heroes-kai-no-kiseki-trainer": {
+      "sourceId": "the-legend-of-heroes-kai-no-kiseki-trainer",
+      "slug": "trainer-the-legend-of-heroes-kai-no-kiseki-the-legend-of-heroes-kai-",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "b6532de8c479a7b50926858aee8d54cf325299134513414663b522cc1f39de8c"
+    },
+    "matchmaking-inc-trainer": {
+      "sourceId": "matchmaking-inc-trainer",
+      "slug": "trainer-matchmaking-inc-matchmaking-inc-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "c6065a77eae3c29bf6e7f72a4a4350a2dfbc1f9b0abd1b95800b6c2447067649"
+    },
+    "ninja-gaiden-2-black-trainer": {
+      "sourceId": "ninja-gaiden-2-black-trainer",
+      "slug": "trainer-ninja-gaiden-2-black-ninja-gaiden-2-black-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "4e28da4da62d39a65d4e203a3cc61d18ce9137f02dcc0838163bcd3ba7922a78"
+    },
+    "tales-of-graces-f-remastered-trainer": {
+      "sourceId": "tales-of-graces-f-remastered-trainer",
+      "slug": "trainer-tales-of-graces-f-remastered-tales-of-graces-f-remastered-tr",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "b1b0acb433a1099b92f74c8c1eff31ef40ea4bfb57bd9c503dc7ab79b7a517b4"
+    },
+    "marvels-spider-man-2-trainer": {
+      "sourceId": "marvels-spider-man-2-trainer",
+      "slug": "trainer-marvels-spider-man-2-marvels-spider-man-2-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "55384f9bc3c2998a3d502709109ad0bd4c8f0869d32eb05d0ca43ecaeec9c6ed"
+    },
+    "studen-age-trainer": {
+      "sourceId": "studen-age-trainer",
+      "slug": "trainer-studen-age-studen-age-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "66f5ef53bfb82142be1e79421b5e4145c76453272970add91de59c072e19ce1f"
+    },
+    "kingdom-come-deliverance-ii-trainer": {
+      "sourceId": "kingdom-come-deliverance-ii-trainer",
+      "slug": "trainer-kingdom-come-deliverance-ii-kingdom-come-deliverance-ii-trai",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "0291da64bba2b69598f54184d57f4226bc8d353085a6d5c7f4bcf3306867ccfe"
+    },
+    "sid-meiers-civilization-vii-trainer": {
+      "sourceId": "sid-meiers-civilization-vii-trainer",
+      "slug": "trainer-sid-meiers-civilization-vii-sid-meiers-civilization-vii-trai",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "64e6d6b8d9ea89745ba65214493ba41a16ee0347a369dee53a20e9989659cdbd"
+    },
+    "avowed-trainer": {
+      "sourceId": "avowed-trainer",
+      "slug": "trainer-avowed-avowed-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "90b9317a67e86f210c23abc64fe652432ddcf13b4b210d73da3a906cc4080864"
+    },
+    "warriors-abyss-trainer": {
+      "sourceId": "warriors-abyss-trainer",
+      "slug": "trainer-warriors-abyss-warriors-abyss-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "3441052cde7069ca8dd5ea8782c8a36f3dd9de35767d7090bd5cb6c9a276be4e"
+    },
+    "like-a-dragon-pirate-yakuza-in-hawaii-trainer": {
+      "sourceId": "like-a-dragon-pirate-yakuza-in-hawaii-trainer",
+      "slug": "trainer-like-a-dragon-pirate-yakuza-in-hawaii-like-a-dragon-pirate-y",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "0f99cbf5b5ae29d598207e23d2cdb317510ef4d49145dccd8216474173fd5596"
+    },
+    "door-kickers-2-task-force-north-trainer": {
+      "sourceId": "door-kickers-2-task-force-north-trainer",
+      "slug": "trainer-door-kickers-2-task-force-north-door-kickers-2-task-force-no",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "98b648ade3bffc41a01fabaa3be10258d56344c2b1f02794ebd53cab29a3ceec"
+    },
+    "monster-hunter-wilds-trainer": {
+      "sourceId": "monster-hunter-wilds-trainer",
+      "slug": "trainer-monster-hunter-wilds-monster-hunter-wilds-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "eb20a25c0638757eade9274c7e85d88b09d8b64811e47d0a1001e0528efe511d"
+    },
+    "rise-of-the-ronin-trainer": {
+      "sourceId": "rise-of-the-ronin-trainer",
+      "slug": "trainer-rise-of-the-ronin-rise-of-the-ronin-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "f8a061bacd506a21ac71034e0ed46b25312f61435449f8eaa4d27dd864e12745"
+    },
+    "assassins-creed-shadows-trainer": {
+      "sourceId": "assassins-creed-shadows-trainer",
+      "slug": "trainer-assassins-creed-shadows-assassins-creed-shadows-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "be9ec0bf539c1914a4c9107a450be2a0dcc474fb0779350fe8a2ec373c634c68"
+    },
+    "the-first-berserker-khazan-trainer": {
+      "sourceId": "the-first-berserker-khazan-trainer",
+      "slug": "trainer-the-first-berserker-khazan-the-first-berserker-khazan-traine",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "531cf07385beacea94c2d8bca07ecdabb67537bc3a0377a3aa4a4cdc3063b52e"
+    },
+    "the-last-of-us-part-ii-remastered-trainer": {
+      "sourceId": "the-last-of-us-part-ii-remastered-trainer",
+      "slug": "trainer-the-last-of-us-part-ii-remastered-the-last-of-us-part-ii-rem",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "32ea5341b6c625501b3ef9e61320fe01c4f6d703d05a282084501b7793382ad1"
+    },
+    "sultans-game-trainer": {
+      "sourceId": "sultans-game-trainer",
+      "slug": "trainer-sultans-game-sultans-game-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "9bf87f7b6ee8466dcea26237a16c8802bcb14c74122e4d007c933d1eec90d5dc"
+    },
+    "crashlands-2-trainer": {
+      "sourceId": "crashlands-2-trainer",
+      "slug": "trainer-crashlands-2-crashlands-2-trainer",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "daaa78c1b09eaf7ddca6eed9b58464b003bab7219e293d7531b8a8e9ca34070d"
+    },
+    "the-elder-scrolls-iv-oblivion-remastered-trainer": {
+      "sourceId": "the-elder-scrolls-iv-oblivion-remastered-trainer",
+      "slug": "trainer-the-elder-scrolls-iv-oblivion-remastered-the-elder-scrolls-i",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "20b76bdeb0131905c1cdbec895a4f6b77eafccbc508d5b2e1161105921db88a8"
+    },
+    "clair-obscur-expedition-33-trainer": {
+      "sourceId": "clair-obscur-expedition-33-trainer",
+      "slug": "trainer-clair-obscur-expedition-33-clair-obscur-expedition-33-traine",
+      "publishedAt": "2026-12-07",
+      "contentUpdatedAt": "2026-12-07",
+      "hash": "b90e5b84dcbd7d41d85114b1aec9ac09ea5eae6314727cc06c0d67c121a7a8e4"
     }
   },
   "retry": {},
   "abandoned": {
     "anno-117-pax-romana-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-12-02"
+      "at": "2026-12-07"
     },
     "galactic-civilizations-iv-supernova-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-12-02"
+      "at": "2026-12-07"
     }
   }
 }

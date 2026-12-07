@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2016-08-12'
 criticRating: 61
 steamRating: 88
-steamReviewCount: 47780
+steamReviewCount: 47779
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","日语","韩语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","日语","韩语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","日语","韩语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"subtitlesSource":"steam"}
 version: "v 7.16 187408 (VR supported) [Новая версия]"
 sourceUpdatedAt: "5 декабря 2026, 16:39"

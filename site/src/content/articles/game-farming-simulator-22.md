@@ -1,5 +1,5 @@
 ---
-title: "农业模拟器22"
+title: "模拟农场22"
 subtitle: "Farming Simulator 22"
 deck: "GIANTS Software 开发、GIANTS Software 发行，2021 年 11 月 21 日 发售的模拟作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-07'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-farming-simulator-22/cover.webp'
-heroAlt: "农业模拟器22（Farming Simulator 22）官方封面图"
+heroAlt: "模拟农场22（Farming Simulator 22）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-farming-simulator-22/logo.webp","screenshots":["../../assets/games/game-farming-simulator-22/shot-1.webp","../../assets/games/game-farming-simulator-22/shot-2.webp","../../assets/games/game-farming-simulator-22/shot-3.webp","../../assets/games/game-farming-simulator-22/shot-4.webp"],"logoAlt":"农业模拟器22（Farming Simulator 22）游戏 Logo","screenshotAlts":["农业模拟器22（Farming Simulator 22）游戏截图 1","农业模拟器22（Farming Simulator 22）游戏截图 2","农业模拟器22（Farming Simulator 22）游戏截图 3","农业模拟器22（Farming Simulator 22）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-farming-simulator-22/logo.webp","screenshots":["../../assets/games/game-farming-simulator-22/shot-1.webp","../../assets/games/game-farming-simulator-22/shot-2.webp","../../assets/games/game-farming-simulator-22/shot-3.webp","../../assets/games/game-farming-simulator-22/shot-4.webp"],"logoAlt":"模拟农场22（Farming Simulator 22）游戏 Logo","screenshotAlts":["模拟农场22（Farming Simulator 22）游戏截图 1","模拟农场22（Farming Simulator 22）游戏截图 2","模拟农场22（Farming Simulator 22）游戏截图 3","模拟农场22（Farming Simulator 22）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -32,7 +32,7 @@ storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/a
 pcMinimum: {"os":"Windows 10 Home (x64)","processor":"Intel Core i5-3330 or AMD FX-8320 or better","memory":"8 GB RAM","graphics":"GeForce GTX 660 or AMD Radeon R7 265 or better (min 2GB VRAM) DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 35 GB 可用空间 声卡: Sound card","directx":"","notes":"These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases.","source":"steam"}
 pcRecommended: {"os":"Windows 10 Home (x64)","processor":"Intel Core i5-5675C or AMD Ryzen 5 1600 or better","memory":"8 GB RAM","graphics":"GeForce GTX 1060 or Radeon RX 570 or better (min 6GB VRAM) DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 35 GB 可用空间 声卡: Sound card","directx":"","notes":"These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases.","source":"steam"}
 sourceUrl: "https://byrutgame.org/18640-farming-simulator-22.html"
-descriptionParagraphs: ["模拟农场 22的开发商已经发布了模拟农场系列的 5 个以上部分，对游戏玩法进行了许多改动。在演练中，添加了 400 多件设备，这些设备都有各自的成本、特性和用途。用户可以从数百个真实品牌中选择合适的机制并购买。","游戏玩法有一个季节性系统，对大多数方面都有显着影响。 Farming Simulator 22 引入了许多改进、先进的人工智能、改进的优化和广泛的模组支持。图形、车辆、动物和环境都改变了外观，离现实主义又近了一步。玩家将扮演一个农民的角色，将能够发挥自己的创造力，建造自己的农场。多人游戏模式支持最多 8 或 16 名参与者同时进行。","该项目收到了新品牌、汽车、地图和农作物。 Alpine Erlengrat 的领土已更新，玩家将必须根据季节做不同的工作。在春季和夏季，您需要比平常更多地种植和收集植物、除草并使用机械。在冬季或秋季，您需要监测动物的温暖和健康状况、建造温室或做其他事情。"]
+descriptionParagraphs: ["模拟农场22的开发者在推出该系列的五部以上作品后，为游戏玩法带来了诸多变化。游戏中新增了400多种各具价格、性能和用途的机械。在数百个真实品牌中，玩家可以选择合适的机械并购买它。","游戏中有一个季节系统，对大部分方面都有显著影响。在模拟农场 22中引入了一系列改进，包括先进的人工智能、优化性能和广泛的模组支持。图形、交通、动物和环境都发生了变化，更接近现实。玩家将扮演农场主的角色，可以展示自己的创意并建设自己的农场。多人模式支持最多 8 或 16 名玩家同时游戏。","项目获得了新的品牌、车辆、地图和农作物。阿尔卑斯的耶伦格拉特地区进行了更新，玩家根据不同季节需要进行不同的工作。春季和夏季需要种植植物和收获，除草，并比平时更多地使用机械。冬季或秋季则需要关注动物的温暖和健康，建造温室或进行其他工作。"]
 descriptionSourceUrl: "https://byrutgame.org/18640-farming-simulator-22.html"
 tags: ["模拟", "游戏库", "3A 候选"]
 ---

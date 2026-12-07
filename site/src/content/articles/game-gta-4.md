@@ -20,7 +20,7 @@ publisherSource: "steam"
 releaseDate: '2020-03-24'
 criticRating: 90
 steamRating: 79.8
-steamReviewCount: 15163
+steamReviewCount: 15164
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"subtitlesSource":"steam"}
 version: "v 1.2.0.59 / Build 14009960 - Complete Edition [Новая версия]"
 sourceUpdatedAt: "15 октября 2023, 14:29"

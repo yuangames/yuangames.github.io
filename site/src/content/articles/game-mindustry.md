@@ -1,5 +1,5 @@
 ---
-title: "建造與經營模擬遊戲"
+title: "心工业"
 subtitle: "Mindustry"
 deck: "AnukenDev 开发、AnukenDev 发行，2019 年 9 月 26 日 发售的策略作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-mindustry/cover.webp'
-heroAlt: "建造與經營模擬遊戲（Mindustry）官方封面图"
+heroAlt: "心工业（Mindustry）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-mindustry/logo.webp","screenshots":["../../assets/games/game-mindustry/shot-1.webp","../../assets/games/game-mindustry/shot-2.webp","../../assets/games/game-mindustry/shot-3.webp","../../assets/games/game-mindustry/shot-4.webp"],"logoAlt":"建造與經營模擬遊戲（Mindustry）游戏 Logo","screenshotAlts":["建造與經營模擬遊戲（Mindustry）游戏截图 1","建造與經營模擬遊戲（Mindustry）游戏截图 2","建造與經營模擬遊戲（Mindustry）游戏截图 3","建造與經營模擬遊戲（Mindustry）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-mindustry/logo.webp","screenshots":["../../assets/games/game-mindustry/shot-1.webp","../../assets/games/game-mindustry/shot-2.webp","../../assets/games/game-mindustry/shot-3.webp","../../assets/games/game-mindustry/shot-4.webp"],"logoAlt":"心工业（Mindustry）游戏 Logo","screenshotAlts":["心工业（Mindustry）游戏截图 1","心工业（Mindustry）游戏截图 2","心工业（Mindustry）游戏截图 3","心工业（Mindustry）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -30,7 +30,7 @@ platforms: ["PC", "macOS", "Linux"]
 genres: ["策略"]
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1127400/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/7425-mindustry.html"}]
 sourceUrl: "https://byrutgame.org/7425-mindustry.html"
-descriptionParagraphs: ["Mindustry是一款“塔防”风格的游戏。开采材料，以建造防御工事和工厂。使用传送带系统将弹药运送到基地。尝试24张地图，其中一半是专为战役模式设计的。其余地图可以在多人模式下试玩，包括团队战斗和与其他用户的PVP。后者是4支队伍之间的战斗。","在战役模式下，您将在不同的区域完成任务。重玩关卡，以取得最佳成绩。如果所有区域都已探索完毕，请在编辑器中创建自己的地点。研究新技术，以建造更加坚固的建筑。选择通往不同区块的发展分支。游戏中共有120多种材料，其中包括75种自然资源。","要开采方块，需要在矿石源附近安装钻头。要获得某些材料，需要满足几个条件。例如，使用内燃式发电机合成能量。然后，您需要建立通往核心的运输路线，在核心处，方块与其他“砖块”连接在一起。加强基地可以提高力量和防御力指标。","敌人成群结队地发起进攻。每一波敌人都会比前一波更大、更强。使用多种类型的炮塔来射杀敌人。有些炮塔需要石墨才能运作，而另一些则需要生产单元。要想获胜，您必须摧毁对手的关键建筑或核心。","试试沙盒模式——一种拥有无限补给的游戏模式。在这里，您可以自行设置地形、敌军数量，并更改地图上矿脉的位置。改变工具的运作原理，并制定您自己的规则。"]
+descriptionParagraphs: ["Mindustry——一款“塔防”风格的游戏。采集资源以建造防御建筑和工厂。使用传送带系统向基地供应弹药。尝试24张地图，其中一半是专门为战役设计的。其余地图可以在多人模式中体验，包括团队战和与其他玩家的PVP。后者是四队之间的战斗。","在战役模式中，您将完成不同区域的任务。重玩关卡以获得最佳成绩。如果所有区域都已探索完毕，可以在编辑器中创建自己的地点。研究新技术，以建造更坚固的建筑。选择不同的发展路线，这些路线会通向各种不同的模块。游戏中共有超过120种材料，包括75种自然资源。","要开采方块，需要在矿石源附近安装钻机。为了获得某些材料，需要满足几个条件。例如，使用内燃机发电。然后建立通向核心的运输路线，在核心处方块与其他“砖块”连接。加强基地可以提高力量和防御指标。","敌人成波攻击。每一波比前一波更大、更强。用多种类型的炮塔射击敌人。有些炮塔需要石墨才能工作，有些则需要生产模块。要获胜，你需要摧毁对手的关键建筑或核心。","试试沙盒模式——一种拥有无限补给的游戏方式。在这里可以自行设置地形、敌军数量以及更改地图上的居民分布。改变工具的工作原理并制定自己的规则。"]
 descriptionSourceUrl: "https://byrutgame.org/7425-mindustry.html"
 tags: ["策略", "游戏库", "3A 候选"]
 ---

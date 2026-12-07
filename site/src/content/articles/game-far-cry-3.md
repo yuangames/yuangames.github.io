@@ -1,5 +1,5 @@
 ---
-title: "孤岛惊魂：原始杀戮"
+title: "孤岛惊魂3"
 subtitle: "Far Cry 3"
 deck: "Ubisoft Montreal, Massive Entertainment, and Ubisoft Shanghai 开发、Ubisoft 发行，2012 年 11 月 28 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-07'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-far-cry-3/cover.webp'
-heroAlt: "孤岛惊魂：原始杀戮（Far Cry 3）官方封面图"
+heroAlt: "孤岛惊魂3（Far Cry 3）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-far-cry-3/logo.webp","screenshots":["../../assets/games/game-far-cry-3/shot-1.webp","../../assets/games/game-far-cry-3/shot-2.webp","../../assets/games/game-far-cry-3/shot-3.webp","../../assets/games/game-far-cry-3/shot-4.webp"],"logoAlt":"孤岛惊魂：原始杀戮（Far Cry 3）游戏 Logo","screenshotAlts":["孤岛惊魂：原始杀戮（Far Cry 3）游戏截图 1","孤岛惊魂：原始杀戮（Far Cry 3）游戏截图 2","孤岛惊魂：原始杀戮（Far Cry 3）游戏截图 3","孤岛惊魂：原始杀戮（Far Cry 3）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-far-cry-3/logo.webp","screenshots":["../../assets/games/game-far-cry-3/shot-1.webp","../../assets/games/game-far-cry-3/shot-2.webp","../../assets/games/game-far-cry-3/shot-3.webp","../../assets/games/game-far-cry-3/shot-4.webp"],"logoAlt":"孤岛惊魂3（Far Cry 3）游戏 Logo","screenshotAlts":["孤岛惊魂3（Far Cry 3）游戏截图 1","孤岛惊魂3（Far Cry 3）游戏截图 2","孤岛惊魂3（Far Cry 3）游戏截图 3","孤岛惊魂3（Far Cry 3）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

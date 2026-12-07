@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2018-10-05'
 criticRating: null
 steamRating: 86.6
-steamReviewCount: 53447
+steamReviewCount: 53448
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","荷兰语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","荷兰语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","荷兰语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.5.3 + DLC - Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "2 августа 2022, 08:22"

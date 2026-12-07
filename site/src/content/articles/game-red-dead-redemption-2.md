@@ -1,5 +1,5 @@
 ---
-title: "Rockstar Games"
+title: "荒野大镖客2"
 subtitle: "Red Dead Redemption 2"
 deck: "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-01'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-red-dead-redemption-2/cover.webp'
-heroAlt: "Rockstar Games（Red Dead Redemption 2）官方封面图"
+heroAlt: "荒野大镖客2（Red Dead Redemption 2）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-red-dead-redemption-2/logo.webp","screenshots":["../../assets/games/game-red-dead-redemption-2/shot-1.webp","../../assets/games/game-red-dead-redemption-2/shot-2.webp","../../assets/games/game-red-dead-redemption-2/shot-3.webp","../../assets/games/game-red-dead-redemption-2/shot-4.webp"],"logoAlt":"Rockstar Games（Red Dead Redemption 2）游戏 Logo","screenshotAlts":["Rockstar Games（Red Dead Redemption 2）游戏截图 1","Rockstar Games（Red Dead Redemption 2）游戏截图 2","Rockstar Games（Red Dead Redemption 2）游戏截图 3","Rockstar Games（Red Dead Redemption 2）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-red-dead-redemption-2/logo.webp","screenshots":["../../assets/games/game-red-dead-redemption-2/shot-1.webp","../../assets/games/game-red-dead-redemption-2/shot-2.webp","../../assets/games/game-red-dead-redemption-2/shot-3.webp","../../assets/games/game-red-dead-redemption-2/shot-4.webp"],"logoAlt":"荒野大镖客2（Red Dead Redemption 2）游戏 Logo","screenshotAlts":["荒野大镖客2（Red Dead Redemption 2）游戏截图 1","荒野大镖客2（Red Dead Redemption 2）游戏截图 2","荒野大镖客2（Red Dead Redemption 2）游戏截图 3","荒野大镖客2（Red Dead Redemption 2）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2019-12-05'
 criticRating: 93
 steamRating: 90.6
-steamReviewCount: 245747
+steamReviewCount: 245753
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西"],"subtitlesSource":"steam"}
 version: "v 1491.50 | Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "2 мая 2024, 17:19"

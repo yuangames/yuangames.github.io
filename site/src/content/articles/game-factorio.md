@@ -1,5 +1,5 @@
 ---
-title: "建造與經營模擬遊戲"
+title: "极限工厂"
 subtitle: "Factorio"
 deck: "Wube Software LTD. 开发、Wube Software LTD. 发行，2020 年 8 月 14 日 发售的休闲作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-11-28'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-factorio/cover.webp'
-heroAlt: "建造與經營模擬遊戲（Factorio）官方封面图"
+heroAlt: "极限工厂（Factorio）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-factorio/logo.webp","screenshots":["../../assets/games/game-factorio/shot-1.webp","../../assets/games/game-factorio/shot-2.webp","../../assets/games/game-factorio/shot-3.webp","../../assets/games/game-factorio/shot-4.webp"],"logoAlt":"建造與經營模擬遊戲（Factorio）游戏 Logo","screenshotAlts":["建造與經營模擬遊戲（Factorio）游戏截图 1","建造與經營模擬遊戲（Factorio）游戏截图 2","建造與經營模擬遊戲（Factorio）游戏截图 3","建造與經營模擬遊戲（Factorio）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-factorio/logo.webp","screenshots":["../../assets/games/game-factorio/shot-1.webp","../../assets/games/game-factorio/shot-2.webp","../../assets/games/game-factorio/shot-3.webp","../../assets/games/game-factorio/shot-4.webp"],"logoAlt":"极限工厂（Factorio）游戏 Logo","screenshotAlts":["极限工厂（Factorio）游戏截图 1","极限工厂（Factorio）游戏截图 2","极限工厂（Factorio）游戏截图 3","极限工厂（Factorio）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

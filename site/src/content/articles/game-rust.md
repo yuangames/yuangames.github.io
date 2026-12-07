@@ -1,5 +1,5 @@
 ---
-title: "金摇杆奖"
+title: "锈"
 subtitle: "Rust"
 deck: "Facepunch Studios 开发、Facepunch Studios 发行，2018 年 2 月 8 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-07'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-rust/cover.webp'
-heroAlt: "金摇杆奖（Rust）官方封面图"
+heroAlt: "锈（Rust）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-rust/logo.webp","screenshots":["../../assets/games/game-rust/shot-1.webp","../../assets/games/game-rust/shot-2.webp","../../assets/games/game-rust/shot-3.webp","../../assets/games/game-rust/shot-4.webp"],"logoAlt":"金摇杆奖（Rust）游戏 Logo","screenshotAlts":["金摇杆奖（Rust）游戏截图 1","金摇杆奖（Rust）游戏截图 2","金摇杆奖（Rust）游戏截图 3","金摇杆奖（Rust）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-rust/logo.webp","screenshots":["../../assets/games/game-rust/shot-1.webp","../../assets/games/game-rust/shot-2.webp","../../assets/games/game-rust/shot-3.webp","../../assets/games/game-rust/shot-4.webp"],"logoAlt":"锈（Rust）游戏 Logo","screenshotAlts":["锈（Rust）游戏截图 1","锈（Rust）游戏截图 2","锈（Rust）游戏截图 3","锈（Rust）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -32,7 +32,7 @@ storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/a
 pcMinimum: {"os":"Windows 11 64bit","processor":"AMD Ryzen 5 1400 or Intel Core i5-6600","memory":"12 GB RAM","graphics":"AMD Radeon RX 470, NVIDIA GeForce GTX 1060, Intel® Arc™ A580 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 45 GB 可用空间","directx":"","notes":"SSD is highly recommended or expect longer than average load times.","source":"steam"}
 pcRecommended: {"os":"Windows 11 64bit","processor":"AMD Ryzen 7 3700X or Intel® Core i7-6700K","memory":"16 GB RAM","graphics":"AMD Radeon RX 6600XT, NVIDIA GeForce RTX 3060, Intel Arc B580 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 45 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}
 sourceUrl: "https://byrutgame.org/1600-rust.html"
-descriptionParagraphs: ["Rust 理想的第一人称生存模拟器并不是简单地逃离城市或文明，而是根据我们玩家的情况采取的必要措施。在 Rust 中，我们将不得不杀死人类、动物，建造房屋、住宅，尝试从无到有生火，并在一个一切都试图杀死我们的世界中生存。游戏玩法从我们发现自己身处一座岛上的事实开始。有人立即去杀小龙虾或乌龟，但进入雨林并在那里杀人更有利可图。在游戏的更新版本中，开发商添加了大城市，并提出了有关谋杀的伦理和道德问题。虽然玩家们并不关心这些。","在第一人称生存模拟器中，你几乎可以创造任何东西，最主要的是不要在其他玩家面前展示自己。很多人会喜欢这个项目，因为你可以像狙击手一样生活和掠夺，而且只在晚上去狩猎。游戏中只有一台服务器，但却划分了数量巨大的地点和时区，所以很多玩家甚至可能见不到面。 Rust 的图形也令人惊喜。在最大设置下，我们得到的游戏中，眩光、树木、水甚至石头的真实图像让我们认为游戏是一个可以和平生活的地方。你必须制作一切：从武器到房子的木板。砍伐树木，杀死动物，在火上煎肉。一段时间后你就可以安装电炉了，但那是一个完全不同的故事。游戏没有情节，所以整个过程都是基于生存和杀死其他玩家。顺便说一句，与游戏中最愉快的成员一起，您可以创建一个氏族，团结并占领地图上的城市或定居点。"]
+descriptionParagraphs: ["Rust（生锈）是一款理想的第一人称生存模拟器——这不仅仅是简单地逃离城市或文明，而是根据我们玩家的条件被迫采取的措施。在 Rust 中，我们必须杀死其他人和动物，建造房屋和住所，尝试从无到有生火，并在一个一切都试图杀死我们的世界中生存。游戏玩法从我们被置于一座岛屿开始。有人会立刻去杀螃蟹或乌龟，但更有利的做法是去热带雨林，在那里杀某个人。在游戏的新版本中，开发者增加了大城市，并向我们提出了有关杀戮的伦理和道德问题。不过玩家们对此并不在意。","在第一人称生存模拟器中，你几乎可以创造一切，最重要的是不要让其他玩家看到你。许多人会喜欢这个项目，因为你可以像狙击手一样生活和掠夺，而狩猎仅限于夜间。游戏中只有一个服务器，但它分为大量的区域和时区，因此许多玩家可能永远不会遇到。Rust 的画面效果也令人惊喜。在最高设置下，我们得到的游戏中，光斑、真实的树木、水甚至石头的影像，会让人产生一种想法：游戏是一个可以平静生活的地方。你必须制造一切：从武器到房屋的木板。砍树、猎杀动物、在篝火上烤肉。过一段时间你可以安装电炉，但那又是完全不同的故事。游戏没有剧情方面，因此整个过程都围绕生存和击败其他玩家展开。顺便说一下，你可以和游戏中最合得来的成员创建一个氏族，联合起来占领地图上的城市或定居点。"]
 descriptionSourceUrl: "https://byrutgame.org/1600-rust.html"
 tags: ["动作", "冒险", "独立", "游戏库", "3A 候选"]
 ---

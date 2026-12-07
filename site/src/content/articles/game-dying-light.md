@@ -1,5 +1,5 @@
 ---
-title: "消逝的光芒2 人與仁之戰"
+title: "消逝之光"
 subtitle: "Dying Light"
 deck: "Techland 开发、Techland 发行，2015 年 1 月 26 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-02'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-dying-light/cover.webp'
-heroAlt: "消逝的光芒2 人與仁之戰（Dying Light）官方封面图"
+heroAlt: "消逝之光（Dying Light）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-dying-light/logo.webp","screenshots":["../../assets/games/game-dying-light/shot-1.webp","../../assets/games/game-dying-light/shot-2.webp","../../assets/games/game-dying-light/shot-3.webp","../../assets/games/game-dying-light/shot-4.webp"],"logoAlt":"消逝的光芒2 人與仁之戰（Dying Light）游戏 Logo","screenshotAlts":["消逝的光芒2 人與仁之戰（Dying Light）游戏截图 1","消逝的光芒2 人與仁之戰（Dying Light）游戏截图 2","消逝的光芒2 人與仁之戰（Dying Light）游戏截图 3","消逝的光芒2 人與仁之戰（Dying Light）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-dying-light/logo.webp","screenshots":["../../assets/games/game-dying-light/shot-1.webp","../../assets/games/game-dying-light/shot-2.webp","../../assets/games/game-dying-light/shot-3.webp","../../assets/games/game-dying-light/shot-4.webp"],"logoAlt":"消逝之光（Dying Light）游戏 Logo","screenshotAlts":["消逝之光（Dying Light）游戏截图 1","消逝之光（Dying Light）游戏截图 2","消逝之光（Dying Light）游戏截图 3","消逝之光（Dying Light）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

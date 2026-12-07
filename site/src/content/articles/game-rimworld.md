@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2018-10-17'
 criticRating: 87
 steamRating: 97.3
-steamReviewCount: 27313
+steamReviewCount: 27314
 languages: {"interface":["英语","法语","德语","波兰语","俄语","意大利语","西班牙语 - 西班牙","捷克语","丹麦语","荷兰语","匈牙利语","日语","挪威语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","简体中文","瑞典语","繁体中文","土耳其语","乌克兰语","芬兰语","韩语","罗马尼亚语","西班牙语 - 拉丁美洲"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","波兰语","俄语","意大利语","西班牙语 - 西班牙","捷克语","丹麦语","荷兰语","匈牙利语","日语","挪威语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","简体中文","瑞典语","繁体中文","土耳其语","乌克兰语","芬兰语","韩语","罗马尼亚语","西班牙语 - 拉丁美洲"],"subtitlesSource":"steam"}
 version: "v 1.7.5028 rev1140 + DLC [Новая версия]"
 sourceUpdatedAt: "5 декабря 2026, 14:44"

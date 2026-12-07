@@ -897,7 +897,7 @@
   },
   {
     "appid": "2828710",
-    "slug": "",
+    "slug": "game-valor-mortis",
     "nameCn": "不朽遗志",
     "nameEn": "Valor Mortis",
     "releaseDate": "2026-10-13"
@@ -922,6 +922,13 @@
     "nameCn": "Outpost Desolation",
     "nameEn": "Outpost Desolation",
     "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "2859480",
+    "slug": "",
+    "nameCn": "EasyAim Trainer",
+    "nameEn": "EasyAim Trainer",
+    "releaseDate": "2026-12-05"
   },
   {
     "appid": "2862790",
@@ -1666,6 +1673,13 @@
     "releaseDate": "2026-11-25"
   },
   {
+    "appid": "3573190",
+    "slug": "",
+    "nameCn": "复兴吧温泉镇!",
+    "nameEn": "Revive! Onsen Town!",
+    "releaseDate": "2026-12-06"
+  },
+  {
     "appid": "3582480",
     "slug": "",
     "nameCn": "GoopUpClassic",
@@ -1748,6 +1762,13 @@
     "nameCn": "Sombie",
     "nameEn": "Sombie",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "3656280",
+    "slug": "",
+    "nameCn": "天书：仙途",
+    "nameEn": "Supreme Legend",
+    "releaseDate": "2026-12-06"
   },
   {
     "appid": "3666790",
@@ -2548,6 +2569,13 @@
     "releaseDate": "2026-12-01"
   },
   {
+    "appid": "4166450",
+    "slug": "",
+    "nameCn": "Dadi Kingdom",
+    "nameEn": "Dadi Kingdom",
+    "releaseDate": "2026-12-07"
+  },
+  {
     "appid": "4167640",
     "slug": "",
     "nameCn": "Horde of Distraction",
@@ -2889,6 +2917,13 @@
     "nameCn": "Ice Pond: An Ice Fishing Adventure",
     "nameEn": "Ice Pond: An Ice Fishing Adventure",
     "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "4266990",
+    "slug": "",
+    "nameCn": "ApePoint Extraction",
+    "nameEn": "ApePoint Extraction",
+    "releaseDate": "2026-12-06"
   },
   {
     "appid": "4269330",
@@ -3598,6 +3633,13 @@
     "releaseDate": "2026-12-03"
   },
   {
+    "appid": "4520870",
+    "slug": "",
+    "nameCn": "Seek Shellter",
+    "nameEn": "Seek Shellter",
+    "releaseDate": "2026-12-07"
+  },
+  {
     "appid": "4521770",
     "slug": "",
     "nameCn": "Drunk Woodcutter",
@@ -3813,6 +3855,13 @@
     "nameCn": "未知伤亡",
     "nameEn": "Casualties: Unknown",
     "releaseDate": "2026-11-09"
+  },
+  {
+    "appid": "4577740",
+    "slug": "",
+    "nameCn": "Nail It Or Fail It",
+    "nameEn": "Nail It Or Fail It",
+    "releaseDate": "2026-12-07"
   },
   {
     "appid": "4579930",
@@ -6146,6 +6195,13 @@
     "releaseDate": "2026-12-03"
   },
   {
+    "appid": "5016990",
+    "slug": "",
+    "nameCn": "Desktop Forge",
+    "nameEn": "Desktop Forge",
+    "releaseDate": "2026-12-07"
+  },
+  {
     "appid": "5017610",
     "slug": "",
     "nameCn": "Shape Shards",
@@ -6221,6 +6277,13 @@
     "nameCn": "今天的冒险者公会也很和平",
     "nameEn": "All Peaceful at the Adventurer`s Guild Today.",
     "releaseDate": "2026-11-25"
+  },
+  {
+    "appid": "5030470",
+    "slug": "",
+    "nameCn": "Red Ball 4",
+    "nameEn": "Red Ball 4",
+    "releaseDate": "2026-12-06"
   },
   {
     "appid": "5031150",
@@ -8925,6 +8988,13 @@
     "releaseDate": "2026-12-03"
   },
   {
+    "appid": "5332510",
+    "slug": "",
+    "nameCn": "AuraFalls",
+    "nameEn": "AuraFalls",
+    "releaseDate": "2026-12-06"
+  },
+  {
     "appid": "5332920",
     "slug": "",
     "nameCn": "ShotMachine",
@@ -9126,6 +9196,13 @@
     "nameCn": "Bored Board",
     "nameEn": "Bored Board",
     "releaseDate": "2026-12-01"
+  },
+  {
+    "appid": "5355930",
+    "slug": "",
+    "nameCn": "Retro Game Collector Simulator",
+    "nameEn": "Retro Game Collector Simulator",
+    "releaseDate": "2026-12-07"
   },
   {
     "appid": "5356210",
@@ -9602,6 +9679,13 @@
     "nameCn": "Too. Many. Socks.",
     "nameEn": "Too. Many. Socks.",
     "releaseDate": "2026-11-30"
+  },
+  {
+    "appid": "5387980",
+    "slug": "",
+    "nameCn": "Ragdoll Ranch",
+    "nameEn": "Ragdoll Ranch",
+    "releaseDate": "2026-12-07"
   },
   {
     "appid": "5388070",
@@ -11046,6 +11130,13 @@
     "releaseDate": "2026-12-01"
   },
   {
+    "appid": "5476310",
+    "slug": "",
+    "nameCn": "Clarity's Calling",
+    "nameEn": "Clarity's Calling",
+    "releaseDate": "2026-12-07"
+  },
+  {
     "appid": "5476460",
     "slug": "",
     "nameCn": "Doomsday Survivor 末日幸存者",
@@ -12250,6 +12341,13 @@
     "releaseDate": "2026-12-05"
   },
   {
+    "appid": "5534140",
+    "slug": "",
+    "nameCn": "Retro Party",
+    "nameEn": "Retro Party",
+    "releaseDate": "2026-12-07"
+  },
+  {
     "appid": "5534210",
     "slug": "",
     "nameCn": "52 Card Pickup",
@@ -12500,6 +12598,13 @@
     "nameCn": "Night Lab",
     "nameEn": "Night Lab",
     "releaseDate": "2026-12-02"
+  },
+  {
+    "appid": "5541770",
+    "slug": "",
+    "nameCn": "Pro Football GM 2026",
+    "nameEn": "Pro Football GM 2026",
+    "releaseDate": "2026-12-07"
   },
   {
     "appid": "5541850",
@@ -12913,6 +13018,13 @@
     "nameCn": "Backgammon",
     "nameEn": "Backgammon",
     "releaseDate": "2026-11-26"
+  },
+  {
+    "appid": "5555520",
+    "slug": "",
+    "nameCn": "引爆数字 (DETONUMBER!)",
+    "nameEn": "DETONUMBER!",
+    "releaseDate": "2026-12-07"
   },
   {
     "appid": "5555790",
@@ -14035,6 +14147,13 @@
     "releaseDate": "2026-12-06"
   },
   {
+    "appid": "5587850",
+    "slug": "",
+    "nameCn": "海风小筑",
+    "nameEn": "Seabreeze Atelier",
+    "releaseDate": "2026-12-06"
+  },
+  {
     "appid": "5588230",
     "slug": "",
     "nameCn": "One Drop Garden",
@@ -14672,6 +14791,13 @@
     "releaseDate": "2026-12-04"
   },
   {
+    "appid": "5616510",
+    "slug": "",
+    "nameCn": "Stellar Mage",
+    "nameEn": "Stellar Mage",
+    "releaseDate": "2026-12-07"
+  },
+  {
     "appid": "5617520",
     "slug": "",
     "nameCn": "REAL GO 围棋",
@@ -14761,5 +14887,12 @@
     "nameCn": "Glowabouts",
     "nameEn": "Glowabouts",
     "releaseDate": "2026-12-04"
+  },
+  {
+    "appid": "5630660",
+    "slug": "",
+    "nameCn": "ChopZPT",
+    "nameEn": "ChopZPT",
+    "releaseDate": "2026-12-07"
   }
 ]

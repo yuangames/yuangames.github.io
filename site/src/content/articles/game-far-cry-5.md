@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2018-03-26'
 criticRating: null
 steamRating: 66.9
-steamReviewCount: 22318
+steamReviewCount: 22317
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","荷兰语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","荷兰语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","荷兰语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.016 + DLC | Gold Edition [Новая версия]"
 sourceUpdatedAt: "7 сентября 2026, 11:57"
@@ -32,7 +32,7 @@ storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/a
 pcMinimum: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i5-2400 @ 3.1 GHz or AMD FX-6300 @ 3.5 GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 670 or AMD R9 270 (2GB VRAM with Shader Model 5.0 or better) DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"Game contains EasyAntiCheat anti-cheat technology, and Denuvo and VMProtect anti-tamper technology.","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i7-4770 @ 3.4 GHz or AMD Ryzen 5 1600 @ 3.2 GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 970 or AMD R9 290X (4GB VRAM with Shader Model 5.0 or better) DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"Game contains EasyAntiCheat anti-cheat technology, and Denuvo and VMProtect anti-tamper technology.","source":"steam"}
 sourceUrl: "https://byrutgame.org/5220-far-cry-5.html"
-descriptionParagraphs: ["终于，孤岛惊魂5的剧情来到了美国。疯狂的狂热分子向蒙大拿州释放了他们的力量。带有动作元素的第一人称射击游戏将我们带入现实，甚至连狗的动作都比真实的还要真实。射击游戏的现代化花了几年时间，因此开发工作室提前警告我们，该游戏是基于宗教动机的。年龄限制：18 岁以上。","故事发生在虚构的蒙大拿州霍尔县。在游戏的现实中，观察了美国人的具体行为，他们的行为、对酒精的态度以及许多习惯。主角是一位无名的城市副警长，出于无奈，他求助于一名雇佣杀手，也就是我们。该地区的首领和统治者是约瑟夫·西德（Joseph Sid），他是一位宗教狂热分子，在该市创建了一个宗教派别。据他说，他是唯一能够将人们从真正的恶魔惩罚中拯救出来的人。在说服了一群平民后，该地区开始追捕持不同政见者。","我们的英雄必须制作武器、收集物品并使用技能树，这不仅可以提高他的健康水平，还可以提高他携带更多武器的能力；我们可以制造手榴弹和燃烧弹。为您提供驾驶汽车和辅助设备。随着故事的进展，你会找到愿意加入你的使命的人。您还可以与朋友一起玩孤岛惊魂 5，并以更高的难度浏览故事。游戏中添加了眼球运动功能。你可以帮助你的团队更快地发现敌人，在隐身模式下进行合作，并进行隐身打击。该项目设计有多个结局，每个结局都有一定的意义和开始，您在创建角色时完全受其指导。"]
+descriptionParagraphs: ["孤岛惊魂5的剧情终于来到了美国。疯狂的狂热分子将他们的力量倾泻在蒙大拿州。这款带有动作元素的第一人称射击游戏让我们接触到一个连狗的动作都非常真实的现实世界。射击游戏的升级历时多年，因此开发工作室事先提醒我们，游戏基于宗教主题。年龄限制——18岁。","剧情发生在虚构的蒙塔塔州霍尔县。游戏中忠实再现了美国人的真实行为、他们的行动、对酒精的态度和许多习惯。主角是一个没有名字的城市治安官助理，因为无助而求助于一名雇佣杀手，也就是我们。县长兼地方统治者约瑟夫·西德是一个宗教狂热者，在城里创建了一个宗教教派。他声称，只有他才能拯救人们免于真正的魔鬼惩罚。说服了群众的和平居民后，当地展开了对持不同政见者的追捕。","我们的英雄将要制作武器、收集物品，并使用技能树，这棵技能树不仅提升生命值，还能增加携带更多武器的能力；我们还可以制作手榴弹和莫洛托夫鸡尾酒。你将能够驾驶汽车和辅助机械。随着剧情的发展，你会遇到加入你任务的人。此外，在孤岛惊魂5中，你可以与朋友一起玩，并在提高难度下进行剧情。游戏中增加了眼动功能。您将能够帮助您的团队更快地发现敌人，在潜行模式下协作，并进行隐蔽攻击。该项目设计了多个结局，每个结局都包含特定的意义和开始，而您在创建角色时将完全掌控这些内容。"]
 descriptionSourceUrl: "https://byrutgame.org/5220-far-cry-5.html"
 tags: ["动作", "冒险", "游戏库", "3A 候选"]
 ---

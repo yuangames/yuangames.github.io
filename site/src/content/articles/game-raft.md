@@ -1,5 +1,5 @@
 ---
-title: "沙盒类游戏"
+title: "筏"
 subtitle: "Raft"
 deck: "Redbeet Interactive 开发、Axolot Games 发行，2022 年 6 月 20 日 发售的冒险作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-07'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-raft/cover.webp'
-heroAlt: "沙盒类游戏（Raft）官方封面图"
+heroAlt: "筏（Raft）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-raft/logo.webp","screenshots":["../../assets/games/game-raft/shot-1.webp","../../assets/games/game-raft/shot-2.webp","../../assets/games/game-raft/shot-3.webp","../../assets/games/game-raft/shot-4.webp"],"logoAlt":"沙盒类游戏（Raft）游戏 Logo","screenshotAlts":["沙盒类游戏（Raft）游戏截图 1","沙盒类游戏（Raft）游戏截图 2","沙盒类游戏（Raft）游戏截图 3","沙盒类游戏（Raft）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-raft/logo.webp","screenshots":["../../assets/games/game-raft/shot-1.webp","../../assets/games/game-raft/shot-2.webp","../../assets/games/game-raft/shot-3.webp","../../assets/games/game-raft/shot-4.webp"],"logoAlt":"筏（Raft）游戏 Logo","screenshotAlts":["筏（Raft）游戏截图 1","筏（Raft）游戏截图 2","筏（Raft）游戏截图 3","筏（Raft）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -32,7 +32,7 @@ storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/a
 pcMinimum: {"os":"Windows 7 or later","processor":"Intel Core i5 2.6GHz or similar","memory":"6 GB RAM","graphics":"GeForce GTX 700 series or similar DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 10 GB 可用空间","directx":"","notes":"64-bit operating system is required","source":"steam"}
 pcRecommended: {"os":"Windows 7 or later","processor":"Intel Core i5-6600 3.3GHz or similar","memory":"8 GB RAM","graphics":"GeForce GTX 1050 series or similar DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 10 GB 可用空间","directx":"","notes":"64-bit operating system is required","source":"steam"}
 sourceUrl: "https://byrutgame.org/4514-raft.html"
-descriptionParagraphs: ["Raft 是一款第一人称生存沙盒游戏，玩家必须在小木筏上生存并探索新的土地。主角将在一艘小船残骸中醒来，饥饿且脱水，开始他的旅程。通过捕捉海浪中从英雄身边飘过的垃圾来获取食物和饮料。要抓住该物品，您可以使用钩子。寻找有用的物品和材料来制作杯子、生火和过滤海水。","Raft 中玩家的首要任务之一就是保护自己免受水生掠食者的侵害并获得最大量的食物。当找到资源时，可以扩大木筏并建造额外的上层。在主角领地附近游泳的鲨鱼如果落入水中或太靠近边缘，就有可能杀死主角。她还可以破坏木筏的一大块，这将需要你修理它并浪费额外的材料。","木材可以通过种植棕榈树或其他树木获得。通过捕鱼或种植各种蔬菜来获取食物。制作斧头或锤子等物品来开采更多材料。在第一章中，玩家有机会到达荒岛。上面有熊和其他危险的动物。寿司的主要优点是拥有大量的资源并且能够让你的生存变得更容易。"]
+descriptionParagraphs: ["Raft 是一款第一人称生存沙盒游戏，玩家需要在一个小木筏上生存并探索新土地。主角将从被饥饿和脱水困扰、醒来时漂浮在一小块船只残骸上开始他的旅程。通过打捞漂过主角身边的垃圾来获取食物和饮用水。为了打捞物品，你可以使用钩子。寻找有用的物品和材料，以制作杯子、生火并过滤海水。","游戏Raft中玩家的初始任务之一是为自己提供防护，防范水生掠食者，并获取尽可能多的食物。随着资源的获取，木筏可以扩大，还可以建造额外的上层。游荡在主角周围的鲨鱼，如果玩家掉入水中或走近边缘太近，就可能杀死角色。它还可能咬掉木筏的一大块，这就需要修理并消耗额外材料。","木材可以通过种植棕榈树或其他树木来获取。通过捕鱼或种植各种蔬菜来获取食物。制作工具，例如斧头或锤子，以获取更多资源。在第一章中，玩家有机会前往一个无人岛。岛上有熊和其他危险的野兽。陆地最大的优点是资源丰富，并且可以让生存变得更轻松。"]
 descriptionSourceUrl: "https://byrutgame.org/4514-raft.html"
 tags: ["冒险", "独立", "模拟", "游戏库", "3A 候选"]
 ---

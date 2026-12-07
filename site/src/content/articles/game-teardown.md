@@ -1,5 +1,5 @@
 ---
-title: "雅達利2600"
+title: "拆除"
 subtitle: "Teardown"
 deck: "Tuxedo Labs 开发、Tuxedo Labs 发行，2022 年 4 月 21 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-07'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-teardown/cover.webp'
-heroAlt: "雅達利2600（Teardown）官方封面图"
+heroAlt: "拆除（Teardown）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-teardown/logo.webp","screenshots":["../../assets/games/game-teardown/shot-1.webp","../../assets/games/game-teardown/shot-2.webp","../../assets/games/game-teardown/shot-3.webp","../../assets/games/game-teardown/shot-4.webp"],"logoAlt":"雅達利2600（Teardown）游戏 Logo","screenshotAlts":["雅達利2600（Teardown）游戏截图 1","雅達利2600（Teardown）游戏截图 2","雅達利2600（Teardown）游戏截图 3","雅達利2600（Teardown）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-teardown/logo.webp","screenshots":["../../assets/games/game-teardown/shot-1.webp","../../assets/games/game-teardown/shot-2.webp","../../assets/games/game-teardown/shot-3.webp","../../assets/games/game-teardown/shot-4.webp"],"logoAlt":"拆除（Teardown）游戏 Logo","screenshotAlts":["拆除（Teardown）游戏截图 1","拆除（Teardown）游戏截图 2","拆除（Teardown）游戏截图 3","拆除（Teardown）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

@@ -1,5 +1,5 @@
 ---
-title: "惡靈古堡 村莊"
+title: "生化危机 村庄"
 subtitle: "Resident Evil Village"
 deck: "CAPCOM Co., Ltd. 开发、CAPCOM Co., Ltd. 发行，2021 年 5 月 6 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-07'
 contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-resident-evil-village/cover.webp'
-heroAlt: "惡靈古堡 村莊（Resident Evil Village）官方封面图"
+heroAlt: "生化危机 村庄（Resident Evil Village）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-resident-evil-village/logo.webp","screenshots":["../../assets/games/game-resident-evil-village/shot-1.webp","../../assets/games/game-resident-evil-village/shot-2.webp","../../assets/games/game-resident-evil-village/shot-3.webp","../../assets/games/game-resident-evil-village/shot-4.webp"],"logoAlt":"惡靈古堡 村莊（Resident Evil Village）游戏 Logo","screenshotAlts":["惡靈古堡 村莊（Resident Evil Village）游戏截图 1","惡靈古堡 村莊（Resident Evil Village）游戏截图 2","惡靈古堡 村莊（Resident Evil Village）游戏截图 3","惡靈古堡 村莊（Resident Evil Village）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-resident-evil-village/logo.webp","screenshots":["../../assets/games/game-resident-evil-village/shot-1.webp","../../assets/games/game-resident-evil-village/shot-2.webp","../../assets/games/game-resident-evil-village/shot-3.webp","../../assets/games/game-resident-evil-village/shot-4.webp"],"logoAlt":"生化危机 村庄（Resident Evil Village）游戏 Logo","screenshotAlts":["生化危机 村庄（Resident Evil Village）游戏截图 1","生化危机 村庄（Resident Evil Village）游戏截图 2","生化危机 村庄（Resident Evil Village）游戏截图 3","生化危机 村庄（Resident Evil Village）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2023-08-03'
 criticRating: 96
 steamRating: 96.3
-steamReviewCount: 85929
+steamReviewCount: 85933
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"subtitlesSource":"steam"}
 version: "v 4.1.1.7631656 / Build 25605617 + DLC + ToolKit | Digital Deluxe Edition [Новая версия]"
 sourceUpdatedAt: "30 сентября 2026, 13:21"
