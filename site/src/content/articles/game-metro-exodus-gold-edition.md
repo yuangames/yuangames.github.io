@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2020-02-14'
 criticRating: 85
 steamRating: 84.8
-steamReviewCount: 21568
+steamReviewCount: 21569
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","繁体中文","乌克兰语","日语","西班牙语 - 拉丁美洲"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","繁体中文","乌克兰语","日语","西班牙语 - 拉丁美洲"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","繁体中文","乌克兰语","日语","西班牙语 - 拉丁美洲"],"subtitlesSource":"steam"}
 version: "v 1.0.8.39 (62346) [Новая версия]"
 sourceUpdatedAt: "9 марта 2023, 21:21"

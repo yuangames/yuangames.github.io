@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2015-01-26'
 criticRating: 87
 steamRating: 94.3
-steamReviewCount: 90882
+steamReviewCount: 90883
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","西班牙语 - 拉丁美洲","日语","泰语","繁体中文","土耳其语","捷克语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","西班牙语 - 拉丁美洲","日语","泰语","繁体中文","土耳其语","捷克语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","西班牙语 - 拉丁美洲","日语","泰语","繁体中文","土耳其语","捷克语"],"subtitlesSource":"steam"}
 version: "v 1.55.1 + DLC - Definitive Edition [Новая версия]"
 sourceUpdatedAt: "8 июля 2026, 14:27"

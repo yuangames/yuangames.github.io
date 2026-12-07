@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
-contentUpdatedAt: '2026-12-06'
+contentUpdatedAt: '2026-12-07'
 hero: '../../assets/games/game-oxygen-not-included/cover.webp'
 heroAlt: "缺氧（Oxygen Not Included）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2019-07-30'
 criticRating: 85
 steamRating: 97.3
-steamReviewCount: 47409
+steamReviewCount: 47422
 languages: {"interface":["英语","简体中文","韩语","俄语"],"interfaceSource":"steam","audio":["英语","简体中文","韩语","俄语"],"audioSource":"steam","subtitles":["英语","简体中文","韩语","俄语"],"subtitlesSource":"steam"}
 version: "v 766087 + DLC | Complete Bundle [Новая версия]"
 sourceUpdatedAt: "5 декабря 2026, 16:42"
