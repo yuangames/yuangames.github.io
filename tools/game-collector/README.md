@@ -11,7 +11,19 @@ pnpm collect          # 正式运行
 pnpm collect -- --dry-run   # 只演算，不写文件
 ```
 
-GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与全部列表页（默认不限页：逐页按游戏名/ID 去重，一直翻到最后一页；`COLLECTOR_LIST_PAGES` 可设固定页数）；默认最多**发布或更新 20 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam、详情与翻译解析。
+GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与最近列表页（默认 8 页，`COLLECTOR_LIST_PAGES` 可设固定页数）；默认最多**发布或更新 20 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam、详情与翻译解析。
+
+一次性批量补库（本地运行，不提交、不推送）：
+
+```bash
+node tools/ci/batch-collect.mjs                    # 游戏 200 / MOD 100 / 修改器 100
+node tools/ci/batch-collect.mjs --only games --games 50
+node tools/ci/batch-collect.mjs --dry-run          # 只演算
+```
+
+脚本对游戏显式使用全量列表扫描，按现有优先级/下载量取前 N 款；全量扫描约 15-30 分钟，免费翻译额度有限，可分天跑。
+
+翻译：批量脚本默认启动本地 Python 服务 `tools/ci/translate_service.py`（需 `python -m pip install translators`），优先 translators 库多引擎（google/bing/baidu/阿里/腾讯/有道等），失败回退 MyMemory、再 LibreTranslate；已自行设置 `COLLECTOR_TRANSLATOR_URL` 时改用该地址，不启动本地服务。
 
 ## 候选与分类
 
@@ -41,8 +53,9 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIST_PAGES` | all | 列表页扫描深度；`all`/`0` 表示不限页并逐页去重，正整数表示固定页数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_LIST_PAGES` | 8 | 列表页扫描深度；`all`/`0` 表示不限页并逐页去重，正整数表示固定页数；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_LIMIT` | 20 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_IMAGE_REPO_BUDGET` | 500 MB | 游戏图床累计预算；批量补库可由 `batch-collect.mjs` 上调 |
 | `COLLECTOR_MAPPING_PAGES` | all | Steam 发售列表扫描页数；`all`/`0` 表示不限页，整页 appid 已收录时停止；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | 200 | 单周回补条目上限 |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | 20 | 单轮补齐游民条目英文名的上限 |

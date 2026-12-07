@@ -106,7 +106,7 @@ pnpm collect                 # 正式运行，写入文章与图片并更新 sta
 pnpm collect -- --dry-run    # 只演算，不落盘
 ```
 
-GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17）；也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与全部列表页（默认不限页：逐页按游戏名/ID 去重，一直翻到最后一页；仓库变量 `COLLECTOR_LIST_PAGES` 可设固定页数），默认最多**发布或更新 20 篇**；限额不缩小扫描范围，但未发布候选的详情与深度解析只按剩余额度按需进行。流水线为：
+GitHub Actions 每日自动执行一次（`.github/workflows/collect.yml`，UTC 16:17 / 北京次日 00:17）；也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与最近列表页（默认 8 页，仓库变量 `COLLECTOR_LIST_PAGES` 可调整），默认最多**发布或更新 20 篇**；限额不缩小扫描范围，但未发布候选的详情与深度解析只按剩余额度按需进行。一次性批量补库用 `node tools/ci/batch-collect.mjs`（显式全量扫描，按热度取前 N 款）。流水线为：
 
 ```
 TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC 与候选分类 → Steam 元数据
@@ -119,14 +119,14 @@ TOP 250 + 配置窗口扫描 → appid 去重 / 重试优先 → 正式发售 PC
 - **只写游戏库**：生成稿件的 `desk` 固定为 `games`，图片落在 `src/assets/games/`。
 - **候选与 3A 分开**：配置窗口内所有已正式发售的 PC 游戏都进入候选，不限 3A、不限体积；候选通过质量门即可发布，页面分类统一显示“PC”，3A 只作为元数据保留。
 - **收录资格**：仅正式发售 PC 游戏；未发售、抢先体验、非官方模拟器或移植内容排除，免费游戏不因价格额外排除。
-- **字段质量门**：Steam 好评率与评价数量硬必填；Metacritic 可为空并显示“暂无”。资料、`.game_desc` 完整译文、语言、最低/推荐配置和六图缺一即待审。
+- **字段质量门**：发布只要求 appid、来源 ID、标题与来源 URL；简介、评分、语言、PC 配置、截图与 Logo 缺失时文章自动省略对应部分，只有封面必须成功。Metacritic 可为空并显示“暂无”。
 - **内容边界**：仅翻译详情页 `.game_desc`；不采集、翻译或发布下载、种子、磁力、网盘、破解、激活绕过、DRM 绕过步骤及其他来源站正文。见 [ADR-0001](docs/adr/0001-collection-content-boundary.md) 与 [ADR-0004](docs/adr/0004-game-description-translation.md)。
 - **六图本地化**：封面 1、截图 4、Logo 1，共 6 张本地 WebP 与中文 alt；byrutgame 优先、Steam 官方素材兜底。见 [ADR-0005](docs/adr/0005-game-image-source-priority.md)。
 - **幂等与原子写入**：`tools/game-collector/state.json` 以 appid 为主键、sourceId 为别名，记录 slug、资料哈希、首次发布时间与内容更新时间。文章与六图作为同一版本原子发布，失败恢复旧内容；`state.json` 经临时文件原子替换，并与文章、图片同批提交。重复运行不重复发帖，资料变化只原地更新，URL 与首次发布日期不变。
 - **先验证再推送**：工作流在提交前跑 `pnpm build`；构建失败或 PAT 推送失败都必须显式失败。`COLLECTOR_PUSH_TOKEN` 为空时不得回退 `GITHUB_TOKEN` 后假报成功，因为该令牌的推送不会触发 Pages 部署。Secret 清单见 [SECRETS.md](tools/game-collector/SECRETS.md)。
 - **容错边界**：单款缺字段、翻译或图片失败只保留旧内容、记录待重试，连续三次后转入放弃清单；这类单款失败不阻断整轮，但构建与推送失败必须终止工作流。
 
-可用环境变量：`COLLECTOR_SOURCE_BASE`、`COLLECTOR_LIST_PAGES`、`COLLECTOR_LIMIT`，以及必填的 `COLLECTOR_TRANSLATOR_URL`（免费公共翻译接口，简介翻译与兜底译名都走它，不依赖大模型）。未配置时采集器直接失败，不使用模板正文替代；当日额度用尽时提前结束本轮，已完成部分照常发布，译文缓存写入 `state.json` 供次日复用。
+可用环境变量：`COLLECTOR_SOURCE_BASE`、`COLLECTOR_LIST_PAGES`、`COLLECTOR_LIMIT`、`COLLECTOR_IMAGE_REPO_BUDGET`（图床预算），以及 `COLLECTOR_TRANSLATOR_URL`（免费公共翻译接口，简介翻译与兜底译名都走它，不依赖大模型）。未配置翻译接口时跳过简介与译名翻译、文章省略对应字段照常发布；当日额度用尽时提前结束本轮，已完成部分照常发布，译文缓存写入 `state.json` 供次日复用。
 
 > 新闻 / 评测 / 电竞目前没有采集器，按下方方式二手动维护；MOD 与修改器的采集见下节。
 
@@ -278,7 +278,7 @@ schema 允许新闻、评测等稿件省略这些字段；但**采集器生成�
 | `genres` / `platforms` | string[] / string[] | 中文类型；平台必须包含 PC |
 | `isConfirmed3A` | boolean | 仅白名单或人工确认为 `true`；候选为 `false`，仅作为元数据保留，页面分类统一显示“PC” |
 | `criticRating` | number / null | Metacritic 0–100；可为 `null`，页面显示“暂无” |
-| `steamRating` / `steamReviewCount` | number / number | Steam 好评率与评价数量，硬必填 |
+| `steamRating` / `steamReviewCount` | number / number | Steam 好评率与评价数量，缺失时省略该字段 |
 | `languages` | object | 界面、配音、字幕分组，并记录来源口径 |
 | `pcMinimum` / `pcRecommended` | object / string[] | 最低 / 推荐配置，字段结构一致 |
 | `storeLinks` | `{label, href}[]` | Steam 正版链接；`href` 必须是完整 URL |

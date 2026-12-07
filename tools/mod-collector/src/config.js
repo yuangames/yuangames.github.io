@@ -56,15 +56,16 @@ export const config = {
 
   image: {
     maxWidth: 1920,
-    // 宽度下限：封面 1024、截图 800。来源站图普遍偏小，下限只拦「放到头版明显发虚」的尺寸。
-    coverMinWidth: 1024,
-    shotMinWidth: 800,
+    // 宽度下限只保留 1px：来源站图普遍偏小（常见 546px），不再因分辨率淘汰整批 mod。
+    coverMinWidth: 1,
+    shotMinWidth: 1,
     quality: 85,
     maxBytes: 500 * 1024,
     screenshotCount: 4,
     // 封面候选池上限：在封面与全部截图里挑最清晰的一张当头图。
     coverPoolLimit: 12,
-    repoBudget: 200 * 1024 * 1024,
+    // 图床累计上限；批量补库可用环境变量上调。
+    repoBudget: int(process.env.COLLECTOR_MOD_IMAGE_REPO_BUDGET, 200 * 1024 * 1024),
   },
 
   paths: {

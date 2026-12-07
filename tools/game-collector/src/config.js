@@ -21,8 +21,8 @@ const pageLimit = (value, fallback) => {
 
 export const config = {
   sourceBase: process.env.COLLECTOR_SOURCE_BASE ?? 'https://byrutgame.org',
-  // 默认扫描全部列表页：逐页按游戏名/ID 去重，整页都收录过就停止，不再固定窗口。
-  listPages: pageLimit(process.env.COLLECTOR_LIST_PAGES, 0),
+  // 日常只扫最近新内容（默认 8 页）；批量补库时用 all 翻完全站。
+  listPages: pageLimit(process.env.COLLECTOR_LIST_PAGES, 8),
   // 单次运行最多新增或更新几篇；每日固定 20 款，保持持续采集。
   perRunLimit: int(process.env.COLLECTOR_LIMIT, 20),
 
@@ -78,7 +78,7 @@ export const config = {
     maxBytes: 500 * 1024,
     // 固定六图：1 封面 + 4 截图 + 1 Logo，不允许配置缩减画廊。
     screenshotCount: 4,
-    // 整个图床目录的累计上限，超过就停止下载新图。
-    repoBudget: 500 * 1024 * 1024,
+    // 整个图床目录的累计上限，超过就停止下载新图；批量补库可用环境变量上调。
+    repoBudget: int(process.env.COLLECTOR_IMAGE_REPO_BUDGET, 500 * 1024 * 1024),
   },
 };

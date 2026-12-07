@@ -76,8 +76,8 @@ jobs:
         run: node src/index.js ${{ inputs.dry_run && '--dry-run' || '' }}
         working-directory: tools/game-collector
         env:
-          # all = 不限页：逐页按游戏名/ID 去重，一直翻到最后一页。
-          COLLECTOR_LIST_PAGES: ${{ vars.COLLECTOR_LIST_PAGES || 'all' }}
+          # 日常只扫最近新内容（8 页）；批量补库由 tools/ci/batch-collect.mjs 显式传 all。
+          COLLECTOR_LIST_PAGES: ${{ vars.COLLECTOR_LIST_PAGES || '8' }}
           # 手动触发的 limit 优先于仓库变量，最后回落到采集器默认。
           COLLECTOR_LIMIT: ${{ inputs.limit || vars.COLLECTOR_LIMIT || '20' }}
           # all = 不限页：扫 Steam 发售列表直到整页 appid 都已收录；单页 100 条。

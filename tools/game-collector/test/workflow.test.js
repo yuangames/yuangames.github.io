@@ -69,7 +69,7 @@ exec "${realGit}" "$@"
 test('采集工作流保留每日定时、dry-run、默认限额并在发布前运行两套测试与站点检查构建', async () => {
   const text = await fs.readFile(workflow, 'utf8');
   assert.match(text, /cron: '17 16 \* \* \*'/);
-  assert.match(text, /COLLECTOR_LIST_PAGES: \$\{\{ vars\.COLLECTOR_LIST_PAGES \|\| 'all' \}\}/);
+  assert.match(text, /COLLECTOR_LIST_PAGES: \$\{\{ vars\.COLLECTOR_LIST_PAGES \|\| '8' \}\}/);
   assert.match(text, /COLLECTOR_LIMIT: \$\{\{ inputs\.limit \|\| vars\.COLLECTOR_LIMIT \|\| '20' \}\}/);
   assert.match(text, /COLLECTOR_MAPPING_PAGES: \$\{\{ vars\.COLLECTOR_MAPPING_PAGES \|\| 'all' \}\}/);
   // 四个采集工作流的手动触发参数统一为 dry_run + limit。

@@ -15,12 +15,13 @@
 
 | 名称 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIMIT` | `20` | 单轮最多新增或更新篇数；正整数。每日仍扫描 TOP 250 与全部列表页；已发布条目每轮刷新，未发布候选的深度解析不超过剩余额度。 |
+| `COLLECTOR_LIMIT` | `20` | 单轮最多新增或更新篇数；正整数。每日仍扫描 TOP 250 与最近列表页；已发布条目每轮刷新，未发布候选的深度解析不超过剩余额度。 |
 | `COLLECTOR_MAPPING_PAGES` | `all` | Steam 发售列表扫描页数；`all`/`0` 表示不限页，整页 appid 都已收录时停止（单页 100 条）。 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | `200` | 单周回补条目上限。 |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | `20` | 单轮补齐游民条目英文名的上限。 |
+| `COLLECTOR_IMAGE_REPO_BUDGET` | `500MB` | 游戏图床累计预算；批量补库可由 `tools/ci/batch-collect.mjs` 上调。 |
 
-`COLLECTOR_LIST_PAGES`（默认 `all`）控制列表页扫描深度：`all`/`0` 表示不限页，逐页按游戏名/ID 去重，一直翻到最后一页；正整数表示固定页数。可在本地或作为同名 Actions 仓库变量设置；它不是 Secret。
+`COLLECTOR_LIST_PAGES`（默认 `8`）控制列表页扫描深度：`all`/`0` 表示不限页，逐页按游戏名/ID 去重，一直翻到最后一页；正整数表示固定页数。日常定时任务用默认小窗口只扫新内容，批量补库由 `tools/ci/batch-collect.mjs` 显式传 `all`。可在本地或作为同名 Actions 仓库变量设置；它不是 Secret。
 
 ## 游戏基础映射
 
