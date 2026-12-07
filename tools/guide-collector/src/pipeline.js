@@ -31,6 +31,10 @@ export async function processSeries({ pick, fetched, meta = {}, assets = {}, dep
   if (!pick?.series || !Array.isArray(fetched?.blocks) || fetched.blocks.length === 0) {
     return skip('缺少抓取结果，无法进入清洗');
   }
+  // 恐怖类型不进站：GameMeta 的 genres 命中即跳过。
+  if (Array.isArray(meta.genres) && meta.genres.some((genre) => /恐怖|horror/i.test(String(genre ?? '')))) {
+    return skip('恐怖类型，按规则跳过');
+  }
 
   // 1) 清洗：保留原文措辞，去站名/外链/水印/源站图。
   const headingSelectors = getChannel(fetched.channel)?.headingSelectors ?? [];
@@ -66,8 +70,8 @@ export async function processSeries({ pick, fetched, meta = {}, assets = {}, dep
     });
   } catch (error) {
     await cleanupImages(error?.created ?? []);
-    if (!forced) return skip(`配图失败：${error.message}`);
-    console.warn(`[pipe] ${pick.series} 配图失败，强制发布走占位素材：${error.message}`);
+    // 官方素材失败不再拒发：统一降级为占位封面，正文照常发布。
+    console.warn(`[pipe] ${pick.series} 配图失败，改用占位素材：${error.message}`);
     const created = [];
     let placeholder;
     try {

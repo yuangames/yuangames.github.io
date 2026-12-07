@@ -10,10 +10,19 @@ const int = (value, fallback) => {
   return Number.isFinite(n) && n > 0 ? n : fallback;
 };
 
+// 0 表示不限页：一直翻到最后一页，或整页都是已收录游戏时停止。
+const pageLimit = (value, fallback) => {
+  const text = String(value ?? '').trim().toLowerCase();
+  if (!text) return fallback;
+  if (text === 'all' || text === '0' || text === 'unlimited') return 0;
+  const n = Number.parseInt(text, 10);
+  return Number.isFinite(n) && n > 0 ? n : fallback;
+};
+
 export const config = {
   sourceBase: process.env.COLLECTOR_SOURCE_BASE ?? 'https://byrutgame.org',
-  // 单轮扫描的列表页窗口；全站已积累上千页，逐页抓取全部详情会让每日任务失去可运行性。
-  listPages: int(process.env.COLLECTOR_LIST_PAGES, 8),
+  // 默认扫描全部列表页：逐页按游戏名/ID 去重，整页都收录过就停止，不再固定窗口。
+  listPages: pageLimit(process.env.COLLECTOR_LIST_PAGES, 0),
   // 单次运行最多新增或更新几篇；每日固定 20 款，保持持续采集。
   perRunLimit: int(process.env.COLLECTOR_LIMIT, 20),
 
@@ -25,8 +34,8 @@ export const config = {
   },
 
   mapping: {
-    // 每日扫 Steam 发售列表的页数；单页上限实测 100 条。
-    steamListPages: int(process.env.COLLECTOR_MAPPING_PAGES, 3),
+    // 默认扫描全部 Steam 发售列表页，整页都是已收录 appid 时停止；单页上限实测 100 条。
+    steamListPages: pageLimit(process.env.COLLECTOR_MAPPING_PAGES, 0),
     steamPageSize: 100,
     // 商店接口按社区惯例约 1 req/s，加指数退避。
     requestIntervalMs: 1_000,

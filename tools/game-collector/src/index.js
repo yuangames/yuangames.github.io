@@ -17,7 +17,7 @@ import { absorbName, loadNameMap, saveNameMap } from './namemap.js';
 import { findByName as findMappingByName, isTrustedSource, loadComingSoon, loadGameList } from './game-list.js';
 import { writeGameIndex } from './game-index.js';
 import { updateMapping } from './mapping.js';
-import { gameReviewReasons, publicationReady, requiredGameReasons } from './quality.js';
+import { gameReviewReasons, isHorrorGenre, publicationReady, requiredGameReasons } from './quality.js';
 export { gameReviewReasons } from './quality.js';
 import { hasRequirements } from './requirements.js';
 
@@ -40,9 +40,13 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 // 站点面向中文读者：收录日期按北京时间切日，凌晨采集不记成前一天。
 const today = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
-/** 扫描窗口合并：榜单优先、sourceId/appid 去重，详情失败保留条目并标记待审。 */
+/**
+ * 榜单与列表合并：榜单优先、sourceId/appid 去重。
+ * 生产路径不再预先抓全部详情（全量列表页可能上千页），详情只在 runDaily 处理候选时按需抓取；
+ * 测试或一次性脚本显式传 fetchDetail 时，仍按旧行为逐条补详情并标记待审。
+ */
 export async function prepareDailyCandidates(topEntries, listEntries, whitelist = [], options = {}) {
-  const fetch = options.fetchDetail ?? fetchDetail;
+  const fetch = options.fetchDetail;
   const bySource = new Map(listEntries.map((entry) => [entry.sourceId, entry]));
   const topIds = new Set(topEntries.map((entry) => entry.sourceId));
   for (const entry of topEntries) bySource.set(entry.sourceId, { ...bySource.get(entry.sourceId), ...entry });
@@ -54,28 +58,32 @@ export async function prepareDailyCandidates(topEntries, listEntries, whitelist 
     if (entry.appid) seenAppids.add(String(entry.appid));
     let detail = null;
     let detailError = '';
-    try {
-      detail = await fetch(entry.url);
-    } catch (error) {
-      detailError = error.message;
+    if (fetch) {
+      try {
+        detail = await fetch(entry.url);
+      } catch (error) {
+        detailError = error.message;
+      }
     }
     entries.push({ ...entry, detail, detailError });
   }
   const report = buildCandidateReport(entries, whitelist, { today: options.today });
-  for (const entry of [...report.candidates, ...report.excluded]) {
-    let reviewReason = '';
-    if (entry.detailError) {
-      reviewReason = `detail-fetch-failed`;
-      entry.reasonCodes.push(reviewReason);
-      entry.reasons.push(`详情页抓取失败，待复核：${entry.detailError}`);
-    } else if (!entry.releaseDate) {
-      reviewReason = 'release-status-unknown';
-      entry.reasonCodes.push(reviewReason);
-      entry.reasons.push('未能确认正式发售日期，待复核');
+  if (fetch) {
+    for (const entry of [...report.candidates, ...report.excluded]) {
+      let reviewReason = '';
+      if (entry.detailError) {
+        reviewReason = `detail-fetch-failed`;
+        entry.reasonCodes.push(reviewReason);
+        entry.reasons.push(`详情页抓取失败，待复核：${entry.detailError}`);
+      } else if (!entry.releaseDate) {
+        reviewReason = 'release-status-unknown';
+        entry.reasonCodes.push(reviewReason);
+        entry.reasons.push('未能确认正式发售日期，待复核');
+      }
+      if (!reviewReason) continue;
+      entry.needsReview = true;
+      if (entry.decision !== 'excluded') entry.decision = 'pending-review';
     }
-    if (!reviewReason) continue;
-    entry.needsReview = true;
-    if (entry.decision !== 'excluded') entry.decision = 'pending-review';
   }
   return { report, entries };
 }
@@ -209,13 +217,23 @@ export async function chineseName(game, existingNameCn, mapping, deps = {}) {
   const wiki = await (deps.lookupWiki ?? lookupWikiName)(game.nameEn);
   if (wiki) return { nameCn: wiki, source: 'wiki' };
 
-  const translated = await (deps.translateName ?? translateFromService)(game.nameEn);
+  let translated;
+  try {
+    translated = await (deps.translateName ?? translateFromService)(game.nameEn);
+  } catch (error) {
+    // 译名接口故障不应阻断发布：继续走原名兜底。
+    console.warn(`[name] ${game.nameEn} 译名接口失败：${error.message}`);
+  }
   if (translated) return { nameCn: translated, source: 'translator' };
 
-  // 所有译名来源都失败：不能把英文名当主标题，也不能拿占位串冒充译名。
-  // 记为待处理，交给人工或下一轮重试，本轮不发布这一条。
-  console.warn(`[name] ${game.nameEn} 所有译名来源均未命中，本条暂不发布`);
-  return null;
+  // 所有译名来源都失败时用原名兜底，避免因为缺中文名整条不发布。
+  const fallback = (game.nameEn || game.title || '').trim();
+  if (!fallback) {
+    console.warn(`[name] 条目缺少可用名称，本条暂不发布`);
+    return null;
+  }
+  console.warn(`[name] ${game.nameEn} 所有译名来源均未命中，使用原名兜底`);
+  return { nameCn: fallback, source: 'fallback' };
 }
 
 function isByrutgameUrl(value) {
@@ -235,14 +253,32 @@ export async function resolveGame(entry, options = {}) {
   // 候选范围只要求正式发售的 PC 游戏；免费不作为额外排除条件。
   if (!isReleasedPcGame(raw, options.currentDate ?? today())) {
     console.log(`[steam] ${entry.title} 不是已发售 PC 游戏，跳过`);
+    entry.skipped = 'unreleased';
     return null;
   }
 
+  const detail = entry.detail ?? {};
   const genres = await toChineseGenres(raw.genres);
+  // 恐怖类型不收录：中英文标签都识别，标记后跳过，不计入失败重试。
+  if (isHorrorGenre(genres)) {
+    console.log(`[skip] ${entry.title} 属于恐怖类型，按规则跳过`);
+    entry.skipped = 'horror-genre';
+    return null;
+  }
+  // 抢先体验与非官方移植同样不收录；来源站详情与 Steam 类型任一处命中即跳过。
+  if (detail.earlyAccess || genres.some((genre) => /抢先体验|early access/i.test(String(genre ?? '')))) {
+    console.log(`[skip] ${entry.title} 属于抢先体验，按规则跳过`);
+    entry.skipped = 'early-access';
+    return null;
+  }
+  if (detail.unofficialPort) {
+    console.log(`[skip] ${entry.title} 属于非官方移植，按规则跳过`);
+    entry.skipped = 'unofficial-port';
+    return null;
+  }
   const resolved = await chineseName(raw, options.existingNameCn, options.mapping, options.nameDeps);
   if (!resolved) return null;
   const { nameCn, source: nameSource } = resolved;
-  const detail = entry.detail ?? {};
   const developer = raw.developer || detail.developer || '';
   const publisher = raw.publisher || detail.publisher || '';
   const platforms = ['PC', ...(raw.platforms ?? []).filter((platform) => platform !== 'Windows')];
@@ -282,8 +318,7 @@ export async function resolveGame(entry, options = {}) {
         descriptionStatus = 'ready';
         descriptionReviewReason = '';
       } catch (error) {
-        // 账号/余额类故障不会自愈，直接冒泡让整轮失败，避免静默产出 0 条。
-        if (error.code === 'translation-provider-unavailable') throw error;
+        // 简介是可选内容：翻译接口故障只记录原因，文章省略简介照常发布。
         console.warn(`[translate] ${entry.title} 简介翻译失败：${error.code || 'translation-failed'} ${error.message}`);
         descriptionReviewReason = error.code || 'translation-failed';
       }
@@ -481,8 +516,8 @@ const artifactsComplete = async (record, options = {}) => {
   if (!record?.slug) return false;
   // state 可能来自其它 runner 或工作树；产物位置只按当前配置与稳定 slug 解析。
   const article = path.join(options.articlesDir ?? config.paths.articles, `${record.slug}.md`);
-  const files = [article, ...['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo']
-    .map((role) => path.join(options.assetsDir ?? config.paths.assets, record.slug, `${role}.webp`))];
+  // 封面是成稿底线；截图与 Logo 允许缺失，不再因此每轮重建。
+  const files = [article, path.join(options.assetsDir ?? config.paths.assets, record.slug, 'cover.webp')];
   try {
     for (const file of files) {
       const stat = await fs.stat(file);
@@ -515,9 +550,18 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   const publishEntry = options.publish ?? publish;
   const wait = options.sleep ?? sleep;
   const limit = Number.isInteger(options.limit) && options.limit >= 0 ? options.limit : config.perRunLimit;
+  // 全量列表页可能有上万条，这里用 Map 匹配，避免 report × entries 的二次方查找。
+  const bySourceId = new Map();
+  const byAppid = new Map();
+  for (const entry of entries) {
+    if (entry.sourceId) bySourceId.set(String(entry.sourceId), entry);
+    if (entry.appid) byAppid.set(String(entry.appid), entry);
+  }
   const candidates = report.candidates
     .map((candidate) => {
-      const entry = entries.find((item) => item.sourceId === candidate.sourceId || item.appid === candidate.appid) ?? {};
+      const entry = bySourceId.get(String(candidate.sourceId))
+        ?? byAppid.get(String(candidate.appid))
+        ?? {};
       return {
         ...candidate, ...entry,
         isConfirmed3A: candidate.isConfirmed3A,
@@ -538,6 +582,15 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   const processCandidate = async (entry) => {
     const retried = hasRetry(state, entry);
     if (retried) result.retried += 1;
+    // 详情页按需抓取：全量列表扫描后只为本轮真正处理的候选付一次请求。
+    const fetch = options.fetchDetail;
+    if (fetch && !entry.detail && entry.url) {
+      try {
+        entry.detail = await fetch(entry.url);
+      } catch (error) {
+        entry.detailError = error.message;
+      }
+    }
     let game;
     try {
       game = await resolve(entry, { ...options, translations });
@@ -557,6 +610,10 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
           return;
         }
       } else {
+        if (['unreleased', 'horror-genre', 'early-access', 'unofficial-port'].includes(entry.skipped)) {
+          await wait(350);
+          return;
+        }
         recordFailure(state, entry, 'Steam 解析失败');
         result.failed += 1;
         if (state.abandoned[gameKey(entry)]) result.abandoned += 1;
@@ -564,7 +621,6 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
         return;
       }
     } catch (error) {
-      if (error.code === 'translation-provider-unavailable') throw error;
       recordFailure(state, game ?? entry, error.message);
       result.failed += 1;
       if (state.abandoned[gameKey(game ?? entry)]) result.abandoned += 1;
@@ -630,32 +686,41 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
 
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
-  // 简介翻译只走免费公共接口；未配置时直接失败，避免静默产出 0 条。
+  // 简介翻译只走免费公共接口；未配置时降级为无简介，仍照常采集与发布。
   if (!translatorAvailable()) {
-    throw Object.assign(new Error('未配置 COLLECTOR_TRANSLATOR_URL，无法翻译游戏简介'), {
-      code: 'translation-unavailable',
-    });
+    console.warn('[translate] 未配置 COLLECTOR_TRANSLATOR_URL，本轮跳过简介与译名翻译');
   }
   const nameTable = await loadNameMap();
   const mapping = await loadGameList();
+  const comingSoon = await loadComingSoon();
   const whitelist = await loadWhitelist();
+  const state = await loadState();
 
   // TOP 250 是硬性候选来源：抓取失败时整轮失败，不能静默用不完整候选继续发布。
   const topEntries = await collectTopCandidates();
   const listEntries = await collectCandidates();
-  console.log(`[source] TOP ${topEntries.length} 条，列表 ${listEntries.length} 条（${config.listPages} 页窗口）`);
+  const pageLabel = config.listPages > 0 ? `${config.listPages} 页窗口` : '全部页';
+  console.log(`[source] TOP ${topEntries.length} 条，列表 ${listEntries.length} 条（${pageLabel}）`);
 
   const { report, entries } = await prepareDailyCandidates(topEntries, listEntries, whitelist);
-  console.log(`[report]\n${renderCandidateReport(report)}`);
+  // 全量扫描后候选可能有上千条，日志只展示前 50 条，避免刷屏。
+  const shown = {
+    ...report,
+    candidates: report.candidates.slice(0, 50),
+    excluded: report.excluded.slice(0, 50),
+  };
+  console.log(`[report]\n${renderCandidateReport(shown)}`);
+  if (report.candidates.length > shown.candidates.length || report.excluded.length > shown.excluded.length) {
+    console.log(`[report] 候选共 ${report.candidates.length} 条、排除 ${report.excluded.length} 条，日志仅展示前 50 条`);
+  }
 
-  const state = await loadState();
   // 已存在的文件名也参与占用，迁移或手工补稿后仍不会另造重复 URL。
   const files = await fs.readdir(config.paths.articles).catch(() => []);
   const taken = files.filter((name) => name.endsWith('.md')).map((name) => name.slice(0, -3));
   let result;
   try {
     result = await runDaily(report, entries, state, nameTable, {
-      dryRun, limit: config.perRunLimit, taken, mapping,
+      dryRun, limit: config.perRunLimit, taken, mapping, fetchDetail,
     });
   } catch (error) {
     // 免费翻译额度或配置故障会中断整轮；先落盘已完成进度与译文缓存，避免下次从零重复消耗。
@@ -671,7 +736,7 @@ async function main() {
   try {
     mappingReport = await updateMapping({
       mapping,
-      comingSoon: await loadComingSoon(),
+      comingSoon,
       nameTable,
       dryRun,
       today: today(),

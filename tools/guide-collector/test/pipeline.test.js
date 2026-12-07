@@ -16,7 +16,7 @@ const fixtureHtml = async () =>
 const ENTRY = 'https://www.gamersky.com/handbook/202611/9990001.shtml';
 const PICK = { title: '艾尔登法环', series: 'elden-ring', steamAppid: 1245620, gameSlug: '' };
 
-async function runPipeline({ html, forced = false, chat = null, assets = DEMO_ASSETS, download } = {}) {
+async function runPipeline({ html, forced = false, chat = null, assets = DEMO_ASSETS, download, meta = {} } = {}) {
   const fetched = await fetchSeries(
     { ...PICK, channel: 'gamersky', sourceUrl: ENTRY },
     { intervalMs: 0, sleep: async () => {}, http: async () => html },
@@ -26,7 +26,7 @@ async function runPipeline({ html, forced = false, chat = null, assets = DEMO_AS
     return await processSeries({
       pick: PICK,
       fetched: { ...fetched, channelLabel: '游民星空' },
-      meta: {},
+      meta,
       assets,
       deps: { download: download ?? makeFakeDownloader(), assetsDir, forced, ...(chat ? { chat } : {}) },
     });
@@ -66,14 +66,18 @@ test('全链路通过：7 页、9 图、来源行只由 frontmatter 驱动、仓
   assert.deepEqual([...after].filter((name) => !before.has(name)), []);
 });
 
-test('门禁不过 → 返回 ok:false 与原因，且不产出可发布页', async () => {
+test('恐怖类型系列按规则跳过', async () => {
+  const result = await runPipeline({ html: await fixtureHtml(), meta: { genres: ['恐怖'] } });
+  assert.equal(result.ok, false);
+  assert.match(result.reasons.join('；'), /恐怖/);
+});
+
+test('默认阈值放宽：短正文也能成稿', async () => {
   const result = await runPipeline({
     html: '<div id="bodyMsg"><p>内容太短，无法成稿。</p></div>',
   });
-  assert.equal(result.ok, false);
-  assert.ok(result.reasons.some((r) => r.includes('3000')), result.reasons.join('；'));
-  assert.ok(result.reasons.some((r) => r.includes('h2')), result.reasons.join('；'));
-  // 内存里保留诊断信息，但调用方依据 ok=false 不会落盘（见 index.js）。
+  assert.equal(result.ok, true, result.reasons?.join('；'));
+  assert.ok(result.pages.length >= 1);
 });
 
 test('--force 绕过全部门槛，组装结果仍完整', async () => {
@@ -102,19 +106,23 @@ test('--force 且配图全部失败：占位封面降级发布，正文注明暂
   assert.match(result.pages[0].markdown, /本系列暂无官方素材/);
 });
 
-test('非 forced 时配图失败直接拒发（不留半成品）', async () => {
+test('非 forced 时配图失败也降级为占位封面发布', async () => {
   const result = await runPipeline({
     html: '<div id="bodyMsg"><p>很短。</p></div>',
     assets: {},
     download: async () => { throw new Error('network down'); },
   });
-  assert.equal(result.ok, false);
-  assert.ok(result.reasons.some((r) => r.includes('配图失败')), result.reasons.join('；'));
-  // 配图阶段就失败：不应产出任何可发布页面。
-  assert.ok(!result.pages?.length);
+  assert.equal(result.ok, true, result.reasons?.join('；'));
+  assert.equal(result.images.length, 1);
+  assert.equal(result.images[0].placeholder, true);
+  assert.match(result.pages[0].frontmatter.heroAlt, /本系列暂无官方素材/);
 });
 
-test('门禁不过 → 回滚本轮新下载的图片，既有资产不动', async () => {
+test('门禁不过 → 回滚本轮新下载的图片，既有资产不动', async (t) => {
+  // 默认阈值已放宽，这里临时抬高 h2 门槛来验证回滚路径。
+  const saved = config.quality.minHeadings;
+  config.quality.minHeadings = 5;
+  t.after(() => { config.quality.minHeadings = saved; });
   const html = await fixtureHtml();
   const fetched = await fetchSeries(
     { ...PICK, channel: 'gamersky', sourceUrl: ENTRY },

@@ -455,34 +455,26 @@ test('回填翻译拒绝身份漂移、空段落、非中文、残留俄文和�
   );
 });
 
-test('回填硬字段拒绝缺失 Steam URL、占位评分、残缺配置和无效来源 URL', () => {
+test('回填硬字段只保留 appid、来源 id、标题与来源 URL', () => {
   const complete = {
-    nameCn: '中文名', nameEn: 'Example', appid: '123', sourceId: '1', deckLine: '中文导语', coverAlt: '中文封面',
-    developer: 'Studio', publisher: 'Studio',
-    releaseDate: '2020-01-01', sourceVersion: 'v1', sourceUpdatedAt: '2026-11-29',
+    nameCn: '中文名', nameEn: 'Example', appid: '123', sourceId: '1',
     sourceUrl: source.sourceUrl, storeUrl: 'https://store.steampowered.com/app/123/',
-    genres: ['独立'], platforms: ['PC'], steamRating: 90, steamReviewCount: 100,
-    languages: { interface: ['简体中文'], audio: ['英语'], subtitles: ['简体中文'], interfaceSource: 'steam', audioSource: 'steam', subtitlesSource: 'steam' },
-    pcMinimum: ['OS: Windows 10', 'Processor: CPU', 'Memory: 4 GB', 'Graphics: GPU', 'Storage: 1 GB'],
-    pcRecommended: ['OS: Windows 11', 'Processor: CPU', 'Memory: 8 GB', 'Graphics: GPU', 'Storage: 2 GB'],
-    descriptionStatus: 'ready', descriptionParagraphs: ['中文简介。'], descriptionSourceUrl: source.sourceUrl,
   };
   assert.deepEqual(requiredGameReasons(complete), []);
   const cases = [
-    [{ storeUrl: '' }, 'steam-store-url'],
-    [{ storeUrl: 'https://store.steampowered.com/app/999/' }, 'steam-store-appid'],
-    [{ sourceUrl: 'https://example.com/1-example.html' }, 'source-url'],
-    [{ steamRating: 0 }, 'steam-rating'],
-    [{ steamReviewCount: 0 }, 'steam-review-count'],
-    [{ languages: { interface: [], audio: [], subtitles: [] } }, 'language-interface'],
-    [{ pcMinimum: ['未知'] }, 'pc-minimum'],
-    [{ pcRecommended: ['未知'] }, 'pc-recommended'],
-    [{ descriptionParagraphs: [] }, 'description'],
-    [{ genres: ['抢先体验'] }, 'early-access'],
+    [{ appid: '' }, 'appid'],
+    [{ sourceId: '' }, 'source-id'],
+    [{ nameCn: '', nameEn: '' }, 'name'],
+    [{ sourceUrl: '', storeUrl: '' }, 'source-url'],
   ];
   for (const [patch, reason] of cases) {
     assert.ok(requiredGameReasons({ ...complete, ...patch }).includes(reason), reason);
   }
+  // 评分、语言、配置、简介缺失不再阻断发布。
+  assert.deepEqual(requiredGameReasons({
+    ...complete, steamRating: 0, languages: {}, pcMinimum: ['未知'],
+    descriptionStatus: 'pending-review', descriptionParagraphs: [],
+  }), []);
 });
 
 test('全部游戏阻塞时 apply 不改写 state 或 name-map', async () => {

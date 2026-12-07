@@ -31,44 +31,54 @@ const relativeToArticle = (file) =>
 // 北京时间切日，与采集器其它日期口径一致。
 const today = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
-/** 发布门：六个角色、WebP 文件名与中文 alt 缺一不可。 */
-function galleryFields(game, images) {
-  const roles = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'];
-  if (!Array.isArray(images) || images.length !== roles.length) throw new Error('画廊六图必须恰好包含六张图片');
-  const found = new Map(images.map((image) => [image.role, image]));
-  if (roles.some((role) => !found.has(role))) throw new Error('画廊必须包含封面、四张截图和 Logo 共六张图片');
-  for (const role of roles) {
-    const file = String(found.get(role).file ?? '').replace(/\\/g, '/');
-    if (!file.endsWith(`/${role}.webp`)) throw new Error(`画廊文件必须为 ${role}.webp`);
-  }
+const GALLERY_ROLES = ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4', 'logo'];
+
+/**
+ * 封面必成；六图齐全且文件名、中文 alt 都合法时才产出画廊，否则只保留封面。
+ * 缺图不再阻断发布，frontmatter 里直接省略 images。
+ */
+function galleryFields(game, images, name) {
+  const list = Array.isArray(images) ? images : [];
+  const found = new Map(list.map((image) => [image.role, image]));
   const cover = found.get('cover');
-  const shots = roles.slice(1, 5).map((role) => found.get(role));
+  if (!cover) throw new Error('缺少封面，无法成稿');
+  const subtitle = sanitizeText(game.nameEn || '');
+  const coverAlt = sanitizeText(game.coverAlt) || `${name} 封面`;
+  if (!GALLERY_ROLES.every((role) => found.has(role))) return { cover, coverAlt, gallery: null };
+  const filesOk = GALLERY_ROLES.every((role) => {
+    const file = String(found.get(role).file ?? '').replace(/\\/g, '/');
+    return file.endsWith(`/${role}.webp`);
+  });
+  if (!filesOk) return { cover, coverAlt, gallery: null };
+  const shots = ['shot-1', 'shot-2', 'shot-3', 'shot-4'].map((role) => found.get(role));
   const logo = found.get('logo');
-  const coverAlt = sanitizeText(game.coverAlt);
-  const name = sanitizeText(game.nameCn);
-  const subtitle = sanitizeText(game.nameEn);
   const logoAlt = `${name}（${subtitle}）游戏 Logo`;
   const screenshotAlts = shots.map((_, index) => `${name}（${subtitle}）游戏截图 ${index + 1}`);
   if (!/[一-鿿]/.test(coverAlt) || !/[一-鿿]/.test(logoAlt) || screenshotAlts.some((alt) => !/[一-鿿]/.test(alt))) {
-    throw new Error('画廊六张图片必须提供中文 alt');
+    return { cover, coverAlt, gallery: null };
   }
-  return { cover, coverAlt, shots, logo, logoAlt, screenshotAlts };
+  return { cover, coverAlt, gallery: { logo, logoAlt, shots, screenshotAlts } };
 }
 
 /** 组装 frontmatter 与正文，返回完整 Markdown 文本。 */
 export function renderArticle({ game, images, slug, date = today() }) {
-  if (game.descriptionStatus === 'pending-review') {
-    throw new Error(`简介待审，禁止成稿：${game.descriptionReviewReason || 'unknown'}`);
-  }
-  const gallery = galleryFields(game, images);
-  const { cover, coverAlt, shots, logo, logoAlt, screenshotAlts } = gallery;
+  const nameCn = sanitizeText(game.nameCn || game.nameEn || game.title || '');
+  const nameEn = sanitizeText(game.nameEn || '');
+  const { cover, coverAlt, gallery } = galleryFields(game, images, nameCn || game.title || '');
+  const deckLine = sanitizeText(game.deckLine) || `${nameCn || nameEn} 游戏资料页。`;
+  const tags = list([
+    ...(game.tags ?? []),
+    ...(typeof game.isConfirmed3A === 'boolean' ? [game.isConfirmed3A ? '3A' : '3A 候选'] : []),
+  ]);
+  const sourceUrl = [game.sourceUrl, game.url, game.storeUrl]
+    .find((value) => typeof value === 'string' && /^https?:\/\//i.test(value)) ?? '';
 
   const lines = [
     '---',
-    `title: ${scalar(sanitizeText(game.nameCn))}`,
-    // 英文原名固定在副标题位；导语只保留中文事实，不重复标题。
-    `subtitle: ${scalar(sanitizeText(game.nameEn))}`,
-    `deck: ${scalar(sanitizeText(game.deckLine))}`,
+    `title: ${scalar(nameCn || nameEn)}`,
+    // 英文原名固定在副标题位；没有英文名时省略，避免空副标题。
+    nameEn ? `subtitle: ${scalar(nameEn)}` : null,
+    `deck: ${scalar(deckLine)}`,
     `desk: 'games'`,
     `kicker: '游戏'`,
     `byline: ['yuangames-games']`,
@@ -77,12 +87,14 @@ export function renderArticle({ game, images, slug, date = today() }) {
     `hero: '${relativeToArticle(cover.file)}'`,
     `heroAlt: ${scalar(coverAlt)}`,
     `heroCredit: ${scalar(`封面来源：${cover.source === 'steam' ? 'Steam 官方素材' : 'byrutgame'}`)}`,
-    `images: ${JSON.stringify({
-      logo: relativeToArticle(logo.file),
-      screenshots: shots.map((image) => relativeToArticle(image.file)),
-      logoAlt,
-      screenshotAlts,
-    })}`,
+    gallery
+      ? `images: ${JSON.stringify({
+        logo: relativeToArticle(gallery.logo.file),
+        screenshots: gallery.shots.map((image) => relativeToArticle(image.file)),
+        logoAlt: gallery.logoAlt,
+        screenshotAlts: gallery.screenshotAlts,
+      })}`
+      : null,
     `heroFocus: 'center'`,
     `format: 'brief'`,
     `featured: false`,
@@ -99,8 +111,8 @@ export function renderArticle({ game, images, slug, date = today() }) {
     game.sourceVersion ? `version: ${scalar(sanitizeText(game.sourceVersion))}` : null,
     game.sourceUpdatedAt ? `sourceUpdatedAt: ${scalar(sanitizeText(game.sourceUpdatedAt))}` : null,
     typeof game.isConfirmed3A === 'boolean' ? `isConfirmed3A: ${game.isConfirmed3A}` : null,
-    `platforms: ${list(game.platforms)}`,
-    `genres: ${list(game.genres)}`,
+    list(game.platforms) ? `platforms: ${list(game.platforms)}` : null,
+    list(game.genres) ? `genres: ${list(game.genres)}` : null,
     `storeLinks: ${JSON.stringify(
       [
         { label: 'Steam 商店页', href: game.storeUrl },
@@ -111,15 +123,12 @@ export function renderArticle({ game, images, slug, date = today() }) {
       ? `pcMinimum: ${Array.isArray(game.pcMinimum) ? list(game.pcMinimum) : JSON.stringify(game.pcMinimum)}` : null,
     game.pcRecommended && (Array.isArray(game.pcRecommended) ? game.pcRecommended.length : Object.values(game.pcRecommended).some(Boolean))
       ? `pcRecommended: ${Array.isArray(game.pcRecommended) ? list(game.pcRecommended) : JSON.stringify(game.pcRecommended)}` : null,
-    `sourceUrl: ${scalar(game.sourceUrl ?? game.url ?? game.storeUrl ?? '')}`,
+    sourceUrl ? `sourceUrl: ${scalar(sourceUrl)}` : null,
     game.descriptionParagraphs?.length
       ? `descriptionParagraphs: ${JSON.stringify(game.descriptionParagraphs.map((paragraph) => sanitizeText(paragraph)))}`
       : null,
     game.descriptionSourceUrl ? `descriptionSourceUrl: ${scalar(game.descriptionSourceUrl)}` : null,
-    `tags: ${list([
-      ...(game.tags ?? []),
-      ...(typeof game.isConfirmed3A === 'boolean' ? [game.isConfirmed3A ? '3A' : '3A 候选'] : []),
-    ])}`,
+    tags ? `tags: ${tags}` : null,
     '---',
     '',
     '',

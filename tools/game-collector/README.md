@@ -11,7 +11,7 @@ pnpm collect          # 正式运行
 pnpm collect -- --dry-run   # 只演算，不写文件
 ```
 
-GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与配置窗口内的全部列表页（默认 8 页，可用 `COLLECTOR_LIST_PAGES` 调整）；默认最多**发布或更新 20 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam 与翻译解析。
+GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）** 自动运行，也支持手动触发与 dry-run。每轮扫描来源站 TOP 250 与全部列表页（默认不限页：逐页按游戏名/ID 去重，一直翻到最后一页；`COLLECTOR_LIST_PAGES` 可设固定页数）；默认最多**发布或更新 20 篇**，限额不缩小扫描范围。已发布条目每轮刷新；未发布候选只在剩余发布额度内做 Steam、详情与翻译解析。
 
 ## 候选与分类
 
@@ -24,11 +24,11 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 
 扫描 TOP 250 与配置窗口 → 按 appid 去重、重试优先 → 校验正式发售 PC 资格与候选分类 → Steam 补充中文名、元数据与官方素材 → 完整翻译 `.game_desc` → 准备六图并转为本地 WebP → 质量门 → 原子发布文章与图片 → 原子写入 `state.json` → 站点构建验证 → 提交并用 PAT 推送 → 触发 Pages 部署。
 
-除 Metacritic 可显示“暂无”外，必填字段、完整中文简介和六图齐全后才允许发布。Steam 好评率与评价数量均为硬必填。单款缺字段、翻译失败或图片失败时保留旧内容、记录待重试，连续三次失败后转入放弃清单；这类单款失败不阻断整轮，免费翻译额度用尽会提前结束本轮并保留已完成结果，但接口未配置、401/402/403、构建或 PAT 推送失败必须让工作流显式失败。译文按来源段落哈希缓存在 `state.json`，相同简介不会重复消耗额度。
+发布只要求 appid、来源 ID、标题与来源 URL；简介、评分、语言、PC 配置、截图与 Logo 缺失时文章自动省略对应部分，只有封面必须成功。单款缺字段、翻译失败或图片失败时保留旧内容、记录待重试，连续三次失败后转入放弃清单；这类单款失败不阻断整轮，免费翻译额度用尽或接口未配置、401/402/403 都只降级为无简介，构建或 PAT 推送失败仍会让工作流显式失败。译文按来源段落哈希缓存在 `state.json`，相同简介不会重复消耗额度。
 
 ## 游戏基础映射
 
-`data/game-list.json` 以 Steam appid 为主键记录游戏中英文名与发售事实，`data/coming-soon.json` 是尚未发售的新游观察名单。两者由每轮采集顺带更新：每日扫 Steam 发售列表前 3 页（`COLLECTOR_MAPPING_PAGES` 调整，单页 100 条）与游民星空「最新单机大作一览」，超过 7 天的条目按周回补；只增不删，下架标 `delisted`。
+`data/game-list.json` 以 Steam appid 为主键记录游戏中英文名与发售事实，`data/coming-soon.json` 是尚未发售的新游观察名单。两者由每轮采集顺带更新：每日扫 Steam 发售列表（默认不限页，整页 appid 都已收录时停止；`COLLECTOR_MAPPING_PAGES` 可设固定页数，单页 100 条）与游民星空「最新单机大作一览」，超过 7 天的条目按周回补；只增不删，下架标 `delisted`。
 
 - 正式中文名以 Steam 官方为准；游民星空与机翻只写入 `name-map.json` 的待核对区，人工确认后再写回映射。
 - 游民条目按中文名精确匹配或 `storesearch` 反查；匹配不到标 `unmatched`，不猜。
@@ -41,9 +41,9 @@ GitHub Actions `Collect games` 每日 **UTC 16:17（北京时间次日 00:17）*
 
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIST_PAGES` | 8 | 每轮扫描的列表页深度，与 TOP 250 合并；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_LIST_PAGES` | all | 列表页扫描深度；`all`/`0` 表示不限页并逐页去重，正整数表示固定页数；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_LIMIT` | 20 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
-| `COLLECTOR_MAPPING_PAGES` | 3 | 每日映射扫描 Steam 发售列表的页数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_MAPPING_PAGES` | all | Steam 发售列表扫描页数；`all`/`0` 表示不限页，整页 appid 已收录时停止；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | 200 | 单周回补条目上限 |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | 20 | 单轮补齐游民条目英文名的上限 |
 | `COLLECTOR_TRANSLATOR_URL` | 空 | 免费公共翻译接口（MyMemory 表单式或 LibreTranslate JSON 式）；简介翻译必需，未配置时采集器直接失败；同时作为兜底译名来源。Actions 用同名 Secret 注入 |

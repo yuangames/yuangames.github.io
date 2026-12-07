@@ -321,6 +321,32 @@ test('按下标翻页抓取前 N 页', async () => {
   assert.deepEqual(starts, ['0', '1']);
 });
 
+test('不限页扫描：整页 appid 都已收录时停止', async () => {
+  const starts = [];
+  const fetchJson = async (url) => {
+    const search = new URL(url);
+    if (search.pathname !== '/search/results/') {
+      const appid = search.searchParams.get('appids');
+      return detailsPayload(appid, steamData({ steam_appid: Number(appid), name: `Game ${appid}` }));
+    }
+    const start = Number(search.searchParams.get('start'));
+    starts.push(start);
+    if (start === 0) return searchPayload([row({ appid: '9', name: 'New', released: '2024 年 1 月 1 日' })], 300);
+    if (start === 1) return searchPayload([row({ appid: '1', name: 'Known', released: '2024 年 1 月 2 日' })], 300);
+    return searchPayload([row({ appid: '10', name: 'Later', released: '2024 年 1 月 3 日' })], 300);
+  };
+  const result = await collectNewReleases({
+    pages: 0,
+    knownAppids: ['1'],
+    fetchJson,
+    sleep: async () => {},
+    pageSize: 1,
+    now: () => '2026-11-30',
+  });
+  assert.deepEqual(starts, [0, 1]);
+  assert.deepEqual(result.entries.map((entry) => entry.appid), ['9']);
+});
+
 test('请求之间按间隔限速，首个请求不等待', async () => {
   const stub = steamStub({
     rows: oneRow('1091500', '赛博朋克 2077', '2020 年 12 月 9 日'),

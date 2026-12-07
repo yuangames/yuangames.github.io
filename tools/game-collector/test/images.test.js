@@ -70,34 +70,35 @@ test('六图落盘为本地 WebP，下载失败按角色兜底且 Logo 保留透
   }
 });
 
-test('图片缺图或压缩失败时拒绝六图并保留旧目录', async (t) => {
+test('缺截图或 Logo 时降级为无画廊，只有封面失败才拒绝并保留旧目录', async (t) => {
   const { dir, buffers } = await fixtures();
   t.after(() => fs.rm(dir, { recursive: true, force: true }));
   const oldDir = path.join(dir, 'game-test');
   await fs.mkdir(oldDir, { recursive: true });
   await fs.writeFile(path.join(oldDir, 'cover.webp'), 'old-cover');
-  await assert.rejects(fetchImages(completeGame, 'game-test', {
+
+  // Logo 处理失败：封面与四张截图照常入库，不再拒绝整次采集。
+  const withoutLogo = await fetchImages(completeGame, 'game-test', {
     assetsDir: dir,
     download: async (url) => url.endsWith('.png') ? Buffer.from('not an image') : buffers.jpg,
-  }), (error) => error instanceof GalleryError && /logo\.webp/.test(error.message));
-  assert.equal(await fs.readFile(path.join(oldDir, 'cover.webp'), 'utf8'), 'old-cover');
-  assert.deepEqual(await fs.readdir(dir), ['game-test']);
-  await assert.rejects(fetchImages({ ...completeGame, appid: '', detail: {} }, 'game-test', {
+  });
+  assert.deepEqual(withoutLogo.map(({ role }) => role), ['cover', 'shot-1', 'shot-2', 'shot-3', 'shot-4']);
+
+  // 没有 Logo 候选：同样只降级为无 Logo。
+  const noLogo = await fetchImages({ ...completeGame, appid: '', detail: {} }, 'game-test', {
     assetsDir: dir,
     download: async () => buffers.jpg,
-  }), /logo\.webp 缺图/);
-  await assert.rejects(fetchImages(completeGame, 'game-test', {
-    assetsDir: dir,
-    download: async () => buffers.jpg,
-  }), (error) => error instanceof GalleryError && /Logo 缺少透明背景/.test(error.message));
+  });
+  assert.ok(!noLogo.some(({ role }) => role === 'logo'));
+
+  // 封面都拿不到时才拒绝，且旧目录保持原样。
   const savedMaxBytes = config.image.maxBytes;
   config.image.maxBytes = 1;
   t.after(() => { config.image.maxBytes = savedMaxBytes; });
   await assert.rejects(fetchImages(completeGame, 'game-test', {
     assetsDir: dir,
     download: async () => buffers.jpg,
-  }), (error) => error instanceof GalleryError && /压缩后仍超过/.test(error.message));
-  assert.equal(await fs.readFile(path.join(oldDir, 'cover.webp'), 'utf8'), 'old-cover');
+  }), (error) => error instanceof GalleryError && /cover\.webp 缺图或处理失败/.test(error.message));
 });
 
 test('延迟图片提交后可回滚新目录并恢复旧图', async (t) => {

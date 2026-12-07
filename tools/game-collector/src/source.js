@@ -225,18 +225,65 @@ export async function collectTopCandidates({ fetchPage = fetchText } = {}) {
   return [...seen.values()];
 }
 
-/** 扫描配置窗口内的全部列表页；任一分页失败都终止整轮，不把部分结果当作完整候选。 */
+/** 游戏名去重键：忽略大小写、空格与标点，中文名和英文名都能用。 */
+const titleKey = (value) => String(value ?? '').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
+
+// 防止站点把越界页码重定向回首页造成死循环；正常站点远达不到这个上限。
+const MAX_SCAN_PAGES = 5000;
+
+/**
+ * 扫描列表页。pages=0 表示不限页，一直翻到没有下一页（空页或 404）。
+ * 每一页都按「源站 ID + 游戏名」去重，跨页重复只保留第一次出现的条目；
+ * 已发布游戏也在结果里，交给 runDaily 刷新。固定 pages>0 时与传统窗口行为一致：
+ * 只扫该窗口，任一分页失败即整轮失败。
+ */
 export async function collectCandidates({ pages = config.listPages, fetchPage = fetchText } = {}) {
-  if (!Number.isInteger(pages) || pages <= 0) throw new Error(`列表页扫描深度无效：${pages}`);
-  const seen = new Map();
-  for (let page = 1; page <= pages; page += 1) {
+  const fixed = Number.isInteger(pages) && pages > 0;
+  const limit = fixed ? pages : Number.POSITIVE_INFINITY;
+  const seenIds = new Set();
+  const seenTitles = new Set();
+  const entries = new Map();
+  let duplicatePages = 0;
+  for (let page = 1; page <= limit; page += 1) {
     const url = page === 1 ? `${config.sourceBase}/` : `${config.sourceBase}/page/${page}/`;
-    const html = await fetchPage(url);
-    for (const entry of parseListPage(html)) {
-      if (!seen.has(entry.sourceId)) seen.set(entry.sourceId, entry);
+    let html;
+    try {
+      html = await fetchPage(url);
+    } catch (error) {
+      // 不限页时，翻过最后一页的 404 就是自然结束；固定窗口仍按失败处理。
+      if (!fixed && page > 1 && error?.status === 404) break;
+      throw error;
+    }
+    const items = parseListPage(html);
+    if (!items.length) break;
+    let fresh = 0;
+    for (const entry of items) {
+      const key = titleKey(entry.title);
+      const duplicate = seenIds.has(String(entry.sourceId))
+        || Boolean(entry.appid && seenIds.has(String(entry.appid)))
+        || (key && seenTitles.has(key));
+      if (!duplicate) fresh += 1;
+      seenIds.add(String(entry.sourceId));
+      if (entry.appid) seenIds.add(String(entry.appid));
+      if (key) seenTitles.add(key);
+      // 重复项不进入候选，避免同一款游戏在报告与队列里出现多次。
+      if (!duplicate && !entries.has(entry.sourceId)) entries.set(entry.sourceId, entry);
+    }
+    if (!fixed) {
+      // 连续两页都没有新条目，通常是越界页码被重定向回首页，正常结束。
+      duplicatePages = fresh === 0 ? duplicatePages + 1 : 0;
+      if (duplicatePages >= 2) {
+        console.log(`[source] 连续两页没有新游戏，停止翻页（累计 ${entries.size} 条）`);
+        break;
+      }
+      if (page >= MAX_SCAN_PAGES) {
+        console.warn(`[source] 已达到单轮扫描上限 ${MAX_SCAN_PAGES} 页，提前停止`);
+        break;
+      }
+      if (page % 50 === 0) console.log(`[source] 已扫描 ${page} 页，累计 ${entries.size} 条`);
     }
   }
-  return [...seen.values()];
+  return [...entries.values()];
 }
 
 export async function fetchDetail(url) {

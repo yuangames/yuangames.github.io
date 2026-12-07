@@ -46,12 +46,12 @@ export const config = {
     picksFile: path.join(repoRoot, 'tools', 'guide-collector', 'data', 'picks.json'),
   },
 
-  // 质量门硬指标：任一门禁不过就跳过整个系列，不落盘半成品。
+  // 质量门：只保留「有正文、有封面」两条底线，字数与分节不再阻断发布。
   quality: {
-    totalChars: int(process.env.COLLECTOR_MIN_TOTAL_CHARS, 3000),
-    minPageChars: int(process.env.COLLECTOR_MIN_PAGE_CHARS, 400),
-    minHeadings: int(process.env.COLLECTOR_MIN_H2, 5),
-    minImages: int(process.env.COLLECTOR_MIN_IMAGES, 8),
+    totalChars: int(process.env.COLLECTOR_MIN_TOTAL_CHARS, 0),
+    minPageChars: int(process.env.COLLECTOR_MIN_PAGE_CHARS, 0),
+    minHeadings: int(process.env.COLLECTOR_MIN_H2, 0),
+    minImages: int(process.env.COLLECTOR_MIN_IMAGES, 1),
   },
 
   // 清洗词表：站名变体与水印/版权角标。可整体替换（测试或新渠道）。
@@ -66,10 +66,9 @@ export const config = {
 
   image: {
     maxWidth: 1920,
-    // 宽度下限：封面 1920（Steam 库横图/截图），截图 1280。低于下限的候选直接淘汰，
-    // 不放大发布，避免头版发虚。
-    coverMinWidth: 1920,
-    shotMinWidth: 1280,
+    // 宽度下限只保留 1px：任何可用图片都收录，不再因为分辨率拒绝整轮。
+    coverMinWidth: 1,
+    shotMinWidth: 1,
     quality: 80,
     maxBytes: 300 * 1024,
     maxPerSeries: int(process.env.COLLECTOR_MAX_IMAGES, 12),

@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 
 import { evaluateGates, measurePages } from '../src/gates.js';
+import { config } from '../src/config.js';
 
 const CHARS = (n) => '测'.repeat(n);
 
@@ -57,18 +58,19 @@ test('全部门禁通过时放行', () => {
   assert.ok(gate.metrics.imageCount >= 8);
 });
 
-test('全系列合计字数不足 → 拒绝', () => {
-  const pages = Array.from({ length: 4 }, (_, i) => makePage(i + 1));
-  const gate = evaluateGates({ pages, images: passingImages() });
-  assert.equal(gate.ok, false);
-  assert.ok(gate.reasons.some((r) => r.includes('低于 3000')), gate.reasons.join('；'));
+test('默认阈值放宽：极短正文与零 h2 也能放行', () => {
+  const gate = evaluateGates({ pages: [makePage(1, { chars: 20, h2: 0 })], images: [coverImage] });
+  assert.equal(gate.ok, true, gate.reasons.join('；'));
 });
 
-test('单页字数不足 → 拒绝（合并后仍不达标时，即使总量达标）', () => {
+test('阈值仍可通过配置抬升：单页字数低于自定下限时拒绝', (t) => {
+  const saved = config.quality.minPageChars;
+  config.quality.minPageChars = 500;
+  t.after(() => { config.quality.minPageChars = saved; });
   const pages = [...passingPages().slice(0, 6), makePage(7, { chars: 300 })];
   const gate = evaluateGates({ pages, images: passingImages() });
   assert.equal(gate.ok, false);
-  assert.ok(gate.reasons.some((r) => r.includes('低于 400')), gate.reasons.join('；'));
+  assert.ok(gate.reasons.some((r) => r.includes('低于 500')), gate.reasons.join('；'));
 });
 
 test('过短页已在切分阶段并入相邻页时，门禁按合并结果放行', () => {
@@ -78,17 +80,22 @@ test('过短页已在切分阶段并入相邻页时，门禁按合并结果放�
   assert.equal(gate.ok, true, gate.reasons.join('；'));
 });
 
-test('h2 分节不足 → 拒绝', () => {
+test('阈值仍可通过配置抬升：h2 分节不足时拒绝', (t) => {
+  const saved = config.quality.minHeadings;
+  config.quality.minHeadings = 5;
+  t.after(() => { config.quality.minHeadings = saved; });
   const pages = Array.from({ length: 6 }, (_, i) => makePage(i + 1, { chars: 700, h2: 0 }));
   const gate = evaluateGates({ pages, images: passingImages() });
   assert.equal(gate.ok, false);
   assert.ok(gate.reasons.some((r) => r.includes('h2 分节')), gate.reasons.join('；'));
 });
 
-test('配图数量不足 → 拒绝', () => {
-  const gate = evaluateGates({ pages: passingPages(), images: [coverImage, ...shotImages(6)] });
-  assert.equal(gate.ok, false);
-  assert.ok(gate.reasons.some((r) => r.includes('少于 8')), gate.reasons.join('；'));
+test('默认只要求至少一张图：仅封面可放行，完全没有图才拒绝', () => {
+  const pass = evaluateGates({ pages: passingPages(), images: [coverImage] });
+  assert.equal(pass.ok, true, pass.reasons.join('；'));
+  const fail = evaluateGates({ pages: passingPages(), images: [] });
+  assert.equal(fail.ok, false);
+  assert.ok(fail.reasons.some((r) => r.includes('少于 1')), fail.reasons.join('；'));
 });
 
 test('第 1 页缺少封面 → 拒绝', () => {

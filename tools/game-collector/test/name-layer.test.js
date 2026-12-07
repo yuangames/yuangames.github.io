@@ -103,7 +103,7 @@ test('下架条目不参与译名解析', async () => {
   assert.equal(picked, undefined);
 });
 
-test('所有译名来源全部失败时返回 null，不改用英文占位', async () => {
+test('所有译名来源全部失败时用原名兜底，避免整条不发布', async () => {
   const result = await chineseName({ nameCn: 'Example', nameEn: 'Example' }, undefined, mapping([]), emptyDeps);
-  assert.equal(result, null);
+  assert.deepEqual(result, { nameCn: 'Example', source: 'fallback' });
 });

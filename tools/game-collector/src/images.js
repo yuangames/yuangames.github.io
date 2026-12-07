@@ -147,11 +147,13 @@ export async function fetchImages(game, slug, options = {}) {
           console.warn(`[images] ${name} 候选失败：${error.message}`);
         }
       }
-      if (!saved.some((image) => image.role === role)) {
-        throw new GalleryError(`${name} 缺图或处理失败，画廊进入待审（${failures.join('；') || '无候选 URL'}）`);
+      if (saved.some((image) => image.role === role)) continue;
+      // 封面是成稿底线；截图与 Logo 缺图只降级为「无画廊」，不再阻断发布。
+      if (role === 'cover') {
+        throw new GalleryError(`${name} 缺图或处理失败，无法成稿（${failures.join('；') || '无候选 URL'}）`);
       }
+      console.warn(`[images] ${name} 缺图，跳过该角色：${failures.join('；') || '无候选 URL'}`);
     }
-    if (saved.length !== GALLERY_ROLES.length) throw new GalleryError('画廊不足六张，进入待审');
   } catch (error) {
     await fs.rm(staging, { recursive: true, force: true });
     throw error;

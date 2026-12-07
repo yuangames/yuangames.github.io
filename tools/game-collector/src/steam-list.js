@@ -90,6 +90,8 @@ export function parseAppDetails(jsonTextOrObject, appid) {
 }
 
 const MAX_RETRIES = 3;
+// 防止异常情况下无限翻页；正常会在 totalCount 或整页已收录时停止。
+const MAX_MAPPING_PAGES = 5000;
 const PLATFORM_FIELDS = [['windows', 'Windows'], ['mac', 'macOS'], ['linux', 'Linux']];
 
 const defaultSleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -172,11 +174,22 @@ export async function collectNewReleases({
     }
   };
 
-  for (let index = 0; index < pages; index += 1) {
+  const fixed = Number.isInteger(pages) && pages > 0;
+  const limit = fixed ? pages : Number.POSITIVE_INFINITY;
+  for (let index = 0; index < limit; index += 1) {
     const start = index * pageSize;
-    const page = parseSearchPage(await request(searchResultsUrl({ start, count: pageSize })));
+    let page;
+    try {
+      page = parseSearchPage(await request(searchResultsUrl({ start, count: pageSize })));
+    } catch (error) {
+      // 不限页时，翻到列表末尾的 404 视为自然结束；固定窗口仍按失败处理。
+      if (!fixed && index > 0 && error?.status === 404) break;
+      throw error;
+    }
+    let fresh = 0;
     for (const item of page.items) {
       if (seen.has(item.appid)) continue;
+      fresh += 1;
       seen.add(item.appid);
       const exclude = (reason, detail) => {
         excluded.push({ appid: item.appid, name: item.name, reason, ...(detail ? { detail } : {}) });
@@ -223,6 +236,12 @@ export async function collectNewReleases({
       entries.push(buildMappingEntry({ appid: item.appid, cn, en, releaseDate: classified.releaseDate, today }));
     }
     if (page.totalCount > 0 && start + page.items.length >= page.totalCount) break;
+    // 整页 appid 都已收录：发售列表按日期倒序，继续翻只会进入更旧的历史区，直接停止。
+    if (!fixed && index > 0 && fresh === 0) break;
+    if (!fixed && index + 1 >= MAX_MAPPING_PAGES) {
+      console.warn(`[mapping] 已达到单轮扫描上限 ${MAX_MAPPING_PAGES} 页，提前停止`);
+      break;
+    }
   }
 
   return { entries, excluded };
