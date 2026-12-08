@@ -1260,17 +1260,157 @@
       "publishedAt": "2026-12-07",
       "contentUpdatedAt": "2026-12-07",
       "hash": "b90e5b84dcbd7d41d85114b1aec9ac09ea5eae6314727cc06c0d67c121a7a8e4"
+    },
+    "the-alters-trainer": {
+      "sourceId": "the-alters-trainer",
+      "slug": "trainer-the-alters-the-alters-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "b7e9387fad0aa6695e9fa16b88eaf74a43e4534a5822f7398e6c3778141bdca7"
+    },
+    "tainted-grail-the-fall-of-avalon-trainer": {
+      "sourceId": "tainted-grail-the-fall-of-avalon-trainer",
+      "slug": "trainer-tainted-grail-the-fall-of-avalon-tainted-grail-the-fall-of-a",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "5f24332392ecc4c1c3b6a4aa71f4794e41f63bc5ac23c4d68b415943dc981625"
+    },
+    "broken-arrow-trainer": {
+      "sourceId": "broken-arrow-trainer",
+      "slug": "trainer-broken-arrow-broken-arrow-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "45dcc73c2f5f337ae1578bdfa24e2c2fdc75ddc2f9a3a3271462dc63dc97e7c8"
+    },
+    "hell-clock-trainer": {
+      "sourceId": "hell-clock-trainer",
+      "slug": "trainer-hell-clock-hell-clock-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "c96eddf49c722cbb78be17e1a87830a0f82a25548a63cdd0a280e01f03dddf4b"
+    },
+    "titan-quest-ii-trainer": {
+      "sourceId": "titan-quest-ii-trainer",
+      "slug": "trainer-titan-quest-ii-titan-quest-ii-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "9cfd0c2a89da9ddca233e70503bc166f675a4cc1d7456a2249b9178f0335f46c"
+    },
+    "grounded-2-trainer": {
+      "sourceId": "grounded-2-trainer",
+      "slug": "trainer-grounded-2-grounded-2-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "bde3b9561d80eea5d83f1e1a31181777ab5c73689bf62749b5cae2ac4d73d2ff"
+    },
+    "killing-floor-3-trainer": {
+      "sourceId": "killing-floor-3-trainer",
+      "slug": "trainer-killing-floor-3-killing-floor-3-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "52cf415f562ffbc37a7c818840104bd85c102dcf71eb9de3bf1843899d5ccb31"
+    },
+    "borderlands-4-trainer": {
+      "sourceId": "borderlands-4-trainer",
+      "slug": "trainer-borderlands-4-borderlands-4-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "b1fed1d6caab9d2e3c418eea0a2b7551b6627829eeb2e827a0c2668e25d5c452"
+    },
+    "digimon-story-time-stranger-trainer": {
+      "sourceId": "digimon-story-time-stranger-trainer",
+      "slug": "trainer-digimon-story-time-stranger-digimon-story-time-stranger-trai",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "9a6009ffbbc71a53656ba71c140db2e8d692f66e042d28a38cef116de8378aa6"
+    },
+    "the-outer-worlds-2-trainer": {
+      "sourceId": "the-outer-worlds-2-trainer",
+      "slug": "trainer-the-outer-worlds-2-the-outer-worlds-2-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "1463e0b183b5dbe26eae37037588a89fa0d2bd7ec8ffafcdfac0a7f224104a79"
+    },
+    "shape-of-dreams-trainer": {
+      "sourceId": "shape-of-dreams-trainer",
+      "slug": "trainer-shape-of-dreams-shape-of-dreams-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "f7534d0f22ae113be7500adccdc4723834b0e41b3eeaafc151d5254f39ddcfb7"
+    },
+    "europa-universalis-v-trainer": {
+      "sourceId": "europa-universalis-v-trainer",
+      "slug": "trainer-europa-universalis-v-europa-universalis-v-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "546e10d93f4a7f783fe370161f347a5237f1b94578e120266403555dfdb1e9f7"
+    },
+    "inazuma-eleven-victory-road-trainer": {
+      "sourceId": "inazuma-eleven-victory-road-trainer",
+      "slug": "trainer-inazuma-eleven-victory-road-inazuma-eleven-victory-road-trai",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "6ff1257a6bf980b138b66aba9a07340dda46be736394de63282e14585f27eb82"
+    },
+    "solo-leveling-arise-overdrive-trainer": {
+      "sourceId": "solo-leveling-arise-overdrive-trainer",
+      "slug": "trainer-solo-leveling-arise-overdrive-solo-leveling-arise-overdrive-",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "fd503ba908022805331b436acb5142aa46d94a109e56a9b307aa9e90dea3d8c4"
+    },
+    "code-vein-ii-trainer": {
+      "sourceId": "code-vein-ii-trainer",
+      "slug": "trainer-code-vein-ii-code-vein-ii-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "66a0065c230f2a8a3d598c2e77749fd86762f8965b029efa7603c9b7c2502c60"
+    },
+    "nioh-3-trainer": {
+      "sourceId": "nioh-3-trainer",
+      "slug": "trainer-nioh-3-nioh-3-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "0f27667a7e7c6d3ff0e79d076d87e0e0b257bb1e57563718eb28525144988640"
+    },
+    "slay-the-spire-2-trainer": {
+      "sourceId": "slay-the-spire-2-trainer",
+      "slug": "trainer-slay-the-spire-2-slay-the-spire-2-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "afc3cbd88ae3f91bc8001c63f341827b574788f8f22a0df806908a9dd9d11c4c"
+    },
+    "monster-hunter-stories-3-twisted-reflection-trainer": {
+      "sourceId": "monster-hunter-stories-3-twisted-reflection-trainer",
+      "slug": "trainer-monster-hunter-stories-3-twisted-reflection-monster-hunter-s",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "e80090a1a6e93a3250d0ab95082d89937c01e103aabc8a072d1de2053104fc47"
+    },
+    "crimson-desert-enhanced-trainer": {
+      "sourceId": "crimson-desert-enhanced-trainer",
+      "slug": "trainer-crimson-desert-enhanced-crimson-desert-enhanced-trainer",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "b68950ae911d211f4deeeeac6fa1c3c60929503d69e865319e68d195107da85d"
+    },
+    "death-stranding-2-on-the-beach-trainer": {
+      "sourceId": "death-stranding-2-on-the-beach-trainer",
+      "slug": "trainer-death-stranding-2-on-the-beach-death-stranding-2-on-the-beac",
+      "publishedAt": "2026-12-09",
+      "contentUpdatedAt": "2026-12-09",
+      "hash": "bdfa29b6f3c50f1706d7bd525d3eb0b61cb7a59bd087ef20cba9838b247c7a16"
     }
   },
   "retry": {},
   "abandoned": {
     "anno-117-pax-romana-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-12-07"
+      "at": "2026-12-09"
     },
     "galactic-civilizations-iv-supernova-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-12-07"
+      "at": "2026-12-09"
     }
   }
 }
