@@ -1890,7 +1890,7 @@ test('每日运行只新增缺失文章，哈希相同条目不重复发布', as
   assert.equal(Object.keys(state.games).length, 2);
 });
 
-test('每日只解析已发布条目与限额内的未发布候选', async () => {
+test('每日优先解析未发布候选，再用剩余额度刷新已发布', async () => {
   const entries = Array.from({ length: 5 }, (_, index) => {
     const id = String(index + 1);
     return completeGame({
@@ -1911,7 +1911,7 @@ test('每日只解析已发布条目与限额内的未发布候选', async () =>
     resolveGame: async (entry) => { resolved.push(entry.sourceId); return null; },
     sleep: async () => {},
   });
-  assert.deepEqual(resolved, ['1', '2', '3']);
+  assert.deepEqual(resolved, ['2', '3', '1']);
   assert.equal(result.failed, 3);
 });
 
@@ -2257,4 +2257,40 @@ test('暂时性失败只登记原因，不累计弃用次数', () => {
   assert.equal(recordFailure(state, entry, '图片采集失败：缺少 logo.webp'), false);
   assert.equal(state.retry['5150'].count, 1);
   assert.equal(state.retry['5150'].transient, undefined);
+});
+
+test('限额不足时优先新增，不被已发布刷新挤占', async () => {
+  const publishedGame = completeGame({
+    appid: '1', sourceId: '1', nameCn: '已发布游戏', nameEn: 'Published Game', version: 'new',
+  });
+  const freshGame = completeGame({
+    appid: '2', sourceId: '2', nameCn: '新游戏', nameEn: 'Fresh Game',
+    sourceUrl: 'https://byrutgame.org/2-fresh-game.html', url: 'https://byrutgame.org/2-fresh-game.html',
+    descriptionSourceUrl: 'https://byrutgame.org/2-fresh-game.html',
+    storeUrl: 'https://store.steampowered.com/app/2/',
+  });
+  const state = {
+    games: {
+      '1': {
+        slug: 'game-published-game', hash: hashGame({ ...publishedGame, version: 'old' }),
+        postedAt: '2020-01-01', file: 'old.md',
+      },
+    },
+    retry: {}, abandoned: {}, aliases: { '1': '1' },
+  };
+  const report = buildCandidateReport([
+    { ...publishedGame, title: 'Published Game', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+    { ...freshGame, title: 'Fresh Game', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+  ]);
+  const writes = [];
+  const result = await runDaily(report, [publishedGame, freshGame], state, { confirmed: {}, pending: {} }, {
+    limit: 1,
+    resolveGame: async (entry) => entry,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeArticle: async (slug) => { writes.push(slug); return `${slug}.md`; },
+    sleep: async () => {},
+  });
+  assert.equal(result.added, 1);
+  assert.equal(result.updated, 0);
+  assert.deepEqual(writes, ['game-fresh-game']);
 });

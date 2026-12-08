@@ -645,16 +645,17 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
     await wait(350);
   };
 
-  // 已发布条目每天都刷新；未发布候选只在剩余发布额度内解析，避免把全榜单都跑一遍 Steam 与翻译。
+  // 新增优先：先处理未发布候选（最多 addLimit），再用剩余额度刷新已发布条目。
+  // 否则存量一多，全部额度会被刷新吃光，新游戏永远排不上（批量补库后尤其明显）。
   const published = candidates.filter((entry) => publishedRecord(state, entry));
   const unpublished = candidates.filter((entry) => !publishedRecord(state, entry));
-  for (const entry of published) {
+  for (const entry of unpublished.slice(0, limit)) {
     if (quotaExhausted) break;
     await processCandidate(entry);
   }
-  const remaining = Math.max(0, limit - todo.length);
-  for (const entry of unpublished.slice(0, remaining)) {
-    if (quotaExhausted) break;
+  // 新增不足限额时，用剩余额度刷新已发布条目，总额仍不超过 limit。
+  for (const entry of published) {
+    if (quotaExhausted || todo.length >= limit) break;
     await processCandidate(entry);
   }
   if (quotaExhausted) {
