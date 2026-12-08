@@ -52,6 +52,19 @@ for (const desk of await getDesks()) {
 
 const essay = items.find((i) => i.data.format === 'photoessay' && !printed.has(i.href));
 const ui = t(Astro.currentLocale ?? site.locale);
+
+// 栏目区块的网格跨列：手机 1 列、平板 2 列、桌面 3 列。头卡跨 2 列，末行按剩余列数补齐，
+// 任何条数在各断点都不留空位。桌面（3 列）：1 条通栏；2 条 2+1；3 条 2+1 后末条通栏；
+// 4 条 2+1 后 2+1。平板（2 列）：奇数条时末条通栏补满最后一行。
+const gridSpan = (i: number, n: number) => {
+  const classes = [];
+  if (n % 2 === 1 && i === n - 1) classes.push('sm:col-span-2');
+  if (n <= 1) classes.push('lg:col-span-3');
+  else if (i === 0) classes.push('lg:col-span-2');
+  else if ((n - 2) % 3 === 1 && i === n - 1) classes.push('lg:col-span-3');
+  else if ((n - 2) % 3 === 2 && i === n - 2) classes.push('lg:col-span-2');
+  return classes.join(' ');
+};
 ---
 
 <Base description={site.description} image={lead?.data.hero}>
@@ -119,7 +132,7 @@ const ui = t(Astro.currentLocale ?? site.locale);
               /* The bar overhead already says which desk this is; a label box only earns
                    its space when the piece carries its own. */
               kicker={item.kicker !== desk.data.name}
-              class={i === 0 ? 'lg:col-span-2' : undefined}
+              class={gridSpan(i, picks.length)}
             />
           ))}
         </div>
