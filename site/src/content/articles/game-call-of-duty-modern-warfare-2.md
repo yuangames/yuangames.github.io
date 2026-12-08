@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-10-22'
 criticRating: null
 steamRating: 34.7
-steamReviewCount: 8746
+steamReviewCount: 8745
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"subtitlesSource":"steam"}
 version: "v IW4x + CO-OP Mod [Новая версия]"
 sourceUpdatedAt: "7 декабря 2026, 12:46"

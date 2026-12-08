@@ -4329,6 +4329,79 @@
       "updatedAt": "2026-12-04"
     },
     {
+      "appid": "2289590",
+      "nameEn": "Homage: Godless Grotto",
+      "nameCn": "Homage: Godless Grotto",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 39,
+          "description": "同屏/分屏合作"
+        },
+        {
+          "id": 24,
+          "description": "同屏/分屏"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 43,
+          "description": "在电视上远程畅玩"
+        },
+        {
+          "id": 44,
+          "description": "远程同乐"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "2299490",
       "nameEn": "Zombie Warz",
       "nameCn": "Zombie Warz",
@@ -8538,6 +8611,44 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-06"
+    },
+    {
+      "appid": "2886090",
+      "nameEn": "Novice Dungeon Master",
+      "nameCn": "Novice Dungeon Master",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "2887850",
@@ -15757,6 +15868,93 @@
       "updatedAt": "2026-12-08"
     },
     {
+      "appid": "3753100",
+      "nameEn": "Drift.Wav II",
+      "nameCn": "Drift.Wav II",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "竞速",
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 30,
+          "description": "Steam 创意工坊"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 15,
+          "description": "统计数据"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 17,
+          "description": "包含关卡编辑器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "3753840",
       "nameEn": "FrostBite",
       "nameCn": "FrostBite",
@@ -16577,6 +16775,80 @@
         {
           "id": 79,
           "description": "随时保存"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "appid": "3850090",
+      "nameEn": "Coup de Koala",
+      "nameCn": "Coup de Koala",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
         },
         {
           "id": 23,
@@ -17681,7 +17953,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "3935200",
@@ -18181,7 +18453,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "3980550",
@@ -18641,7 +18913,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "3999520",
@@ -18728,7 +19000,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4002670",
@@ -18783,8 +19055,20 @@
           "description": "单人"
         },
         {
+          "id": 30,
+          "description": "Steam 创意工坊"
+        },
+        {
           "id": 23,
           "description": "Steam 云"
+        },
+        {
+          "id": 17,
+          "description": "包含关卡编辑器"
+        },
+        {
+          "id": 44,
+          "description": "远程同乐"
         },
         {
           "id": 62,
@@ -18794,7 +19078,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4004820",
@@ -18950,12 +19234,28 @@
           "description": "Steam 成就"
         },
         {
-          "id": 79,
-          "description": "随时保存"
+          "id": 28,
+          "description": "完全支持控制器"
         },
         {
-          "id": 18,
-          "description": "部分支持控制器"
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
         },
         {
           "id": 23,
@@ -18969,7 +19269,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4013270",
@@ -19036,7 +19336,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4018610",
@@ -19531,7 +19831,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4057870",
@@ -20096,7 +20396,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4080200",
@@ -20230,7 +20530,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4084710",
@@ -20366,7 +20666,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4087510",
@@ -20599,7 +20899,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4094490",
@@ -20878,7 +21178,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4118380",
@@ -20909,7 +21209,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4121780",
@@ -21239,7 +21539,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4136600",
@@ -21317,7 +21617,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4137960",
@@ -21346,7 +21646,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4139890",
@@ -21938,7 +22238,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4161340",
@@ -22047,7 +22347,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4163520",
@@ -22564,7 +22864,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4181380",
@@ -23019,7 +23319,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4193300",
@@ -23071,7 +23371,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4194840",
@@ -23851,7 +24151,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4243240",
@@ -23902,7 +24202,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4246560",
@@ -23931,7 +24231,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4249700",
@@ -24017,7 +24317,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4251210",
@@ -24129,7 +24429,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4252340",
@@ -24295,7 +24595,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4254740",
@@ -24498,7 +24798,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4256600",
@@ -24576,7 +24876,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4258930",
@@ -25292,7 +25592,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4271530",
@@ -25420,7 +25720,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4275900",
@@ -25469,7 +25769,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4279900",
@@ -25657,7 +25957,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4287970",
@@ -25684,7 +25984,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4293080",
@@ -25788,7 +26088,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4298340",
@@ -25889,7 +26189,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4302300",
@@ -25925,7 +26225,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4303120",
@@ -25978,7 +26278,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4303930",
@@ -26202,7 +26502,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4308630",
@@ -26260,7 +26560,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4314170",
@@ -26388,7 +26688,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4315950",
@@ -26419,7 +26719,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4316030",
@@ -26464,7 +26764,57 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "appid": "4316720",
+      "nameEn": "Andy Runner",
+      "nameCn": "Andy Runner",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 30,
+          "description": "Steam 创意工坊"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4320730",
@@ -26618,7 +26968,8 @@
       ],
       "genres": [
         "动作",
-        "休闲"
+        "休闲",
+        "独立"
       ],
       "categories": [
         {
@@ -26634,8 +26985,20 @@
           "description": "完全支持控制器"
         },
         {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
           "id": 60,
           "description": "推荐使用手柄"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
         },
         {
           "id": 55,
@@ -26646,8 +27009,16 @@
           "description": "DualSense 控制器支持"
         },
         {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
           "id": 23,
           "description": "Steam 云"
+        },
+        {
+          "id": 43,
+          "description": "在电视上远程畅玩"
         },
         {
           "id": 62,
@@ -26657,7 +27028,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4323480",
@@ -27084,7 +27455,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4348910",
@@ -27290,7 +27661,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4357130",
@@ -27446,7 +27817,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4362880",
@@ -27552,7 +27923,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4364740",
@@ -27603,7 +27974,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4368520",
@@ -27932,7 +28303,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4388690",
@@ -27975,7 +28346,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4388880",
@@ -28060,6 +28431,48 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-02"
+    },
+    {
+      "appid": "4398250",
+      "nameEn": "Antiutopia",
+      "nameCn": "Antiutopia",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "categories": [
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 47,
+          "description": "局域网玩家对战"
+        },
+        {
+          "id": 13,
+          "description": "支持字幕"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": false,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4399300",
@@ -28751,7 +29164,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4427280",
@@ -29034,7 +29447,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4442580",
@@ -29043,7 +29456,8 @@
       "nameCnSource": "steam",
       "releaseDate": "2026-11-26",
       "platforms": [
-        "Windows"
+        "Windows",
+        "Linux"
       ],
       "genres": [
         "动作",
@@ -29094,7 +29508,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4444880",
@@ -29183,7 +29597,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4448570",
@@ -29225,7 +29639,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4456110",
@@ -29299,7 +29713,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4459420",
@@ -29631,7 +30045,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4465680",
@@ -29903,7 +30317,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4485030",
@@ -30014,7 +30428,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4491050",
@@ -30288,7 +30702,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4504970",
@@ -30544,7 +30958,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4512860",
@@ -31435,7 +31849,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4535780",
@@ -31600,7 +32014,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4537390",
@@ -31719,7 +32133,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4542740",
@@ -32100,7 +32514,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4558880",
@@ -32175,7 +32589,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4559160",
@@ -32505,7 +32919,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4562540",
@@ -32540,7 +32954,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4565900",
@@ -32776,7 +33190,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4570030",
@@ -32820,7 +33234,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4570290",
@@ -33857,7 +34271,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4607810",
@@ -33920,7 +34334,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4609150",
@@ -34120,7 +34534,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4614970",
@@ -34390,7 +34804,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4620790",
@@ -34822,7 +35236,7 @@
       "singlePlayer": false,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4636130",
@@ -35066,7 +35480,7 @@
       "singlePlayer": false,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4638420",
@@ -35230,7 +35644,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4641210",
@@ -35553,7 +35967,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4655010",
@@ -35856,7 +36270,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4667460",
@@ -35886,7 +36300,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4668870",
@@ -36034,7 +36448,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4673010",
@@ -36311,7 +36725,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4681560",
@@ -36585,7 +36999,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4690470",
@@ -36664,7 +37078,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4695660",
@@ -37268,7 +37682,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4704590",
@@ -37443,7 +37857,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4712290",
@@ -37898,7 +38312,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4725700",
@@ -38042,7 +38456,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4727850",
@@ -38055,8 +38469,8 @@
       "genres": [
         "动作",
         "休闲",
-        "独立",
         "模拟",
+        "策略",
         "抢先体验"
       ],
       "categories": [
@@ -38097,6 +38511,10 @@
           "description": "立体声"
         },
         {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
           "id": 62,
           "description": "家庭共享"
         }
@@ -38104,7 +38522,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4728250",
@@ -38213,7 +38631,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4729050",
@@ -38253,7 +38671,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4730130",
@@ -38391,7 +38809,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4733430",
@@ -38562,7 +38980,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4734240",
@@ -38728,7 +39146,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4737120",
@@ -38855,6 +39273,10 @@
           "description": "Steam 成就"
         },
         {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
           "id": 62,
           "description": "家庭共享"
         }
@@ -38862,7 +39284,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4738220",
@@ -38958,7 +39380,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4738630",
@@ -39050,7 +39472,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4741810",
@@ -39101,7 +39523,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4743720",
@@ -39225,7 +39647,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4747680",
@@ -39406,7 +39828,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4750950",
@@ -39451,7 +39873,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4751080",
@@ -39563,7 +39985,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4754660",
@@ -39650,7 +40072,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4759570",
@@ -41481,6 +41903,35 @@
       "updatedAt": "2026-12-06"
     },
     {
+      "appid": "4801830",
+      "nameEn": "Myriad Strategy",
+      "nameCn": "万象战略 Myriad Strategy",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立",
+        "策略",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "4802240",
       "nameEn": "Starforge Pirate",
       "nameCn": "Starforge Pirate",
@@ -41705,6 +42156,34 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-07"
+    },
+    {
+      "appid": "4806780",
+      "nameEn": "WWQM: Doom Ankara",
+      "nameCn": "WWQM: Doom Ankara",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4809070",
@@ -46797,7 +47276,7 @@
       "singlePlayer": false,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4924810",
@@ -47299,7 +47778,7 @@
       "singlePlayer": false,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4933910",
@@ -47459,7 +47938,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4934790",
@@ -47578,7 +48057,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4936460",
@@ -47908,7 +48387,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4941230",
@@ -48464,7 +48943,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4947630",
@@ -48540,7 +49019,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4949470",
@@ -48707,7 +49186,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4949860",
@@ -48762,7 +49241,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4950680",
@@ -48813,7 +49292,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4950970",
@@ -48898,7 +49377,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4954850",
@@ -48974,7 +49453,7 @@
       "singlePlayer": false,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4955120",
@@ -49130,6 +49609,45 @@
       "updatedAt": "2026-12-04"
     },
     {
+      "appid": "4955350",
+      "nameEn": "Face Your Fate",
+      "nameCn": "直面天命",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "4959350",
       "nameEn": "Take This Thing Out Of Me",
       "nameCn": "Take This Thing Out Of Me",
@@ -49183,7 +49701,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4959410",
@@ -49251,7 +49769,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4960910",
@@ -49315,7 +49833,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4965260",
@@ -49470,6 +49988,58 @@
       "updatedAt": "2026-12-04"
     },
     {
+      "appid": "4965960",
+      "nameEn": "Operation: Doomed Peter",
+      "nameCn": "Operation: Doomed Peter",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "冒险",
+        "角色扮演",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "4966440",
       "nameEn": "Rogue Link Loop",
       "nameCn": "肉鸽连连圈",
@@ -49575,7 +50145,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4971770",
@@ -49991,7 +50561,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4982840",
@@ -50279,7 +50849,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4986500",
@@ -50347,7 +50917,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4987170",
@@ -50406,7 +50976,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4987400",
@@ -50575,7 +51145,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4989900",
@@ -50647,7 +51217,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4992770",
@@ -50702,7 +51272,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4992790",
@@ -51013,7 +51583,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "4996610",
@@ -51237,7 +51807,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5000230",
@@ -51351,7 +51921,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5000810",
@@ -52113,7 +52683,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5013510",
@@ -52191,7 +52761,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5014650",
@@ -52358,7 +52928,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5015630",
@@ -52414,7 +52984,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5015740",
@@ -52528,7 +53098,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5019070",
@@ -52781,7 +53351,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5022160",
@@ -52893,6 +53463,45 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-06"
+    },
+    {
+      "appid": "5023180",
+      "nameEn": "Fary-Clary!",
+      "nameCn": "Fary-Clary!",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "休闲"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5023890",
@@ -53010,7 +53619,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5029630",
@@ -53066,7 +53675,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5030470",
@@ -53186,7 +53795,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5032180",
@@ -53270,7 +53879,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5035420",
@@ -53326,7 +53935,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5035490",
@@ -53441,7 +54050,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5036430",
@@ -53492,7 +54101,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5039070",
@@ -53897,7 +54506,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5044910",
@@ -54075,7 +54684,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5045300",
@@ -54460,7 +55069,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5050660",
@@ -54823,7 +55432,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5053550",
@@ -54873,7 +55482,7 @@
       "singlePlayer": false,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5054850",
@@ -54970,7 +55579,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5055310",
@@ -55033,7 +55642,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5056950",
@@ -55189,7 +55798,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5057800",
@@ -55227,7 +55836,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5057880",
@@ -55261,7 +55870,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5058440",
@@ -55298,7 +55907,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5060070",
@@ -55488,7 +56097,7 @@
     {
       "appid": "5062970",
       "nameEn": "Incremental Pachinko Heaven",
-      "nameCn": "Incremental Pachinko Heaven",
+      "nameCn": "增量弹珠天堂",
       "releaseDate": "2026-11-24",
       "platforms": [
         "Windows"
@@ -55526,7 +56135,8 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-08",
+      "nameCnSource": "steam"
     },
     {
       "appid": "5063050",
@@ -61314,6 +61924,82 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-07"
+    },
+    {
+      "appid": "5137660",
+      "nameEn": "Let's Play Catch!",
+      "nameCn": "Let's Play Catch!",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "体育"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5138990",
@@ -69234,6 +69920,33 @@
       "updatedAt": "2026-12-08"
     },
     {
+      "appid": "5234840",
+      "nameEn": "The Saintess in the Dungeon Is Slacking Off",
+      "nameCn": "地牢里的圣女不干活",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "5235560",
       "nameEn": "Zombie Day Protocol",
       "nameCn": "丧尸日协议",
@@ -72470,6 +73183,54 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-06"
+    },
+    {
+      "appid": "5286760",
+      "nameEn": "Imp Pact",
+      "nameCn": "Imp Pact",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5288370",
@@ -77272,6 +78033,108 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-04"
+    },
+    {
+      "appid": "5352940",
+      "nameEn": "DUSKCRAWLER Minesweeper RPG",
+      "nameCn": "DUSKCRAWLER Minesweeper RPG",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "appid": "5352950",
+      "nameEn": "Scrap Slot Arena",
+      "nameCn": "Scrap Slot Arena",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5352990",
@@ -97771,6 +98634,55 @@
       "updatedAt": "2026-12-03"
     },
     {
+      "appid": "5503800",
+      "nameEn": "Stay Live: Ghost Viewers",
+      "nameCn": "直播别停：幽灵观众",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "冒险",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "5504070",
       "nameEn": "Sanga no Jin",
       "nameCn": "Sanga no Jin",
@@ -98311,6 +99223,39 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-07"
+    },
+    {
+      "appid": "5507760",
+      "nameEn": "Tonari Days: Your Desktop Companion",
+      "nameCn": "Tonari Days: Your Desktop Companion",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "模拟",
+        "教育",
+        "实用工具"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5507950",
@@ -99287,6 +100232,35 @@
         {
           "id": 23,
           "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "appid": "5516770",
+      "nameEn": "MINSK: APOCALYPSE",
+      "nameCn": "MINSK: APOCALYPSE",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
         },
         {
           "id": 62,
@@ -101408,6 +102382,36 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-04"
+    },
+    {
+      "appid": "5528200",
+      "nameEn": "IcerKid",
+      "nameCn": "IcerKid",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5528530",
@@ -111740,7 +112744,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5568840",
@@ -111893,7 +112897,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5569950",
@@ -111979,7 +112983,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5570020",
@@ -112027,6 +113031,10 @@
           "description": "应用内购买"
         },
         {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
           "id": 62,
           "description": "家庭共享"
         }
@@ -112034,7 +113042,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5570100",
@@ -112321,7 +113329,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5570980",
@@ -113080,7 +114088,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5572550",
@@ -113196,7 +114204,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5573830",
@@ -113321,7 +114329,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5575190",
@@ -113533,7 +114541,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5576060",
@@ -114258,7 +115266,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5577430",
@@ -114326,7 +115334,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5577450",
@@ -114530,7 +115538,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5578060",
@@ -114590,7 +115598,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5578420",
@@ -114771,7 +115779,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5578660",
@@ -114799,7 +115807,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5578700",
@@ -114925,7 +115933,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5579500",
@@ -115309,7 +116317,7 @@
       "singlePlayer": true,
       "gamerskyUrl": "",
       "delisted": false,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5580820",
@@ -119422,6 +120430,47 @@
       "updatedAt": "2026-12-03"
     },
     {
+      "appid": "5598520",
+      "nameEn": "The Garden of Forgotten Blooms",
+      "nameCn": "忘花之庭",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
       "appid": "5598580",
       "nameEn": "Tower of Misfits",
       "nameCn": "Tower of Misfits",
@@ -121098,6 +122147,69 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-03"
+    },
+    {
+      "appid": "5607810",
+      "nameEn": "Animal Fort Defense",
+      "nameCn": "动物要塞保卫战",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5607830",
@@ -123216,6 +124328,68 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-06"
+    },
+    {
+      "appid": "5627390",
+      "nameEn": "Millennium Classics",
+      "nameCn": "Millennium Classics",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "休闲"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
+    },
+    {
+      "appid": "5628870",
+      "nameEn": "fogpost",
+      "nameCn": "fogpost",
+      "releaseDate": "2026-12-07",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-08"
     },
     {
       "appid": "5630660",
