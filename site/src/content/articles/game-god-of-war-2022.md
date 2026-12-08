@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-08'
+contentUpdatedAt: '2026-12-09'
 hero: '../../assets/games/game-god-of-war-2022/cover.webp'
 heroAlt: "God of War（God of War (2022)）官方封面图"
 heroCredit: "封面来源：byrutgame"

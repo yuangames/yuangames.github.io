@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-08'
+contentUpdatedAt: '2026-12-09'
 hero: '../../assets/games/game-far-cry-6/cover.webp'
 heroAlt: "Far Cry® 6（Far Cry 6）官方封面图"
 heroCredit: "封面来源：byrutgame"

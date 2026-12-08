@@ -3,11 +3,157 @@
   "seeded": true,
   "pool": [
     {
+      "sourceId": "624",
+      "appid": "115340",
+      "title": "Prototype 2",
+      "url": "https://byrutgame.org/624-prototype-2.html",
+      "downloads": 484788,
+      "topRank": 208,
+      "maxDownloadGb": 19.25,
+      "releaseDate": "2012-07-23",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": true,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 208 名）"
+      ],
+      "year": 2012,
+      "sizeText": "19.25 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-poster.webp",
+      "detail": {
+        "title": "Prototype 2",
+        "url": "https://byrutgame.org/624-prototype-2.html",
+        "sourceVersion": "v Build 19788008 [Новая версия]",
+        "sourceUpdatedAt": "1 октября 2025, 16:43",
+        "developer": "Radical Entertainment",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-poster.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-2-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-2-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-2-scr7.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-poster.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-scr7.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-logo.webp",
+        "descriptionParagraphs": [
+          "События знаменитого слэшера - Prototype 2 - от третьего лица переносят нас в ту же область жизни, что и первая часть — Нью-Йорк. Сержант Джеймс Хеллер потерял в первой части игры жену и ребенка, которые были заражены вирусом. Алекс Мерсер, протагонист предыдущей игры, стал нашим главным врагом. Сюжет игры более детально описывает их противостояние, однако есть несколько деталей… Джеймс Хеллер — такой же прототип, что и Мерсер. Их разница в том, что Алекс решил покорить Нью-Йорк себе, добавив к его названию слово - «Зеро». Все люди в городе заразились тем же, чем и Алекс, а он уподобил их себе, подчинил и решил воспользоваться, чтобы прочно укрепиться в новом городе с новыми возможностями.",
+          "Протагонист Прототип 2 не будет сидеть сложа руки, когда ему покажут на противника. Он не станет переобуваться в другого человека, чтобы его не заметили, он сделает это, а потом снова сойдет с ума из-за путешествия между мирами. Выпустит щупальца, разнесет всё вокруг! Он полон принципов и надежды на месть персонажу из первой части, однако всё не так просто. Алекс прочно обосновался не только в новом городе, но и теле. Ему не вернулась память, зато он раскрыл собственный генетический код и теперь владеет уникальными способностями даже для Прототипа. Наша задача сделать Хеллера таким же сильным, каким стал оппонент. Можем поставить новые лезвия, навсегда ускорить своё передвижение, став ветром. Можем навсегда захватить облик другого человека и стать полностью неузнаваемым.",
+          "Разработчики добавили возможность сделать нашего героя самостоятельно. Новые способности будут добавляться к обязательным в прокачке, а их комбинации и совмещение — основной принцип RPG начинки Прототайп 2. Мы будем выпускать огромные щупальца, которыми сможем крушить врагов, технику, автомобили и дороги; разрывать противника этими щупальцами - первое дело! Открытый мир игры разделен на три фракции, враждующих между собой. Мира не будет, поскольку каждый босс отдельных групп хочет завладеть инфекцией так, как ему вздумается. Соответствующее уничтожение противников — главная задача группы, но не Хеллера."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/624-prototype-2.html",
+        "downloadSizes": [
+          "19.25 ГБ",
+          "7.49 ГБ",
+          "6.5 ГБ",
+          "7.29 ГБ",
+          "8.8 ГБ"
+        ],
+        "releaseText": "24 июля 2012",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "Prototype 2 RADNET Access Pack",
+      "nameEn": "Prototype 2",
+      "developer": "Radical Entertainment",
+      "publisher": "Activision",
+      "releaseText": "2012 年 7 月 23 日",
+      "releaseYear": 2012,
+      "criticRating": null,
+      "steamRating": 51.1,
+      "steamReviewCount": 133,
+      "genres": [
+        "动作"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "德语",
+          "意大利语",
+          "西班牙语 - 西班牙"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "德语",
+          "意大利语",
+          "西班牙语 - 西班牙"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "RADNET is an awesome collection of over 55 in-game pieces of content - including Events, Friend vs. Friend competitive score Challenges and weekly themed Rewards that compliment and expand the game experience.",
+      "platforms": [
+        "PC"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/capsule_231x87.jpg?t=1448382611",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/header.jpg?t=1448382611",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/115340/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/115340/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/115340/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/capsule_231x87.jpg?t=1448382611"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/ss_fe67c1d865156b9988bc0ba575ca0339fb5fba91.1920x1080.jpg?t=1448382611",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/ss_8130f4929a838f41b8587bff31917da9e6bed5d7.1920x1080.jpg?t=1448382611",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/ss_c39686023e70b1bfdf349335930f13ee6816fa87.1920x1080.jpg?t=1448382611"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/115340/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/624-prototype-2.html",
+      "sourceVersion": "v Build 19788008 [Новая версия]",
+      "sourceUpdatedAt": "1 октября 2025, 16:43",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "第三人称著名恐怖游戏原型2的事件将我们带入与第一部相同的生活领域——纽约。原型第一部游戏中，詹姆斯·赫勒中士失去了被病毒感染的妻子和孩子。前作游戏的主角亚历克斯·默瑟成为了我们的主要敌人。游戏的剧情更详细地描述了他们的对抗，但有一些细节……詹姆斯·赫勒和默瑟一样是一个原型。他们的区别在于，亚历克斯决定征服纽约，为其名称增加了一个词——“零”。城市里所有人都感染了与亚历克斯相同的东西，而他使他们变得像自己，控制了他们，并决定利用他们，以便在这个拥有新机遇的新城市中稳固立足。",
+        "原型2的主角不会在看到敌人时袖手旁观。他不会为了不被发现而换成另一个人，他会直接行动，然后因为在世界之间旅行再次发疯。他会伸出触手，将周围的一切摧毁！他充满了原则，并希望向第一部中的角色复仇，然而事情并不是那么简单。亚历克斯不仅在新城市扎根，而且也扎根在身体里。他的记忆没有恢复，但他解开了自己的基因密码，现在拥有即使对原型来说也独特的能力。我们的任务是让赫勒变得和对手一样强大。我们可以安装新的刀刃，使自己的移动速度永久加快，成为风。我们可以永久夺取另一个人的外貌，变得完全无法辨认。",
+        "开发者增加了自行创建我们的英雄的功能。新的能力将被添加到必须升级的技能中，而它们的组合和搭配——是原型2RPG内容的主要原则。我们将释放巨大的触手，用它们粉碎敌人、机械、汽车和道路；用这些触手撕裂对手——这是首要任务！游戏的开放世界被分为三个相互敌对的派系。不会有和平，因为每个小组的头目都想以自己喜欢的方式掌控感染。相应的消灭敌人是小组的主要任务，但不是赫勒的任务。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/624-prototype-2.html",
+      "tags": [
+        "动作",
+        "游戏库"
+      ],
+      "deckLine": "Radical Entertainment 开发、Activision 发行，2012 年 7 月 23 日 发售的动作作品。",
+      "coverAlt": "Prototype 2 RADNET Access Pack（Prototype 2）官方封面图",
+      "reviewReasons": [
+        "pc-minimum",
+        "pc-recommended"
+      ]
+    },
+    {
       "sourceId": "4129",
       "appid": "1348661",
       "title": "Hearts of Iron 4",
       "url": "https://byrutgame.org/4129-hearts-of-iron-4.html",
-      "downloads": 1496453,
+      "downloads": 1496896,
       "topRank": 27,
       "maxDownloadGb": 5.68,
       "releaseDate": "2021-11-23",
@@ -179,920 +325,11 @@
       "reviewReasons": []
     },
     {
-      "sourceId": "58080",
-      "appid": "4435490",
-      "title": "Call of Duty: Modern Warfare 4 (2026)",
-      "url": "https://byrutgame.org/58080-call-of-duty-modern-warfare-4-2026.html",
-      "downloads": 1092013,
-      "topRank": 2,
-      "maxDownloadGb": 72.91,
-      "releaseDate": "2026-10-22",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 2 名）"
-      ],
-      "year": 2026,
-      "sizeText": "72.91 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/4a4151a7ba_call-of-duty-modern-warfare-4.webp",
-      "detail": {
-        "title": "Call of Duty: Modern Warfare 4 (2026)",
-        "url": "https://byrutgame.org/58080-call-of-duty-modern-warfare-4-2026.html",
-        "sourceVersion": "v 13.1.29465156 | Campaign Only [Новая версия]",
-        "sourceUpdatedAt": "29 октября 2026, 13:00",
-        "developer": "Infinity Ward",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/4a4151a7ba_call-of-duty-modern-warfare-4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/d19309ece8_call-of-duty-modern-warfare-4-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/5383db434e_call-of-duty-modern-warfare-4-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/b19d79c8dd_call-of-duty-modern-warfare-4-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/3350102412_call-of-duty-modern-warfare-4-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/b9e7eaf746_call-of-duty-modern-warfare-4-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/16cb4529e8_call-of-duty-modern-warfare-4-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/7b25573539_call-of-duty-modern-warfare-4-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/b156941f6c_call-of-duty-modern-warfare-4-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/a0265960b5_call-of-duty-modern-warfare-4-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/77a7bb6f5a_call-of-duty-modern-warfare-4-scr10.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/4a4151a7ba_call-of-duty-modern-warfare-4.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/d19309ece8_call-of-duty-modern-warfare-4-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/5383db434e_call-of-duty-modern-warfare-4-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/b19d79c8dd_call-of-duty-modern-warfare-4-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/3350102412_call-of-duty-modern-warfare-4-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/b9e7eaf746_call-of-duty-modern-warfare-4-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/16cb4529e8_call-of-duty-modern-warfare-4-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/7b25573539_call-of-duty-modern-warfare-4-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/b156941f6c_call-of-duty-modern-warfare-4-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/a0265960b5_call-of-duty-modern-warfare-4-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/77a7bb6f5a_call-of-duty-modern-warfare-4-scr10.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/6c20ac4b08ac24d1a334_logo-58080.webp",
-        "descriptionParagraphs": [
-          "Call of Duty: Modern Warfare 4 — масштабный шутер, где глобальное противостояние на Корейском полуострове запускает цепь драматических событий. Военное вторжение ставит под удар стабильность целого мира, заставляя рядового солдата по имени Пак бороться за выживание на рушащихся рубежах обороны. Тем временем капитан Джон Прайс ведет тайную борьбу из тени, преследуя личные цели. Сюжетная кампания переносит бойцов в самые разные уголки планеты: от окопов Кореи и уличных стычек в Нью-Йорке до ночных рейдов в Мумбаи и парижских погонь. Боевые столкновения требуют предельной концентрации, объединяя тактическое выживание с напряжением масштабных сражений. Игровой процесс раскрывается через:",
-          "бесшумное преодоление препятствий — карабканье по вертикальным поверхностям ускоряет перемещение;",
-          "переработанная баллистика — отсутствие разброса при стрельбе и обновленная отдача повышают точность;",
-          "зоны эвакуации — опасные вылазки за линии фронта с меняющейся погодой;",
-          "разнообразные локации — двенадцать стартовых арен и адаптивные боевые зоны;",
-          "развитие лагеря — обустройство оперативного бастиона и прокачка навыков выживания.",
-          "Сетевые баталии в Call of Duty: Modern Warfare 4 предлагают бескомпромиссные режимы вроде перестрелок на ограниченных пространствах и масштабных противостояний. Эмоциональный накал кульминационных моментов стирает грань между жестоким вымыслом и суровой реальностью боевых операций. Сумрачная атмосфера происходящего усиливается за счет детального окружения, погружая каждого бойца в пучину бескомпромиссного противостояния на истощение сил."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/58080-call-of-duty-modern-warfare-4-2026.html",
-        "downloadSizes": [
-          "72.91 ГБ",
-          "62.78 ГБ",
-          "63.13 ГБ",
-          "63.6 ГБ",
-          "72 ГБ"
-        ],
-        "releaseText": "22 окт. 2026",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "Call of Duty®: Modern Warfare® 4",
-      "nameEn": "Call of Duty: Modern Warfare 4 (2026)",
-      "developer": "Infinity Ward",
-      "publisher": "Activision",
-      "releaseText": "2026 年 10 月 22 日",
-      "releaseYear": 2026,
-      "criticRating": 84,
-      "steamRating": 50.4,
-      "steamReviewCount": 1603,
-      "genres": [
-        "动作"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "韩语",
-          "波兰语",
-          "俄语",
-          "繁体中文",
-          "日语",
-          "西班牙语 - 拉丁美洲",
-          "阿拉伯语",
-          "简体中文",
-          "葡萄牙语 - 巴西"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "韩语",
-          "波兰语",
-          "俄语",
-          "繁体中文",
-          "日语",
-          "西班牙语 - 拉丁美洲",
-          "阿拉伯语",
-          "简体中文",
-          "葡萄牙语 - 巴西"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "韩语",
-          "波兰语",
-          "俄语",
-          "繁体中文",
-          "日语",
-          "西班牙语 - 拉丁美洲",
-          "阿拉伯语",
-          "简体中文",
-          "葡萄牙语 - 巴西"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "在《使命召唤®：现代战争® 4》中，朝鲜发动全面侵袭，半岛爆发战争，世界岌岌可危。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows® 10 64位（最新更新）*",
-        "processor": "AMD 锐龙™ 5 1400或英特尔® 酷睿™ i5-6600",
-        "memory": "8 GB RAM",
-        "graphics": "AMD Radeon™ RX 470, NVIDIA® GeForce® GTX 970 / 1060或Intel® Arc™ A580 网络: 宽带互联网连接",
-        "storage": "需要 115 GB 可用空间 声卡: 兼容DirectX",
-        "directx": "",
-        "notes": "*可能不支持兼容Windows®操作系统的试用版、Beta版或Insider预览版。固态硬盘在发布时需要有115GB的可用空间",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows® 11 64位（最新更新）*",
-        "processor": "AMD 锐龙™ 5 3600或英特尔® 酷睿™ i7-8700K",
-        "memory": "16 GB RAM",
-        "graphics": "AMD Radeon™ RX 6600XT或NVIDIA® GeForce® RTX 3060或Intel® Arc™ B580 网络: 宽带互联网连接",
-        "storage": "需要 115 GB 可用空间 声卡: 兼容DirectX",
-        "directx": "",
-        "notes": "*可能不支持兼容Windows®操作系统的试用版、Beta版或Insider预览版。固态硬盘在发布时需要有115GB的可用空间",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/7b6bd5b490991f24d46bd4a9542a0656a60a70a2/capsule_231x87_schinese.jpg?t=1794873974",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/79d905167ca63114aea0e52cf12111c3c3f5b81e/header_schinese.jpg?t=1794873974",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4435490/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/7b6bd5b490991f24d46bd4a9542a0656a60a70a2/capsule_231x87_schinese.jpg?t=1794873974"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.1920x1080.jpg?t=1794873974",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.1920x1080.jpg?t=1794873974",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.1920x1080.jpg?t=1794873974",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/c487faffcf6ee3dab12f7973265fc0608c621275/ss_c487faffcf6ee3dab12f7973265fc0608c621275.1920x1080.jpg?t=1794873974"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/4435490/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/58080-call-of-duty-modern-warfare-4-2026.html",
-      "sourceVersion": "v 13.1.29465156 | Campaign Only [Новая версия]",
-      "sourceUpdatedAt": "29 октября 2026, 13:00",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "使命召唤：现代战争4——一款大规模射击游戏，朝鲜半岛的全球对抗引发了一系列戏剧性的事件。军事入侵威胁着整个世界的稳定，迫使一名名叫朴的普通士兵在崩溃的防线中为生存而战。同时，上尉约翰·普莱斯在暗中进行秘密斗争，追求个人目标。剧情战役将战士们带到地球上各个不同的角落：从朝鲜的战壕和纽约的街头冲突，到孟买的夜间突袭和巴黎的追逐。战斗对抗需要极度集中，将战术生存与大规模战斗的紧张感结合起来。游戏玩法通过以下方面展开：",
-        "无声地克服障碍——沿垂直表面攀爬可以加快移动速度；",
-        "改进的弹道——射击时没有扩散，更新的后座力提高了准确性；",
-        "撤离区 —— 随着天气变化而进行的危险越线行动；",
-        "多样的场景——十二个起始竞技场和自适应战斗区域；",
-        "营地的发展——建设一个行动要塞和提升生存技能。",
-        "使命召唤：现代战争4中的网络战斗提供了无妥协的模式，比如有限空间的枪战和大规模对抗。高潮时刻的情感紧张模糊了残酷虚构与严酷作战现实之间的界限。阴暗的氛围通过细致的环境得到强化，将每个战士带入力量耗尽的无妥协对抗的深渊。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/58080-call-of-duty-modern-warfare-4-2026.html",
-      "tags": [
-        "动作",
-        "游戏库"
-      ],
-      "deckLine": "Infinity Ward 开发、Activision 发行，2026 年 10 月 22 日 发售的动作作品。",
-      "coverAlt": "Call of Duty®: Modern Warfare® 4（Call of Duty: Modern Warfare 4 (2026)）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "39976",
-      "appid": "4115450",
-      "title": "Phantom Blade Zero",
-      "url": "https://byrutgame.org/39976-phantom-blade-zero.html",
-      "downloads": 1078847,
-      "topRank": 4,
-      "maxDownloadGb": 144.89,
-      "releaseDate": "2026-10-28",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 4 名）"
-      ],
-      "year": 2026,
-      "sizeText": "144.89 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/1412d753cb_phantom-blade-zero.webp",
-      "detail": {
-        "title": "Phantom Blade Zero",
-        "url": "https://byrutgame.org/39976-phantom-blade-zero.html",
-        "sourceVersion": "v 1.0302256 Build 26367565 | Digital Deluxe Edition [Новая версия]",
-        "sourceUpdatedAt": "23 ноября 2026, 07:35",
-        "developer": "S-GAME Studio",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/1412d753cb_phantom-blade-zero.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/phantom-blade-zero-scr9.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/1412d753cb_phantom-blade-zero.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-scr9.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/phantom-blade-zero-logo.webp",
-        "descriptionParagraphs": [
-          "Phantom Blade Zero погружает игроков в призрачный мир Кунгфупанка - теневое царство, где древние боевые искусства сталкиваются со стимпанковскими механизмами и таинственными силами. Став на место Соула, одинокого ассасина, ошибочно обвиненного в убийстве, вы отправитесь в опасный поход за искуплением всего за 66 дней - срок жизни, который дает отчаянное лекарство. Разработанная компанией S-Game, Phantom Blade Zero является духовным наследником франшизы Rainblood, возрожденной на PlayStation 5.",
-          "Это не типичная адвенчура с открытым миром. S-Game тщательно разрабатывает разнообразные карты, каждая из которых полна секретов и возможностей. Исследование превращается в стратегический танец, а каждое тщательно проработанное окружение сулит уникальные испытания и награды. Сам мир - это персонаж, мрачное полотно, на котором доброта незнакомцев мерцает как свеча. Кунгфупанк, фирменная смесь адвенчуры, наносит высокооктановый удар. Черпайте вдохновение в классических историях уксии и кинематографическом блеске Брюса Ли, а затем увеличьте громкость до одиннадцати.",
-          "Приготовьтесь к молниеносному бою, который проверит ваши рефлексы и мастерство владения клинком. Под капотом движок Unreal Engine 5 набирает обороты, оживляя мир с потрясающей детализацией. Улицы, залитые дождем, сверкают под мерцающими неоновыми вывесками, когда вы вступаете в захватывающие поединки. Это самурайская игра, похожая на Souls - требующая мастерства, но вознаграждающая за мастерство висцеральными боями и миром, который так и просится в руки. Готовы ли вы встать на место Соула и принять вызов?"
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/39976-phantom-blade-zero.html",
-        "downloadSizes": [
-          "144.89 ГБ",
-          "137.26 ГБ",
-          "112.17 ГБ",
-          "138.94 ГБ",
-          "144 ГБ"
-        ],
-        "releaseText": "28 окт. 2026",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "影之刃零",
-      "nameEn": "Phantom Blade Zero",
-      "developer": "S-GAME Studio",
-      "publisher": "S-GAME Publishing",
-      "releaseText": "2026 年 10 月 28 日",
-      "releaseYear": 2026,
-      "criticRating": 88,
-      "steamRating": 96.1,
-      "steamReviewCount": 128592,
-      "genres": [
-        "动作",
-        "角色扮演"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "简体中文",
-          "法语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "俄语",
-          "日语",
-          "繁体中文",
-          "葡萄牙语 - 巴西",
-          "韩语",
-          "意大利语",
-          "泰语",
-          "越南语",
-          "葡萄牙语 - 葡萄牙",
-          "西班牙语 - 拉丁美洲"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "简体中文",
-          "法语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "俄语",
-          "日语",
-          "繁体中文",
-          "葡萄牙语 - 巴西",
-          "韩语",
-          "意大利语",
-          "泰语",
-          "越南语",
-          "葡萄牙语 - 葡萄牙",
-          "西班牙语 - 拉丁美洲"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "简体中文",
-          "法语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "俄语",
-          "日语",
-          "繁体中文",
-          "葡萄牙语 - 巴西",
-          "韩语",
-          "意大利语",
-          "泰语",
-          "越南语",
-          "葡萄牙语 - 葡萄牙",
-          "西班牙语 - 拉丁美洲"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "由灵游坊自主研发及发行，虚幻5引擎打造的暗黑武侠动作冒险游戏。 你将化身心脏遭受重创的剑客，在仅余六十六天的生命里，逃亡于刀光剑影和腥风血雨之间，并粉碎一桩笼罩在整个武林上方的惊天阴谋。在失序末法的武林中以身证道，以命寻心。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows 10/11 (需要 64 位处理器和操作系统)",
-        "processor": "Intel Core i7-8700K / AMD Ryzen 5 3600",
-        "memory": "16 GB RAM",
-        "graphics": "NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 XT 8GB DirectX 版本: 12",
-        "storage": "需要 145 GB 可用空间",
-        "directx": "",
-        "notes": "1080p / 30 FPS（开启超分辨率重建）；游戏须安装在 SSD 上。",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 10/11 (需要 64 位处理器和操作系统)",
-        "processor": "Intel Core i5-10600K / AMD Ryzen 5 5600X",
-        "memory": "16 GB RAM",
-        "graphics": "NVIDIA GeForce RTX 3060 Ti 8GB / AMD Radeon RX 6700 XT 12GB DirectX 版本: 12",
-        "storage": "需要 145 GB 可用空间",
-        "directx": "",
-        "notes": "1440p / 60 FPS（开启超分辨率重建）；游戏须安装在 SSD 上。",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/8c12e4e993e486396bae93f195f44501145d61c8/capsule_231x87_schinese.jpg?t=1793261976",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/40b2044606b59e0cdd9fb89738895fea8a22067c/header_schinese.jpg?t=1793261976",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4115450/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4115450/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4115450/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/8c12e4e993e486396bae93f195f44501145d61c8/capsule_231x87_schinese.jpg?t=1793261976"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg?t=1793261976",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/53cc6faf8d70d29593495b2eaffc4c08761989ce/ss_53cc6faf8d70d29593495b2eaffc4c08761989ce.1920x1080.jpg?t=1793261976",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b0e2a5cbc38c67ffa2264d4067a6dc26aff2d9c6/ss_b0e2a5cbc38c67ffa2264d4067a6dc26aff2d9c6.1920x1080.jpg?t=1793261976",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/f478e4ba5f5ba2e6c733be3a351c0b3e48af159d/ss_f478e4ba5f5ba2e6c733be3a351c0b3e48af159d.1920x1080.jpg?t=1793261976"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/4115450/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/39976-phantom-blade-zero.html",
-      "sourceVersion": "v 1.0302256 Build 26367565 | Digital Deluxe Edition [Новая версия]",
-      "sourceUpdatedAt": "23 ноября 2026, 07:35",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "Phantom Blade Zero 将玩家带入功夫朋克的幽灵世界——一个古老武术与蒸汽朋克机械和神秘力量交汇的阴影王国。作为索尔，一位因被误指控谋杀而孤独的刺客，你将在 66 天内展开危险的赎罪之旅——这是绝望药物所赋予的寿命期限。由S-Game公司开发的Phantom Blade Zero是Rainblood系列的精神续作，该系列在PlayStation 5上得以重生。",
-        "这不是典型的开放世界冒险游戏。S-Game 精心设计了各种地图，每一张地图都充满了秘密和可能性。探索变成了一种战略性的舞蹈，每一个精心制作的环境都预示着独特的挑战和奖励。整个世界本身就是一个角色，一个阴暗的画布，陌生人的善意如烛光般闪烁。功夫朋克，这种独特的冒险混合体，带来了高能量的冲击。从经典的乌克西故事和李小龙的电影魅力中汲取灵感，然后将音量调到十一。",
-        "准备迎接瞬息万变的战斗，这将考验你的反应速度和剑术技巧。在引擎深处，Unreal Engine 5 正在发力，赋予世界令人惊叹的细节。雨水淋湿的街道在闪烁的霓虹灯下闪闪发光，当你投入激动人心的对决时，这是一个像黑魂一样的武士游戏——需要技巧，但以充满内在冲击力的战斗和一个令人渴望探索的世界作为回报。你准备好站在索尔的位置上接受挑战吗？"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/39976-phantom-blade-zero.html",
-      "tags": [
-        "动作",
-        "角色扮演",
-        "游戏库"
-      ],
-      "deckLine": "S-GAME Studio 开发、S-GAME Publishing 发行，2026 年 10 月 28 日 发售的动作作品。",
-      "coverAlt": "影之刃零（Phantom Blade Zero）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "6178",
-      "appid": "4921760",
-      "title": "Герои меча и магии 3",
-      "url": "https://byrutgame.org/6178-geroi-mecha-i-magii-3.html",
-      "downloads": 1007644,
-      "topRank": 85,
-      "maxDownloadGb": 0.904296875,
-      "releaseDate": "2026-08-25",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": false,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 85 名）"
-      ],
-      "year": 2026,
-      "sizeText": "926 МБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/0310e1149f_geroi-mecha-i-magii-3.webp",
-      "detail": {
-        "title": "Герои меча и магии 3",
-        "url": "https://byrutgame.org/6178-geroi-mecha-i-magii-3.html",
-        "sourceVersion": "v Build 4921760 + DLC [Новая версия]",
-        "sourceUpdatedAt": "26 августа 2026, 19:00",
-        "developer": "Ubisoft",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/0310e1149f_geroi-mecha-i-magii-3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/geroi-mecha-i-magii-3-scr8.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/0310e1149f_geroi-mecha-i-magii-3.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-scr8.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/geroi-mecha-i-magii-3-logo.webp",
-        "descriptionParagraphs": [
-          "Походовая фэнтезийная стратегия Heroes of Might and Magic III известна игровому сообществу уже больше 20 лет. Эта игра по праву считается шедевром, культовой, классической – называйте, как хотите, суть не поменяется. А суть заключается в том, что про третью часть Героев знают все, кому не лень, и даже отдаленные от игровой тематики люди.",
-          "Проект, вышедший в далеком 1999 году, сегодня не выглядит устаревшим и не интересным. Многие называют Герои Меча и Магии 3 «новыми шахматами». Многие говорят, что это эталон в области пошаговых ролевых стратегий. Многие считают, что в современной видеоигровой индустрии нет прямых аналогов, способных затмить собой Героев. Что тут говорить, если последующие части не смогли превзойти третью игру серии, разделившую не только франшизу, а и весь жанр на «До» и «После». Перед началом игровой сессии пользователь должен выбрать город. Именно он выполняет роль фундамента для последующего прохождения, и от него зависит тип доступных существ и ключевых персонажей, которые будут вам доступны.",
-          "Герои делятся на 3 класса, среди которых маг, воин и боевой маг – универсальный класс. У каждого героя есть 4 базовых параметра – атака, защита, сила магии и знание. Сам основной персонаж не принимает участие в боях, поэтому все улучшения начисляются его армии. Так, например, параметр Сила магии увеличивает мощь заклинаний, а Знание увеличивает количество маны юнитов. С Защитой и Атакой повышается броня и сила удара, соответственно. Кроме 4 основных параметров у героя есть 8 вторичных способностей, которые могут быть изучены одновременно. Помимо боевых навыков среди 8 второстепенных есть и нейтральные умения, улучшающие некоторые особенности персонажа. Например, «Логистика» увеличивает расстояние, проходимое героем, за один ход, а «Дипломатия» позволяет рекрутировать на службу нейтральных существ."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/6178-geroi-mecha-i-magii-3.html",
-        "downloadSizes": [
-          "926 МБ",
-          "3.67 ГБ",
-          "818 МБ",
-          "1.12 ГБ",
-          "960 МБ",
-          "984 МБ"
-        ],
-        "releaseText": "25 авг. 2026",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "魔法门之英雄无敌III",
-      "nameEn": "Герои меча и магии 3",
-      "developer": "Ubisoft",
-      "publisher": "Ubisoft",
-      "releaseText": "2026 年 8 月 25 日",
-      "releaseYear": 2026,
-      "criticRating": null,
-      "steamRating": 55,
-      "steamReviewCount": 358,
-      "genres": [
-        "策略"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "波兰语",
-          "俄语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "波兰语",
-          "俄语"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "波兰语",
-          "俄语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "这是该游戏 1999 年推出的原版。此合集包含《魔法门之英雄无敌Ⅲ》原版及其两部资料片：《末日之刃》与《死亡阴影》。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows 11",
-        "processor": "1.8 GHz",
-        "memory": "2 GB RAM",
-        "graphics": "3D graphics card compatible with DirectX 9.0c DirectX 版本: 9.0c",
-        "storage": "需要 1 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "pcRecommended": {
-        "os": "Windows 11",
-        "processor": "1.8 GHz",
-        "memory": "2 GB RAM",
-        "graphics": "3D graphics card compatible with DirectX 9.0c DirectX 版本: 9.0c",
-        "storage": "需要 1 GB 可用空间",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/279c2c2e5e7838f327017aea57b6454aa16f6d7d/capsule_231x87.jpg?t=1790180698",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/54b7d427668c3d073853251d990ec3d6c195171d/header.jpg?t=1790180698",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4921760/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4921760/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/4921760/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/279c2c2e5e7838f327017aea57b6454aa16f6d7d/capsule_231x87.jpg?t=1790180698"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/57ed37533ce66ab28d511ebecf6ecbc7c7800d1f/ss_57ed37533ce66ab28d511ebecf6ecbc7c7800d1f.1920x1080.jpg?t=1790180698",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/06b0270764a21f52493f0a5aa1e1b1ce8958d2cf/ss_06b0270764a21f52493f0a5aa1e1b1ce8958d2cf.1920x1080.jpg?t=1790180698",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/8ef49bf3c13d447697f1988b25dfa6a4f243d665/ss_8ef49bf3c13d447697f1988b25dfa6a4f243d665.1920x1080.jpg?t=1790180698",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921760/076a3f16a0c0cbf010e848580442427ca6015ded/ss_076a3f16a0c0cbf010e848580442427ca6015ded.1920x1080.jpg?t=1790180698"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/4921760/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/6178-geroi-mecha-i-magii-3.html",
-      "sourceVersion": "v Build 4921760 + DLC [Новая версия]",
-      "sourceUpdatedAt": "26 августа 2026, 19:00",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "回合制奇幻策略游戏英雄无敌III已经为游戏社区所知超过20年。这款游戏理所当然地被认为是杰作、经典、标志性——怎么称呼都无所谓，本质不会改变。而本质在于，所有不怕麻烦的人，甚至即便与游戏主题不太相关的人，都知道英雄无敌第三部作品。",
-        "这个项目在遥远的1999年推出，如今看起来并不过时，也并不无趣。许多人称英雄无敌3为“新的棋盘游戏”。许多人说它是回合制角色策略领域的标准。许多人认为，在现代电子游戏产业中，没有直接的类似物能够超越英雄无敌。更不用说，后续的系列作品也未能超越第三部游戏，这部作品不仅把整个系列，还把整个类型划分为“之前”和“之后”。在游戏会话开始之前，用户必须选择一个城市。它正是后续游戏进程的基础，其决定了可用生物和关键角色的类型，这些角色将对你开放。",
-        "英雄分为三类，其中包括法师、战士和战斗法师——通用类。每个英雄都有四个基本属性——攻击、防御、魔法力量和知识。主角本身不参与战斗，所以所有提升都加在他的军队上。例如，魔法力量属性会增加法术的威力，而知识增加单位的法力值。防御和攻击则分别提高护甲和打击力。除了4个主要参数，英雄还有8个次要能力，可以同时学习。除了战斗技能，在8个次要能力中还有一些中立技能，可以提升角色的一些特性。例如，“后勤”可以增加英雄每回合移动的距离，而“外交”则允许招募中立生物服役。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/6178-geroi-mecha-i-magii-3.html",
-      "tags": [
-        "策略",
-        "游戏库"
-      ],
-      "deckLine": "Ubisoft 开发、Ubisoft 发行，2026 年 8 月 25 日 发售的策略作品。",
-      "coverAlt": "魔法门之英雄无敌III（Герои меча и магии 3）官方封面图",
-      "reviewReasons": []
-    },
-    {
-      "sourceId": "4094",
-      "appid": "15170",
-      "title": "Heroes of Might and Magic 5",
-      "url": "https://byrutgame.org/4094-heroes-of-might-and-magic-5.html",
-      "downloads": 839863,
-      "topRank": 139,
-      "maxDownloadGb": 2.37,
-      "releaseDate": "2008-05-13",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": true,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 139 名）"
-      ],
-      "year": 2006,
-      "sizeText": "2.37 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-poster.webp",
-      "detail": {
-        "title": "Heroes of Might and Magic 5",
-        "url": "https://byrutgame.org/4094-heroes-of-might-and-magic-5.html",
-        "sourceVersion": "v 3.2 - Tribes Of The East [Новая версия]",
-        "sourceUpdatedAt": "2 августа 2022, 00:58",
-        "developer": "Nival",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-poster.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/heroes-of-might-and-magic-5-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/heroes-of-might-and-magic-5-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/heroes-of-might-and-magic-5-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/heroes-of-might-and-magic-5-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/heroes-of-might-and-magic-5-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/heroes-of-might-and-magic-5-scr6.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-poster.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-scr6.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/heroes-of-might-and-magic-5-logo.webp",
-        "descriptionParagraphs": [
-          "Heroes of Might and Magic V представляет собой пятое номерное продолжение знаменитой и популярной серии тактических стратегических игр в сеттинге фэнтези мира Might & Magic. Над разработкой данного проекта работали российские девелоперы из одной из лучших отечественных студий Nival Interactive. Вопросами издания игры занимался держатель прав на данную серию, французский гигант мира видео развлечений Ubisoft.",
-          "Игровая механика не отличается от таковой в Heroes III. Единственным различием здесь выступает перенос игрового мира в полностью трехмерное пространство. Некоторые идеи были взяты из не менее культовой Heroes IV. Геймплей строится на противостоянии различных фракций, которые базируются на территории своего замка. В замке можно создавать совершенствовать и нанимать юнитов, которые представлены несколькими ключевыми классами, вроде легкой и тяжелой пехоты, кавалерии, воздушных сил поддержки, пробивных существ позаимствованных из мира мифологии разных народов и так далее.",
-          "Сражения в игре Герои Меча и Магии 5 происходят в тактическом режиме. Благодаря этому, каждое сражение занимает определенное время и не представляет собой столкновение двух хаотически настроенных сил. Здесь все подчиненно стратегии и тактике игрока, а также игровой механике, которая подразумевает под собой некоторые правила, с которыми придется мириться. На поле выстраиваются два отряда. Каждый род войск отображается только одной фигуркой, над которой располагается пометка с общей численностью данного отряда.",
-          "Герои 5 получила массу положительных отзывов, собрала ощутимую кассу, разошлась по миру в виде более чем двух миллионов копий, принесла российской Nival Interactive 10 миллионов долларов чистой прибыли, что до сих пор является настоящим нонсенсом для отечественных компаний девелоперов. Забудем о прошлых плюсах и поговорим о новой 3D-графике. Увидим новую вселенную в новом графическом стиле. Также разработчики сохранили то, за что эту игру любят: фэнтези, интересную прокачку и больше 200 заклинаний, что стало небольшим нововведением. В 6 кампаниях и 30 миссиях мы узнаем, что такое настоящий RPG-геймплей. Фанаты также оценят новый режим призрака."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/4094-heroes-of-might-and-magic-5.html",
-        "downloadSizes": [
-          "2.37 ГБ",
-          "10.82 ГБ",
-          "2.6 ГБ",
-          "2.28 ГБ"
-        ],
-        "releaseText": "23 мая 2006",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "Heroes of Might & Magic V",
-      "nameEn": "Heroes of Might and Magic 5",
-      "developer": "Nival",
-      "publisher": "Ubisoft",
-      "releaseText": "2008 年 5 月 13 日",
-      "releaseYear": 2008,
-      "criticRating": 77,
-      "steamRating": 79.9,
-      "steamReviewCount": 214,
-      "genres": [
-        "策略"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙"
-        ],
-        "interfaceSource": "steam",
-        "audio": [],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "亲眼见证令人惊叹的经典战略游戏新作，其次世代的先进理念将经典的奇幻情节与崭新的画面与游戏完美地结合在一起。在《魔法门》的世界中，恶魔们无情的攻击将混乱散布到整片大陆。世界的命运岌岌可危，众多英雄挺身而出保卫家园，他们必须迎接命运之战，带领部下赢取胜利，并揭开魔王的秘密目的。培养独一无二的英雄角色，组织大军使用全新的动态战斗系统在单机和网络中击败敌人，打造战略游戏的传奇。先进的视频技术：首次体验全 3D 的《魔法门》世界和延续前作的现代风格。更成熟的英雄奇幻世界： 包括所有之前令系列成功的要素，并进一步构造出更成熟的世界设定 — 共有六个独特的种族和超过 200 种不同的生物及魔法。",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows® 2000/XP (only)",
-        "processor": "Pentium® 4 or AMD Athlon™ 1.5 GHz (Pentium® 4 2.4 GHz recommended)",
-        "memory": "512 MB (1 GB recommended)",
-        "graphics": "DirectX® 9 compliant w/ 64MB RAM (128 MB recommended) (see supported list*) DirectX Version: DirectX® 9 or higher Sound: DirectX® 9 compliant",
-        "storage": "2+ GB Multiplay: Broadband internet connection *Supported Video Cards at Time of Release: NVIDIA GeForce 4 / FX / 6 / 7 families (GeForce 4 MX NOT supported), ATI Radeon 8500 / 9000 / X families, Matrox Parhelia Laptop versions of these cards may work but are NOT supported. Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15170/capsule_231x87.jpg?t=1692823544",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15170/header.jpg?t=1692823544",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/15170/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/15170/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/15170/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15170/capsule_231x87.jpg?t=1692823544"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15170/0000004210.1920x1080.jpg?t=1692823544",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15170/0000004211.1920x1080.jpg?t=1692823544",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15170/0000004212.1920x1080.jpg?t=1692823544",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/15170/0000004213.1920x1080.jpg?t=1692823544"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/15170/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/4094-heroes-of-might-and-magic-5.html",
-      "sourceVersion": "v 3.2 - Tribes Of The East [Новая версия]",
-      "sourceUpdatedAt": "2 августа 2022, 00:58",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "魔法门之英雄无敌V是著名且受欢迎的奇幻世界魔法门系列战术策略游戏的第五部正统续作。该项目由俄罗斯顶尖的本土工作室Nival Interactive的开发者进行开发。游戏的发行事务由该系列的版权持有者——法国视频娱乐巨头育碧公司负责。",
-        "游戏机制与英雄无敌III没有区别。这里唯一的不同是将游戏世界转移到了完全三维的空间。一些创意取自同样经典的英雄无敌IV。游戏玩法基于不同派系之间的对抗，这些派系以其城堡所在的领地为基础。在城堡中可以创造、改善和雇佣单位，这些单位分为几个关键类别，例如轻步兵和重步兵、骑兵、空中支援部队、以及从各民族神话世界中借用的冲击生物等等。",
-        "魔法与剑英雄5的战斗发生在战术模式中。因此，每场战斗都需要一定的时间，并不只是两个混乱部队的碰撞。在这里，一切都服从于玩家的策略和战术，以及游戏机制，这意味着玩家必须接受一些规则。战场上将排列两个队伍。每个兵种只显示一个小人图标，上面标有该部队的总人数。",
-        "英雄无敌5收到了大量积极的评价，取得了可观的票房收入，在全球销量超过两百万份，为俄罗斯的Nival Interactive带来了1000万美元的净利润，这至今仍然是国内开发公司难以企及的事情。暂且不谈过去的优点，来讨论一下全新的3D画面。我们将以全新的图形风格看到全新的宇宙。开发者们也保留了这款游戏受欢迎的原因：奇幻元素、有趣的升级系统以及超过200个法术，这也算是一个小小的创新。在6个战役和30个任务中，我们将体验到真正的RPG游戏玩法。粉丝们也会喜欢新的幽灵模式。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/4094-heroes-of-might-and-magic-5.html",
-      "tags": [
-        "策略",
-        "游戏库"
-      ],
-      "deckLine": "Nival 开发、Ubisoft 发行，2008 年 5 月 13 日 发售的策略作品。",
-      "coverAlt": "Heroes of Might & Magic V（Heroes of Might and Magic 5）官方封面图",
-      "reviewReasons": [
-        "pc-recommended"
-      ]
-    },
-    {
-      "sourceId": "8232",
-      "appid": "393080",
-      "title": "Call of Duty: Modern Warfare Remastered",
-      "url": "https://byrutgame.org/8232-call-of-duty-modern-warfare-remastered.html",
-      "downloads": 649399,
-      "topRank": 138,
-      "maxDownloadGb": 29.45,
-      "releaseDate": "2017-07-27",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": true,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 138 名）"
-      ],
-      "year": 2017,
-      "sizeText": "29.45 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/call-of-duty-modern-warfare-remastered-poster.webp",
-      "detail": {
-        "title": "Call of Duty: Modern Warfare Remastered",
-        "url": "https://byrutgame.org/8232-call-of-duty-modern-warfare-remastered.html",
-        "sourceVersion": "v 1.7 [Новая версия]",
-        "sourceUpdatedAt": "14 июля 2026, 13:09",
-        "developer": "Raven Software",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/call-of-duty-modern-warfare-remastered-poster.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/call-of-duty-modern-warfare-remastered-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/call-of-duty-modern-warfare-remastered-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/call-of-duty-modern-warfare-remastered-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/call-of-duty-modern-warfare-remastered-scr4.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/call-of-duty-modern-warfare-remastered-poster.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/call-of-duty-modern-warfare-remastered-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/call-of-duty-modern-warfare-remastered-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/call-of-duty-modern-warfare-remastered-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/call-of-duty-modern-warfare-remastered-scr4.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/714fe10ec4_call-of-duty-modern-warfare-remastered-logo.webp",
-        "descriptionParagraphs": [
-          "Call of Duty: Modern Warfare Remastered – переиздание популярной игры о боевых действиях в горячих точках планеты. Теперь у геймеров появилась возможность вновь пройти знакомые эпизоды \"Все в камуфляже\", \"Чарли не серфят\", \"Разрешение на ликвидацию экипажа\" только уже с улучшенными текстурами, более четкой картинкой, предельно приближенной к реальности физикой, перезаписанным звуком и остальными технологиями современности. Тщательно прорисованы все спецэффекты, взрывы, модели оружия.",
-          "Сюжет полностью пересказывает историю, с которой игроки ознакомились еще в 2007 году. Как и тогда, персонажи переживают ядерный взрыв, проводят скрытую операцию по устранению ультранационалиста Имрана Захаева в Припяти, участвуют в военных операциях на территории Азербайджана, раши и Ближнего Востока, свергают диктатуру Аль-Асада. На уровнях под управление попадают британский сержант SAS Мактавиш по кличке Соуп, капитан Джон Прайс, американский боец разведотряда Пол Джексон, а также оператор военного самолета и оперативник SAS. Арсенал бойцов, как и в оригинальной версии, состоит из штурмовых, полуавтоматических и снайперских винтовок (М4А1, G36C, FAL, Интервеншн), автоматов Калашникова, кольтов, пистолет-пулеметов.",
-          "Кроме режима кампании, COD MW Remaster позволяет играть в мультиплеере на 16 картах (среди них такие, как Засада, Болото, Ливень, Отправление, Офис). Доступны как классические режимы для одиночек или команд, так и обновленные миссии, вроде Gun Game и Hardpoint. Разработчики предлагают пользователям развивать своих персонажей и открывать много нового контента, выполняя задания или вскрывая лут боксы."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/8232-call-of-duty-modern-warfare-remastered.html",
-        "downloadSizes": [
-          "29.45 ГБ",
-          "46.99 ГБ",
-          "87.13 ГБ",
-          "35.51 ГБ"
-        ],
-        "releaseText": "27 июля 2017",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "Call of Duty®: Modern Warfare® Remastered (2017)",
-      "nameEn": "Call of Duty: Modern Warfare Remastered",
-      "developer": "Raven Software",
-      "publisher": "Activision",
-      "releaseText": "2017 年 7 月 27 日",
-      "releaseYear": 2017,
-      "criticRating": null,
-      "steamRating": 64.7,
-      "steamReviewCount": 1690,
-      "genres": [
-        "动作"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "简体中文",
-          "繁体中文"
-        ],
-        "interfaceSource": "steam",
-        "audio": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "简体中文",
-          "繁体中文"
-        ],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "意大利语",
-          "德语",
-          "西班牙语 - 西班牙",
-          "日语",
-          "韩语",
-          "波兰语",
-          "葡萄牙语 - 巴西",
-          "俄语",
-          "简体中文",
-          "繁体中文"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "One of the most critically-acclaimed games in history, Call of Duty: Modern Warfare is back, remastered in true high-definition, featuring improved textures, physically based rendering, high-dynamic range lighting and much more.",
-      "platforms": [
-        "PC"
-      ],
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/capsule_231x87.jpg?t=1780963789",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/header.jpg?t=1780963789",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/393080/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/393080/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/393080/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/capsule_231x87.jpg?t=1780963789"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/ss_baab41763828721dd15f6dcba7c860b091a732ed.1920x1080.jpg?t=1780963789",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/ss_2b4d64fa2d2bf220b977313d0dfddc8cdb2a69d8.1920x1080.jpg?t=1780963789",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/ss_1a25c64a4859259891d17b1d9f61565464d8371c.1920x1080.jpg?t=1780963789",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/393080/ss_e038703be57131b2a3535015dadcba7e603e7baf.1920x1080.jpg?t=1780963789"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/393080/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/8232-call-of-duty-modern-warfare-remastered.html",
-      "sourceVersion": "v 1.7 [Новая версия]",
-      "sourceUpdatedAt": "14 июля 2026, 13:09",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "使命召唤：现代战争 重制版——热门游戏的重制版，讲述的是全球热点地区的战斗行动。现在，玩家可以再次体验熟悉的关卡“全副武装”、“查理不上网”、“机组人员清理许可”，但这次拥有更高分辨率的纹理、更清晰的画面、接近现实的物理效果、重新录制的音效以及其他现代技术。所有特效、爆炸和武器模型都被精心绘制。",
-        "剧情完全重述了玩家在2007年已经了解到的故事。正如当时一样，角色经历了核爆炸，在普里皮亚季进行秘密行动以消灭极端民族主义者伊姆兰·扎哈耶夫，参与阿塞拜疆、俄罗斯和中东地区的军事行动，推翻了阿萨德的独裁统治。在关卡中可操控的角色包括绰号“Soap”的英国SAS中士麦克塔维什、约翰·普莱斯上尉、美国侦察小队士兵保罗·杰克逊，以及一名军用飞机操作员和SAS特工。士兵们的武器库与原版相同，包括突击步枪、半自动步枪和狙击步枪（M4A1、G36C、FAL、干预者）、卡拉什尼科夫冲锋枪、柯尔特手枪和冲锋手枪。",
-        "除了战役模式外，使命召唤：现代战争重制版还允许在16张地图上进行多人游戏（其中包括埋伏、沼泽、暴雨、出发、办公室等地图）。既有适合单人或团队的经典模式，也有更新的任务模式，如枪战游戏和要点模式。开发者建议玩家通过完成任务或开启战利品箱来培养角色并解锁大量新内容。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/8232-call-of-duty-modern-warfare-remastered.html",
-      "tags": [
-        "动作",
-        "游戏库"
-      ],
-      "deckLine": "Raven Software 开发、Activision 发行，2017 年 7 月 27 日 发售的动作作品。",
-      "coverAlt": "Call of Duty®: Modern Warfare® Remastered (2017)（Call of Duty: Modern Warfare Remastered）官方封面图",
-      "reviewReasons": [
-        "pc-minimum",
-        "pc-recommended"
-      ]
-    },
-    {
       "sourceId": "2192",
       "appid": "3595230",
       "title": "Call of Duty: Modern Warfare 2",
       "url": "https://byrutgame.org/2192-call-of-duty-modern-warfare-2.html",
-      "downloads": 1101806,
+      "downloads": 1102496,
       "topRank": 33,
       "maxDownloadGb": 22.86,
       "releaseDate": "2022-10-22",
@@ -1176,7 +413,7 @@
       "releaseYear": 2022,
       "criticRating": null,
       "steamRating": 34.7,
-      "steamReviewCount": 8746,
+      "steamReviewCount": 8749,
       "genres": [
         "动作"
       ],
@@ -1301,8 +538,8 @@
       "appid": "1245620",
       "title": "Elden Ring",
       "url": "https://byrutgame.org/16609-elden-ring.html",
-      "downloads": 5121957,
-      "topRank": 20,
+      "downloads": 5122683,
+      "topRank": 19,
       "maxDownloadGb": 68.17,
       "releaseDate": "2022-02-24",
       "detailError": "",
@@ -1315,7 +552,7 @@
         "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 20 名）"
+        "进入来源站 TOP 250（第 19 名）"
       ],
       "year": 2022,
       "sizeText": "68.17 ГБ",
@@ -1379,7 +616,7 @@
       "releaseYear": 2022,
       "criticRating": 94,
       "steamRating": 90.6,
-      "steamReviewCount": 184062,
+      "steamReviewCount": 184076,
       "genres": [
         "动作",
         "角色扮演"
@@ -1507,7 +744,7 @@
       "appid": "1174180",
       "title": "Red Dead Redemption 2",
       "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
-      "downloads": 3758896,
+      "downloads": 3760978,
       "topRank": 7,
       "maxDownloadGb": 108.11,
       "releaseDate": "2019-12-05",
@@ -1571,7 +808,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "荒野大镖客：救赎 2(Red Dead Redemption 2)",
+      "nameCn": "Rockstar Games",
       "nameEn": "Red Dead Redemption 2",
       "developer": "Rockstar Games",
       "publisher": "Rockstar Games",
@@ -1579,7 +816,7 @@
       "releaseYear": 2019,
       "criticRating": 93,
       "steamRating": 90.6,
-      "steamReviewCount": 245860,
+      "steamReviewCount": 245953,
       "genres": [
         "动作",
         "冒险"
@@ -1674,7 +911,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
       ],
       "storeUrl": "https://store.steampowered.com/app/1174180/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "wiki",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
@@ -1697,7 +934,7 @@
         "游戏库"
       ],
       "deckLine": "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。",
-      "coverAlt": "荒野大镖客：救赎 2(Red Dead Redemption 2)（Red Dead Redemption 2）官方封面图",
+      "coverAlt": "Rockstar Games（Red Dead Redemption 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -1705,7 +942,7 @@
       "appid": "271590",
       "title": "Grand Theft Auto 5",
       "url": "https://byrutgame.org/2363-grand-theft-auto-5.html",
-      "downloads": 3311485,
+      "downloads": 3314724,
       "topRank": 3,
       "maxDownloadGb": 120.21,
       "releaseDate": "2015-04-13",
@@ -1787,7 +1024,7 @@
       "releaseYear": 2015,
       "criticRating": 96,
       "steamRating": 87.2,
-      "steamReviewCount": 483461,
+      "steamReviewCount": 483474,
       "genres": [
         "动作",
         "冒险"
@@ -1909,7 +1146,7 @@
       "appid": "1593500",
       "title": "God of War (2022)",
       "url": "https://byrutgame.org/4476-god-of-war-2022-pc.html",
-      "downloads": 3024778,
+      "downloads": 3025306,
       "topRank": 98,
       "maxDownloadGb": 26.83,
       "releaseDate": "2022-01-14",
@@ -2125,8 +1362,8 @@
       "appid": "1551360",
       "title": "Forza Horizon 5",
       "url": "https://byrutgame.org/11763-forza-horizon-5.html",
-      "downloads": 2929564,
-      "topRank": 90,
+      "downloads": 2930047,
+      "topRank": 89,
       "maxDownloadGb": 176.68,
       "releaseDate": "2021-11-08",
       "detailError": "",
@@ -2139,7 +1376,7 @@
         "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 90 名）"
+        "进入来源站 TOP 250（第 89 名）"
       ],
       "year": 2021,
       "sizeText": "176.68 ГБ",
@@ -2208,7 +1445,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 86.6,
-      "steamReviewCount": 67066,
+      "steamReviewCount": 67082,
       "genres": [
         "动作",
         "冒险",
@@ -2344,7 +1581,7 @@
       "appid": "534380",
       "title": "Dying Light 2: Stay Human",
       "url": "https://byrutgame.org/2566-dying-light-2-stay-human.html",
-      "downloads": 2676836,
+      "downloads": 2677228,
       "topRank": 143,
       "maxDownloadGb": 121.29,
       "releaseDate": "2022-02-03",
@@ -2423,7 +1660,7 @@
       "releaseYear": 2022,
       "criticRating": null,
       "steamRating": 68.8,
-      "steamReviewCount": 26624,
+      "steamReviewCount": 26623,
       "genres": [
         "动作",
         "冒险",
@@ -2560,7 +1797,7 @@
       "appid": "1817070",
       "title": "Marvel's Spider-Man Remastered",
       "url": "https://byrutgame.org/25527-marvels-spider-man-remastered-pc.html",
-      "downloads": 2644868,
+      "downloads": 2645523,
       "topRank": 51,
       "maxDownloadGb": 78.9,
       "releaseDate": "2022-08-12",
@@ -2641,7 +1878,7 @@
       "releaseYear": 2022,
       "criticRating": null,
       "steamRating": 90.1,
-      "steamReviewCount": 7692,
+      "steamReviewCount": 7694,
       "genres": [
         "动作",
         "冒险",
@@ -2790,7 +2027,7 @@
       "appid": "1222670",
       "title": "Симс 4",
       "url": "https://byrutgame.org/608-sims-4.html",
-      "downloads": 2263203,
+      "downloads": 2263402,
       "topRank": 173,
       "maxDownloadGb": 78.94,
       "releaseDate": "2020-06-18",
@@ -2812,8 +2049,8 @@
       "detail": {
         "title": "Симс 4",
         "url": "https://byrutgame.org/608-sims-4.html",
-        "sourceVersion": "v 1.128.90.1030 + DLC - Deluxe Edition [Новая версия]",
-        "sourceUpdatedAt": "8 ноября 2026, 22:47",
+        "sourceVersion": "v 1.130.60.1030 + DLC - Deluxe Edition [Новая версия]",
+        "sourceUpdatedAt": "8 декабря 2026, 20:03",
         "developer": "Maxis",
         "publisher": "",
         "images": [
@@ -2841,7 +2078,7 @@
         "descriptionError": "",
         "descriptionSourceUrl": "https://byrutgame.org/608-sims-4.html",
         "downloadSizes": [
-          "78.94 ГБ",
+          "79.03 ГБ",
           "44.28 ГБ",
           "29.51 ГБ",
           "93.48 ГБ",
@@ -2859,7 +2096,7 @@
       "releaseYear": 2020,
       "criticRating": null,
       "steamRating": 72.6,
-      "steamReviewCount": 16849,
+      "steamReviewCount": 16848,
       "genres": [
         "冒险",
         "休闲",
@@ -2956,8 +2193,8 @@
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/608-sims-4.html",
-      "sourceVersion": "v 1.128.90.1030 + DLC - Deluxe Edition [Новая версия]",
-      "sourceUpdatedAt": "8 ноября 2026, 22:47",
+      "sourceVersion": "v 1.130.60.1030 + DLC - Deluxe Edition [Новая версия]",
+      "sourceUpdatedAt": "8 декабря 2026, 20:03",
       "descriptionStatus": "ready",
       "descriptionReviewReason": "",
       "descriptionParagraphs": [
@@ -2981,7 +2218,7 @@
       "appid": "261550",
       "title": "Mount and Blade 2: Bannerlord",
       "url": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-      "downloads": 2170065,
+      "downloads": 2170890,
       "topRank": 37,
       "maxDownloadGb": 90,
       "releaseDate": "2022-10-25",
@@ -3061,7 +2298,7 @@
       "releaseYear": 2022,
       "criticRating": 77,
       "steamRating": 86,
-      "steamReviewCount": 44329,
+      "steamReviewCount": 44334,
       "genres": [
         "动作",
         "独立",
@@ -3188,7 +2425,7 @@
       "appid": "292030",
       "title": "The Witcher 3: Wild Hunt - Remastered",
       "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
-      "downloads": 2143834,
+      "downloads": 2145017,
       "topRank": 18,
       "maxDownloadGb": 97.37,
       "releaseDate": "2015-05-18",
@@ -3278,7 +2515,7 @@
       "releaseYear": 2015,
       "criticRating": 93,
       "steamRating": 94.8,
-      "steamReviewCount": 195521,
+      "steamReviewCount": 195530,
       "genres": [
         "角色扮演"
       ],
@@ -3421,7 +2658,7 @@
       "appid": "227300",
       "title": "Euro Truck Simulator 2",
       "url": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
-      "downloads": 1991783,
+      "downloads": 1992693,
       "topRank": 13,
       "maxDownloadGb": 38.88,
       "releaseDate": "2012-10-12",
@@ -3496,7 +2733,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "欧洲卡车模拟2",
+      "nameCn": "SCS Software",
       "nameEn": "Euro Truck Simulator 2",
       "developer": "SCS Software",
       "publisher": "SCS Software",
@@ -3504,7 +2741,7 @@
       "releaseYear": 2012,
       "criticRating": 79,
       "steamRating": 96,
-      "steamReviewCount": 53393,
+      "steamReviewCount": 53397,
       "genres": [
         "独立",
         "模拟"
@@ -3621,7 +2858,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/a944c7f801629bfa0cfb91fa7b23b4ff95e11753/ss_a944c7f801629bfa0cfb91fa7b23b4ff95e11753.1920x1080.jpg?t=1796640432"
       ],
       "storeUrl": "https://store.steampowered.com/app/227300/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "wiki",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
@@ -3641,7 +2878,7 @@
         "游戏库"
       ],
       "deckLine": "SCS Software 开发、SCS Software 发行，2012 年 10 月 12 日 发售的独立作品。",
-      "coverAlt": "欧洲卡车模拟2（Euro Truck Simulator 2）官方封面图",
+      "coverAlt": "SCS Software（Euro Truck Simulator 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -3649,7 +2886,7 @@
       "appid": "2369390",
       "title": "Far Cry 6",
       "url": "https://byrutgame.org/16598-far-kraj-6.html",
-      "downloads": 1990687,
+      "downloads": 1991237,
       "topRank": 105,
       "maxDownloadGb": 45.91,
       "releaseDate": "2023-05-11",
@@ -3842,8 +3079,8 @@
       "appid": "976310",
       "title": "Mortal Kombat 11: Ultimate Edition",
       "url": "https://byrutgame.org/4106-mortal-kombat-11-ultimate-edition.html",
-      "downloads": 1842982,
-      "topRank": 178,
+      "downloads": 1843214,
+      "topRank": 177,
       "maxDownloadGb": 69.53,
       "releaseDate": "2019-04-23",
       "detailError": "",
@@ -3856,7 +3093,7 @@
         "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 178 名）"
+        "进入来源站 TOP 250（第 177 名）"
       ],
       "year": 2019,
       "sizeText": "69.53 ГБ",
@@ -4010,6 +3247,790 @@
         "pc-minimum",
         "pc-recommended"
       ]
+    },
+    {
+      "sourceId": "467",
+      "appid": "412020",
+      "title": "Metro Exodus: Gold Edition",
+      "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+      "downloads": 1744760,
+      "topRank": 99,
+      "maxDownloadGb": 98.54,
+      "releaseDate": "2020-02-14",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 99 名）"
+      ],
+      "year": 2019,
+      "sizeText": "98.54 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
+      "detail": {
+        "title": "Metro Exodus: Gold Edition",
+        "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+        "sourceVersion": "v 1.0.8.39 (62346) [Новая версия]",
+        "sourceUpdatedAt": "9 марта 2023, 21:21",
+        "developer": "4A Games",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/metro-exodus-gold-edition-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/79968ed825_metro-exodus-gold-edition.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/metro-exodus-gold-edition-logo.webp",
+        "descriptionParagraphs": [
+          "События Metro Exodus — шутера от первого лица с элементами стелса и хоррора — разворачиваются в тех же краях, что и предыдущие части. Российская Федерация и Республика Казахстан до сих пор ведет внутри, на подземных территориях, ожесточенную войну за жизнь с представителями враждебных кланов, группировок и монстрами, пожирающими, а не убивающими свою добычу. Артем после битвы за Д6 покидает Орден. Жизнь людей в метро становится более-менее банальной, рутина убийств и нагнетания превращается в нечто простое и стандартное, до того обиходное, что главный герой успевает пожениться на Анне. В то время Мельник не отступает от принципов и готовится к восстановлению Ордена.",
+          "Артема не покидает надежда на то, что за пределами Москвы тоже кто-то выжил. В последний раз, когда он забирался на Останскинскую телебашню, он слышал голоса и переговоры других кланов. Именно в тот момент, когда пускал ракету на логово Черных. Никто из Ордена, а в частности Мельников и жена Артема не одобряет эту идею, заставляя его забыть и жить привычной жизнью, отбиваясь от мутантов и прокачивая оружие. Крафт-система в Метро: Исход совершенствована не лучше, чем графика, а картинка сделана на высшем уровне реализма. Добавить к оружию новый прицел, поменять ресивер, обойму, даже калибр можно изменить. Типы пуль также не ограничились в семействе. Были добавлены новые. По сюжету мы продолжаем совершать вылазки на башню с целью поймать тот же сигнал. Артема не покидает надежда, но в один момент на него нападает целый отряд Стражей. Герой получает настолько сильные ранения, что его находит отряд «Спарта»."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+        "downloadSizes": [
+          "98.54 ГБ",
+          "49.39 ГБ",
+          "56.87 ГБ"
+        ],
+        "releaseText": "14 февр. 2019",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "地铁：离乡",
+      "nameEn": "Metro Exodus: Gold Edition",
+      "developer": "4A Games",
+      "publisher": "Deep Silver",
+      "releaseText": "2020 年 2 月 14 日",
+      "releaseYear": 2020,
+      "criticRating": 85,
+      "steamRating": 84.8,
+      "steamReviewCount": 21581,
+      "genres": [
+        "动作"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "日语",
+          "西班牙语 - 拉丁美洲"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "日语",
+          "西班牙语 - 拉丁美洲"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "韩语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "日语",
+          "西班牙语 - 拉丁美洲"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "逃出支离破碎的莫斯科地铁废墟，在后启示录的俄罗斯荒野中，踏上横跨大陆的史诗之旅。探索广袤无际的关卡，沉浸在沙盒式生存体验中，在有史以来最精彩的地铁系列故事中历经长达一年的宏大冒险。",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Linux"
+      ],
+      "pcMinimum": {
+        "os": "Windows 7/8/10",
+        "processor": "Intel Core i5-4440 or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870 DirectX 版本: 11",
+        "storage": "需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card",
+        "directx": "",
+        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i7-4770k or equivalent",
+        "memory": "8 GB RAM",
+        "graphics": "GeForce GTX 1070 / GeForce RTX 2060 / AMD RX VEGA 56 DirectX 版本: 12",
+        "storage": "需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card",
+        "directx": "",
+        "notes": "Enhanced Edition requires Nvidia RTX or AMD RX GPU",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1750772804",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1750772804",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/412020/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1750772804"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_f0297eacbfb4266f311a8cb4137e4ef8b7cdd00b.1920x1080.jpg?t=1750772804",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_bd875dbf865e70cda73a7cd6b132cadacfdb768b.1920x1080.jpg?t=1750772804",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_7ef17676a804b0d646c38583ba0f68f33b3f3d9e.1920x1080.jpg?t=1750772804",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/ss_23815433fdd4a63064da79222fdefb569eeafaba.1920x1080.jpg?t=1750772804"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/412020/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+      "sourceVersion": "v 1.0.8.39 (62346) [Новая версия]",
+      "sourceUpdatedAt": "9 марта 2023, 21:21",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "地铁：离乡（Metro Exodus）是一款融合了潜行和恐怖元素的FPS游戏，其剧情发生在与前作相同的地区。俄罗斯联邦和哈萨克斯坦共和国至今仍在地下区域与敌对的部落、团伙以及吞噬而非杀死猎物的怪物进行着一场殊死的生存战争。在D6之战后，阿尔乔姆离开了教团。人们在地铁里的生活变得或多或少有些平庸，杀戮和紧张的日常变得简单而常规，甚至变得司空见惯，以至于主人公还有时间与安娜结婚。与此同时，梅利尼克没有背离自己的原则，并为重建骑士团做好了准备。",
+        "阿尔乔姆一直希望，在莫斯科以外也有人幸存下来。上次他爬上奥斯坦金诺电视塔时，他听到了其他部落的声音和对话。就在他向黑帮的老巢发射火箭的时候。骑士团中没有人，特别是梅利尼科夫和阿尔乔姆的妻子，都不赞同这个想法，他们让他忘掉这件事，过着惯常的生活，与变种人搏斗并升级武器。地铁：离去中的合成系统没有像画面那样得到改进，而画面则达到了最高水平的逼真度。为武器添加一个新的瞄准镜，更换枪机、弹匣，甚至可以更换口径。子弹的种类也不局限于一个系列。还添加了新的子弹类型。根据剧情，我们继续突袭塔楼，以捕捉同样的信号。阿尔乔姆没有放弃希望，但有一次他遭到了一整支游侠部队的袭击。主人公受了重伤，以至于“斯巴达”小队找到了他。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
+      "tags": [
+        "动作",
+        "游戏库"
+      ],
+      "deckLine": "4A Games 开发、Deep Silver 发行，2020 年 2 月 14 日 发售的动作作品。",
+      "coverAlt": "地铁：离乡（Metro Exodus: Gold Edition）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "9692",
+      "appid": "1643320",
+      "title": "STALKER 2: Heart of Chornobyl",
+      "url": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
+      "downloads": 1686729,
+      "topRank": 6,
+      "maxDownloadGb": 201.87,
+      "releaseDate": "2024-11-20",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 6 名）"
+      ],
+      "year": 2024,
+      "sizeText": "201.87 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/bca040d7a1_stalker-2-heart-of-chornobyl.webp",
+      "detail": {
+        "title": "STALKER 2: Heart of Chornobyl",
+        "url": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
+        "sourceVersion": "v 2.1 Build 26123434 + DLC | Ultimate Edition [Новая версия]",
+        "sourceUpdatedAt": "27 октября 2026, 13:11",
+        "developer": "GSC Game World",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/bca040d7a1_stalker-2-heart-of-chornobyl.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stalker-2-heart-of-chornobyl-pc-scr10.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/bca040d7a1_stalker-2-heart-of-chornobyl.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-scr10.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/stalker-2-heart-of-chornobyl-pc-logo.webp",
+        "descriptionParagraphs": [
+          "STALKER 2: Heart of Chornobyl - шутер от первого лица в мире постапокалипсиса. События игры развиваются в зоне отчуждения, образовавшаяся в результате катастрофы на Чернобыльской АЭС. В 2006 году случилась новая катастрофа, которая привела к различным физическим, химическим и биологическим процессам, образовав множество аномалий, артефактов и породив большое количество мутантов. С тех пор в Зону тянутся сталкеры, наёмники и учёные, а вместе с ними сюда приходит и главный герой по прозвищу Скиф.",
+          "Игровой процесс представляет собой классический FPS с элементами ролевой игры, иммерсив сима и хоррора. Доступна огромная территория для исследования. Вы можете общаться с другими сталкерами и многими другими персонажами. Предстоит выполнить множество основных и второстепенных заданий. В S.T.A.L.K.E.R. 2: Heart of Chornobyl присутствует огромное количество самого разного вооружения и вспомогательной экипировки.",
+          "В зоне находятся самые разные охотники за артефактами, наемники и различные монстры, образовавшихся в результате аномалий. Множество мест, которые игрок посещает за время странствий, представляют собой реально существующие земли Припяти или Рыжего леса. За время прохождения игроки столкнутся с нарушением законов физики, артефактами, дающие самые разнообразные способности, начиная от замедления времени до залечивания ран. Однако некоторые могут наносить вред. Игра вдохновлена работами братьев Стругацких и Андрея Тарковского.",
+          "Сюжетная линия Сталкер 2: Сердце Чернобыля может похвастаться нелинейностью. По мере прохождения кампании главный герой по прозвищу Скиф может принимать решения, которые влияюют на общий ход истории. От действий протагониста зависит судьба как неигровых персонажей, так и Зоны отчуждения. Для исследования достуны такие города, как Припять, Чернобыль-2, ЗГРЛС Дуга и другие локации. Вместе с героем предстоит также посетить мрачные лаборатории и некоторые старые области из первой части приключения, например, Болота или Кордон. Врагами выступают как новые мутанты, ранее не встречавшиеся в серии, так и потребуется вступить в конфронтацию со знакомыми монстрами.",
+          "Обновление 2.0 стало самым крупным с момента выхода игры и вместе с ним вышло сюжетное дополнение Цена надежды (Cost of Hope). Дополнение продолжает историю Зоны новыми заданиями, персонажами и локациями и требует основной игры версии 2.0 или новее. В раздаче на этой странице лежит актуальная версия в издании Ultimate Edition, куда входят все вышедшие дополнения, включая Цену надежды. Патчи после релиза выходят отдельно, так что обновиться с предыдущей версии можно без повторной загрузки всей игры."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
+        "downloadSizes": [
+          "201.87 ГБ",
+          "151.28 ГБ",
+          "179.93 ГБ",
+          "154.37 ГБ",
+          "151.23 ГБ",
+          "193.03 ГБ"
+        ],
+        "releaseText": "20 нояб. 2024",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "潜行者2：切尔诺贝利之心",
+      "nameEn": "STALKER 2: Heart of Chornobyl",
+      "developer": "GSC Game World",
+      "publisher": "GSC Game World (worldwide)",
+      "releaseText": "2024 年 11 月 20 日",
+      "releaseYear": 2024,
+      "criticRating": null,
+      "steamRating": 52.4,
+      "steamReviewCount": 4293,
+      "genres": [
+        "动作",
+        "冒险",
+        "角色扮演"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "阿拉伯语",
+          "捷克语",
+          "西班牙语 - 拉丁美洲",
+          "土耳其语",
+          "塞尔维亚语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "阿拉伯语",
+          "捷克语",
+          "西班牙语 - 拉丁美洲",
+          "土耳其语",
+          "塞尔维亚语"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文",
+          "乌克兰语",
+          "阿拉伯语",
+          "捷克语",
+          "西班牙语 - 拉丁美洲",
+          "土耳其语",
+          "塞尔维亚语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "进入切尔诺贝利异常区域——这是一个广袤的开放世界，特异点、变异体和对手都将成为你的阻碍。探索、搜刮，尽量在残酷而危险的土地上活下去。每次更新它都会不断演化，如今改头换面，正式来到了 2.0 版本。",
+      "platforms": [
+        "PC"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10 x64 / Windows 11 x64",
+        "processor": "Intel Core i7-7700K / AMD Ryzen 5 1600X",
+        "memory": "16 GB RAM",
+        "graphics": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB / Intel Arc A750",
+        "storage": "需要 160 GB 可用空间",
+        "directx": "",
+        "notes": "Graphics Preset: LOW / Resolution: 1080p / Target FPS: 30. 16 GB Dual Channel RAM. SSD required. The listed specifications were evaluated using TSR and comparable technologies.",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10 x64 / Windows 11 x64",
+        "processor": "Intel Core i7-11700 / AMD Ryzen 7 5800X",
+        "memory": "32 GB RAM",
+        "graphics": "Nvidia GeForce RTX 3070 Ti / Nvidia GeForce RTX 4070 / AMD Radeon RX 6800 XT",
+        "storage": "需要 160 GB 可用空间",
+        "directx": "",
+        "notes": "Graphics Preset: HIGH / Resolution: 1440p / Target FPS: 60. 32 GB Dual Channel RAM. SSD required. The above specifications were tested with TSR, DLSS, FSR and XeSS.",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1793009305",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1793009305",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1643320/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1793009305"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/6467b08ef0929424e016dc9ac613656f2119f9a0/ss_6467b08ef0929424e016dc9ac613656f2119f9a0.1920x1080.jpg?t=1793009305",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/dc84227622e39f7af2595cddcab10f131b3640c3/ss_dc84227622e39f7af2595cddcab10f131b3640c3.1920x1080.jpg?t=1793009305",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/343b6833c0c0e565c92db8d73a4863ceece7d450/ss_343b6833c0c0e565c92db8d73a4863ceece7d450.1920x1080.jpg?t=1793009305",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5/ss_17db0dd4dd94dc4ae9a6cf142f6ec75365ad42d5.1920x1080.jpg?t=1793009305"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1643320/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
+      "sourceVersion": "v 2.1 Build 26123434 + DLC | Ultimate Edition [Новая версия]",
+      "sourceUpdatedAt": "27 октября 2026, 13:11",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "潜行者2：切尔诺贝利之心是一款以末日后世界为背景的第一人称射击游戏。游戏的故事发生在切尔诺贝利核电站灾难后形成的禁区。2006年，又发生了一场新的灾难，引发了各种物理、化学和生物过程，形成了许多异常现象和神器，并产生了大量变异体。从那时起，潜行者、雇佣兵和科学家就纷纷涌入禁区，而绰号为“斯基夫”的主角也随之而来。",
+        "游戏玩法是一款经典的FPS游戏，融合了角色扮演、沉浸式模拟和恐怖元素。有广阔的区域可供探索。您可以与其他“潜行者”和许多其他角色进行交流。您需要完成许多主线和支线任务。在潜行者2：切尔诺贝利之心中，有大量各种各样的武器和辅助装备。",
+        "禁区里有形形色色的神器猎人、雇佣兵以及由异常现象产生的各种怪物。玩家在游历过程中会去到许多地方，这些地方代表着现实中存在的普里皮亚季或红树林。在游戏过程中，玩家将遇到违反物理定律的现象，以及赋予各种能力的神器，这些能力从减缓时间到治愈伤口不等。然而，有些神器可能会造成伤害。这款游戏灵感源自斯特鲁加茨基兄弟和安德烈·塔尔科夫斯基的作品。",
+        "潜行者2：切尔诺贝利之心的故事情节具有非线性特点。随着剧情的推进，绰号为“斯基夫”的主角可以做出影响剧情整体走向的决定。非玩家角色和禁区的命运都取决于主角的行动。普里皮亚季、切尔诺贝利-2、杜加地平线雷达站等城市和其他地点均可供探索。玩家还将与主角一起参观阴森的实验室以及冒险第一部分中的一些旧区域，例如沼泽或警戒线。敌人既有该系列中此前从未出现过的新变种人，也有需要与熟悉的怪物进行对抗。",
+        "2.0更新是游戏发布以来的最大更新，剧情扩展包希望的代价（Cost of Hope）也随之发布。该DLC通过新的任务、角色和地点延续了“禁区”的故事，需要2.0版或更高版本的主游戏。本页面上的下载内容为终极版（Ultimate Edition）的最新版本，其中包含所有已发布的扩展包，包括希望的代价。发布后的补丁包将单独发布，因此无需重新下载整个游戏即可从旧版本更新。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
+      "tags": [
+        "动作",
+        "冒险",
+        "角色扮演",
+        "游戏库"
+      ],
+      "deckLine": "GSC Game World 开发、GSC Game World (worldwide) 发行，2024 年 11 月 20 日 发售的动作作品。",
+      "coverAlt": "潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "6949",
+      "appid": "1465360",
+      "title": "SnowRunner",
+      "url": "https://byrutgame.org/6949-snowrunner.html",
+      "downloads": 1535926,
+      "topRank": 40,
+      "maxDownloadGb": 70.85,
+      "releaseDate": "2021-05-17",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 40 名）"
+      ],
+      "year": 2021,
+      "sizeText": "70.85 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
+      "detail": {
+        "title": "SnowRunner",
+        "url": "https://byrutgame.org/6949-snowrunner.html",
+        "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
+        "sourceUpdatedAt": "3 ноября 2026, 13:54",
+        "developer": "Saber Interactive",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/snowrunner-scr8.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/7a4e64a15a_snowrunner.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/snowrunner-scr8.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-10/5d54fae0e1face245e36_logo-6949.webp",
+        "descriptionParagraphs": [
+          "Главное отличие SnowRunner от множества других симуляторов грузоперевозок заключается в том, что здесь нет ровных дорог, шоссе и автобанов. Только снег, грязь и непреодолимые препятствия. Игра встречает интересными и разнообразными заданиями, обширными картами и, самое главное, широким выбором транспорта: внедорожники, тягачи, вездеходы и грузовики. После выбора груза и авто, следует отправиться в дорогу, которая не собирается быть легкой. Транспорт в Сноураннер будет грузнуть в грязи, преодолевать разливы рек, скользить по склонам гор, застревать в снегах и т.д. Часто лебедка будет верным другом.",
+          "Если путь покажется совсем непреодолимым, то можно любой момент телепортироваться в гараж, откуда совершить перевозку по-новой, не совершая предыдущие ошибки. В режиме одиночной игры доступна перемотка дня и ночи. Геймплей нацелен на то, чтобы приносить удовольствие, поэтому всегда идет навстречу игроку. Локации представлены регионами, тесно соединенные между собой. Стартует SnowRunner в Мичигане, откуда можно совершить поездку в другой штат. Иногда случается такое, что поехать через соседний регион оказывается в разы рентабельнее. Осенние 4 карты представляет Мичиган, Аляска предлагает 4 заснеженных ландшафта.",
+          "Игровой процесс старается быть максимально разнообразным, выполняя функции полноценной ролевой игры. Здесь есть задания у местных жителей и поручения крупных компаний. Заработанный опыт тратится на улучшения и новые авто. Одна из самых первых миссий предложит заняться починкой моста. Для этого следует доставить нужные материалы. Предстоит разгребать завалы, расчищать территорию от рухнувшей ЛЭП. В игре более 200 поручений, что займет не менее 100 часов игрового времени."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
+        "downloadSizes": [
+          "70.85 ГБ",
+          "53 ГБ",
+          "37.25 ГБ",
+          "42.56 ГБ",
+          "70 ГБ"
+        ],
+        "releaseText": "17 мая 2021",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "SnowRunner",
+      "nameEn": "SnowRunner",
+      "developer": "Saber Interactive",
+      "publisher": "Focus Entertainment",
+      "releaseText": "2021 年 5 月 17 日",
+      "releaseYear": 2021,
+      "criticRating": null,
+      "steamRating": 84.1,
+      "steamReviewCount": 3007,
+      "genres": [
+        "冒险",
+        "模拟"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "繁体中文"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "做好准备，迎接下一代越野体验吧！ 驾驶强力载具，克服各种极端户外环境，完成诸多挑战任务。您可以独力驰骋，也可以叫上最多三位好友一起欢乐！",
+      "platforms": [
+        "PC",
+        "macOS"
+      ],
+      "pcMinimum": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "Intel i3-4130 3.4 GHz / AMD Ryzen 3 2200U 3.4 GHz",
+        "memory": "8 GB RAM",
+        "graphics": "2 GB, GeForce GTX 660 / Radeon R9 270",
+        "storage": "需要 50 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 7/8/10 (64-bit)",
+        "processor": "Intel i7-8700 3.2 GHz / AMD Ryzen 7 2700 3.2 GHz",
+        "memory": "16 GB RAM",
+        "graphics": "4 GB, GeForce GTX 970 / Radeon RX 580",
+        "storage": "需要 50 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/capsule_231x87.jpg?t=1792504894",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/header.jpg?t=1792504894",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1465360/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/capsule_231x87.jpg?t=1792504894"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_940259cd3dc33743bc06f2e686f2b6878b961b14.1920x1080.jpg?t=1792504894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_e81a1d783f9f32bdb5c9ff8b3fc761fcb09ab805.1920x1080.jpg?t=1792504894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_0851d89715e625f0f316012d1d84e85a882b6099.1920x1080.jpg?t=1792504894",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_b1bb888101b715fa25f730741ab044afb4858ce6.1920x1080.jpg?t=1792504894"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1465360/?l=schinese",
+      "nameSource": "fallback",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/6949-snowrunner.html",
+      "sourceVersion": "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]",
+      "sourceUpdatedAt": "3 ноября 2026, 13:54",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "雪地越野与许多其他卡车运输模拟游戏的主要区别在于，这里没有平坦的道路、高速公路和国道。只有雪、泥泞和无法逾越的障碍。游戏中有各种各样有趣的任务、广阔的地图，最重要的是，有多种多样的车辆可供选择：越野车、牵引车、全地形车和卡车。选择货物和车辆后，您就该上路了，而这条路并不轻松。在雪地奔驰中，车辆会陷入泥潭、穿越泛滥的河流、在山坡上打滑、陷入雪地等。绞盘往往会成为您的忠实伙伴。",
+        "如果道路看起来完全无法通行，那么您可以随时传送回车库，然后从那里重新开始运输，不再犯之前的错误。在单人游戏模式下，可以快进白天和黑夜。游戏的目标是带来乐趣，因此它总是迎合玩家的喜好。场景由彼此紧密相连的区域组成。雪地奔驰从密歇根州开始，从那里您可以前往其他州。有时会发生这样的情况，即穿过邻近的地区要划算得多。4张秋季地图代表密歇根州，阿拉斯加州则提供4个雪景。",
+        "游戏过程力求尽可能多样化，具备一款完整角色扮演游戏的功能。这里有当地居民的任务和大型公司的委托。赚取的经验值用于升级和购买新车。最早的任务之一是修理一座桥。为此，您需要运送必要的材料。需要清理瓦砾，将倒塌的输电线从该区域清理掉。游戏中共有200多项任务，至少需要100个小时的游戏时间。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6949-snowrunner.html",
+      "tags": [
+        "冒险",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Saber Interactive 开发、Focus Entertainment 发行，2021 年 5 月 17 日 发售的冒险作品。",
+      "coverAlt": "SnowRunner（SnowRunner）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "6177",
+      "appid": "12210",
+      "title": "GTA 4",
+      "url": "https://byrutgame.org/6177-gta-4.html",
+      "downloads": 1431638,
+      "topRank": 8,
+      "maxDownloadGb": 22.43,
+      "releaseDate": "2020-03-24",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": true,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 8 名）"
+      ],
+      "year": 2020,
+      "sizeText": "22.43 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/027dd278a3_gta-4.webp",
+      "detail": {
+        "title": "GTA 4",
+        "url": "https://byrutgame.org/6177-gta-4.html",
+        "sourceVersion": "v 1.2.0.59 / Build 14009960 - Complete Edition [Новая версия]",
+        "sourceUpdatedAt": "15 октября 2023, 14:29",
+        "developer": "Rockstar North, Rockstar Toronto",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/027dd278a3_gta-4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/gta-4-scr12.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/027dd278a3_gta-4.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr8.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr9.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr10.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr11.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-scr12.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/gta-4-logo.webp",
+        "descriptionParagraphs": [
+          "ГТА 4 стала революционной, прорывной игрой в серии криминальных экшенов с условно открытым миром и практически полной свободой действия. Она не только технически и сюжетно отличается от своих предшественниц, но и задает новую планку качества для всех представителей этого и других жанров. Стоит отметить, что концепция GTA вышла далеко за рамки данной франшизы, и некоторые механики из этой серии игр эксплуатируются в проектах других студий.",
+          "Местом действия Grand Theft Auto 4 стал город Либерти-Сити, который является копией реального Нью-Йорка. В качестве главного героя выступает серб с русскими корнями. Зовут парня Нико Белич, и он прибывает в Большое Яблоко по приглашению своего брата Романа, который, в свою очередь, предложил протагонисту золотые горы. Роман, к слову, обитает в районе Хоув-бич, реальным аналогом которого является славно известный Брайтон, где пустила корни русская диаспора.",
+          "Grand Theft Auto IV отличается от предыдущих проектов серии тем, что она именно про жизнь, и чтобы это прочувствовать, игроку необходимо обращать больше внимания на побочные задания и на социальное взаимодействие с окружением, которое постепенно выстраивает вокруг себя Нико Белич. Так, например, после очередной кровавой бани, протагонисту необходимо расслабиться, и для этой цели как нельзя лучше подойдет встреча со старой знакомой. Договориться о свидании можно по мобильному телефону.",
+          "Смартфон, имеющийся в распоряжении протагониста, – это одно из главных новшеств игры. По телефону можно договориться о встрече с кем-нибудь из списка контактов, от них же получить сюжетное или второстепенное задание, или же просто провести с кем-то время, например, с упомянутой выше подругой. Девушек тоже можно «менять», для этого предусмотрен сайт знакомств, где Нико завсегдатай."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/6177-gta-4.html",
+        "downloadSizes": [
+          "22.43 ГБ",
+          "13.61 ГБ",
+          "13.65 ГБ",
+          "13.2 ГБ",
+          "18 ГБ"
+        ],
+        "releaseText": "24 марта 2020",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "Grand Theft Auto IV: The Complete Edition",
+      "nameEn": "GTA 4",
+      "developer": "Rockstar North",
+      "publisher": "Rockstar Games",
+      "releaseText": "2020 年 3 月 24 日",
+      "releaseYear": 2020,
+      "criticRating": 90,
+      "steamRating": 79.8,
+      "steamReviewCount": 15171,
+      "genres": [
+        "动作",
+        "冒险"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙"
+        ],
+        "interfaceSource": "steam",
+        "audio": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙"
+        ],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "尼可．贝利（Niko Bellic）、钱宁．克雷比兹（Johnny Klebitz） 以及刘易斯．罗培兹（Luis Lopez）都有一个共通点，那就是他们都住在美国最糟糕的城市里。在利伯维尔这个金钱和地位至上的城市里，现实与梦想的差距甚远。",
+      "platforms": [
+        "PC"
+      ],
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/capsule_231x87.jpg?t=1721061564",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/header.jpg?t=1721061564",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/12210/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/12210/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/12210/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/capsule_231x87.jpg?t=1721061564"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006360.1920x1080.jpg?t=1721061564",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006361.1920x1080.jpg?t=1721061564",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006362.1920x1080.jpg?t=1721061564",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006363.1920x1080.jpg?t=1721061564"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/12210/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/6177-gta-4.html",
+      "sourceVersion": "v 1.2.0.59 / Build 14009960 - Complete Edition [Новая версия]",
+      "sourceUpdatedAt": "15 октября 2023, 14:29",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "GTA 4 成为犯罪动作游戏系列中革命性的、突破性的游戏，具有有条件的开放世界和几乎完全的行动自由。它不仅在技术和情节上与其前身有所不同，而且还为该类型和其他类型的所有代表设定了新的质量标准。值得注意的是，GTA 的概念已经远远超出了该系列游戏的范围，该系列游戏的一些机制也被用于其他工作室的项目中。",
+        "侠盗猎车手 4的背景是自由城，它是真实纽约的复制品。主角是一位有俄罗斯血统的塞尔维亚人。这个人的名字叫尼科·贝利奇（Niko Belic），他应弟弟罗曼（Roman）的邀请来到纽约，而罗曼则向主角提供了金山。顺便说一句，小说的故事发生在霍夫海滩地区，真正的类似物是著名的布莱顿，俄罗斯侨民在那里扎根。",
+        "侠盗猎车手 IV与该系列之前的项目不同，它是关于生活的，为了体验这一点，玩家需要更多地关注支线任务以及与 Niko Belic 围绕自己逐渐构建的环境进行社交互动。因此，举例来说，在另一场血战之后，主角需要放松一下，为此，与老熟人会面是完美的。您可以通过手机安排约会。",
+        "主角可以使用的智能手机是游戏的主要创新之一。通过电话，您可以安排与联系人列表中的某人会面，从他们那里接收情节或次要任务，或者只是与某人共度时光，例如与上面提到的朋友在一起。女孩也可以被“改变”，为此有一个交友网站，Niko 是该网站的常客。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/6177-gta-4.html",
+      "tags": [
+        "动作",
+        "冒险",
+        "游戏库"
+      ],
+      "deckLine": "Rockstar North 开发、Rockstar Games 发行，2020 年 3 月 24 日 发售的动作作品。",
+      "coverAlt": "Grand Theft Auto IV: The Complete Edition（GTA 4）官方封面图",
+      "reviewReasons": [
+        "pc-minimum",
+        "pc-recommended"
+      ]
     }
   ],
   "games": {
@@ -4105,12 +4126,11 @@
     },
     "12210": {
       "slug": "game-gta-4",
-      "hash": "684da2fa0301c523f361a3a4f1ba2bf5780baa68d1d4d197cf9b1034779e5a7c",
+      "hash": "d55efe678ee3d50bdc8e0065321ae08f9ba4b9e40709aa74f78e69f1668e9c2b",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-gta-4.md",
-      "sourceId": "6177",
-      "appid": "12210"
+      "sourceId": "6177"
     },
     "15170": {
       "slug": "game-heroes-of-might-and-magic-5",
@@ -4118,7 +4138,8 @@
       "postedAt": "2026-12-08",
       "updatedAt": "2026-12-08",
       "file": "site/src/content/articles/game-heroes-of-might-and-magic-5.md",
-      "sourceId": "4094"
+      "sourceId": "4094",
+      "appid": "15170"
     },
     "17390": {
       "slug": "game-spore",
@@ -4210,6 +4231,14 @@
       "sourceId": "1382",
       "appid": "105600"
     },
+    "115340": {
+      "slug": "game-prototype-2",
+      "hash": "60b773e2d4b8158417ad71079a13d26c893f07d80f8907757b43588d3a6147f7",
+      "postedAt": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "file": "site/src/content/articles/game-prototype-2.md",
+      "sourceId": "624"
+    },
     "204100": {
       "slug": "game-max-payne-3",
       "hash": "887af094088aeb85dc107db8823638c56ac6c5f722183440a33fe46507fe9beb",
@@ -4257,9 +4286,9 @@
     },
     "227300": {
       "slug": "game-euro-truck-simulator-2",
-      "hash": "9734327c981a4707878f3959f19fb2363b8faad59765b57ade3f69e1a0efed96",
+      "hash": "ff09885eab504abc0f87ef4f15aafbe999fc50f1b05e4aa981cd508cc704472c",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-euro-truck-simulator-2.md",
       "sourceId": "2392"
     },
@@ -4310,9 +4339,9 @@
     },
     "261550": {
       "slug": "game-mount-and-blade-2-bannerlord",
-      "hash": "ecd50580d4aeb3ba1f77fbf760cb8ab27a23d81aa7adc75975e372f6ab0eb5e1",
+      "hash": "93c3fd5a86db0f5ba04398b33d1ae685df0f1a5ddf7b21bdb5984f741be262ea",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-mount-and-blade-2-bannerlord.md",
       "sourceId": "6157"
     },
@@ -4345,9 +4374,9 @@
     },
     "271590": {
       "slug": "game-grand-theft-auto-5",
-      "hash": "e2f6bebfe5f90e273b5a6723681be908ac1013bd6adbe9ee9439cf4d7353e1f2",
+      "hash": "bbd1397818ec26b90e90c5f9dbc4a7bad3b68d3bd39e986c167f295bc6609d9c",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-grand-theft-auto-5.md",
       "sourceId": "2363"
     },
@@ -4407,9 +4436,9 @@
     },
     "292030": {
       "slug": "game-the-witcher-3-wild-hunt-remastered",
-      "hash": "4e2cdc77079fdbfd88b31c82d8ea225e71bab179fff1dd8d6a98ae7444599575",
+      "hash": "82f1da08acfc66dd8399427fa7e9e31c8085896f4e3a9a3db38fa6d8c210decd",
       "postedAt": "2026-11-28",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-the-witcher-3-wild-hunt-remastered.md",
       "sourceId": "4483"
     },
@@ -4536,16 +4565,16 @@
       "postedAt": "2026-12-08",
       "updatedAt": "2026-12-08",
       "file": "site/src/content/articles/game-call-of-duty-modern-warfare-remastered.md",
-      "sourceId": "8232"
+      "sourceId": "8232",
+      "appid": "393080"
     },
     "412020": {
       "slug": "game-metro-exodus-gold-edition",
-      "hash": "20674b309f7169684e34d14d6a71849865018df229eedbc622db5383fe15caa5",
+      "hash": "0157700d71db98f6341c10e5f3c4e215f0b881f67b10351f32d94d996ed8e322",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-metro-exodus-gold-edition.md",
-      "sourceId": "467",
-      "appid": "412020"
+      "sourceId": "467"
     },
     "413150": {
       "slug": "game-stardew-valley",
@@ -4666,9 +4695,9 @@
     },
     "534380": {
       "slug": "game-dying-light-2-stay-human",
-      "hash": "51bac2e1ac3e55a7ac391b1e25f6aeb96695840bc598cc87cf472e5773e91087",
+      "hash": "63b85ff86e4dcafaa5816332e3282dfaa921dc157ff7d46ec85c155eb7cf70e0",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-dying-light-2-stay-human.md",
       "sourceId": "2566"
     },
@@ -4809,9 +4838,9 @@
     },
     "976310": {
       "slug": "game-mortal-kombat-11-ultimate-edition",
-      "hash": "8a6d5902a80b13d10ebe2eeae322a4aabd6802e0e37bb85cdda1c3ed9d467153",
+      "hash": "f8f7f822a8d2cee866587b7f47cbb81dc6cad9545ca9699c0e02c1250267666e",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-mortal-kombat-11-ultimate-edition.md",
       "sourceId": "4106"
     },
@@ -4898,9 +4927,9 @@
     },
     "1174180": {
       "slug": "game-red-dead-redemption-2",
-      "hash": "4432380f3ce80d01d230e1767b9ed06afa2fe166e41cc22fa3351b5a03221faa",
+      "hash": "b85c7918d15704fa481d6e6e27ad2e3d2f38ecebcc02a974d316ff779e5d84a4",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-red-dead-redemption-2.md",
       "sourceId": "17"
     },
@@ -4933,9 +4962,9 @@
     },
     "1222670": {
       "slug": "game-4",
-      "hash": "0631afe8195130beb4fe57e78b00d2501f2c9a116ca265521f3273e85fa3dc64",
+      "hash": "2301e2d806c9227f0404359339f458aa00c02e6ac17097be418a648d1aa3bb95",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-4.md",
       "sourceId": "608"
     },
@@ -4959,9 +4988,9 @@
     },
     "1245620": {
       "slug": "game-elden-ring",
-      "hash": "39ca6a04ae2dfd72702d4591aa2d3b4714805db59d67b76975eb4e396fe78d00",
+      "hash": "158f6ed5835e64d93e583f9926a92d28b5770e4b97740879c63a37f817b8d5f7",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-elden-ring.md",
       "sourceId": "16609"
     },
@@ -5021,9 +5050,9 @@
     },
     "1348661": {
       "slug": "game-hearts-of-iron-4",
-      "hash": "8dee8d5c5f3800d7e8b4248f0a663a7b334c6f17d5227a3b1a61ae9b6bf249aa",
+      "hash": "741fc139191c8b25f836e302d89dee4df25f5cad68b1239d6ff36c5c35bb226f",
       "postedAt": "2026-12-08",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-hearts-of-iron-4.md",
       "sourceId": "4129"
     },
@@ -5038,18 +5067,17 @@
     },
     "1465360": {
       "slug": "game-snowrunner",
-      "hash": "aae74eee19d0d05d95c5b8ea1e9f64630fd04408ec0ec5d3d74d5cad08837e75",
+      "hash": "868b735593ce40e2f91854f79a4ede7275492344ebf7772c037f13ce8730abe1",
       "postedAt": "2026-12-03",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-snowrunner.md",
-      "sourceId": "6949",
-      "appid": "1465360"
+      "sourceId": "6949"
     },
     "1551360": {
       "slug": "game-forza-horizon-5",
-      "hash": "736c13808da45152d2aa6fbf097f57dbb6d234f7e7eaad22aa8b1eba8829a447",
+      "hash": "0d1928a7c37197f648fd7b6870ee07404c8bfd5167783e0f479d248f9ee549eb",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-forza-horizon-5.md",
       "sourceId": "11763"
     },
@@ -5064,9 +5092,9 @@
     },
     "1593500": {
       "slug": "game-god-of-war-2022",
-      "hash": "099b499b1e42f764ef863671a3d98470e37f97b598a364dde67de1a0e5c93252",
+      "hash": "3b677c8d9442e6d207de3074b0a869b84512a6f51b34c2357bbbf017a5831b33",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-god-of-war-2022.md",
       "sourceId": "4476"
     },
@@ -5081,12 +5109,11 @@
     },
     "1643320": {
       "slug": "game-stalker-2-heart-of-chornobyl",
-      "hash": "dca6c04d7885b259c14ca70afad301be04c01ba55d07bbcf43aeb2412f1d4b4f",
+      "hash": "9fd32bdb9444b3de05111c79617f9bc8dfee1bfcd01f74b3e71857f68bfc9b24",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-stalker-2-heart-of-chornobyl.md",
-      "sourceId": "9692",
-      "appid": "1643320"
+      "sourceId": "9692"
     },
     "1659040": {
       "slug": "game-hitman-world-of-assassination",
@@ -5126,9 +5153,9 @@
     },
     "1817070": {
       "slug": "game-marvels-spider-man-remastered",
-      "hash": "f8f02b4ca8643e962df7f06f7bcf058140c163c7830989cd288f2a2fe2ffa798",
+      "hash": "009c10c5c6b8172b7f7f5cd5c5050d31d9321ab4fc3ae9101296fc7d2de7aecf",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-marvels-spider-man-remastered.md",
       "sourceId": "25527"
     },
@@ -5269,9 +5296,9 @@
     },
     "2369390": {
       "slug": "game-far-cry-6",
-      "hash": "dcd1129869937adadf7e092a7428884fbd795855e7d4e103694999b86280f5e1",
+      "hash": "ecf17deb7f4bc1ce6f293b7bdb7e53f108a5c646914fd93836c8eef9e1c42e36",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-far-cry-6.md",
       "sourceId": "16598"
     },
@@ -5412,9 +5439,9 @@
     },
     "3595230": {
       "slug": "game-call-of-duty-modern-warfare-2",
-      "hash": "9906729692a29784c54b1fdd37e8fb32bd086bc5ad78044a3aa6fcea12e6a694",
+      "hash": "8bd84e4b32db15485df56269f99bc58371cf0dcc8527ab6d5fc9ad8301547dd3",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "file": "site/src/content/articles/game-call-of-duty-modern-warfare-2.md",
       "sourceId": "2192"
     },
@@ -5451,7 +5478,8 @@
       "postedAt": "2026-12-08",
       "updatedAt": "2026-12-08",
       "file": "site/src/content/articles/game-phantom-blade-zero.md",
-      "sourceId": "39976"
+      "sourceId": "39976",
+      "appid": "4115450"
     },
     "4435490": {
       "slug": "game-call-of-duty-modern-warfare-4-2026",
@@ -5459,7 +5487,8 @@
       "postedAt": "2026-12-08",
       "updatedAt": "2026-12-08",
       "file": "site/src/content/articles/game-call-of-duty-modern-warfare-4-2026.md",
-      "sourceId": "58080"
+      "sourceId": "58080",
+      "appid": "4435490"
     },
     "4921760": {
       "slug": "game-3",
@@ -5467,7 +5496,8 @@
       "postedAt": "2026-12-08",
       "updatedAt": "2026-12-08",
       "file": "site/src/content/articles/game-3.md",
-      "sourceId": "6178"
+      "sourceId": "6178",
+      "appid": "4921760"
     }
   },
   "aliases": {
@@ -5819,11 +5849,6 @@
       "title": "Minecraft for Windows - Bedrock Edition",
       "reason": "Steam 解析失败",
       "transient": true
-    },
-    "115340": {
-      "count": 1,
-      "title": "Prototype 2",
-      "reason": "图片采集失败：cover.webp 缺图或处理失败，无法成稿（https://img.byrutgame.org/uploads/posts/2026-09/prototype-2-poster.webp: 图片宽度 267px 低于 1920px；https://cdn.cloudflare.steamstatic.com/steam/apps/115340/library_hero.jpg: HTTP 404 for https://cdn.cloudflare.steamstatic.com/steam/apps/115340/library_hero.jpg；https://cdn.cloudflare.steamstatic.com/steam/apps/115340/header.jpg: 图片宽度 460px 低于 1920px；https://cdn.cloudflare.steamstatic.com/steam/apps/115340/capsule_616x353.jpg: HTTP 404 for https://cdn.cloudflare.steamstatic.com/steam/apps/115340/capsule_616x353.jpg；https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/capsule_231x87.jpg?t=1448382611: 图片宽度 231px 低于 1920px；https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115340/header.jpg?t=1448382611: 图片宽度 460px 低于 1920px）"
     },
     "202970": {
       "count": 0,

@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-03'
-contentUpdatedAt: '2026-12-08'
+contentUpdatedAt: '2026-12-09'
 hero: '../../assets/games/game-snowrunner/cover.webp'
 heroAlt: "SnowRunner（SnowRunner）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-snowrunner/logo.webp","screenshots":["../../assets/games/game-snowrunner/shot-1.webp","../../assets/games/game-snowrunner/shot-2.webp","../../assets/games/game-snowrunner/shot-3.webp","../../assets/games/game-snowrunner/shot-4.webp"],"logoAlt":"SnowRunner（SnowRunner）游戏 Logo","screenshotAlts":["SnowRunner（SnowRunner）游戏截图 1","SnowRunner（SnowRunner）游戏截图 2","SnowRunner（SnowRunner）游戏截图 3","SnowRunner（SnowRunner）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -20,8 +20,8 @@ publisher: "Focus Entertainment"
 publisherSource: "steam"
 releaseDate: '2021-05-17'
 criticRating: null
-steamRating: 84.2
-steamReviewCount: 3006
+steamRating: 84.1
+steamReviewCount: 3007
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"subtitlesSource":"steam"}
 version: "v 44.1 Build 26218478 + DLC - Year Anniversary Edition [Новая версия]"
 sourceUpdatedAt: "3 ноября 2026, 13:54"

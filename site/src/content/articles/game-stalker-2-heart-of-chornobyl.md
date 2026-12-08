@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-08'
+contentUpdatedAt: '2026-12-09'
 hero: '../../assets/games/game-stalker-2-heart-of-chornobyl/cover.webp'
 heroAlt: "潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-stalker-2-heart-of-chornobyl/logo.webp","screenshots":["../../assets/games/game-stalker-2-heart-of-chornobyl/shot-1.webp","../../assets/games/game-stalker-2-heart-of-chornobyl/shot-2.webp","../../assets/games/game-stalker-2-heart-of-chornobyl/shot-3.webp","../../assets/games/game-stalker-2-heart-of-chornobyl/shot-4.webp"],"logoAlt":"潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）游戏 Logo","screenshotAlts":["潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）游戏截图 1","潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）游戏截图 2","潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）游戏截图 3","潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2024-11-20'
 criticRating: null
 steamRating: 52.4
-steamReviewCount: 4291
+steamReviewCount: 4293
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文","乌克兰语","阿拉伯语","捷克语","西班牙语 - 拉丁美洲","土耳其语","塞尔维亚语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文","乌克兰语","阿拉伯语","捷克语","西班牙语 - 拉丁美洲","土耳其语","塞尔维亚语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文","乌克兰语","阿拉伯语","捷克语","西班牙语 - 拉丁美洲","土耳其语","塞尔维亚语"],"subtitlesSource":"steam"}
 version: "v 2.1 Build 26123434 + DLC | Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "27 октября 2026, 13:11"

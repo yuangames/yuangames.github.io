@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-08'
+contentUpdatedAt: '2026-12-09'
 hero: '../../assets/games/game-mortal-kombat-11-ultimate-edition/cover.webp'
 heroAlt: "Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）官方封面图"
 heroCredit: "封面来源：byrutgame"
