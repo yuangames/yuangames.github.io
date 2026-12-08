@@ -33,7 +33,8 @@ if ! push_with_pat push origin HEAD:main; then
     echo '::error::PAT 同步远端 main 失败，工作流失败；不会回退 GITHUB_TOKEN' >&2
     exit 1
   fi
-  git rebase origin/main
+  # 冲突时以远端为准：远端通常已包含同源采集结果，保留远端可避免 state 回退与重复发布。
+  git rebase -X ours origin/main
   if ! push_with_pat push origin HEAD:main; then
     echo '::error::PAT 同步后重推仍失败，工作流失败；不会回退 GITHUB_TOKEN' >&2
     exit 1

@@ -79,12 +79,12 @@ test('封面是小图时改用最大的截图当头图', async (t) => {
   assert.equal(cover.width, 1920);
 });
 
-test('所有候选都低于宽度下限时跳过该 mod', async (t) => {
+test('所有候选都不可用时跳过该 mod', async (t) => {
   const assetsDir = await temporaryDir(t);
   await assert.rejects(
     fetchModImages(mod({ cover: '', screenshots: ['https://assets-mod.3dmgame.com/tiny.webp'] }), 'mod-x', {
       assetsDir,
-      download: async () => png('#336699', 546, 307),
+      download: async () => { throw new Error('network'); },
     }),
     /封面/,
   );
