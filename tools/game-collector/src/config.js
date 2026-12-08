@@ -70,10 +70,10 @@ export const config = {
   image: {
     // 封面走 1920×620 库横图，故上限对齐其宽度；配图保持 1600 亦足够。
     maxWidth: 1920,
-    // 宽度下限：封面 1920（Steam 库横图与截图都是 1920 宽），截图 1280。
-    // 低于下限的候选直接淘汰，不放大发布，避免头版发虚。
-    coverMinWidth: 1920,
-    shotMinWidth: 1280,
+    // 宽度下限只保留 1px：来源站与 Steam 素材分辨率不一（常见 300-600px），
+    // 不再因分辨率淘汰整款游戏；与 MOD 采集器口径一致。
+    coverMinWidth: 1,
+    shotMinWidth: 1,
     quality: 90,
     maxBytes: 500 * 1024,
     // 固定六图：1 封面 + 4 截图 + 1 Logo，不允许配置缩减画廊。

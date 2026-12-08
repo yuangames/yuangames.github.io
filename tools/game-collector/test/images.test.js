@@ -120,7 +120,7 @@ test('延迟图片提交后可回滚新目录并恢复旧图', async (t) => {
   assert.deepEqual(await fs.readdir(dir), ['game-test']);
 });
 
-test('来源图清晰度不足时按角色使用 Steam 截图', async (t) => {
+test('低分辨率来源图优先使用来源图，不再切换到 Steam', async (t) => {
   const { dir, buffers } = await fixtures();
   t.after(() => fs.rm(dir, { recursive: true, force: true }));
   const small = await sharp({ create: { width: 600, height: 300, channels: 3, background: '#fff' } }).jpeg().toBuffer();
@@ -129,22 +129,18 @@ test('来源图清晰度不足时按角色使用 Steam 截图', async (t) => {
     detail: { ...completeGame.detail, cover: source('cover.jpg'), screenshots: [source('small.jpg')] },
   }, 'game-test', {
     assetsDir: dir,
-    download: async (url) => url.includes('small') ? small : url.endsWith('.png') ? buffers.png : buffers.jpg,
+    download: async (url) => url.includes('small') || url.includes('cover') ? small : url.endsWith('.png') ? buffers.png : buffers.jpg,
   });
-  assert.equal(images[1].source, 'steam');
-  assert.equal(images[1].url, steam('shot-1.jpg'));
+  assert.equal(images[0].source, 'byrutgame');
+  assert.equal(images[0].url, source('cover.jpg'));
 });
 
-test('来源图低于宽度下限时进入待审，不放大发布', async (t) => {
+test('低分辨率来源图不再因宽度下限被淘汰', async (t) => {
   const { dir, buffers } = await fixtures();
   t.after(() => fs.rm(dir, { recursive: true, force: true }));
-  const cover = await sharp({ create: { width: 450, height: 675, channels: 3, background: '#456789' } }).jpeg().toBuffer();
-  const shot = await sharp({ create: { width: 600, height: 300, channels: 3, background: '#456789' } }).jpeg().toBuffer();
-  const oldDir = path.join(dir, 'game-test');
-  await fs.mkdir(oldDir, { recursive: true });
-  await fs.writeFile(path.join(oldDir, 'cover.webp'), 'old-cover');
-  await assert.rejects(fetchImages({
-    appid: '',
+  const small = await sharp({ create: { width: 450, height: 675, channels: 3, background: '#456789' } }).jpeg().toBuffer();
+  const images = await fetchImages({
+    appid: '1',
     detail: {
       cover: source('cover.jpg'),
       screenshots: [1, 2, 3, 4].map((n) => source(`shot-${n}.jpg`)),
@@ -152,7 +148,9 @@ test('来源图低于宽度下限时进入待审，不放大发布', async (t) =
     },
   }, 'game-test', {
     assetsDir: dir,
-    download: async (url) => url.endsWith('.png') ? buffers.png : url.includes('cover') ? cover : shot,
-  }), (error) => error instanceof GalleryError && /cover\.webp 缺图或处理失败/.test(error.message));
-  assert.equal(await fs.readFile(path.join(oldDir, 'cover.webp'), 'utf8'), 'old-cover');
+    download: async (url) => url.endsWith('.png') ? buffers.png : small,
+  });
+  assert.equal(images[0].role, 'cover');
+  assert.equal(images[0].source, 'byrutgame');
+  assert.equal(images[0].url, source('cover.jpg'));
 });
