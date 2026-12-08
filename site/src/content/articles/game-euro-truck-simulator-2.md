@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-euro-truck-simulator-2/cover.webp'
 heroAlt: "欧洲卡车模拟2（Euro Truck Simulator 2）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"

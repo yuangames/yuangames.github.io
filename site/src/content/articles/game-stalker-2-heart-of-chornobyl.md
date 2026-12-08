@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-stalker-2-heart-of-chornobyl/cover.webp'
 heroAlt: "潜行者2：切尔诺贝利之心（STALKER 2: Heart of Chornobyl）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"

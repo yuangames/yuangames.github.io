@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-call-of-duty-modern-warfare-2019/cover.webp'
 heroAlt: "Call of Duty®: Modern Warfare®（Call of Duty: Modern Warfare 2019）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2023-03-08'
 criticRating: null
 steamRating: 69.1
-steamReviewCount: 10109
+steamReviewCount: 10112
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"subtitlesSource":"steam"}
 version: "v 8.67 Build 14356076 [Новая версия]"
 sourceUpdatedAt: "21 июля 2025, 20:11"

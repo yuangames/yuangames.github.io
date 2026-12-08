@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-mortal-kombat-11-ultimate-edition/cover.webp'
 heroAlt: "Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2019-04-23'
 criticRating: 82
 steamRating: 85.2
-steamReviewCount: 11851
+steamReviewCount: 11852
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"subtitlesSource":"steam"}
 version: "v 0.384-34-CL237394 Build 22112346 + DLC - Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "4 марта 2026, 14:22"

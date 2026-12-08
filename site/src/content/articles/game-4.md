@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-4/cover.webp'
 heroAlt: "The Sims™ 4（Симс 4）官方封面图"
 heroCredit: "封面来源：Steam 官方素材"
