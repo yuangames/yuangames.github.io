@@ -4886,6 +4886,578 @@
       "publishedAt": "2026-12-07",
       "retries": 0,
       "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|262104": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-262104",
+      "title": "【转载】巫师3：狂猎 剑油永不消耗",
+      "modAuthor": "xDeziQx",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262104"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Oils never expire (Remastered).zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_694464e2eb262070e570577ea30cef3e.zip",
+          "size": "0.03MB",
+          "version": "1.3"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7gQgQ0mHKOcAtt-JF2hAueA1",
+          "code": "spby",
+          "size": "0.03MB",
+          "version": "1.3"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD50db7194658548ce1d2c96f195511a21.png@webp",
+      "hash": "41d5f721c49498f31477b5208593494d0a8731bae60404fefc633135e8b4ce4f",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-baldurs-gate-3|261940": {
+      "slug": "mod-baldurs-gate-3-261940",
+      "title": "【转载】博德之门3 可玩角色独特出身加成",
+      "modAuthor": "Siael",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261940"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Interesting Origins.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_36ade93a03d4d772dd191a37d3119d76.zip",
+          "size": "1.72MB",
+          "version": "1.16.1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7XnRJx7BF0tOgG93mfo5lcA1",
+          "code": "3mci",
+          "size": "1.72MB",
+          "version": "1.16.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD64a95804f2b5eb4027530c2f7f11278e.png@webp",
+      "hash": "1ab014a17947966756f2830185787a665eb6a0a4895d7026db61a9b08a8f9ec1",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-baldurs-gate-3|261939": {
+      "slug": "mod-baldurs-gate-3-261939",
+      "title": "【转载】博德之门3 尸体与宝箱随机追加丰厚战利品",
+      "modAuthor": "ickadev",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261939"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Bountiful Rewards.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_3423e957e33a1ef556a81cd47b1dbe42.zip",
+          "size": "0.01MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7XheelFrMYZ14l4YZD5tm8A1",
+          "code": "2hqx",
+          "size": "0.01MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD2531557f756b750f3b453a32c3f4fc0d.png@webp",
+      "hash": "4ee7f960feb4a4fc220789064aaa38c0199907788a3eb28d8ebef03c8ca8e9ab",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-baldurs-gate-3|261937": {
+      "slug": "mod-baldurs-gate-3-261937",
+      "title": "【转载】博德之门3 铲子、康纳与强力长袍平衡调整",
+      "modAuthor": "CheapShotUK",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261937"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "CheapShot's BG3 Tweaks.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_dedd4ea511bfdd7b7fb7a4ea4cb5f1e4.zip",
+          "size": "0.01MB",
+          "version": "1.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7XgPoi_ZDiKpNPYNMpntcwA1",
+          "code": "ifk7",
+          "size": "0.01MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD69c97fbebe345f585d5f8c0a748dd34f.png@webp",
+      "hash": "94a68b4eb78ca76030dfc28b513f1f8f06c8c2d76290befa15e147046f97fe37",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-baldurs-gate-3|261515": {
+      "slug": "mod-baldurs-gate-3-261515",
+      "title": "【转载】博德之门3 死灵术亡灵指挥扩展",
+      "modAuthor": "Sailor Cat",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261515"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Lich Feats.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_90aafa2c098162b4e853eb1039adef50.zip",
+          "size": "0.18MB",
+          "version": "1.01.18"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP76qfHTsWmcZtdEwMxbivDXA1",
+          "code": "8rd3",
+          "size": "0.18MB",
+          "version": "1.01.18"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODd1ca811d014e5053cac3aa874c20fbc6.png@webp",
+      "hash": "b757e43c8926edcae12373b01c457bd6d1e7752e8f4630a5a6664f53f080a6ff",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-new-vegas|261856": {
+      "slug": "mod-fallout-new-vegas-261856",
+      "title": "【转载】辐射：新维加斯 七项特殊属性全彩避难所小子动态图标",
+      "modAuthor": "surge0907",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261856"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Animated SPECIAL Icons.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_fb1ea956bbd308103494a2fefe10d895.zip",
+          "size": "0.94MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7SncVtMIPGU0fbKQIgL0cGA1",
+          "code": "h89z",
+          "size": "0.94MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MODbe8a4914cd5e07f4a29366f3a0c98296.png@webp",
+      "hash": "2e43655705efc0630d20743b9f019f4677aa598e55cd564fd88f7662c881a174",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-new-vegas|261824": {
+      "slug": "mod-fallout-new-vegas-261824",
+      "title": "【转载】辐射：新维加斯 预配置图形接口转换与HDR性能优化",
+      "modAuthor": "doitsujin - misyltoad - Sporif - Ph42oN - Lilium - Wall_SoGB",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261824"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "DXVK.7z",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_bddda1b3cfd6c0da5458f9d7ad1f644d.7z",
+          "size": "2.17MB",
+          "version": "3.2"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7Rh0KQNFEyrdPCD4JZuF-cA1",
+          "code": "vrpq",
+          "size": "2.17MB",
+          "version": "3.2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD25acaa8afd7199c58784ba2d7bbb3337.png@webp",
+      "hash": "5d77422f3164c8a8bcdd7a88a38f2bf14f87491930fe12db37b0e82422271af6",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-new-vegas|261766": {
+      "slug": "mod-fallout-new-vegas-261766",
+      "title": "【转载】辐射：新维加斯 避难所小子肢体与辐射状态显示",
+      "modAuthor": "surge0907",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261766"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Vault Boy Limb Status.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_90b20db4af1b097034914ef03f138c31.zip",
+          "size": "11.91MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7NYTA2FrMYZ14l4YZ3VaZjA1",
+          "code": "iwcw",
+          "size": "11.91MB",
+          "version": "1"
+        }
+      ],
+      "cover": "",
+      "hash": "21399a664129eafd87bf0cd829bdbe77cb7e49d6910e4b41e6a151dc5c2011dc",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-new-vegas|261690": {
+      "slug": "mod-fallout-new-vegas-261690",
+      "title": "【转载】辐射：新维加斯 原版UI增强抗性标签对齐",
+      "modAuthor": "yeluoshuangcheng",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261690"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Vanilla UI Plus Resistances Label Alignment.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/33137245_db671c6fcc1f1de290fb0e246f4d8df9.zip",
+          "size": "0.01MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP7IAnoYzZNGK9IqL26rLsHoA1",
+          "code": "j7vu",
+          "size": "0.01MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202611/MOD616ca20231d998c0270291a8a09fd301.png@webp",
+      "hash": "373358f2afb4dbe6632025961b039906addb614c058464a6ee6737f93bacac9d",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-7-days-to-die|328409": {
+      "slug": "mod-7-days-to-die-328409",
+      "title": "POI建筑名中文化-forV3.4",
+      "modAuthor": "老罗菜玩",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/328409"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/328409",
+          "size": "28 B",
+          "version": "V3.4-联机优化"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/7dbede899e1f9ac6c3b42b586d22c29de0a1d0e.png",
+      "hash": "bd6e7608e89195a5af6f90d96c47444c8bb990382140cb737a3fa96b6fd24b64",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-7-days-to-die|322361": {
+      "slug": "mod-7-days-to-die-322361",
+      "title": "物品叠加-6.5万-forV3.4",
+      "modAuthor": "老罗菜玩",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/322361"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/322361",
+          "size": "1 B",
+          "version": "V3.4-3.0.0.2"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/9aaaea979b50f64f3a442a9a0a62cc5831beaa0.png",
+      "hash": "fa3c7f49b798d92415ec20ad4086317ba1b97fb1be196dc037f40e60a341e9ce",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-7-days-to-die|324329": {
+      "slug": "mod-7-days-to-die-324329",
+      "title": "简易血条",
+      "modAuthor": "油笔",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/324329"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/324329",
+          "size": "2 B",
+          "version": "3.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/a8a33f2b9c38fce18a54f238001a43e7c170288.webp",
+      "hash": "c68b03cde5e3baeaaa03336904dd1948d915190b32391917559562d179dafd24",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-american-truck-simulator|75488": {
+      "slug": "mod-american-truck-simulator-75488",
+      "title": "改进的纹理水粒子/喷雾的车轮时，沥青是湿的（卡车播放器和AI交通）",
+      "modAuthor": "校长跳楼喊加油",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/75488"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/75488",
+          "size": "6.4 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/e7f8fd6f66bbef2acec46feb67d7064133ae4b8.jpeg",
+      "hash": "17403444b6b0047e654d56b47069451ce0ea27c6f9369a6aaae7651f07ade6a7",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-american-truck-simulator|75353": {
+      "slug": "mod-american-truck-simulator-75353",
+      "title": "军事货物包 1.51x",
+      "modAuthor": "校长跳楼喊加油",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/75353"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/75353",
+          "size": "50.0 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/9387acc366b8fb00ab64f30952df4e65cad82f7.jpeg",
+      "hash": "4d1939c69eaa1e668cdaa4df5ceb7c46774424f7d714fbb859707ad10629b52f",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-american-truck-simulator|83674": {
+      "slug": "mod-american-truck-simulator-83674",
+      "title": "斯堪尼亚 S 2016 1.47",
+      "modAuthor": "不解风情的老妖怪223",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/83674"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/83674",
+          "size": "133.4 KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/559e829f68342b2322e480d86d5a9a61cdee593.webp",
+      "hash": "2034983b33147f439b28bc17c2cb6dad32b700be48806425346eff5e3f5d55c6",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-american-truck-simulator|75244": {
+      "slug": "mod-american-truck-simulator-75244",
+      "title": "梅赛德斯-奔驰W 463 2022 G63 1.51",
+      "modAuthor": "校长跳楼喊加油",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/75244"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/75244",
+          "size": "152.5 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/b760310766b7e62663d4f5ea58524480554eb55.jpeg",
+      "hash": "4a812f72da0cd3da4bf6fc7808edd87eb68257401ba8e7ee1a2a1a3331143639",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-2-deluxe-edition|88629": {
+      "slug": "mod-assassins-creed-2-deluxe-edition-88629",
+      "title": "刺客信条2 E3艾吉奥服装mod",
+      "modAuthor": "维度浪客",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/88629"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/88629",
+          "size": "233.8 KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/e16ab96168c42433a9b48a2b7cc1a5e3cf26226.jpeg",
+      "hash": "398efa716c4ec106f522b4a1974151ce2c2569de823ca9fb292cf1b5a1cc6b8b",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-2-deluxe-edition|88441": {
+      "slug": "mod-assassins-creed-2-deluxe-edition-88441",
+      "title": "刺客信条2阿诺服装mod",
+      "modAuthor": "维度浪客",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/88441"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/88441",
+          "size": "153.6 KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/08c6d41368b285556f848dba10f0bfcbd41a60d.jpeg",
+      "hash": "26fdfbd3890f61e0a29f2ed468ddcc88106e7d45e4bf245cdacf627b22d7818e",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-odyssey|7615": {
+      "slug": "mod-assassins-creed-odyssey-7615",
+      "title": "亚历克西斯增强肌肉",
+      "modAuthor": "泥梅是巴",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/7615"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/7615",
+          "size": "14.0 KB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/669e3855441e0f6b53b403ba86cac8cef86f40a.webp",
+      "hash": "fdaf599427a0caa41dbff090cf6e310c1a21b7e26b084424fb073968e2a7b6e6",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-assassins-creed-odyssey|7698": {
+      "slug": "mod-assassins-creed-odyssey-7698",
+      "title": "允许服装定制",
+      "modAuthor": "泥梅是巴",
+      "sources": [
+        {
+          "name": "玩家动力",
+          "url": "https://www.wanjiadongli.com/mods/7698"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "玩家动力详情页",
+          "url": "https://www.wanjiadongli.com/mods/7698",
+          "size": "19 B",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://pic.wanjiadongli.com/mod/d78b9c91442df5df7c64b93a52d4034544aadce.png",
+      "hash": "3e9666706127c512571ac734d27649d3d2df92cf0ad8371b2a8e19574ac8abe5",
+      "publishedAt": "2026-12-08",
+      "retries": 0,
+      "abandonedReason": null
     }
   },
   "retry": {
@@ -4937,12 +5509,6 @@
       "title": "game-rimworld|70585",
       "updatedAt": "2026-11-30"
     },
-    "game-the-witcher-3-wild-hunt-remastered|262104": {
-      "count": 2,
-      "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://mod.3dmgame.com/static/upload/mod/202611/MOD50db7194658548ce1d2c96f195511a21.png@webp: 图片宽度 757px 低于 800px；https://assets-mod.3dmgame.com/static/upload/mod/202611/MODb7b06bc1b4c404933d5457c179570312.png: 图片宽度 757px 低于 800px）",
-      "title": "game-the-witcher-3-wild-hunt-remastered|262104",
-      "updatedAt": "2026-12-01"
-    },
     "game-oxygen-not-included|221475": {
       "count": 1,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（https://mod.3dmgame.com/static/upload/logo/croppedImg_6878adc3310a8.jpg: 图片宽度 546px 低于 800px）",
@@ -4991,12 +5557,6 @@
       "title": "game-rimworld|70587",
       "updatedAt": "2026-12-01"
     },
-    "game-stellar-blade|259729": {
-      "count": 2,
-      "reason": "质量门未过：cover-missing",
-      "title": "game-stellar-blade|259729",
-      "updatedAt": "2026-12-07"
-    },
     "game-elden-ring|261894": {
       "count": 1,
       "reason": "质量门未过：cover-missing",
@@ -5022,16 +5582,16 @@
       "updatedAt": "2026-12-07"
     },
     "game-stellar-blade|323999": {
-      "count": 1,
+      "count": 2,
       "reason": "质量门未过：missing:modAuthor",
       "title": "game-stellar-blade|323999",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-08"
     },
     "game-stellar-blade|323997": {
-      "count": 1,
+      "count": 2,
       "reason": "质量门未过：missing:modAuthor",
       "title": "game-stellar-blade|323997",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-08"
     },
     "game-stellar-blade|323993": {
       "count": 1,
@@ -5392,6 +5952,11 @@
       "count": 3,
       "reason": "图片采集失败：封面缺图或处理失败，跳过该 mod（无候选 URL）",
       "abandonedAt": "2026-12-01"
+    },
+    "game-stellar-blade|259729": {
+      "count": 3,
+      "reason": "质量门未过：cover-missing",
+      "abandonedAt": "2026-12-08"
     }
   },
   "merges": {}
