@@ -9,7 +9,7 @@ date: '2026-12-07'
 contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-mortal-kombat-11-ultimate-edition/cover.webp'
 heroAlt: "Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-mortal-kombat-11-ultimate-edition/logo.webp","screenshots":["../../assets/games/game-mortal-kombat-11-ultimate-edition/shot-1.webp","../../assets/games/game-mortal-kombat-11-ultimate-edition/shot-2.webp","../../assets/games/game-mortal-kombat-11-ultimate-edition/shot-3.webp","../../assets/games/game-mortal-kombat-11-ultimate-edition/shot-4.webp"],"logoAlt":"Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）游戏 Logo","screenshotAlts":["Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）游戏截图 1","Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）游戏截图 2","Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）游戏截图 3","Mortal Kombat 11（Mortal Kombat 11: Ultimate Edition）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'

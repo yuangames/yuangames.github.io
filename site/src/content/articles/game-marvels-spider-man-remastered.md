@@ -9,7 +9,7 @@ date: '2026-12-07'
 contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-marvels-spider-man-remastered/cover.webp'
 heroAlt: "Marvel’s Spider-Man Remastered（Marvel's Spider-Man Remastered）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-marvels-spider-man-remastered/logo.webp","screenshots":["../../assets/games/game-marvels-spider-man-remastered/shot-1.webp","../../assets/games/game-marvels-spider-man-remastered/shot-2.webp","../../assets/games/game-marvels-spider-man-remastered/shot-3.webp","../../assets/games/game-marvels-spider-man-remastered/shot-4.webp"],"logoAlt":"Marvel’s Spider-Man Remastered（Marvel's Spider-Man Remastered）游戏 Logo","screenshotAlts":["Marvel’s Spider-Man Remastered（Marvel's Spider-Man Remastered）游戏截图 1","Marvel’s Spider-Man Remastered（Marvel's Spider-Man Remastered）游戏截图 2","Marvel’s Spider-Man Remastered（Marvel's Spider-Man Remastered）游戏截图 3","Marvel’s Spider-Man Remastered（Marvel's Spider-Man Remastered）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'

@@ -9,7 +9,7 @@ date: '2026-12-01'
 contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-euro-truck-simulator-2/cover.webp'
 heroAlt: "欧洲卡车模拟2（Euro Truck Simulator 2）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-euro-truck-simulator-2/logo.webp","screenshots":["../../assets/games/game-euro-truck-simulator-2/shot-1.webp","../../assets/games/game-euro-truck-simulator-2/shot-2.webp","../../assets/games/game-euro-truck-simulator-2/shot-3.webp","../../assets/games/game-euro-truck-simulator-2/shot-4.webp"],"logoAlt":"欧洲卡车模拟2（Euro Truck Simulator 2）游戏 Logo","screenshotAlts":["欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 1","欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 2","欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 3","欧洲卡车模拟2（Euro Truck Simulator 2）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'

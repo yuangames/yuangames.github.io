@@ -9,7 +9,7 @@ date: '2026-12-01'
 contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-grand-theft-auto-5/cover.webp'
 heroAlt: "Grand Theft Auto V 传承版（Grand Theft Auto 5）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-grand-theft-auto-5/logo.webp","screenshots":["../../assets/games/game-grand-theft-auto-5/shot-1.webp","../../assets/games/game-grand-theft-auto-5/shot-2.webp","../../assets/games/game-grand-theft-auto-5/shot-3.webp","../../assets/games/game-grand-theft-auto-5/shot-4.webp"],"logoAlt":"Grand Theft Auto V 传承版（Grand Theft Auto 5）游戏 Logo","screenshotAlts":["Grand Theft Auto V 传承版（Grand Theft Auto 5）游戏截图 1","Grand Theft Auto V 传承版（Grand Theft Auto 5）游戏截图 2","Grand Theft Auto V 传承版（Grand Theft Auto 5）游戏截图 3","Grand Theft Auto V 传承版（Grand Theft Auto 5）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2015-04-13'
 criticRating: 96
 steamRating: 87.2
-steamReviewCount: 483460
+steamReviewCount: 483461
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","韩语","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","日语","简体中文","西班牙语 - 拉丁美洲"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","韩语","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","日语","简体中文","西班牙语 - 拉丁美洲"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","韩语","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","日语","简体中文","西班牙语 - 拉丁美洲"],"subtitlesSource":"steam"}
 version: "v 1.0.3889.0 / Build 24129523 | Premium Edition [Новая версия]"
 sourceUpdatedAt: "25 июля 2026, 11:24"

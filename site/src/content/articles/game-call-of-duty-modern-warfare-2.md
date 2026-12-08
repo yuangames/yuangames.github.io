@@ -9,7 +9,7 @@ date: '2026-12-07'
 contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-call-of-duty-modern-warfare-2/cover.webp'
 heroAlt: "使命召唤®：现代战争® II 2022（Call of Duty: Modern Warfare 2）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-call-of-duty-modern-warfare-2/logo.webp","screenshots":["../../assets/games/game-call-of-duty-modern-warfare-2/shot-1.webp","../../assets/games/game-call-of-duty-modern-warfare-2/shot-2.webp","../../assets/games/game-call-of-duty-modern-warfare-2/shot-3.webp","../../assets/games/game-call-of-duty-modern-warfare-2/shot-4.webp"],"logoAlt":"使命召唤®：现代战争® II 2022（Call of Duty: Modern Warfare 2）游戏 Logo","screenshotAlts":["使命召唤®：现代战争® II 2022（Call of Duty: Modern Warfare 2）游戏截图 1","使命召唤®：现代战争® II 2022（Call of Duty: Modern Warfare 2）游戏截图 2","使命召唤®：现代战争® II 2022（Call of Duty: Modern Warfare 2）游戏截图 3","使命召唤®：现代战争® II 2022（Call of Duty: Modern Warfare 2）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-10-22'
 criticRating: null
 steamRating: 34.7
-steamReviewCount: 8745
+steamReviewCount: 8746
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"subtitlesSource":"steam"}
 version: "v IW4x + CO-OP Mod [Новая версия]"
 sourceUpdatedAt: "7 декабря 2026, 12:46"

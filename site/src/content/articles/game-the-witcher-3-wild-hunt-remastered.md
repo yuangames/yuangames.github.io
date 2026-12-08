@@ -9,7 +9,7 @@ date: '2026-11-28'
 contentUpdatedAt: '2026-12-08'
 hero: '../../assets/games/game-the-witcher-3-wild-hunt-remastered/cover.webp'
 heroAlt: "巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-the-witcher-3-wild-hunt-remastered/logo.webp","screenshots":["../../assets/games/game-the-witcher-3-wild-hunt-remastered/shot-1.webp","../../assets/games/game-the-witcher-3-wild-hunt-remastered/shot-2.webp","../../assets/games/game-the-witcher-3-wild-hunt-remastered/shot-3.webp","../../assets/games/game-the-witcher-3-wild-hunt-remastered/shot-4.webp"],"logoAlt":"巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）游戏 Logo","screenshotAlts":["巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）游戏截图 1","巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）游戏截图 2","巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）游戏截图 3","巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
