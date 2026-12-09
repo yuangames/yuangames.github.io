@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-09'
+contentUpdatedAt: '2026-12-10'
 hero: '../../assets/games/game-dying-light-2-stay-human/cover.webp'
 heroAlt: "消逝的光芒2: 重装上阵版（Dying Light 2: Stay Human）官方封面图"
 heroCredit: "封面来源：byrutgame"

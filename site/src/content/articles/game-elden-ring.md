@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-09'
+contentUpdatedAt: '2026-12-10'
 hero: '../../assets/games/game-elden-ring/cover.webp'
 heroAlt: "艾尔登法环（Elden Ring）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-02-24'
 criticRating: 94
 steamRating: 90.6
-steamReviewCount: 184076
+steamReviewCount: 184088
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","繁体中文","阿拉伯语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","繁体中文","阿拉伯语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","繁体中文","阿拉伯语"],"subtitlesSource":"steam"}
 version: "v 1.17.2 Build 25827938 + DLC | Deluxe Edition [Новая версия]"
 sourceUpdatedAt: "26 октября 2026, 17:10"

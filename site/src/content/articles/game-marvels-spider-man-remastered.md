@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-09'
+contentUpdatedAt: '2026-12-10'
 hero: '../../assets/games/game-marvels-spider-man-remastered/cover.webp'
 heroAlt: "Marvel’s Spider-Man Remastered（Marvel's Spider-Man Remastered）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-08-12'
 criticRating: null
 steamRating: 90.1
-steamReviewCount: 7694
+steamReviewCount: 7697
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","丹麦语","荷兰语","芬兰语","希腊语","匈牙利语","日语","韩语","挪威语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","瑞典语","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","丹麦语","荷兰语","芬兰语","希腊语","匈牙利语","日语","韩语","挪威语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","瑞典语","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","丹麦语","荷兰语","芬兰语","希腊语","匈牙利语","日语","韩语","挪威语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","瑞典语","繁体中文"],"subtitlesSource":"steam"}
 version: "v 4.630.0.0 + DLC [Новая версия]"
 sourceUpdatedAt: "9 июля 2026, 13:22"

@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
-contentUpdatedAt: '2026-12-09'
+contentUpdatedAt: '2026-12-10'
 hero: '../../assets/games/game-the-witcher-3-wild-hunt-remastered/cover.webp'
 heroAlt: "巫师3：狂猎 — 重制版（The Witcher 3: Wild Hunt - Remastered）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2015-05-18'
 criticRating: 93
 steamRating: 94.8
-steamReviewCount: 195530
+steamReviewCount: 195548
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","土耳其语","简体中文","西班牙语 - 拉丁美洲","乌克兰语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","土耳其语","简体中文","西班牙语 - 拉丁美洲","乌克兰语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","繁体中文","土耳其语","简体中文","西班牙语 - 拉丁美洲","乌克兰语"],"subtitlesSource":"steam"}
 version: "v 5.02 Build 26940956 + DLC [Новая версия]"
 sourceUpdatedAt: "27 ноября 2026, 15:12"

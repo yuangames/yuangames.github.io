@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-09'
+contentUpdatedAt: '2026-12-10'
 hero: '../../assets/games/game-mount-and-blade-2-bannerlord/cover.webp'
 heroAlt: "Mount & Blade II: Bannerlord（Mount and Blade 2: Bannerlord）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-10-25'
 criticRating: 77
 steamRating: 86
-steamReviewCount: 44334
+steamReviewCount: 44337
 languages: {"interface":["英语","简体中文","土耳其语","繁体中文","法语","意大利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","德语"],"interfaceSource":"steam","audio":["英语","简体中文","土耳其语","繁体中文","法语","意大利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","德语"],"audioSource":"steam","subtitles":["英语","简体中文","土耳其语","繁体中文","法语","意大利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","德语"],"subtitlesSource":"steam"}
 version: "v BL 1.5.7.125802 WS 1.3.7.125802 Build 26566465 [Новая версия]"
 sourceUpdatedAt: "12 ноября 2026, 12:59"

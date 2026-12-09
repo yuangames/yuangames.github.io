@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-09'
+contentUpdatedAt: '2026-12-10'
 hero: '../../assets/games/game-call-of-duty-modern-warfare-2/cover.webp'
 heroAlt: "使命召唤®：现代战争® II 2022（Call of Duty: Modern Warfare 2）官方封面图"
 heroCredit: "封面来源：byrutgame"
