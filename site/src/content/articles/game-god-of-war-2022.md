@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-10'
+contentUpdatedAt: '2026-12-11'
 hero: '../../assets/games/game-god-of-war-2022/cover.webp'
 heroAlt: "God of War（God of War (2022)）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-01-14'
 criticRating: 93
 steamRating: 88.5
-steamReviewCount: 13036
+steamReviewCount: 13037
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","日语","韩语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","土耳其语","繁体中文","捷克语","匈牙利语","希腊语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","日语","韩语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","土耳其语","繁体中文","捷克语","匈牙利语","希腊语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","荷兰语","日语","韩语","波兰语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","土耳其语","繁体中文","捷克语","匈牙利语","希腊语"],"subtitlesSource":"steam"}
 version: "v 1.0.13 [Новая версия]"
 sourceUpdatedAt: "30 мая 2023, 13:31"

@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-10'
+contentUpdatedAt: '2026-12-11'
 hero: '../../assets/games/game-far-cry-6/cover.webp'
 heroAlt: "Far Cry® 6（Far Cry 6）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2023-05-11'
 criticRating: null
 steamRating: 65.8
-steamReviewCount: 4461
+steamReviewCount: 4464
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.5.0 + DLC - Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "4 марта 2021, 16:14"

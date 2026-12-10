@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-10'
+contentUpdatedAt: '2026-12-11'
 hero: '../../assets/games/game-gta-4/cover.webp'
 heroAlt: "Grand Theft Auto IV: The Complete Edition（GTA 4）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2020-03-24'
 criticRating: 90
 steamRating: 79.8
-steamReviewCount: 15175
+steamReviewCount: 15178
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"subtitlesSource":"steam"}
 version: "v 1.2.0.59 / Build 14009960 - Complete Edition [Новая версия]"
 sourceUpdatedAt: "15 октября 2023, 14:29"

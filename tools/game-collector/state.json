@@ -3,177 +3,11 @@
   "seeded": true,
   "pool": [
     {
-      "sourceId": "3240",
-      "appid": "10150",
-      "title": "Prototype",
-      "url": "https://byrutgame.org/3240-prototype.html",
-      "downloads": 447121,
-      "topRank": 155,
-      "maxDownloadGb": 8.33,
-      "releaseDate": "2009-06-12",
-      "detailError": "",
-      "isConfirmed3A": false,
-      "confirmation": null,
-      "decision": "candidate",
-      "needsReview": true,
-      "priority": 1,
-      "reasonCodes": [
-        "top-250"
-      ],
-      "reasons": [
-        "进入来源站 TOP 250（第 155 名）"
-      ],
-      "year": 2009,
-      "sizeText": "8.33 ГБ",
-      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/prototype-poster.webp",
-      "detail": {
-        "title": "Prototype",
-        "url": "https://byrutgame.org/3240-prototype.html",
-        "sourceVersion": "v Build 19788432 [Новая версия]",
-        "sourceUpdatedAt": "1 октября 2025, 16:42",
-        "developer": "Radical Entertainment",
-        "publisher": "",
-        "images": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-poster.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/prototype-scr10.webp"
-        ],
-        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/prototype-poster.webp",
-        "screenshots": [
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr1.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr2.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr3.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr4.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr5.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr6.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr7.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr8.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr9.webp",
-          "https://img.byrutgame.org/uploads/posts/2026-09/prototype-scr10.webp"
-        ],
-        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/prototype-logo.webp",
-        "descriptionParagraphs": [
-          "В Prototype мы играем за Алекса Мерсер — человек, попавший под опыты одной организации, сделавшей его Прототипом. Новые способности и сила могут сделать вас сверх-существом на планете, но вы хотите любить, радоваться и вернуть свою память, которую у вас забрал эксперимент. Теперь, когда вы стремительно ищете путь к самой организации, чтобы заставить их платить за совершенное, вас ничто не остановит, кроме памяти. Её вернуть получится только с большими усилиями. Сюжет строится на том, что герой остался у разбитого корыта. Он не помнит, что с ним было до эксперимента, не знает, почему согласился на него, и было бы это обоюдным решением.",
-          "В первой части Прототайп многих деталей так и не раскрывают, зато в геймплей отлично вставлен современный мир с его нынешними реалиями, где Алексу предстоит искать зачинщиков. У персонажа есть несколько уникальных способностей, из-за которых он страдает. Первая — постоянная смена оружия. Вы сами решаете, на что переключиться в следующей схватке. Это может быть металлическая гигантская цепь, смертоносный клинок или щит с клешней, которую не пробить пулями, не переехать на автомобиле. Также вы сами меняете структуру своего тела: оно может принимать безликую формы водного существа, а может стать броней, которую не возьмет ни одна пуля.",
-          "Геймплей не обидел Прототипа и в паркур-сценах. Бегать по крышам — прошлый век в игровой индустрии. В реальном мире мы будем бегать по стенам, перевоплощаться в других людей, забирать их память, проблемы и деньги (которые нам не нужны). Единственное, что знает ваш герой — это способности к тепловидению, нахождению зараженных персонажей (они находятся под воздействием эпидемии игры) и то, что вас влечет к себе Айдахо.",
-          "Prototype – экшен шутер от третьего лица с открытым игровым миром. Игроку предстоит взять контроль над Алексом Мерсером, обычным человеком, обнаружившим в себе сверхъестественные навыки, с помощью которых он мог перевоплощаться в мутанта, бегать по зданиям и совершать невероятные прыжки. Пользователь способен свободно исследовать окружающий мир, выполнять побочные и главные миссии. Действия происходят в городе Нью-Йорк. На карте будут расположены все контрольные точки, базы противников, рядом находящиеся враги и квесты. Эпидемия сюжет вспыхнуть в любой момент, тогда люди начнут нападать на протагониста, а ему придется драться и убивать всех, кто стал жертвой заразы.",
-          "Сюжет Prototype повествует, что люди считают главного героя началом этой эпидемией и все военные охотятся на него, чтобы убить. Персонаж не сможет покинуть пределы острова Манхеттена, поскольку он окружен водой, а если он прыгнет туда, то сразу же вернется обратно. Алекс способен собственноручно уничтожать танки, взрывать вертолеты и крошить сотни врагов за короткий промежуток времени. По мере прохождения Мерсер будет открывать для себя новые способности, с помощью которых сражения будут гораздо легче, а его нечеловеческие способности станут только сильнее."
-        ],
-        "descriptionError": "",
-        "descriptionSourceUrl": "https://byrutgame.org/3240-prototype.html",
-        "downloadSizes": [
-          "8.33 ГБ",
-          "6.15 ГБ",
-          "5.99 ГБ",
-          "5.07 ГБ",
-          "7.3 ГБ"
-        ],
-        "releaseText": "10 июня 2009",
-        "earlyAccess": false,
-        "unofficialPort": false
-      },
-      "nameCn": "Prototype™",
-      "nameEn": "Prototype",
-      "developer": "Radical Entertainment",
-      "publisher": "Activision",
-      "releaseText": "2009 年 6 月 12 日",
-      "releaseYear": 2009,
-      "criticRating": 79,
-      "steamRating": 82.5,
-      "steamReviewCount": 1395,
-      "genres": [
-        "动作",
-        "冒险"
-      ],
-      "languages": {
-        "interface": [
-          "英语",
-          "法语",
-          "西班牙语 - 西班牙",
-          "意大利语"
-        ],
-        "interfaceSource": "steam",
-        "audio": [],
-        "audioSource": "steam",
-        "subtitles": [
-          "英语",
-          "法语",
-          "西班牙语 - 西班牙",
-          "意大利语"
-        ],
-        "subtitlesSource": "steam"
-      },
-      "shortDescription": "你是个原型体，艾力克斯莫赫，一个没有记忆但却拥有能随意改变自身外形能力的人，用自己的方式回到一切阴谋的起点——你诞生的地方；让那些始作俑者受到应有的惩罚快速且致命的变身能力:通过改变双手来解决各种难题。从尖爪到利刃、从巨锤到长鞭，根据当时的情况选择适合自己的武器。 也可改变成护盾或是铠甲来保护自己，或是运用超人般的感知能力(热感能力、感染能力) 来追踪你的敌人强大的行动力与敏捷力: 快速流畅地从大楼间穿梭，在墙壁上奔跑，将行进方向上的车辆或是其他障碍物弹开。 通过这种跑酷式的能力，你可以在纽约市的开阔环境中自由的穿梭。独特的伪装能力: 随时随地伪装成任何人，将目标吸使自己拥有与目标一样的外貌，",
-      "platforms": [
-        "PC"
-      ],
-      "pcMinimum": {
-        "os": "Windows® XP (with Service Pack 3) or Windows Vista®",
-        "processor": "Intel® Core™2 Duo 2.6 GHz or AMD Athlon™ 64 X2 4000+ or better",
-        "memory": "Vista 2 GB RAM / XP 1 GB RAM",
-        "graphics": "All NVIDIA® GeForce® 7800 GT 256 MB and better chipsets. All ATI Radeon™ X1800 256 MB and better chipsets DirectX®: Microsoft DirectX 9.0c",
-        "storage": "8GB of free hard drive space Sound: DirectX® 9.0c compliant sound card",
-        "directx": "",
-        "notes": "",
-        "source": "steam"
-      },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/capsule_231x87.jpg?t=1655760765",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/header.jpg?t=1655760765",
-      "isFree": false,
-      "coverCandidates": [
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/10150/library_hero.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/10150/header.jpg",
-        "https://cdn.cloudflare.steamstatic.com/steam/apps/10150/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/capsule_231x87.jpg?t=1655760765"
-      ],
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/0000008853.1920x1080.jpg?t=1655760765",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/0000008854.1920x1080.jpg?t=1655760765",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/0000008855.1920x1080.jpg?t=1655760765",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10150/0000008856.1920x1080.jpg?t=1655760765"
-      ],
-      "storeUrl": "https://store.steampowered.com/app/10150/?l=schinese",
-      "nameSource": "steam",
-      "developerSource": "steam",
-      "publisherSource": "steam",
-      "sourceUrl": "https://byrutgame.org/3240-prototype.html",
-      "sourceVersion": "v Build 19788432 [Новая версия]",
-      "sourceUpdatedAt": "1 октября 2025, 16:42",
-      "descriptionStatus": "ready",
-      "descriptionReviewReason": "",
-      "descriptionParagraphs": [
-        "在原型中，我们扮演亚历克斯·默瑟——一个被某个组织用作实验的人，这个实验使他成为了原型。新的能力和力量可以让你成为地球上的超存在，但你仍然想去爱、去欢愉，并夺回那个实验剥夺了你的记忆。现在，当你急切地寻找通向该组织的道路，以让他们为所做之事付出代价时，除了记忆，没什么能阻止你。要恢复记忆，只能通过巨大的努力。情节建立在主人公身无分文的基础上。他不记得自己在实验之前发生了什么，不知道自己为什么同意参加实验，也不清楚这是否是双方的决定。",
-        "在第一部分中，原型中的许多细节都未被揭示，然而游戏玩法中却很好地融入了现代世界及其现状，亚历克斯必须寻找挑起事端的人。角色拥有几种独特的能力，这些能力也会给他带来困扰。第一种是不断更换武器。你可以自行决定下一场战斗中切换使用哪种武器。这可能是一条巨大的金属链、一把致命的刀或一个带爪的盾牌，子弹打不穿，汽车碾不碎。你还可以自己改变身体的结构：它可以变成无面貌的水生生物形态，也可以变成任何子弹都穿不透的盔甲。",
-        "游戏玩法在跑酷场景中没有让Prototype失望。在屋顶上奔跑——这是游戏行业的过去。在现实世界中，我们会在墙上奔跑，变身成其他人，夺取他们的记忆、问题和钱（这些我们不需要）。你英雄唯一知道的技能是热视能力，找到受感染的角色（他们受到游戏疫情的影响），以及你被爱达荷吸引。",
-        "Prototype——一款开放世界的第三人称动作射击游戏。玩家将控制亚历克斯·默瑟，一个普通人，发现自己拥有超自然技能，可以变身为变异体，在建筑物间奔跑并进行惊人的跳跃。玩家可以自由探索周围的世界，完成支线和主要任务。故事发生在纽约市。地图上将显示所有控制点、敌方基地、附近的敌人和任务。疫情剧情可能随时爆发，到那时人们会开始攻击主角，而他必须战斗并杀死所有感染者。",
-        "Prototype的剧情讲述了人们认为主角是这场疫情的起源，所有军队都在追捕他以便将其杀死。角色无法离开曼哈顿岛，因为它被水环绕，如果他跳入水中，就会立即返回。亚历克斯能够亲手摧毁坦克、炸毁直升机，并在短时间内粉碎数百名敌人。随着梅尔瑟不断前进，他将发现新的能力，这些能力将使战斗变得更加轻松，而他非人的能力也会变得更强。"
-      ],
-      "descriptionSourceUrl": "https://byrutgame.org/3240-prototype.html",
-      "tags": [
-        "动作",
-        "冒险",
-        "游戏库"
-      ],
-      "deckLine": "Radical Entertainment 开发、Activision 发行，2009 年 6 月 12 日 发售的动作作品。",
-      "coverAlt": "Prototype™（Prototype）官方封面图",
-      "reviewReasons": [
-        "pc-recommended"
-      ]
-    },
-    {
       "sourceId": "4129",
       "appid": "1348661",
       "title": "Hearts of Iron 4",
       "url": "https://byrutgame.org/4129-hearts-of-iron-4.html",
-      "downloads": 1497955,
+      "downloads": 1498732,
       "topRank": 27,
       "maxDownloadGb": 5.68,
       "releaseDate": "2021-11-23",
@@ -349,7 +183,7 @@
       "appid": "3595230",
       "title": "Call of Duty: Modern Warfare 2",
       "url": "https://byrutgame.org/2192-call-of-duty-modern-warfare-2.html",
-      "downloads": 1103481,
+      "downloads": 1104484,
       "topRank": 34,
       "maxDownloadGb": 22.86,
       "releaseDate": "2022-10-22",
@@ -433,7 +267,7 @@
       "releaseYear": 2022,
       "criticRating": null,
       "steamRating": 34.7,
-      "steamReviewCount": 8749,
+      "steamReviewCount": 8752,
       "genres": [
         "动作"
       ],
@@ -558,7 +392,7 @@
       "appid": "1245620",
       "title": "Elden Ring",
       "url": "https://byrutgame.org/16609-elden-ring.html",
-      "downloads": 5124415,
+      "downloads": 5125804,
       "topRank": 19,
       "maxDownloadGb": 68.17,
       "releaseDate": "2022-02-24",
@@ -636,7 +470,7 @@
       "releaseYear": 2022,
       "criticRating": 94,
       "steamRating": 90.6,
-      "steamReviewCount": 184088,
+      "steamReviewCount": 184096,
       "genres": [
         "动作",
         "角色扮演"
@@ -764,7 +598,7 @@
       "appid": "1174180",
       "title": "Red Dead Redemption 2",
       "url": "https://byrutgame.org/17-red-dead-redemption-2.html",
-      "downloads": 3765988,
+      "downloads": 3769760,
       "topRank": 7,
       "maxDownloadGb": 108.11,
       "releaseDate": "2019-12-05",
@@ -828,7 +662,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "Rockstar Games",
+      "nameCn": "荒野大镖客：救赎 2(Red Dead Redemption 2)",
       "nameEn": "Red Dead Redemption 2",
       "developer": "Rockstar Games",
       "publisher": "Rockstar Games",
@@ -836,7 +670,7 @@
       "releaseYear": 2019,
       "criticRating": 93,
       "steamRating": 90.6,
-      "steamReviewCount": 246035,
+      "steamReviewCount": 246131,
       "genres": [
         "动作",
         "冒险"
@@ -931,7 +765,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961"
       ],
       "storeUrl": "https://store.steampowered.com/app/1174180/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/17-red-dead-redemption-2.html",
@@ -954,7 +788,7 @@
         "游戏库"
       ],
       "deckLine": "Rockstar Games 开发、Rockstar Games 发行，2019 年 12 月 5 日 发售的动作作品。",
-      "coverAlt": "Rockstar Games（Red Dead Redemption 2）官方封面图",
+      "coverAlt": "荒野大镖客：救赎 2(Red Dead Redemption 2)（Red Dead Redemption 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -962,7 +796,7 @@
       "appid": "271590",
       "title": "Grand Theft Auto 5",
       "url": "https://byrutgame.org/2363-grand-theft-auto-5.html",
-      "downloads": 3322599,
+      "downloads": 3328081,
       "topRank": 3,
       "maxDownloadGb": 120.21,
       "releaseDate": "2015-04-13",
@@ -1044,7 +878,7 @@
       "releaseYear": 2015,
       "criticRating": 96,
       "steamRating": 87.2,
-      "steamReviewCount": 483499,
+      "steamReviewCount": 483521,
       "genres": [
         "动作",
         "冒险"
@@ -1166,7 +1000,7 @@
       "appid": "1593500",
       "title": "God of War (2022)",
       "url": "https://byrutgame.org/4476-god-of-war-2022-pc.html",
-      "downloads": 3026191,
+      "downloads": 3027090,
       "topRank": 98,
       "maxDownloadGb": 26.83,
       "releaseDate": "2022-01-14",
@@ -1243,7 +1077,7 @@
       "releaseYear": 2022,
       "criticRating": 93,
       "steamRating": 88.5,
-      "steamReviewCount": 13036,
+      "steamReviewCount": 13037,
       "genres": [
         "动作",
         "冒险",
@@ -1382,7 +1216,7 @@
       "appid": "1551360",
       "title": "Forza Horizon 5",
       "url": "https://byrutgame.org/11763-forza-horizon-5.html",
-      "downloads": 2930805,
+      "downloads": 2931543,
       "topRank": 89,
       "maxDownloadGb": 176.68,
       "releaseDate": "2021-11-08",
@@ -1465,7 +1299,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 86.6,
-      "steamReviewCount": 67097,
+      "steamReviewCount": 67118,
       "genres": [
         "动作",
         "冒险",
@@ -1601,8 +1435,8 @@
       "appid": "534380",
       "title": "Dying Light 2: Stay Human",
       "url": "https://byrutgame.org/2566-dying-light-2-stay-human.html",
-      "downloads": 2677878,
-      "topRank": 144,
+      "downloads": 2678522,
+      "topRank": 145,
       "maxDownloadGb": 121.29,
       "releaseDate": "2022-02-03",
       "detailError": "",
@@ -1615,7 +1449,7 @@
         "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 144 名）"
+        "进入来源站 TOP 250（第 145 名）"
       ],
       "year": 2022,
       "sizeText": "121.29 ГБ",
@@ -1680,7 +1514,7 @@
       "releaseYear": 2022,
       "criticRating": null,
       "steamRating": 68.8,
-      "steamReviewCount": 26623,
+      "steamReviewCount": 26631,
       "genres": [
         "动作",
         "冒险",
@@ -1772,20 +1606,20 @@
         "notes": "",
         "source": "steam"
       },
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1796660655",
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header_schinese.jpg?t=1796660655",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1796909649",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header_schinese.jpg?t=1796909649",
       "isFree": false,
       "coverCandidates": [
         "https://cdn.cloudflare.steamstatic.com/steam/apps/534380/library_hero.jpg",
         "https://cdn.cloudflare.steamstatic.com/steam/apps/534380/header.jpg",
         "https://cdn.cloudflare.steamstatic.com/steam/apps/534380/capsule_616x353.jpg",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1796660655"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1796909649"
       ],
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_df6aeb006060f7b26439f4bc7bee8b9e96c80e02.1920x1080.jpg?t=1796660655",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_9ba79964c3878648a1469d263df7fb17fc3d521c.1920x1080.jpg?t=1796660655",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_d7906b3946d4857d28c159e7a1555a003a4426f8.1920x1080.jpg?t=1796660655",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_6b8d4cc1f7d657745cfd7aab941d3be0067dec00.1920x1080.jpg?t=1796660655"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_df6aeb006060f7b26439f4bc7bee8b9e96c80e02.1920x1080.jpg?t=1796909649",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_9ba79964c3878648a1469d263df7fb17fc3d521c.1920x1080.jpg?t=1796909649",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_d7906b3946d4857d28c159e7a1555a003a4426f8.1920x1080.jpg?t=1796909649",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/ss_6b8d4cc1f7d657745cfd7aab941d3be0067dec00.1920x1080.jpg?t=1796909649"
       ],
       "storeUrl": "https://store.steampowered.com/app/534380/?l=schinese",
       "nameSource": "steam",
@@ -1817,7 +1651,7 @@
       "appid": "1817070",
       "title": "Marvel's Spider-Man Remastered",
       "url": "https://byrutgame.org/25527-marvels-spider-man-remastered-pc.html",
-      "downloads": 2646552,
+      "downloads": 2647577,
       "topRank": 52,
       "maxDownloadGb": 78.9,
       "releaseDate": "2022-08-12",
@@ -1898,7 +1732,7 @@
       "releaseYear": 2022,
       "criticRating": null,
       "steamRating": 90.1,
-      "steamReviewCount": 7697,
+      "steamReviewCount": 7699,
       "genres": [
         "动作",
         "冒险",
@@ -2047,7 +1881,7 @@
       "appid": "1222670",
       "title": "Симс 4",
       "url": "https://byrutgame.org/608-sims-4.html",
-      "downloads": 2264488,
+      "downloads": 2264953,
       "topRank": 170,
       "maxDownloadGb": 79.03,
       "releaseDate": "2020-06-18",
@@ -2116,7 +1950,7 @@
       "releaseYear": 2020,
       "criticRating": null,
       "steamRating": 72.6,
-      "steamReviewCount": 16849,
+      "steamReviewCount": 16850,
       "genres": [
         "冒险",
         "休闲",
@@ -2238,7 +2072,7 @@
       "appid": "261550",
       "title": "Mount and Blade 2: Bannerlord",
       "url": "https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html",
-      "downloads": 2172211,
+      "downloads": 2173643,
       "topRank": 37,
       "maxDownloadGb": 90,
       "releaseDate": "2022-10-25",
@@ -2318,7 +2152,7 @@
       "releaseYear": 2022,
       "criticRating": 77,
       "steamRating": 86,
-      "steamReviewCount": 44337,
+      "steamReviewCount": 44341,
       "genres": [
         "动作",
         "独立",
@@ -2445,7 +2279,7 @@
       "appid": "292030",
       "title": "The Witcher 3: Wild Hunt - Remastered",
       "url": "https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html",
-      "downloads": 2148135,
+      "downloads": 2150389,
       "topRank": 18,
       "maxDownloadGb": 97.37,
       "releaseDate": "2015-05-18",
@@ -2535,7 +2369,7 @@
       "releaseYear": 2015,
       "criticRating": 93,
       "steamRating": 94.8,
-      "steamReviewCount": 195548,
+      "steamReviewCount": 195560,
       "genres": [
         "角色扮演"
       ],
@@ -2678,7 +2512,7 @@
       "appid": "227300",
       "title": "Euro Truck Simulator 2",
       "url": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
-      "downloads": 1995103,
+      "downloads": 1996767,
       "topRank": 13,
       "maxDownloadGb": 38.88,
       "releaseDate": "2012-10-12",
@@ -2753,7 +2587,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "欧洲卡车模拟2",
+      "nameCn": "SCS Software",
       "nameEn": "Euro Truck Simulator 2",
       "developer": "SCS Software",
       "publisher": "SCS Software",
@@ -2761,7 +2595,7 @@
       "releaseYear": 2012,
       "criticRating": 79,
       "steamRating": 96,
-      "steamReviewCount": 53399,
+      "steamReviewCount": 53403,
       "genres": [
         "独立",
         "模拟"
@@ -2878,7 +2712,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/a944c7f801629bfa0cfb91fa7b23b4ff95e11753/ss_a944c7f801629bfa0cfb91fa7b23b4ff95e11753.1920x1080.jpg?t=1796640432"
       ],
       "storeUrl": "https://store.steampowered.com/app/227300/?l=schinese",
-      "nameSource": "translator",
+      "nameSource": "wiki",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/2392-euro-truck-simulator-2.html",
@@ -2898,7 +2732,7 @@
         "游戏库"
       ],
       "deckLine": "SCS Software 开发、SCS Software 发行，2012 年 10 月 12 日 发售的独立作品。",
-      "coverAlt": "欧洲卡车模拟2（Euro Truck Simulator 2）官方封面图",
+      "coverAlt": "SCS Software（Euro Truck Simulator 2）官方封面图",
       "reviewReasons": []
     },
     {
@@ -2906,7 +2740,7 @@
       "appid": "2369390",
       "title": "Far Cry 6",
       "url": "https://byrutgame.org/16598-far-kraj-6.html",
-      "downloads": 1992189,
+      "downloads": 1993135,
       "topRank": 105,
       "maxDownloadGb": 45.91,
       "releaseDate": "2023-05-11",
@@ -2973,7 +2807,7 @@
       "releaseYear": 2023,
       "criticRating": null,
       "steamRating": 65.8,
-      "steamReviewCount": 4461,
+      "steamReviewCount": 4464,
       "genres": [
         "动作",
         "冒险"
@@ -3099,7 +2933,7 @@
       "appid": "976310",
       "title": "Mortal Kombat 11: Ultimate Edition",
       "url": "https://byrutgame.org/4106-mortal-kombat-11-ultimate-edition.html",
-      "downloads": 1843640,
+      "downloads": 1844032,
       "topRank": 178,
       "maxDownloadGb": 69.53,
       "releaseDate": "2019-04-23",
@@ -3273,8 +3107,8 @@
       "appid": "412020",
       "title": "Metro Exodus: Gold Edition",
       "url": "https://byrutgame.org/467-metro-exodus-gold-edition.html",
-      "downloads": 1745743,
-      "topRank": 99,
+      "downloads": 1746718,
+      "topRank": 97,
       "maxDownloadGb": 98.54,
       "releaseDate": "2020-02-14",
       "detailError": "",
@@ -3287,7 +3121,7 @@
         "top-250"
       ],
       "reasons": [
-        "进入来源站 TOP 250（第 99 名）"
+        "进入来源站 TOP 250（第 97 名）"
       ],
       "year": 2019,
       "sizeText": "98.54 ГБ",
@@ -3353,7 +3187,7 @@
       "releaseYear": 2020,
       "criticRating": 85,
       "steamRating": 84.8,
-      "steamReviewCount": 21586,
+      "steamReviewCount": 21589,
       "genres": [
         "动作"
       ],
@@ -3481,7 +3315,7 @@
       "appid": "1643320",
       "title": "STALKER 2: Heart of Chornobyl",
       "url": "https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html",
-      "downloads": 1694009,
+      "downloads": 1699168,
       "topRank": 6,
       "maxDownloadGb": 201.87,
       "releaseDate": "2024-11-20",
@@ -3563,7 +3397,7 @@
       "releaseYear": 2024,
       "criticRating": null,
       "steamRating": 52.4,
-      "steamReviewCount": 4294,
+      "steamReviewCount": 4296,
       "genres": [
         "动作",
         "冒险",
@@ -3705,7 +3539,7 @@
       "appid": "1465360",
       "title": "SnowRunner",
       "url": "https://byrutgame.org/6949-snowrunner.html",
-      "downloads": 1537100,
+      "downloads": 1538183,
       "topRank": 41,
       "maxDownloadGb": 70.85,
       "releaseDate": "2021-05-17",
@@ -3772,7 +3606,7 @@
         "earlyAccess": false,
         "unofficialPort": false
       },
-      "nameCn": "網路爆紅列表",
+      "nameCn": "雪地奔驰",
       "nameEn": "SnowRunner",
       "developer": "Saber Interactive",
       "publisher": "Focus Entertainment",
@@ -3780,7 +3614,7 @@
       "releaseYear": 2021,
       "criticRating": null,
       "steamRating": 84.1,
-      "steamReviewCount": 3006,
+      "steamReviewCount": 3007,
       "genres": [
         "冒险",
         "模拟"
@@ -3862,7 +3696,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1465360/ss_b1bb888101b715fa25f730741ab044afb4858ce6.1920x1080.jpg?t=1792504894"
       ],
       "storeUrl": "https://store.steampowered.com/app/1465360/?l=schinese",
-      "nameSource": "wiki",
+      "nameSource": "translator",
       "developerSource": "steam",
       "publisherSource": "steam",
       "sourceUrl": "https://byrutgame.org/6949-snowrunner.html",
@@ -3882,7 +3716,7 @@
         "游戏库"
       ],
       "deckLine": "Saber Interactive 开发、Focus Entertainment 发行，2021 年 5 月 17 日 发售的冒险作品。",
-      "coverAlt": "網路爆紅列表（SnowRunner）官方封面图",
+      "coverAlt": "雪地奔驰（SnowRunner）官方封面图",
       "reviewReasons": []
     },
     {
@@ -3890,7 +3724,7 @@
       "appid": "12210",
       "title": "GTA 4",
       "url": "https://byrutgame.org/6177-gta-4.html",
-      "downloads": 1435057,
+      "downloads": 1437508,
       "topRank": 8,
       "maxDownloadGb": 22.43,
       "releaseDate": "2020-03-24",
@@ -3974,7 +3808,7 @@
       "releaseYear": 2020,
       "criticRating": 90,
       "steamRating": 79.8,
-      "steamReviewCount": 15175,
+      "steamReviewCount": 15178,
       "genres": [
         "动作",
         "冒险"
@@ -4051,6 +3885,401 @@
         "pc-minimum",
         "pc-recommended"
       ]
+    },
+    {
+      "sourceId": "14439",
+      "appid": "1222670",
+      "title": "The Sims 4",
+      "url": "https://byrutgame.org/14439-the-sims-4.html",
+      "downloads": 1424328,
+      "topRank": 10,
+      "maxDownloadGb": 79.03,
+      "releaseDate": "2020-06-18",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 10 名）"
+      ],
+      "year": 2020,
+      "sizeText": "79.03 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-poster.webp",
+      "detail": {
+        "title": "The Sims 4",
+        "url": "https://byrutgame.org/14439-the-sims-4.html",
+        "sourceVersion": "v 1.130.60.1030 + DLC - Deluxe Edition [Новая версия]",
+        "sourceUpdatedAt": "8 декабря 2026, 20:03",
+        "developer": "Maxis",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-poster.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/the-sims-4-scr5.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-poster.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-scr5.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/the-sims-4-logo.webp",
+        "descriptionParagraphs": [
+          "The Sims 4 со всеми вышедшими дополнениями и обновлениями - это симулятор жизни, полная версия которого включает в себя официальные комплекты и наборы для 32-х и 64-х версий Windows. Игровой процесс Симс 4 нелинеен и не содержит четкого сюжета. Игроки создают своего персонажа, задавая не только параметры внешности, но и характеристики, такие как повадки, скиллы, характер и т.п.",
+          "Вместе с героем необходимо проживать будни, всецело принимая участие в его жизни. В The Sims 4 очень важно вовремя питаться, спать, справлять нужду, ходить на работу, развлекаться, развивать творческие навыки, повышать квалификацию на работе и т.д. Большое значение для симов имеет коммуникация. Знакомясь с другими персонажами, можно заводить дружбу, враждовать или же связать героев узами брака. У героев рождаются дети. Можно выстраивать целые поколения и генеалогические древа персонажей. Доступен обширный редактор строительства. Купив участок, позволяется построить дом с нуля. Редактор содержит огромное количество стройматериалов, мебели, техники, аксессуаров и многое другое. Каждый способен построить дом своей мечты. Зарабатывая деньги, необходимо вкладывать их в строительство дома или покупку более дорогих предметов. Единственное ограничение в строительстве - фантазия игрока.",
+          "Самые популярные дополнения уже доступны, среди них:",
+          "Нарядные нитки - добавлено хобби в виде вязания, а также появились новые предметы, такие как корзина с пряжей, кресло-качалка и интернет-магазин \"Продавито\";",
+          "Снежные просторы - включен горнолыжный курорт Коморэби, где можно кататься на санках, лыжах, сноуборде и заниматься скалолазанием;",
+          "Паранормальное - пакет дополнений, в котором герои сталкиваются с духами и призраками, а также добавляется возможность стать экзорцистом;",
+          "Ни пылинки - комплект, вводящий в игру пылесосы и различные приборы для уборки и чистки пыли;",
+          "Сельская кухня - аддон, добавляющий новые тумбы, столешницы, шкафчики и кухонные предметы;",
+          "Наряды из прошлого - комплекты одежды из 90-х, погружающие в прошлую эпоху широких штанов и спортивных костюмов.",
+          "Представлено одно сюжетное дополнение - Star Wars: Journey to Batuu. Этот кроссовер-пак позволяет окунуться в историю противостояния Первого ордена и Отряда сопротивления. Симс 4 Звездные Войны путешествие на Батуу познакомит как с новыми героями, так и уже знакомыми персонажами, среди которых Кайло Рен, Рэй, Финн, Хондо Онака и другими. Сюжет вращается вокруг кибер-кристаллов, которые необходимо отыскать главным героям. Игроки в роли джедая должны вступить в схватку с могущественными ситхами, чтобы противостоять силам зла и не дать им захватить всю галактику."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/14439-the-sims-4.html",
+        "downloadSizes": [
+          "79.03 ГБ",
+          "44.28 ГБ",
+          "29.51 ГБ",
+          "93.48 ГБ",
+          "79.06 ГБ"
+        ],
+        "releaseText": "18 июня 2020",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "The Sims™ 4",
+      "nameEn": "The Sims 4",
+      "developer": "Maxis",
+      "publisher": "Electronic Arts",
+      "releaseText": "2020 年 6 月 18 日",
+      "releaseYear": 2020,
+      "criticRating": null,
+      "steamRating": 72.6,
+      "steamReviewCount": 16850,
+      "genres": [
+        "冒险",
+        "休闲",
+        "模拟",
+        "免费开玩"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "丹麦语",
+          "荷兰语",
+          "日语",
+          "挪威语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "瑞典语",
+          "芬兰语",
+          "繁体中文",
+          "简体中文",
+          "韩语"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "捷克语",
+          "丹麦语",
+          "荷兰语",
+          "日语",
+          "挪威语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "瑞典语",
+          "芬兰语",
+          "繁体中文",
+          "简体中文",
+          "韩语"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "在一个无拘无束的虚拟世界中，享受创造和控制人生的奇妙力量。 得到力量和自由，享受快乐，游戏人生！",
+      "platforms": [
+        "PC"
+      ],
+      "pcMinimum": {
+        "os": "需要 64 位。Windows 10",
+        "processor": "3.3 GHz Intel Core i3-3220（2 核、4 线程）、AMD Ryzen 3 1200 3.1 GHz （4 核）或更高版本",
+        "memory": "4 GB RAM",
+        "graphics": "128 MB 显存且支持 Pixel Shader 3.0。支持的显卡：NVIDIA GeForce 6600 或更高版本，ATI Radeon X1300 或更高版本，Intel GMA X4500 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接",
+        "storage": "需要 26 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "64 位 Windows 10",
+        "processor": "Intel core i5（4 核），AMD Ryzen 5 或更高版本",
+        "memory": "8 GB RAM",
+        "graphics": "1 GB 显存、NVIDIA GTX 650、AMD Radeon HD 7750 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接",
+        "storage": "需要 51 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_231x87.jpg?t=1796320862",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
+      "isFree": true,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/capsule_231x87.jpg?t=1796320862"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_537683e5e29c2d6d02c64aa7321dcb26166f7d82.1920x1080.jpg?t=1796320862",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_2fc938d99a1e87893852cb2d2113478190607941.1920x1080.jpg?t=1796320862",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_b447d6436d2d00cd5e7c170e509b2246dfc879e8.1920x1080.jpg?t=1796320862",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/ss_e1f0ce3ca2c9a538e382cc8b040944fe05af4bb2.1920x1080.jpg?t=1796320862"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1222670/?l=schinese",
+      "nameSource": "steam",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/14439-the-sims-4.html",
+      "sourceVersion": "v 1.130.60.1030 + DLC - Deluxe Edition [Новая версия]",
+      "sourceUpdatedAt": "8 декабря 2026, 20:03",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "模拟人生 4包含所有已发布的添加内容和更新，是一款生活模拟器，其完整版包括适用于 32 位和 64 位 Windows 版本的官方捆绑包和包。 模拟人生 4的游戏玩法是非线性的，不包含清晰的情节。玩家创建自己的角色，不仅设置外观参数，还设置特征，例如习惯、技能、性格等。",
+        "你需要和英雄一起过日常生活，充分参与他的生活。在模拟人生4中，按时吃饭、睡觉、解便、上班、玩乐、培养创造性技能、提高工作技能等非常重要。沟通对西姆斯来说很重要。通过认识其他角色，你可以与角色交朋友，吵架，或者缔结婚姻。英雄有孩子。您可以构建整个世代和人物家谱。提供了广泛的构造编辑器。购买一块土地后，您可以从头开始建造一座房子。该编辑器包含大量的建筑材料、家具、设备、配件等等。每个人都有能力建造自己的梦想家园。当你赚钱时，你需要将其投资于建造房屋或购买更昂贵的物品。构建的唯一限制是玩家的想象力。",
+        "最流行的附加组件已经可用，包括：",
+        "考究的线 - 增加了编织形式的爱好，并且还出现了新的物品，例如一篮子纱线、一把摇椅和 Prodavito 在线商店；",
+        "白雪皑皑——包括 Komorebi 滑雪胜地，您可以在那里玩雪橇、滑雪、单板滑雪和攀岩；",
+        "超自然现象 - 一个附加包，英雄们会遇到灵魂和鬼魂，并且还增加了成为驱魔师的机会；",
+        "一尘不染——游戏中引入了吸尘器以及各种清洁、清理灰尘的装置的套装；",
+        "乡村厨房 - 添加新橱柜、台面、橱柜和厨房用品的插件；",
+        "过去的服装 - 90 年代的衣服，一头扎进过去的宽裤和运动服时代。",
+        "新增了一个故事 - 星球大战：巴图之旅。这个联动包让您深入了解第一秩序和抵抗小队之间的对抗历史。 模拟人生 4星球大战巴图之旅将向您介绍新英雄和已经熟悉的角色，包括凯洛·伦、雷伊、芬恩、洪多·奥纳卡等。剧情围绕主角需要找到的凯伯水晶展开。玩家扮演绝地武士的角色，必须与强大的西斯对抗，对抗邪恶势力并阻止他们占领整个银河系。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/14439-the-sims-4.html",
+      "tags": [
+        "冒险",
+        "休闲",
+        "模拟",
+        "游戏库"
+      ],
+      "deckLine": "Maxis 开发、Electronic Arts 发行，2020 年 6 月 18 日 发售的冒险作品。",
+      "coverAlt": "The Sims™ 4（The Sims 4）官方封面图",
+      "reviewReasons": []
+    },
+    {
+      "sourceId": "7848",
+      "appid": "1332010",
+      "title": "Stray",
+      "url": "https://byrutgame.org/7848-stray.html",
+      "downloads": 1420249,
+      "topRank": 215,
+      "maxDownloadGb": 4.57,
+      "releaseDate": "2022-07-19",
+      "detailError": "",
+      "isConfirmed3A": false,
+      "confirmation": null,
+      "decision": "candidate",
+      "needsReview": false,
+      "priority": 1,
+      "reasonCodes": [
+        "top-250"
+      ],
+      "reasons": [
+        "进入来源站 TOP 250（第 215 名）"
+      ],
+      "year": 2022,
+      "sizeText": "4.57 ГБ",
+      "cover": "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+      "detail": {
+        "title": "Stray",
+        "url": "https://byrutgame.org/7848-stray.html",
+        "sourceVersion": "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]",
+        "sourceUpdatedAt": "16 августа 2023, 15:54",
+        "developer": "BlueTwelve Studio",
+        "publisher": "",
+        "images": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/thumbs/stray-scr8.webp"
+        ],
+        "cover": "https://img.byrutgame.org/uploads/posts/2026-09/73a7edc499_stray.webp",
+        "screenshots": [
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr1.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr2.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr3.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr4.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr5.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr6.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr7.webp",
+          "https://img.byrutgame.org/uploads/posts/2026-09/stray-scr8.webp"
+        ],
+        "logo": "https://img.byrutgame.org/uploads/posts/2026-09/stray-logo.webp",
+        "descriptionParagraphs": [
+          "Stray переносит игрока в далекое будущее, мир киберпанка. История рассказывает о приключениях потерявшегося кота, который ищет дорогу домой. Бродячее животное очутилось в городе-крепости Коулун, из которого не просто найти выход. Здесь давно не живут люди, и улицы заполнены роботами. Узнайте секреты давно покинутого поселения. Подружитесь с летающим дроном B12, который станет верным спутником и помощников в странствиях.",
+          "Вы станете исследовать город в кошачьем обличье, которое значительно повлияет на игровой процесс. Небольшой зверек может быть незаметным и проворным, чтобы избежать нежелательных встреч с опасными обитателями трущоб. Если нужно обратить внимание на себя, достаточно громко и протяжно мяукать, и тогда перед усатым путешественником откроют дверь.",
+          "Персонаж побывает в таких местах, куда проблематично добраться человеку. Прячьтесь под машинами, проникайте в подвалы, гуляйте по заборам и грациозно балансируйте на карнизах. Путешествуйте по улицам, которые завалены мусором и освещены неоновыми вывесками. Если взобраться повыше, откроется отличный вид на действия роботов, суетящихся внизу."
+        ],
+        "descriptionError": "",
+        "descriptionSourceUrl": "https://byrutgame.org/7848-stray.html",
+        "downloadSizes": [
+          "4.57 ГБ",
+          "6.2 ГБ",
+          "4.68 ГБ",
+          "5.9 ГБ"
+        ],
+        "releaseText": "19 июля 2022",
+        "earlyAccess": false,
+        "unofficialPort": false
+      },
+      "nameCn": "迷途",
+      "nameEn": "Stray",
+      "developer": "BlueTwelve Studio",
+      "publisher": "Annapurna Interactive",
+      "releaseText": "2022 年 7 月 19 日",
+      "releaseYear": 2022,
+      "criticRating": 82,
+      "steamRating": 93.7,
+      "steamReviewCount": 14199,
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "languages": {
+        "interface": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "土耳其语",
+          "荷兰语",
+          "葡萄牙语 - 葡萄牙"
+        ],
+        "interfaceSource": "steam",
+        "audio": [],
+        "audioSource": "steam",
+        "subtitles": [
+          "英语",
+          "法语",
+          "意大利语",
+          "德语",
+          "西班牙语 - 西班牙",
+          "日语",
+          "韩语",
+          "波兰语",
+          "葡萄牙语 - 巴西",
+          "俄语",
+          "简体中文",
+          "西班牙语 - 拉丁美洲",
+          "繁体中文",
+          "土耳其语",
+          "荷兰语",
+          "葡萄牙语 - 葡萄牙"
+        ],
+        "subtitlesSource": "steam"
+      },
+      "shortDescription": "一只孤身离群的流浪猫迷失在了一座被遗忘的网络城市里，它必须解开一个古老的谜团才能逃离出去，找到回家的路。",
+      "platforms": [
+        "PC",
+        "macOS"
+      ],
+      "pcMinimum": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-2300 | AMD FX-6350",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB DirectX 版本: 12",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "pcRecommended": {
+        "os": "Windows 10",
+        "processor": "Intel Core i5-8400 | AMD Ryzen 5 2600",
+        "memory": "8 GB RAM",
+        "graphics": "NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB DirectX 版本: 12",
+        "storage": "需要 10 GB 可用空间",
+        "directx": "",
+        "notes": "",
+        "source": "steam"
+      },
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/01489897d641b7f2e734a436dfabdd74afd4c677/capsule_231x87.jpg?t=1785424330",
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
+      "isFree": false,
+      "coverCandidates": [
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/library_hero.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg",
+        "https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/capsule_616x353.jpg",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/01489897d641b7f2e734a436dfabdd74afd4c677/capsule_231x87.jpg?t=1785424330"
+      ],
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_88e209a90c2039fa76bca6fa08c641365be38d50.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_e8f0cbd5efdba352e89c4cfcee3fe991a1e1be8a.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_2221af260c64362fdc835a9dca65f6f1d1192b25.1920x1080.jpg?t=1785424330",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/ss_3fdd04a5418293864bf82d33c75f833121e63804.1920x1080.jpg?t=1785424330"
+      ],
+      "storeUrl": "https://store.steampowered.com/app/1332010/?l=schinese",
+      "nameSource": "translator",
+      "developerSource": "steam",
+      "publisherSource": "steam",
+      "sourceUrl": "https://byrutgame.org/7848-stray.html",
+      "sourceVersion": "v 1.5#368 Revision 26632 (Patch 4) [Новая версия]",
+      "sourceUpdatedAt": "16 августа 2023, 15:54",
+      "descriptionStatus": "ready",
+      "descriptionReviewReason": "",
+      "descriptionParagraphs": [
+        "流浪（Stray）将玩家带入遥远的未来，一个赛博朋克的世界。故事讲述了一只迷路的小猫寻找回家的路的冒险经历。这只流浪猫来到了九龙城寨，而要从这里找到出路并不容易。这里很久没有人类居住，街道上到处都是机器人。揭开这座早已被遗弃的城市的秘密。与飞行无人机B12成为朋友，它将成为您旅途中的忠实伴侣和助手。",
+        "您将以猫的形态探索这座城市，这将对游戏过程产生重大影响。小动物可以悄无声息、灵活敏捷，从而避免与贫民窟中危险的居民发生不必要的遭遇。如果需要引起别人的注意，只需大声且绵长地喵喵叫，那么就会有人为这位胡须旅行者打开大门。",
+        "角色将去到一些人难以到达的地方。躲在汽车下面，潜入地下室，在围栏上行走，在檐口上优雅地保持平衡。穿行在垃圾成堆、霓虹灯闪烁的街道上。如果爬得更高一些，就可以很好地观察到下面忙碌的机器人。"
+      ],
+      "descriptionSourceUrl": "https://byrutgame.org/7848-stray.html",
+      "tags": [
+        "冒险",
+        "独立",
+        "游戏库"
+      ],
+      "deckLine": "BlueTwelve Studio 开发、Annapurna Interactive 发行，2022 年 7 月 19 日 发售的冒险作品。",
+      "coverAlt": "迷途（Stray）官方封面图",
+      "reviewReasons": []
     }
   ],
   "games": {
@@ -4150,13 +4379,14 @@
       "postedAt": "2026-12-10",
       "updatedAt": "2026-12-10",
       "file": "site/src/content/articles/game-prototype.md",
-      "sourceId": "3240"
+      "sourceId": "3240",
+      "appid": "10150"
     },
     "12210": {
       "slug": "game-gta-4",
-      "hash": "6acae75074a7bf1014225324e2a1867673755de2e15b7cc1d1a988421fce95f9",
+      "hash": "1e82349c5dca62da71bd6449e6290001df1c9d80713e72571eae40320708f5c2",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-gta-4.md",
       "sourceId": "6177"
     },
@@ -4315,9 +4545,9 @@
     },
     "227300": {
       "slug": "game-euro-truck-simulator-2",
-      "hash": "0ba0b6261efddfb9b3cd2ed39b407e5aad430cf3bc6d647f6646b2dbf579a333",
+      "hash": "c99771b398dacba4e65f608bfb2e35e19bb351529afe69586b5704d304134b46",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-euro-truck-simulator-2.md",
       "sourceId": "2392"
     },
@@ -4368,9 +4598,9 @@
     },
     "261550": {
       "slug": "game-mount-and-blade-2-bannerlord",
-      "hash": "2895371388822238a0dfe137d27a722ea41629052907a7208ee14488559a11d5",
+      "hash": "8f4d09f8834d89742e1b0fee59b8272dddce757b88d19425809b362ee7ac15d6",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-mount-and-blade-2-bannerlord.md",
       "sourceId": "6157"
     },
@@ -4403,9 +4633,9 @@
     },
     "271590": {
       "slug": "game-grand-theft-auto-5",
-      "hash": "dc85c95d6ac26071fa20548de5abf75238b7cc5cf1165c8479fe9029ff0f9a55",
+      "hash": "8e681908cb6e9cefbf5da01db69cb096f7f787b490dee8a0c8c804beee9ea921",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-grand-theft-auto-5.md",
       "sourceId": "2363"
     },
@@ -4465,9 +4695,9 @@
     },
     "292030": {
       "slug": "game-the-witcher-3-wild-hunt-remastered",
-      "hash": "f2a20e412ccddc20e9d5eef4fa71d72665e82a946ea54291774703786b1c7c44",
+      "hash": "fee1fd406214223aaa5fda37202a37f61fe93e3a9c881a816d3ea415d7970df7",
       "postedAt": "2026-11-28",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-the-witcher-3-wild-hunt-remastered.md",
       "sourceId": "4483"
     },
@@ -4599,9 +4829,9 @@
     },
     "412020": {
       "slug": "game-metro-exodus-gold-edition",
-      "hash": "879a6123df377ae454600bd83accd28c61b4095851916afd7928201d347d4b2a",
+      "hash": "975744ec69147d1443ea93ef72ddc863cfacb46bd8ad0deaca8c3d6b66931fd1",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-metro-exodus-gold-edition.md",
       "sourceId": "467"
     },
@@ -4724,9 +4954,9 @@
     },
     "534380": {
       "slug": "game-dying-light-2-stay-human",
-      "hash": "caf7d2214799d3f530bc5cc33ed947119d8104b2e868e66f68e16724769073b1",
+      "hash": "15249cae417d1b8b7d1e70826960d63d8ab6572b80a97998ca79de4f1df8acbb",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-dying-light-2-stay-human.md",
       "sourceId": "2566"
     },
@@ -4867,9 +5097,9 @@
     },
     "976310": {
       "slug": "game-mortal-kombat-11-ultimate-edition",
-      "hash": "78d0aad8bafdf3e615587b01d12ed341eae06a81366dd4d10e4ceb654320cbfd",
+      "hash": "676dabdc77cb9c1b5b501dc289f6b4a24f003ed05b98215877848013206eaafd",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-mortal-kombat-11-ultimate-edition.md",
       "sourceId": "4106"
     },
@@ -4956,9 +5186,9 @@
     },
     "1174180": {
       "slug": "game-red-dead-redemption-2",
-      "hash": "e455d6a52f8823ee17d3480641cd81a75fea3c7d74f4b29052cd81ec3708940a",
+      "hash": "6c6394a798072300712d6e8bb8653fff2ae7454570033026ad2e2b9b49e0c83c",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-red-dead-redemption-2.md",
       "sourceId": "17"
     },
@@ -4991,9 +5221,9 @@
     },
     "1222670": {
       "slug": "game-4",
-      "hash": "937c2293a5142932e027c4f3c7759969dce547cdd6f58b5eee5a9b4696d33e57",
+      "hash": "ed091d6175dc657782ab48cc5a3de90b592f28f657f21713791df82c2c820e6e",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-4.md",
       "sourceId": "608"
     },
@@ -5017,9 +5247,9 @@
     },
     "1245620": {
       "slug": "game-elden-ring",
-      "hash": "d800ef7dba7e7fc57fa1af05a4ffe718b560c7a97e945389cfd19092b7030ba5",
+      "hash": "9f639ac6e91feb8ce91f70b3406375ed4272ee96b68e475bcaafb8ed42dbb4f0",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-elden-ring.md",
       "sourceId": "16609"
     },
@@ -5070,18 +5300,17 @@
     },
     "1332010": {
       "slug": "game-stray",
-      "hash": "bfbf7e5ae0b6035604c6d30822f2dc4ffa1e4d84880de7a104d881c708792fc9",
+      "hash": "7a9f18474dc3eef1ad1870f5db683d7c1ab04cc8232545cd74419e5bae33df28",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-stray.md",
-      "sourceId": "7848",
-      "appid": "1332010"
+      "sourceId": "7848"
     },
     "1348661": {
       "slug": "game-hearts-of-iron-4",
-      "hash": "59a36a384dccd4692d40bcc11d4d1aefb6566e092415b61da4e2fe1c5090a3d2",
+      "hash": "dcc6d7eed612b2866ebe2ae9f792714c14b5f0cd9b10bd6419425c2f06a5f8e7",
       "postedAt": "2026-12-08",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-hearts-of-iron-4.md",
       "sourceId": "4129"
     },
@@ -5096,17 +5325,17 @@
     },
     "1465360": {
       "slug": "game-snowrunner",
-      "hash": "fd63fd78e24727d1d17dbf5f1836b8c990ba6fd5d2f2a43d440c337fc07771c6",
+      "hash": "c23bb56fb6c11111e8a9430c008048963704d7aaf95c1124b31814e7eeba5d61",
       "postedAt": "2026-12-03",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-snowrunner.md",
       "sourceId": "6949"
     },
     "1551360": {
       "slug": "game-forza-horizon-5",
-      "hash": "361691455630d8a56f5cc97b0c3d6cee84f8c5cfcf92465656de69cdab519f4e",
+      "hash": "763189f487bcef91de9febe43ac2193c23dd0e06699f8b1b08040170202e5a7a",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-forza-horizon-5.md",
       "sourceId": "11763"
     },
@@ -5121,9 +5350,9 @@
     },
     "1593500": {
       "slug": "game-god-of-war-2022",
-      "hash": "94fb63d3004543ccbeb7c82e033828405b200d8ba6da0aa30ef46a14c0ba7b5d",
+      "hash": "5d13bda062b14041dec059b67792bba1fffe054d8d3d0057cbed721b0d0820a3",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-god-of-war-2022.md",
       "sourceId": "4476"
     },
@@ -5138,9 +5367,9 @@
     },
     "1643320": {
       "slug": "game-stalker-2-heart-of-chornobyl",
-      "hash": "13238496cdb47d708005b5e8333585e5d1d7d72a34650e36ba7e08752a3d9fea",
+      "hash": "b7dddf6a31c46b463794cc8da49b4a588960dddbcd04b96944f4d3e1140fb69b",
       "postedAt": "2026-12-01",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-stalker-2-heart-of-chornobyl.md",
       "sourceId": "9692"
     },
@@ -5182,9 +5411,9 @@
     },
     "1817070": {
       "slug": "game-marvels-spider-man-remastered",
-      "hash": "3884e2df1edcb033a7aa11c5fdf85482e2364854d4ec5c301c507654bb2d7878",
+      "hash": "35c2876f70a4445b909673833538cc155fdaedaad24fa68292b7d91102a84434",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-marvels-spider-man-remastered.md",
       "sourceId": "25527"
     },
@@ -5325,9 +5554,9 @@
     },
     "2369390": {
       "slug": "game-far-cry-6",
-      "hash": "e81fb46f4dc6760835a94954190fb988d2dddf28eb3dc6db6611c08e7ea3be7e",
+      "hash": "e5fa7dd52d12b20cc3051501085d19643f2f72dd7f2d56cbd7e211a489e7d876",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-far-cry-6.md",
       "sourceId": "16598"
     },
@@ -5468,9 +5697,9 @@
     },
     "3595230": {
       "slug": "game-call-of-duty-modern-warfare-2",
-      "hash": "5e922e36fe176b0995af9ebd8b52432522e05fc8d914f3cebe1726857158c5ab",
+      "hash": "a9f44452c324556ac0eb47c0e14b2ea08cd112f7925b0138c5ef6bd55b4ae699",
       "postedAt": "2026-12-07",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "file": "site/src/content/articles/game-call-of-duty-modern-warfare-2.md",
       "sourceId": "2192"
     },

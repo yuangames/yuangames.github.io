@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-10'
+contentUpdatedAt: '2026-12-11'
 hero: '../../assets/games/game-forza-horizon-5/cover.webp'
 heroAlt: "极限竞速：地平线 5（Forza Horizon 5）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2021-11-08'
 criticRating: null
 steamRating: 86.6
-steamReviewCount: 67097
+steamReviewCount: 67118
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语"],"subtitlesSource":"steam"}
 version: "v 1.688.317.0 Build 26593636 + DLC - Premium Edition [Новая версия]"
 sourceUpdatedAt: "3 декабря 2026, 12:07"

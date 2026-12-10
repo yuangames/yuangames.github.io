@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-10'
+contentUpdatedAt: '2026-12-11'
 hero: '../../assets/games/game-metro-exodus-gold-edition/cover.webp'
 heroAlt: "地铁：离乡（Metro Exodus: Gold Edition）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2020-02-14'
 criticRating: 85
 steamRating: 84.8
-steamReviewCount: 21586
+steamReviewCount: 21589
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","繁体中文","乌克兰语","日语","西班牙语 - 拉丁美洲"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","繁体中文","乌克兰语","日语","西班牙语 - 拉丁美洲"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","波兰语","葡萄牙语 - 巴西","俄语","韩语","简体中文","繁体中文","乌克兰语","日语","西班牙语 - 拉丁美洲"],"subtitlesSource":"steam"}
 version: "v 1.0.8.39 (62346) [Новая версия]"
 sourceUpdatedAt: "9 марта 2023, 21:21"
