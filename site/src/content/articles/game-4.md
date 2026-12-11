@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-11'
+contentUpdatedAt: '2026-12-12'
 hero: '../../assets/games/game-4/cover.webp'
 heroAlt: "The Sims™ 4（Симс 4）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2020-06-18'
 criticRating: null
 steamRating: 72.6
-steamReviewCount: 16850
+steamReviewCount: 16852
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","丹麦语","荷兰语","日语","挪威语","波兰语","葡萄牙语 - 巴西","俄语","瑞典语","芬兰语","繁体中文","简体中文","韩语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","丹麦语","荷兰语","日语","挪威语","波兰语","葡萄牙语 - 巴西","俄语","瑞典语","芬兰语","繁体中文","简体中文","韩语"],"subtitlesSource":"steam"}
 version: "v 1.130.60.1030 + DLC - Deluxe Edition [Новая версия]"
 sourceUpdatedAt: "8 декабря 2026, 20:03"
