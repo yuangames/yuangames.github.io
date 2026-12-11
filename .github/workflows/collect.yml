@@ -80,6 +80,9 @@ jobs:
           COLLECTOR_LIST_PAGES: ${{ vars.COLLECTOR_LIST_PAGES || '8' }}
           # 手动触发的 limit 优先于仓库变量，最后回落到采集器默认。
           COLLECTOR_LIMIT: ${{ inputs.limit || vars.COLLECTOR_LIMIT || '20' }}
+          # 新增与刷新额度互相隔离，默认各 10；任一为 0 即关闭该类处理。
+          COLLECTOR_ADD_LIMIT: ${{ vars.COLLECTOR_ADD_LIMIT || '10' }}
+          COLLECTOR_REFRESH_LIMIT: ${{ vars.COLLECTOR_REFRESH_LIMIT || '10' }}
           # all = 不限页：扫 Steam 发售列表直到整页 appid 都已收录；单页 100 条。
           COLLECTOR_MAPPING_PAGES: ${{ vars.COLLECTOR_MAPPING_PAGES || 'all' }}
           # 免费公共翻译接口：简介与兜底译名都从这里翻译，不依赖大模型。

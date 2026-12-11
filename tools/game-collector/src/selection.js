@@ -17,6 +17,13 @@ export function downloadGb(value) {
 
 const normalizedTitle = (value) => text(value).toLowerCase().replace(/\s+/g, ' ');
 
+/** 标题里的年份是未来年份时视为未发售；来源站常把「GTA 6」这类预售条目挂在榜单上。 */
+function titleYearSignal(title, today) {
+  const years = [...String(title ?? '').matchAll(/(?:^|\D)(20\d{2})(?:\D|$)/g)].map((match) => Number(match[1]));
+  if (!years.length) return null;
+  return Math.max(...years);
+}
+
 function findConfirmation(entry, whitelist) {
   return whitelist.find((item) =>
     (item.appid && item.appid === text(entry.appid)) ||
@@ -28,6 +35,15 @@ function findConfirmation(entry, whitelist) {
 /** 生成可解释的候选报告；除硬性排除外全部进入候选，3A 确认只作为标签。 */
 export function buildCandidateReport(entries, whitelist = [], options = {}) {
   const today = options.today ?? new Date().toISOString().slice(0, 10);
+  // 观察名单按 appid 与标题归一化建索引：生产路径不预抓详情，用它补上未发售判定。
+  const watchAppids = new Set(
+    (options.watchEntries ?? []).map((entry) => text(entry.appid)).filter(Boolean),
+  );
+  const watchTitles = new Set(
+    (options.watchEntries ?? []).flatMap((entry) => [text(entry.nameCn), text(entry.nameEn)])
+      .filter(Boolean)
+      .map(normalizedTitle),
+  );
   const candidates = [];
   const excluded = [];
   for (const entry of entries) {
@@ -59,9 +75,16 @@ export function buildCandidateReport(entries, whitelist = [], options = {}) {
     };
     const exclusionCodes = [];
     const exclusionReasons = [];
-    if ((releaseDate && releaseDate > today) || Number(entry.year) > Number(today.slice(0, 4))) {
+    // 标题携带未来年份（如「GTA 6」）与观察名单命中都按未发售预排，避免白占新增额度。
+    const signalYear = titleYearSignal(entry.title, today);
+    const watchHit = Boolean(entry.appid && watchAppids.has(text(entry.appid)))
+      || (normalizedTitle(entry.title) && watchTitles.has(normalizedTitle(entry.title)));
+    if ((releaseDate && releaseDate > today)
+      || Number(entry.year) > Number(today.slice(0, 4))
+      || (signalYear != null && signalYear > Number(today.slice(0, 4)))
+      || watchHit) {
       exclusionCodes.push('unreleased');
-      exclusionReasons.push('尚未正式发售');
+      exclusionReasons.push(watchHit ? '命中新游观察名单，尚未正式发售' : '尚未正式发售');
     }
     if (entry.detail?.earlyAccess) {
       exclusionCodes.push('early-access');

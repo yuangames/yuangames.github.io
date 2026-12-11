@@ -15,7 +15,9 @@
 
 | 名称 | 默认 | 说明 |
 | --- | --- | --- |
-| `COLLECTOR_LIMIT` | `20` | 单轮最多新增或更新篇数；正整数。每日仍扫描 TOP 250 与最近列表页；已发布条目每轮刷新，未发布候选的深度解析不超过剩余额度。 |
+| `COLLECTOR_LIMIT` | `20` | 未显式传分项额度时的总上限，按对半分为新增与刷新各 10；正整数。 |
+| `COLLECTOR_ADD_LIMIT` | `10` | 单轮新增上限，独立于刷新额度；设为 0 即本轮不新增。 |
+| `COLLECTOR_REFRESH_LIMIT` | `10` | 单轮刷新已发布条目上限，独立于新增额度；设为 0 即本轮不刷新。 |
 | `COLLECTOR_MAPPING_PAGES` | `all` | Steam 发售列表扫描页数；`all`/`0` 表示不限页，整页 appid 都已收录时停止（单页 100 条）。 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | `200` | 单周回补条目上限。 |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | `20` | 单轮补齐游民条目英文名的上限。 |

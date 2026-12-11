@@ -5,6 +5,9 @@ import crypto from 'node:crypto';
 import path from 'node:path';
 import { config } from './config.js';
 
+// 存量 retry 记录没有轮次字段，迁移时按此值初始化，使其下一轮即进入积压区。
+export const TRANSIENT_BACKLOG_ROUNDS = 3;
+
 export const emptyState = () => ({
   version: 2,
   seeded: false,
@@ -66,6 +69,13 @@ export function migrateState(state, pool = state.pool ?? []) {
   }
   state.retry = migrateRecords(state.retry);
   state.abandoned = migrateRecords(state.abandoned);
+  // 存量 retry 没有轮次字段：统一初始化为退场上限，让历史积压条目下一轮即退出优先队列。
+  // 新数据由 recordFailure 逐轮累加，不受此影响。
+  for (const record of Object.values(state.retry)) {
+    if (record?.transient && record.transientRounds == null) {
+      record.transientRounds = TRANSIENT_BACKLOG_ROUNDS;
+    }
+  }
   state.pool ??= [];
   state.translations ??= {};
   state.version = 2;

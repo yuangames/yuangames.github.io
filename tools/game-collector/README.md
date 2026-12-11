@@ -54,7 +54,9 @@ node tools/ci/batch-collect.mjs --dry-run          # 只演算
 | 环境变量 | 默认 | 说明 |
 | --- | --- | --- |
 | `COLLECTOR_LIST_PAGES` | 8 | 列表页扫描深度；`all`/`0` 表示不限页并逐页去重，正整数表示固定页数；Actions 可用同名仓库变量覆盖 |
-| `COLLECTOR_LIMIT` | 20 | 单次最多新增或更新篇数；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_LIMIT` | 20 | 未显式传分项额度时的总上限，按对半分为新增与刷新各 10；Actions 可用同名仓库变量覆盖 |
+| `COLLECTOR_ADD_LIMIT` | 10 | 单轮新增上限，独立于刷新额度；设为 0 即本轮不新增 |
+| `COLLECTOR_REFRESH_LIMIT` | 10 | 单轮刷新已发布条目上限，独立于新增额度；设为 0 即本轮不刷新 |
 | `COLLECTOR_IMAGE_REPO_BUDGET` | 500 MB | 游戏图床累计预算；批量补库可由 `batch-collect.mjs` 上调 |
 | `COLLECTOR_MAPPING_PAGES` | all | Steam 发售列表扫描页数；`all`/`0` 表示不限页，整页 appid 已收录时停止；Actions 可用同名仓库变量覆盖 |
 | `COLLECTOR_MAPPING_REFRESH_LIMIT` | 200 | 单周回补条目上限 |

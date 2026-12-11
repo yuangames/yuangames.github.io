@@ -47,6 +47,8 @@ const today = () => new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0
  */
 export async function prepareDailyCandidates(topEntries, listEntries, whitelist = [], options = {}) {
   const fetch = options.fetchDetail;
+  // 观察名单用于未发售预排：生产路径不抓详情，只能靠 appid 与标题命中。
+  const watchEntries = options.watchEntries ?? [];
   const bySource = new Map(listEntries.map((entry) => [entry.sourceId, entry]));
   const topIds = new Set(topEntries.map((entry) => entry.sourceId));
   for (const entry of topEntries) bySource.set(entry.sourceId, { ...bySource.get(entry.sourceId), ...entry });
@@ -67,7 +69,7 @@ export async function prepareDailyCandidates(topEntries, listEntries, whitelist 
     }
     entries.push({ ...entry, detail, detailError });
   }
-  const report = buildCandidateReport(entries, whitelist, { today: options.today });
+  const report = buildCandidateReport(entries, whitelist, { today: options.today, watchEntries });
   if (fetch) {
     for (const entry of [...report.candidates, ...report.excluded]) {
       let reviewReason = '';
@@ -106,6 +108,13 @@ export function pruneTranslations(state) {
 export const MAX_RETRIES = 3;
 
 /**
+ * 暂时性失败连续多少轮后退出优先队列。
+ * 主机独占、无 Steam 身份这类结构性不可发布的条目会被永久判为暂时性失败，
+ * 若不设退场上限，它们会一直排在队首白耗新增额度。与 MAX_RETRIES 对齐取 3 轮。
+ */
+export const MAX_TRANSIENT_ROUNDS = 3;
+
+/**
  * 暂时性失败：换一轮或外部依赖恢复后可能自愈，不累计弃用次数。
  * 覆盖简介翻译失败、Steam 评分暂为 0、源站临时缺字段与网络类错误。
  */
@@ -122,11 +131,14 @@ export function recordFailure(state, entry, reason) {
   const key = gameKey(entry);
   if (entry.sourceId) state.aliases[entry.sourceId] = key;
   if (isTransientFailure(reason)) {
+    // transient 轮次单独累计：达到上限后由 runDaily 把条目移入积压区，不再参与优先解析。
+    const rounds = (state.retry[key]?.transientRounds ?? 0) + 1;
     state.retry[key] = {
       count: state.retry[key]?.count ?? 0,
       title: entry.title ?? entry.nameCn ?? key,
       reason,
       transient: true,
+      transientRounds: rounds,
     };
     return false;
   }
@@ -541,8 +553,44 @@ const hasRetry = (state, game) => {
   return Boolean(state.retry?.[key] || (game.sourceId && state.retry?.[state.aliases?.[game.sourceId]]));
 };
 
+/** 积压条目：暂时性失败连续多轮，移出优先队列；发售后仍可由人工或映射重新激活。 */
+const isBacklog = (state, game, maxRounds = MAX_TRANSIENT_ROUNDS) => {
+  const key = gameKey(game);
+  const record = state.retry?.[key]
+    ?? (game.sourceId ? state.retry?.[state.aliases?.[game.sourceId]] : undefined);
+  if (!record?.transient) return false;
+  // 存量 state 没有 transientRounds，用 count 兜底，避免老数据要再等一轮。
+  const rounds = record.transientRounds ?? record.count ?? 0;
+  return rounds >= maxRounds;
+};
+
 /**
- * 每日增量入口：重新解析全部已确认候选，重试优先；发布限额同时覆盖新增与更新。
+ * 复活判定：条目进入主映射（有正式 Steam 记录）即说明已发售可采，清除退场计数。
+ * 否则积压条目会永久失去发布机会。
+ */
+export function reviveEligible(state, candidates, mappingGames = []) {
+  const byAppid = new Map(mappingGames.filter((entry) => entry.appid != null).map((entry) => [String(entry.appid), entry]));
+  let revived = 0;
+  for (const entry of candidates) {
+    const key = gameKey(entry);
+    const record = state.retry?.[key]
+      ?? (entry.sourceId ? state.retry?.[state.aliases?.[entry.sourceId]] : undefined);
+    if (!record?.transient) continue;
+    const appid = String(entry.appid ?? '').trim();
+    // 无 appid 的积压条目靠别名反查；命中主映射即视为可采。
+    const hit = appid ? byAppid.has(appid) : [...byAppid.values()].some((item) => item.delisted !== true && item.nameEn
+      && normalizeForRevive(item.nameEn) === normalizeForRevive(entry.title));
+    if (!hit) continue;
+    delete state.retry[key];
+    revived += 1;
+  }
+  return revived;
+}
+
+const normalizeForRevive = (value) => String(value ?? '').toLowerCase().replace(/[\s\p{P}\p{S}]+/gu, '');
+
+/**
+ * 每日增量入口：重新解析全部已确认候选，重试优先；新增与刷新额度互相隔离。
  * 写入前完成所有质量门，任何失败只推进重试计数，不触碰旧文章和发布记录。
  */
 export async function runDaily(report, entries, state, nameTable, options = {}) {
@@ -550,6 +598,13 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
   const publishEntry = options.publish ?? publish;
   const wait = options.sleep ?? sleep;
   const limit = Number.isInteger(options.limit) && options.limit >= 0 ? options.limit : config.perRunLimit;
+  // 未显式传分项额度时按 perRunLimit 对半分，保证旧调用方语义不突变。
+  const addLimit = Number.isInteger(options.addLimit) && options.addLimit >= 0
+    ? options.addLimit
+    : Math.ceil(limit / 2);
+  const refreshLimit = Number.isInteger(options.refreshLimit) && options.refreshLimit >= 0
+    ? options.refreshLimit
+    : Math.floor(limit / 2);
   // 全量列表页可能有上万条，这里用 Map 匹配，避免 report × entries 的二次方查找。
   const bySourceId = new Map();
   const byAppid = new Map();
@@ -570,8 +625,20 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
     })
     .filter((entry) => !state.abandoned?.[gameKey(entry)]
       && !(entry.sourceId && state.abandoned?.[state.aliases?.[entry.sourceId]]));
-  candidates.sort((left, right) => Number(hasRetry(state, right)) - Number(hasRetry(state, left)));
-  const result = { added: 0, updated: 0, unchanged: 0, retried: 0, failed: 0, abandoned: 0 };
+  // 先按映射复活：进入主映射说明已发售可采，清掉退场计数重新排队。
+  const revived = reviveEligible(state, candidates, options.mappingGames ?? []);
+  if (revived) console.log(`[retry] ${revived} 条积压条目已进入主映射，恢复排队`);
+  // 积压条目分离：不再参与本轮解析，避免结构性不可发布的条目白耗新增额度。
+  const backlog = candidates.filter((entry) => isBacklog(state, entry));
+  const active = candidates.filter((entry) => !isBacklog(state, entry));
+  // 排序优先级：1) 有 appid 的重试条目（可恢复）2) 无重试的新条目（新增机会）3) 无 appid 的重试条目（按名搜索常失败）。
+  // 无 appid 的历史积压条目排最后，避免它们长期占据队首额度。
+  const rank = (entry) => {
+    if (!hasRetry(state, entry)) return 1;
+    return String(entry.appid ?? '').trim() ? 0 : 2;
+  };
+  active.sort((left, right) => rank(left) - rank(right));
+  const result = { added: 0, updated: 0, unchanged: 0, retried: 0, failed: 0, abandoned: 0, backlog: backlog.length };
   const todo = [];
   const seenGames = new Set();
   // 译文按来源段落哈希缓存到 state.translations，跨轮复用，避免免费翻译额度被每日重刷耗尽。
@@ -645,18 +712,24 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
     await wait(350);
   };
 
-  // 新增优先：先处理未发布候选（最多 addLimit），再用剩余额度刷新已发布条目。
-  // 否则存量一多，全部额度会被刷新吃光，新游戏永远排不上（批量补库后尤其明显）。
-  const published = candidates.filter((entry) => publishedRecord(state, entry));
-  const unpublished = candidates.filter((entry) => !publishedRecord(state, entry));
-  for (const entry of unpublished.slice(0, limit)) {
-    if (quotaExhausted) break;
+  // 新增额度独立：未发布候选最多占 addLimit 个待发布位，绝不因刷新而缩水。
+  const published = active.filter((entry) => publishedRecord(state, entry));
+  const unpublished = active.filter((entry) => !publishedRecord(state, entry));
+  let addSlots = addLimit;
+  for (const entry of unpublished) {
+    if (quotaExhausted || addSlots <= 0) break;
+    const before = todo.length;
     await processCandidate(entry);
+    // 只有真正进入待发布队列的条目才消耗新增额度，解析失败不计额度但计入失败数。
+    if (todo.length > before) addSlots -= 1;
   }
-  // 新增不足限额时，用剩余额度刷新已发布条目，总额仍不超过 limit。
+  // 刷新额度独立：已发布条目最多占 refreshLimit 个待发布位，不受新增多寡影响。
+  let refreshSlots = refreshLimit;
   for (const entry of published) {
-    if (quotaExhausted || todo.length >= limit) break;
+    if (quotaExhausted || refreshSlots <= 0) break;
+    const before = todo.length;
     await processCandidate(entry);
+    if (todo.length > before) refreshSlots -= 1;
   }
   if (quotaExhausted) {
     console.warn('[translate] 免费翻译额度已用尽，本轮提前结束；已完成部分照常发布并写入译文缓存');
@@ -665,7 +738,8 @@ export async function runDaily(report, entries, state, nameTable, options = {}) 
     ...(options.taken ?? []),
     ...Object.values(state.games).map((record) => record.slug),
   ]);
-  const selected = todo.slice(0, limit);
+  // 队列内已是新增与刷新的并集，直接按入队顺序发布，不再二次截断。
+  const selected = todo;
   for (const { game, previous } of selected) {
     try {
       const written = await publishEntry(game, state, taken, options.dryRun ?? false, nameTable, options);
@@ -703,7 +777,9 @@ async function main() {
   const pageLabel = config.listPages > 0 ? `${config.listPages} 页窗口` : '全部页';
   console.log(`[source] TOP ${topEntries.length} 条，列表 ${listEntries.length} 条（${pageLabel}）`);
 
-  const { report, entries } = await prepareDailyCandidates(topEntries, listEntries, whitelist);
+  const { report, entries } = await prepareDailyCandidates(topEntries, listEntries, whitelist, {
+    watchEntries: comingSoon.games,
+  });
   // 全量扫描后候选可能有上千条，日志只展示前 50 条，避免刷屏。
   const shown = {
     ...report,
@@ -721,7 +797,8 @@ async function main() {
   let result;
   try {
     result = await runDaily(report, entries, state, nameTable, {
-      dryRun, limit: config.perRunLimit, taken, mapping, fetchDetail,
+      dryRun, limit: config.perRunLimit, addLimit: config.addLimit, refreshLimit: config.refreshLimit,
+      taken, mapping, mappingGames: mapping.games, fetchDetail,
     });
   } catch (error) {
     // 免费翻译额度或配置故障会中断整轮；先落盘已完成进度与译文缓存，避免下次从零重复消耗。

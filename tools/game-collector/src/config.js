@@ -25,6 +25,9 @@ export const config = {
   listPages: pageLimit(process.env.COLLECTOR_LIST_PAGES, 8),
   // 单次运行最多新增或更新几篇；每日固定 20 款，保持持续采集。
   perRunLimit: int(process.env.COLLECTOR_LIMIT, 20),
+  // 新增与刷新额度互相隔离：存量一多时，刷新不再把新游戏挤到队尾。
+  addLimit: int(process.env.COLLECTOR_ADD_LIMIT, 10),
+  refreshLimit: int(process.env.COLLECTOR_REFRESH_LIMIT, 10),
 
   steam: {
     language: 'schinese',

@@ -1378,6 +1378,32 @@ test('未发售、抢先体验和非官方移植即使命中 TOP 与白名单也
   assert.equal(report.excluded.every((entry) => entry.decision === 'excluded'), true);
 });
 
+test('未发售预排：观察名单命中与标题未来年份都不进入候选且不占额度', async () => {
+  const entries = [
+    { sourceId: '1', appid: '1547540', title: 'They Are Here', detail: { downloadSizes: ['20 ГБ'] } },
+    { sourceId: '2', title: '某游戏 2027', detail: { downloadSizes: ['20 ГБ'] } },
+    { sourceId: '3', title: '已发售游戏', downloads: 10, detail: { releaseText: '1 января 2020' } },
+  ];
+  const report = buildCandidateReport(entries, [], {
+    today: '2026-12-11',
+    watchEntries: [{ appid: '1547540', nameCn: '异星降临：外星人绑架事件', nameEn: '' }],
+  });
+  assert.deepEqual(report.excluded.map((entry) => [entry.sourceId, entry.reasonCodes]), [
+    ['1', ['unreleased']], ['2', ['unreleased']],
+  ]);
+  assert.deepEqual(report.candidates.map((entry) => entry.sourceId), ['3']);
+  // 预排后只剩 1 条可处理，未发售条目不再消耗新增额度。
+  const state = { games: {}, retry: {}, abandoned: {}, aliases: {} };
+  const resolved = [];
+  const result = await runDaily(report, entries, state, { confirmed: {}, pending: {} }, {
+    addLimit: 1,
+    resolveGame: async (entry) => { resolved.push(entry.sourceId); return null; },
+    sleep: async () => {},
+  });
+  assert.deepEqual(resolved, ['3']);
+  assert.equal(result.failed, 1);
+});
+
 test('候选按优先级、下载量降序和稳定标识排序，人工确认位于第二级', () => {
   const entries = [
     { sourceId: '6', title: 'Size', downloads: 99999, detail: { downloadSizes: ['8 ГБ'] } },
@@ -1883,14 +1909,14 @@ test('每日运行只新增缺失文章，哈希相同条目不重复发布', as
     sleep: async () => {},
     today: () => '2026-11-29',
   });
-  assert.deepEqual(result, { added: 1, updated: 0, unchanged: 1, retried: 0, failed: 0, abandoned: 0 });
+  assert.deepEqual(result, { added: 1, updated: 0, unchanged: 1, retried: 0, failed: 0, abandoned: 0, backlog: 0 });
   assert.deepEqual(writes.map((write) => write.slug), ['game-no-mans-sky']);
   assert.equal(state.games['275850'].postedAt, '2026-11-29');
   assert.equal(state.aliases['997'], '275850');
   assert.equal(Object.keys(state.games).length, 2);
 });
 
-test('每日优先解析未发布候选，再用剩余额度刷新已发布', async () => {
+test('每日优先解析未发布候选，两类额度各自独立', async () => {
   const entries = Array.from({ length: 5 }, (_, index) => {
     const id = String(index + 1);
     return completeGame({
@@ -1906,13 +1932,14 @@ test('每日优先解析未发布候选，再用剩余额度刷新已发布', as
     retry: {}, abandoned: {}, aliases: {},
   };
   const resolved = [];
+  // limit=2 未传分项额度：按对半分，新增 1、刷新 1。解析失败不计额度，故后续未发布候选仍会被解析。
   const result = await runDaily(report, entries, state, { confirmed: {}, pending: {} }, {
     limit: 2,
     resolveGame: async (entry) => { resolved.push(entry.sourceId); return null; },
     sleep: async () => {},
   });
-  assert.deepEqual(resolved, ['2', '3', '1']);
-  assert.equal(result.failed, 3);
+  assert.deepEqual(resolved, ['2', '3', '4', '5', '1']);
+  assert.equal(result.failed, 5);
 });
 
 test('Steam 解析后同一 appid 只发布一次并登记来源站别名', async () => {
@@ -2048,7 +2075,7 @@ test('每日运行更新已发布内容并保留原文件与首次发布日期',
   assert.equal(state.games['10'].hash, hashGame(changed));
 });
 
-test('每日发布默认上限二十篇且配置可覆盖，更新也计入限额', async () => {
+test('每日发布默认新增与刷新各十篇，分项额度可覆盖', async () => {
   const entries = Array.from({ length: 25 }, (_, index) => ({
     ...completeGame({ appid: String(index + 1), sourceId: String(index + 1), nameCn: `游戏${index + 1}`, nameEn: `Game ${index + 1}`,
       sourceUrl: `https://byrutgame.org/${index + 1}-game.html`, url: `https://byrutgame.org/${index + 1}-game.html`,
@@ -2056,18 +2083,149 @@ test('每日发布默认上限二十篇且配置可覆盖，更新也计入限�
       version: `v${index + 1}` }),
   }));
   const report = buildCandidateReport(entries.map((entry) => ({ ...entry, confirmed3A: true, downloads: 100 - Number(entry.appid) })));
-  const run = async (limit) => {
+  const run = async (options) => {
     const calls = [];
     const result = await runDaily(report, entries, { games: {}, retry: {}, abandoned: {}, aliases: {} }, { confirmed: {}, pending: {} }, {
       resolveGame: async (entry) => entry,
       publish: async (game) => { calls.push(game.appid); return true; },
-      sleep: async () => {}, ...(limit === undefined ? {} : { limit }),
+      sleep: async () => {}, ...options,
     });
     return { calls, result };
   };
-  assert.equal((await run()).calls.length, 20);
-  assert.equal((await run(2)).calls.length, 2);
-  assert.equal((await run(0)).calls.length, 0);
+  // 默认未传 limit 时用配置：新增 10、刷新 10；但候选全未发布，只消耗新增额度。
+  assert.equal((await run()).calls.length, 10);
+  // 显式 limit 未传分项额度时对半分；候选全未发布，只消耗新增额度。
+  assert.equal((await run({ limit: 2 })).calls.length, 1);
+  assert.equal((await run({ limit: 0 })).calls.length, 0);
+  // 分项额度独立生效：新增 3、刷新 4。
+  assert.equal((await run({ addLimit: 3, refreshLimit: 4 })).calls.length, 3);
+});
+
+test('新增额度与刷新额度互不挤占，各自独立计数', async () => {
+  const entries = Array.from({ length: 25 }, (_, index) => completeGame({
+    appid: String(index + 1), sourceId: String(index + 1), nameCn: `游戏${index + 1}`, nameEn: `Game ${index + 1}`,
+    sourceUrl: `https://byrutgame.org/${index + 1}-game.html`, url: `https://byrutgame.org/${index + 1}-game.html`,
+    descriptionSourceUrl: `https://byrutgame.org/${index + 1}-game.html`,
+    storeUrl: `https://store.steampowered.com/app/${index + 1}/`,
+  }));
+  // 前 5 条已发布且内容有变，后 20 条未发布；两类各占各的额度。
+  const state = {
+    games: Object.fromEntries(entries.slice(0, 5).map((entry) => [entry.appid, { slug: `game-${entry.nameEn.toLowerCase().replace(/\s+/g, '-')}`, hash: 'stale', postedAt: '2020-01-01', file: `${entry.appid}.md` }])),
+    retry: {}, abandoned: {}, aliases: {},
+  };
+  const report = buildCandidateReport(entries.map((entry) => ({ ...entry, confirmed3A: true })));
+  const result = await runDaily(report, entries, state, { confirmed: {}, pending: {} }, {
+    limit: 4,
+    resolveGame: async (entry) => entry,
+    artifactsComplete: async () => false,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeArticle: async (slug) => `${slug}.md`,
+    sleep: async () => {},
+  });
+  assert.equal(result.added, 2);
+  assert.equal(result.updated, 2);
+});
+
+test('未发布候选再多重试也不占用已发布刷新额度', async () => {
+  const published = completeGame({
+    appid: '1', sourceId: '1', nameCn: '已发布游戏', nameEn: 'Published Game', version: 'new',
+  });
+  const stale = completeGame({ appid: '2', sourceId: '2', nameCn: '积压游戏', nameEn: 'Stale Game' });
+  // 积压未发布条目带重试标记：会先被解析，但解析失败后不得吃掉已发布刷新额度。
+  const stateWithRetry = {
+    games: { '1': { slug: 'game-published-game', hash: 'stale', postedAt: '2020-01-01', file: 'old.md' } },
+    retry: { '2': { count: 1, title: '积压游戏', reason: 'Steam 解析失败', transient: true } },
+    abandoned: {}, aliases: { '1': '1' },
+  };
+  const report = buildCandidateReport([
+    { ...published, title: 'Published Game', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+    { ...stale, title: 'Stale Game', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+  ]);
+  const writes = [];
+  const result = await runDaily(report, [published, stale], stateWithRetry, { confirmed: {}, pending: {} }, {
+    limit: 10,
+    resolveGame: async (entry) => entry.appid === '1' ? entry : null,
+    artifactsComplete: async () => false,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeArticle: async (slug) => { writes.push(slug); return `${slug}.md`; },
+    sleep: async () => {},
+  });
+  assert.equal(result.added, 0);
+  assert.equal(result.failed, 1);
+  assert.equal(result.updated, 1);
+  assert.deepEqual(writes, ['game-published-game']);
+});
+
+test('暂时性失败累计到上限后退出队列，不再白耗新增额度', async () => {
+  const stale = completeGame({ appid: '2', sourceId: '2', nameCn: '积压游戏', nameEn: 'Stale Game' });
+  const fresh = completeGame({
+    appid: '3', sourceId: '3', nameCn: '新游戏', nameEn: 'Fresh Game',
+    sourceUrl: 'https://byrutgame.org/3-fresh-game.html', url: 'https://byrutgame.org/3-fresh-game.html',
+    descriptionSourceUrl: 'https://byrutgame.org/3-fresh-game.html', storeUrl: 'https://store.steampowered.com/app/3/',
+  });
+  // 积压条目已 transient 2 轮：本轮再失败一次即达上限 3，下轮起移出队列。
+  const state = {
+    games: {}, retry: { '2': { count: 0, title: '积压游戏', reason: 'Steam 解析失败', transient: true, transientRounds: 2 } },
+    abandoned: {}, aliases: {},
+  };
+  const report = buildCandidateReport([
+    { ...stale, title: 'Stale Game', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+    { ...fresh, title: 'Fresh Game', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+  ]);
+  const writes = [];
+  const result = await runDaily(report, [stale, fresh], state, { confirmed: {}, pending: {} }, {
+    addLimit: 1,
+    resolveGame: async (entry) => entry.appid === '3' ? fresh : null,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeArticle: async (slug) => { writes.push(slug); return `${slug}.md`; },
+    sleep: async () => {},
+  });
+  assert.equal(state.retry['2'].transientRounds, 3);
+  assert.equal(result.backlog, 0);
+  assert.deepEqual(writes, ['game-fresh-game']);
+  // 下一轮：积压条目不再被解析，额度全部留给可发布候选。
+  const nextState = structuredClone(state);
+  const resolved = [];
+  const second = await runDaily(report, [stale, fresh], nextState, { confirmed: {}, pending: {} }, {
+    addLimit: 1,
+    resolveGame: async (entry) => { resolved.push(entry.sourceId); return entry.appid === '3' ? fresh : null; },
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeArticle: async (slug) => `${slug}.md`,
+    sleep: async () => {},
+  });
+  assert.deepEqual(resolved, ['3']);
+  assert.equal(second.backlog, 1);
+});
+
+test('积压条目进入主映射后恢复排队，不永久失去发布机会', async () => {
+  const stale = completeGame({ appid: '2', sourceId: '2', nameCn: '积压游戏', nameEn: 'Stale Game' });
+  const report = buildCandidateReport([
+    { ...stale, title: 'Stale Game', confirmed3A: true, detail: { releaseText: '1 января 2020' } },
+  ]);
+  const state = {
+    games: {}, retry: { '2': { count: 0, title: 'Stale Game', reason: 'Steam 解析失败', transient: true, transientRounds: 5 } },
+    abandoned: {}, aliases: {},
+  };
+  // 未进映射：仍是积压，不解析。
+  const idle = await runDaily(report, [stale], structuredClone(state), { confirmed: {}, pending: {} }, {
+    resolveGame: async () => { throw new Error('积压条目不应被解析'); },
+    sleep: async () => {},
+  });
+  assert.equal(idle.backlog, 1);
+  assert.equal(idle.failed, 0);
+  // 进入主映射：退场计数清除，恢复解析与发布。
+  const writes = [];
+  const revived = await runDaily(report, [stale], state, { confirmed: {}, pending: {} }, {
+    mappingGames: [{ appid: '2', nameEn: 'Stale Game', nameCn: '积压游戏', delisted: false }],
+    resolveGame: async () => stale,
+    fetchImages: async (_game, slug) => galleryImages(slug),
+    writeArticle: async (slug) => { writes.push(slug); return `${slug}.md`; },
+    sleep: async () => {},
+  });
+  assert.equal(revived.backlog, 0);
+  assert.equal(revived.added, 1);
+  assert.equal(state.retry['2'], undefined);
+  assert.deepEqual(writes, ['game-stale-game']);
 });
 
 test('每日运行优先补偿待重试条目并在发布成功后销账', async () => {
