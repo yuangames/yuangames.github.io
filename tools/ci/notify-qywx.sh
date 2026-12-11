@@ -69,9 +69,13 @@ case "${MODE}" in
       exit 0
     fi
     if [[ "${JOB_STATUS:-}" == "success" ]]; then
-      # 2. HEAD 没变说明本轮没有提交；有提交时留给 deploy 汇报，避免重复。
+      # 2. HEAD 没变说明本轮没有提交；连续空闲轮次单独说明原因，普通无变更保持安静文案。
       if [[ "$(git rev-parse HEAD)" == "${HEAD_BEFORE:-}" ]]; then
-        send "${LABEL}：无变更，未推送"$'\n'"$(date -u -d '+8 hours' +'%Y-%m-%d %H:%M')" || true
+        if [[ "${IDLE_STREAK:-0}" =~ ^[1-9][0-9]*$ ]]; then
+          send "${LABEL}：连续 ${IDLE_STREAK} 轮无产出，选品池缺来源"$'\n'"$(date -u -d '+8 hours' +'%Y-%m-%d %H:%M')" || true
+        else
+          send "${LABEL}：无变更，未推送"$'\n'"$(date -u -d '+8 hours' +'%Y-%m-%d %H:%M')" || true
+        fi
       fi
       exit 0
     fi

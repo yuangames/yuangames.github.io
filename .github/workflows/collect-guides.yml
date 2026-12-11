@@ -226,4 +226,20 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
           JOB_STATUS: ${{ job.status }}
           GH_TOKEN: ${{ github.token }}
-        run: bash tools/ci/notify-qywx.sh collect
+          STATE_FILE: tools/guide-collector/state.json
+        run: |
+          set -euo pipefail
+          # 连续空闲轮次从 state 读取：无变更通知要能区分「正常空跑」与「长期缺来源」。
+          IDLE_STREAK="$(node -e '
+            const fs = require("fs");
+            let streak = 0;
+            try {
+              const state = JSON.parse(fs.readFileSync(process.env.STATE_FILE, "utf8"));
+              streak = Number.isInteger(state.idleStreak) && state.idleStreak > 0 ? state.idleStreak : 0;
+            } catch {
+              streak = 0;
+            }
+            process.stdout.write(String(streak));
+          ')"
+          export IDLE_STREAK
+          bash tools/ci/notify-qywx.sh collect

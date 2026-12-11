@@ -175,14 +175,29 @@ async function main() {
     }
   }
 
-  await saveState(state);
   const unseeded = skipped.filter((item) => item.config).length;
-  const outcome = runOutcome({ planned: queue.length, published, unseeded });
-  console.log(`[run] ${outcome.message}`);
+  // 判定只看计划与产出；连续轮次只影响文案，先判定再累加。
+  const outcome = runOutcome({
+    planned: queue.length,
+    published,
+    unseeded,
+    idleStreak: state.idleStreak ?? 0,
+  });
   if (outcome.idle) {
-    console.log(`::warning::${outcome.message}`);
+    state.idleStreak = (state.idleStreak ?? 0) + 1;
+  } else if (state.idleStreak) {
+    delete state.idleStreak;
+  }
+  await saveState(state);
+  // 文案用累加后的轮次，保证日志、通知与落盘三者一致。
+  const message = outcome.idle
+    ? runOutcome({ planned: queue.length, published, unseeded, idleStreak: state.idleStreak }).message
+    : outcome.message;
+  console.log(`[run] ${message}`);
+  if (outcome.idle) {
+    console.log(`::warning::${message}`);
     const summary = process.env.GITHUB_STEP_SUMMARY;
-    if (summary) await appendFile(summary, `### 攻略采集空闲\n\n${outcome.message}\n`);
+    if (summary) await appendFile(summary, `### 攻略采集空闲\n\n${message}\n`);
   }
   if (!outcome.ok) process.exitCode = 1;
 }
