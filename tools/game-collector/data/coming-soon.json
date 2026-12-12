@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-12",
   "games": [
     {
       "appid": "1547540",
@@ -27,6 +27,15 @@
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/steel-ark/",
       "updatedAt": "2026-12-06",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "4270810",
+      "nameEn": "",
+      "nameCn": "丧尸围城：大清算",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/dead-rising-wreckoning/",
+      "updatedAt": "2026-12-12",
       "matchStatus": "matched"
     },
     {
@@ -73,6 +82,15 @@
       "gamerskyUrl": "https://www.gamersky.com/z/island-sort/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-12-01"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "落逝录",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/lost-order/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-12"
     },
     {
       "appid": null,
@@ -190,6 +208,15 @@
       "gamerskyUrl": "https://www.gamersky.com/z/zsgws3-re/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "指环王：莱戈拉斯",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/the-lord-of-the-rings-legolas/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-12"
     },
     {
       "appid": null,
