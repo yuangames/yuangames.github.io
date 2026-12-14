@@ -22,7 +22,7 @@
   { "title": "光环：士官长合集", "series": "halo-the-master-chief-collection", "steamAppid": 976730, "gameSlug": "", "priority": 78, "status": "pending" },
   { "title": "极限竞速：地平线 5", "series": "forza-horizon-5", "steamAppid": 1551360, "gameSlug": "", "priority": 77, "status": "pending" },
   { "title": "侠盗猎车手 5", "series": "grand-theft-auto-v", "steamAppid": 271590, "gameSlug": "", "priority": 76, "status": "pending" },
-  { "title": "杀手 3", "series": "hitman-3", "steamAppid": 1659040, "gameSlug": "", "priority": 75, "status": "pending" },
+  { "title": "杀手 3", "series": "hitman-3", "steamAppid": 1659040, "gameSlug": "", "priority": 75, "status": "pending", "channel": "gamersky", "sourceUrl": "https://www.gamersky.com/handbook/202101/1357316.shtml" },
   { "title": "文明 7", "series": "civilization-vii", "steamAppid": 3064270, "gameSlug": "", "priority": 74, "status": "pending" },
   { "title": "极限竞速", "series": "forza-motorsport-2023", "steamAppid": 2864000, "gameSlug": "", "priority": 73, "status": "pending" },
   { "title": "帝国时代 4", "series": "age-of-empires-iv", "steamAppid": 968850, "gameSlug": "", "priority": 72, "status": "pending" },
