@@ -87,6 +87,8 @@ export async function updateMapping({
   promoteLimit = config.mapping.promoteLimit ?? 10,
   enrichLimit = config.mapping.enrichLimit,
   intervalMs = config.mapping.requestIntervalMs,
+  jitterMs = config.mapping.jitterMs ?? 0,
+  random = Math.random,
   fetchDetails = defaultFetchDetails,
   steamCollector = collectNewReleases,
   gamerskyCollector = collectGamersky,
@@ -127,9 +129,15 @@ export async function updateMapping({
     errors.push({ stage: 'gamersky', reason: error.message });
   }
 
+  // 1. 请求间隔叠加随机抖动，规避固定节奏触发的限流。
+  // 2. 连续 429 达上限即中止本轮回补，剩余条目留下一轮，避免越打越限。
+  const waitJitter = (ms) => wait(ms + Math.floor(random() * (jitterMs + 1)));
+  const RATE_LIMIT_BREAK = 3;
+  const isRateLimit = (message) => /HTTP 429\b/.test(String(message));
+
   const gamerskyMain = await withEnglishName(gamersky.main ?? [], {
     fetchDetails,
-    wait,
+    wait: waitJitter,
     limit: enrichLimit,
     intervalMs,
   });
@@ -146,12 +154,20 @@ export async function updateMapping({
     .sort((a, b) => String(a.updatedAt).localeCompare(String(b.updatedAt)))
     .slice(0, refreshLimit);
   const refreshed = [];
+  let consecutive429 = 0;
   for (const entry of stale) {
     try {
-      const updated = await refreshEntry(entry, { fetchDetails, wait, today, intervalMs });
+      const updated = await refreshEntry(entry, { fetchDetails, wait: waitJitter, today, intervalMs });
       if (updated) refreshed.push(updated);
+      consecutive429 = 0;
     } catch (error) {
       errors.push({ stage: 'refresh', appid: entry.appid, reason: error.message });
+      if (!isRateLimit(error.message)) {
+        consecutive429 = 0;
+        continue;
+      }
+      consecutive429 += 1;
+      if (consecutive429 >= RATE_LIMIT_BREAK) break;
     }
   }
   if (refreshed.length) {
@@ -164,16 +180,24 @@ export async function updateMapping({
     .sort((a, b) => String(a.updatedAt).localeCompare(String(b.updatedAt)))
     .slice(0, promoteLimit);
   const promoted = [];
+  let promote429 = 0;
   for (const entry of promoteCandidates) {
     try {
-      const updated = await refreshEntry(entry, { fetchDetails, wait, today, intervalMs });
+      const updated = await refreshEntry(entry, { fetchDetails, wait: waitJitter, today, intervalMs });
       if (updated && updated.delisted !== true) {
         // matchStatus 只属于观察名单，主映射 schema 不接受该字段。
         const { matchStatus, ...mainEntry } = updated;
         promoted.push(mainEntry);
       }
+      promote429 = 0;
     } catch (error) {
       errors.push({ stage: 'promote', appid: entry.appid, reason: error.message });
+      if (!isRateLimit(error.message)) {
+        promote429 = 0;
+        continue;
+      }
+      promote429 += 1;
+      if (promote429 >= RATE_LIMIT_BREAK) break;
     }
   }
   const promotedKeys = new Set(promoted.map(entryKey));

@@ -1,16 +1,6 @@
 {
   "version": 1,
   "series": {
-    "elden-ring": {
-      "sourceUrl": "",
-      "contentHash": "",
-      "pages": 0,
-      "publishedAt": null,
-      "forced": false,
-      "fetchedAt": null,
-      "authorization": null,
-      "skippedReason": "duplicate"
-    },
     "baldurs-gate-3": {
       "sourceUrl": "https://gamersky.com/handbook/202601/2075332.shtml",
       "contentHash": "4d5f75536d1f9d3aa693b6fa72dd637ff0d02a737cb3f1d0530bb8b94b755a8d",

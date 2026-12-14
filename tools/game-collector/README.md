@@ -59,8 +59,9 @@ node tools/ci/batch-collect.mjs --dry-run          # 只演算
 | `COLLECTOR_REFRESH_LIMIT` | 10 | 单轮刷新已发布条目上限，独立于新增额度；设为 0 即本轮不刷新 |
 | `COLLECTOR_IMAGE_REPO_BUDGET` | 500 MB | 游戏图床累计预算；批量补库可由 `batch-collect.mjs` 上调 |
 | `COLLECTOR_MAPPING_PAGES` | all | Steam 发售列表扫描页数；`all`/`0` 表示不限页，整页 appid 已收录时停止；Actions 可用同名仓库变量覆盖 |
-| `COLLECTOR_MAPPING_REFRESH_LIMIT` | 200 | 单周回补条目上限 |
+| `COLLECTOR_MAPPING_REFRESH_LIMIT` | 40 | 单轮回补条目上限，与 30 天回补周期配对（约 71 天覆盖全部库存） |
 | `COLLECTOR_MAPPING_ENRICH_LIMIT` | 20 | 单轮补齐游民条目英文名的上限 |
+| `COLLECTOR_MAPPING_JITTER_MS` | 300 | 映射请求间隔的随机抖动上限（毫秒），叠加在 1200 毫秒基线上，降低 Steam 限流 |
 | `COLLECTOR_TRANSLATOR_URL` | 空 | 免费公共翻译接口（MyMemory 表单式或 LibreTranslate JSON 式）；简介翻译必需，未配置时采集器直接失败；同时作为兜底译名来源。Actions 用同名 Secret 注入 |
 
 GitHub Actions 的 Secret 名称、权限与失败语义见 [SECRETS.md](SECRETS.md)。Steam 公开商店接口与官方素材无需 API 密钥。

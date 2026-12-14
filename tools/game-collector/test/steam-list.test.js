@@ -354,7 +354,7 @@ test('请求之间按间隔限速，首个请求不等待', async () => {
     en: { '1091500': steamData() },
   });
   const { waits, sleep } = sleeper();
-  await collectWith(stub, { sleep });
+  await collectWith(stub, { sleep, intervalMs: 1000 });
   assert.equal(stub.calls.length, 3);
   assert.deepEqual(waits, [1000, 1000]);
 });
@@ -366,7 +366,7 @@ test('单条 appdetails 失败按指数退避重试，最多 3 次后放弃该�
     fail: ['801'],
   });
   const { waits, sleep } = sleeper();
-  const { entries, excluded } = await collectWith(stub, { sleep });
+  const { entries, excluded } = await collectWith(stub, { sleep, intervalMs: 1000 });
   assert.deepEqual(entries, []);
   assert.equal(excluded[0].reason, 'details-failed');
   assert.equal(stub.calls.length, 5);
@@ -381,7 +381,7 @@ test('列表接口持续失败时重试有上限并整轮失败', async () => {
   };
   const { waits, sleep } = sleeper();
   await assert.rejects(
-    () => collectNewReleases({ pages: 1, fetchJson, sleep, now: () => '2026-11-30' }),
+    () => collectNewReleases({ pages: 1, fetchJson, sleep, now: () => '2026-11-30', intervalMs: 1000 }),
     /network down/,
   );
   assert.equal(calls.length, 4);

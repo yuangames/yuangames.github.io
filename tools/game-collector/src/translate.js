@@ -4,6 +4,10 @@ import { hasForbiddenDescriptionContent } from './description.js';
 import { sanitizeText } from './sanitize.js';
 
 const TIMEOUT_MS = 30_000;
+// 429 属瞬时限流，等待后重试可自愈；重试次数与基时延控制请求放大。
+const RATE_LIMIT_MAX_RETRIES = 3;
+const RATE_LIMIT_BASE_MS = 1_000;
+const defaultSleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 // MyMemory 单次查询上限 500 字符，留出余量；其它公共接口同样安全。
 const MAX_QUERY_CHARS = 480;
 // 单段超过此长度视为源站异常，转人工复核，避免一次简介拆出上百个请求。
@@ -12,6 +16,20 @@ const MAX_PARAGRAPH_CHARS = 6000;
 const FATAL_STATUS = new Set([401, 402, 403]);
 
 const translationError = (code, message) => Object.assign(new Error(message), { code });
+
+/**
+ * 对 429 做指数退避重试；其它状态原样返回，由调用方判定。
+ * 重试次数用尽后返回最后一次响应，避免静默把限流当成失败。
+ */
+async function fetchWithBackoff(url, init, fetchImpl, sleep = defaultSleep) {
+  let attempt = 0;
+  for (;;) {
+    const response = await fetchImpl(url, init);
+    if (response.status !== 429 || attempt >= RATE_LIMIT_MAX_RETRIES) return response;
+    await sleep(RATE_LIMIT_BASE_MS * 2 ** attempt);
+    attempt += 1;
+  }
+}
 
 /** 公共翻译通道是否已配置地址。 */
 export function translatorUrl() {
@@ -32,13 +50,13 @@ function decodeEntities(text) {
     .replace(/&amp;/g, '&');
 }
 
-async function post(url, body, headers, form, fetchImpl) {
-  const response = await fetchImpl(url, {
+async function post(url, body, headers, form, fetchImpl, sleep = defaultSleep) {
+  const response = await fetchWithBackoff(url, {
     method: 'POST',
     headers,
     body: form ? new URLSearchParams(body) : JSON.stringify(body),
     signal: AbortSignal.timeout(TIMEOUT_MS),
-  });
+  }, fetchImpl, sleep);
   if (!response.ok) {
     if (FATAL_STATUS.has(response.status)) {
       throw translationError(
@@ -52,14 +70,14 @@ async function post(url, body, headers, form, fetchImpl) {
 }
 
 /** MyMemory 文档要求 GET；部分镜像/代理会丢弃 POST 表单体并报 NO QUERY SPECIFIED。 */
-async function get(url, text, source, target, fetchImpl) {
+async function get(url, text, source, target, fetchImpl, sleep = defaultSleep) {
   const endpoint = new URL(url);
   endpoint.searchParams.set('q', text);
   endpoint.searchParams.set('langpair', `${source}|${target}`);
-  const response = await fetchImpl(endpoint.toString(), {
+  const response = await fetchWithBackoff(endpoint.toString(), {
     method: 'GET',
     signal: AbortSignal.timeout(TIMEOUT_MS),
-  });
+  }, fetchImpl, sleep);
   if (!response.ok) {
     if (FATAL_STATUS.has(response.status)) {
       throw translationError(
@@ -95,14 +113,14 @@ function readTranslatedText(data) {
  * 调用免费公共翻译接口。两种形态依次尝试：表单式（MyMemory 等）与 JSON 式（LibreTranslate 等）。
  */
 /** Google 免费翻译端点：公共接口在部分 CI IP 段会被拒绝时的兜底。 */
-async function googleTranslate(text, source, target, fetchImpl) {
+async function googleTranslate(text, source, target, fetchImpl, sleep = defaultSleep) {
   const endpoint = new URL('https://translate.googleapis.com/translate_a/single');
   endpoint.searchParams.set('client', 'gtx');
   endpoint.searchParams.set('sl', source);
   endpoint.searchParams.set('tl', target);
   endpoint.searchParams.set('dt', 't');
   endpoint.searchParams.set('q', text);
-  const response = await fetchImpl(endpoint.toString(), { signal: AbortSignal.timeout(TIMEOUT_MS) });
+  const response = await fetchWithBackoff(endpoint.toString(), { signal: AbortSignal.timeout(TIMEOUT_MS) }, fetchImpl, sleep);
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const data = await response.json();
   const translated = Array.isArray(data?.[0]) ? data[0].map((part) => part?.[0] ?? '').join('') : '';
@@ -110,10 +128,12 @@ async function googleTranslate(text, source, target, fetchImpl) {
   return decodeEntities(translated).trim();
 }
 
-async function requestTranslation(text, { source, target, url = translatorUrl(), fetchImpl = fetch, accept } = {}) {
+async function requestTranslation(text, {
+  source, target, url = translatorUrl(), fetchImpl = fetch, accept, sleep = defaultSleep,
+} = {}) {
   if (!url) throw translationError('translation-unavailable', '未配置 COLLECTOR_TRANSLATOR_URL');
   const attempts = [
-    ['GET', () => get(url, text, source, target, fetchImpl).then(readTranslatedText)],
+    ['GET', () => get(url, text, source, target, fetchImpl, sleep).then(readTranslatedText)],
     ['POST 表单', () =>
       post(
         url,
@@ -121,6 +141,7 @@ async function requestTranslation(text, { source, target, url = translatorUrl(),
         { 'Content-Type': 'application/x-www-form-urlencoded' },
         true,
         fetchImpl,
+        sleep,
       ).then(readTranslatedText)],
     ['POST JSON', () =>
       post(
@@ -129,10 +150,11 @@ async function requestTranslation(text, { source, target, url = translatorUrl(),
         { 'Content-Type': 'application/json' },
         false,
         fetchImpl,
+        sleep,
       ).then(readTranslatedText)],
   ];
   if (!url.includes('translate.googleapis.com') && !url.includes('translate.google.com')) {
-    attempts.push(['Google 免费接口', () => googleTranslate(text, source, target, fetchImpl)]);
+    attempts.push(['Google 免费接口', () => googleTranslate(text, source, target, fetchImpl, sleep)]);
   }
 
   const failures = [];
@@ -170,6 +192,7 @@ export async function translateFromService(nameEn, options = {}) {
       target: 'zh-CN',
       url,
       fetchImpl: options.fetchImpl,
+      sleep: options.sleep,
       accept: (value) => /[\u3400-\u9fff]/u.test(value),
     });
     return sanitizeText(translated) || null;
@@ -255,6 +278,7 @@ export async function translateDescriptionParagraphs(sourceParagraphs, options =
   if (!url) throw translationError('translation-unavailable', '未配置 COLLECTOR_TRANSLATOR_URL');
 
   const fetchImpl = options.fetchImpl ?? fetch;
+  const sleep = options.sleep ?? defaultSleep;
   const maxQueryChars = options.maxQueryChars ?? MAX_QUERY_CHARS;
   const source = sourceParagraphs.map((paragraph) => paragraph.trim());
   const paragraphs = [];
@@ -271,6 +295,7 @@ export async function translateDescriptionParagraphs(sourceParagraphs, options =
         target: 'zh-CN',
         url,
         fetchImpl,
+        sleep,
         accept: (value) => !/[А-Яа-яЁё]/u.test(value),
       }));
     }

@@ -1240,6 +1240,47 @@ test('免费翻译接口返回 401/402/403 时按配置故障抛出，不降级�
   }
 });
 
+test('翻译接口 429 时指数退避重试而非立即失败', async () => {
+  const waits = [];
+  let calls = 0;
+  const result = await translateDescriptionParagraphs(['俄文简介。'], {
+    translatorUrl: 'https://api.example/get',
+    sleep: async (ms) => { waits.push(ms); },
+    fetchImpl: async () => {
+      calls += 1;
+      if (calls === 1) return new Response('rate limited', { status: 429 });
+      return new Response(JSON.stringify({
+        responseStatus: 200,
+        responseData: { translatedText: '中文简介。' },
+      }), { status: 200 });
+    },
+  });
+  assert.deepEqual(result.paragraphs, ['中文简介。']);
+  assert.equal(calls, 2);
+  assert.deepEqual(waits, [1000]);
+});
+
+test('翻译接口持续 429 时按请求失败处理且不无限重试', async () => {
+  const waits = [];
+  let calls = 0;
+  await assert.rejects(
+    translateDescriptionParagraphs(['俄文简介。'], {
+      // 使用 Google 域名以禁用额外兜底通道，聚焦验证单通道重试上限。
+      translatorUrl: 'https://translate.googleapis.com/translate_a/single',
+      sleep: async (ms) => { waits.push(ms); },
+      fetchImpl: async () => {
+        calls += 1;
+        return new Response('rate limited', { status: 429 });
+      },
+    }),
+    (error) => error.code === 'translation-request-failed',
+  );
+  // 三个内置通道各自独立重试：每通道 1 次首发加 3 次重试。
+  assert.equal(calls, 12);
+  assert.equal(waits.length, 9);
+  assert.deepEqual(waits.slice(0, 3), [1000, 2000, 4000]);
+});
+
 test('单段异常超长的简介进入待审', async () => {
   await assert.rejects(
     translateDescriptionParagraphs(['ы'.repeat(6001)], {

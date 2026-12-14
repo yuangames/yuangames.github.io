@@ -40,12 +40,14 @@ export const config = {
     // 默认扫描全部 Steam 发售列表页，整页都是已收录 appid 时停止；单页上限实测 100 条。
     steamListPages: pageLimit(process.env.COLLECTOR_MAPPING_PAGES, 0),
     steamPageSize: 100,
-    // 商店接口按社区惯例约 1 req/s，加指数退避。
-    requestIntervalMs: 1_000,
-    // 已收录条目超过这个天数才回补，避免每天重刷全部 appdetails。
-    refreshAfterDays: 7,
+    // 商店接口按社区惯例约 1 req/s，加指数退避；基线 1200 毫秒留出限流余量。
+    requestIntervalMs: 1_200,
+    // 1. 抖动上限：固定节奏更易被 Steam 判定为机器流量，叠加随机间隔降低 429。
+    jitterMs: int(process.env.COLLECTOR_MAPPING_JITTER_MS, 300),
+    // 2. 回补周期与单轮上限配对：40 条/轮下约 71 天覆盖 2833 条库存。
+    refreshAfterDays: 30,
     // 单轮回补与英文名补齐的上限，防止映射规模变大后拖垮任务。
-    refreshLimit: int(process.env.COLLECTOR_MAPPING_REFRESH_LIMIT, 200),
+    refreshLimit: int(process.env.COLLECTOR_MAPPING_REFRESH_LIMIT, 40),
     enrichLimit: int(process.env.COLLECTOR_MAPPING_ENRICH_LIMIT, 20),
     gamerskyUrl: 'https://www.gamersky.com/z/list_hot/',
   },

@@ -97,7 +97,7 @@ test('只回补超过刷新窗口的条目，新条目不动', async () => {
     comment: '',
     updatedAt: '2026-11-01',
     games: [
-      entry({ appid: '1', nameEn: 'Old One', nameCn: '旧一款', updatedAt: '2026-11-01' }),
+      entry({ appid: '1', nameEn: 'Old One', nameCn: '旧一款', updatedAt: '2026-10-01' }),
       entry({ appid: '2', nameEn: 'Fresh One', nameCn: '新一款', updatedAt: '2026-11-29' }),
     ],
   };
@@ -153,7 +153,7 @@ test('回补时两次都无有效数据视为已下架', async () => {
     mapping: {
       comment: '',
       updatedAt: '2026-11-01',
-      games: [entry({ appid: '1', updatedAt: '2026-11-01' })],
+      games: [entry({ appid: '1', updatedAt: '2026-10-01' })],
     },
     comingSoon: emptyList(),
     nameTable: { pending: {} },
@@ -192,4 +192,66 @@ test('同一天重复运行不产生 diff', async () => {
   const first = await run(emptyList());
   const second = await run(first);
   assert.equal(JSON.stringify(second), JSON.stringify(first));
+});
+
+test('回补连续 429 时提前中止本轮，剩余条目留下一轮处理', async () => {
+  const mapping = {
+    comment: '',
+    updatedAt: '2026-11-01',
+    games: ['1', '2', '3', '4', '5'].map((appid) => entry({ appid, updatedAt: '2026-11-01' })),
+  };
+  let calls = 0;
+  const report = await updateMapping({
+    mapping,
+    comingSoon: emptyList(),
+    nameTable: { pending: {} },
+    today: '2026-11-30',
+    sleep: noSleep,
+    refreshAfterDays: 0,
+    refreshLimit: 10,
+    fetchText: async () => '<html/>',
+    fetchDetails: async () => {
+      calls += 1;
+      if (calls <= 3) throw new Error('HTTP 429 for appdetails');
+      return detail({ name: 'Ok' });
+    },
+    steamCollector: emptySteam,
+    gamerskyCollector: emptyGamersky,
+    saveMain: async () => {},
+    saveSoon: async () => {},
+  });
+  assert.equal(calls, 3);
+  assert.equal(report.refreshed, 0);
+  assert.equal(report.errors.length, 3);
+  assert.ok(report.errors.every((item) => /429/.test(item.reason)));
+});
+
+test('回补请求间隔带随机抖动，避免固定节奏被限流', async () => {
+  const mapping = {
+    comment: '',
+    updatedAt: '2026-11-01',
+    games: [entry({ appid: '1', updatedAt: '2026-11-01' })],
+  };
+  const waits = [];
+  await updateMapping({
+    mapping,
+    comingSoon: emptyList(),
+    nameTable: { pending: {} },
+    today: '2026-11-30',
+    sleep: async (ms) => { waits.push(ms); },
+    refreshAfterDays: 0,
+    refreshLimit: 5,
+    intervalMs: 1000,
+    jitterMs: 300,
+    random: () => 0.5,
+    fetchText: async () => '<html/>',
+    fetchDetails: async () => detail({ name: 'Ok' }),
+    steamCollector: emptySteam,
+    gamerskyCollector: emptyGamersky,
+    saveMain: async () => {},
+    saveSoon: async () => {},
+  });
+  assert.ok(waits.length >= 1, '回补应产生请求间隔');
+  assert.ok(waits.every((ms) => ms >= 1000 && ms <= 1300), JSON.stringify(waits));
+  assert.ok(waits.includes(1150), JSON.stringify(waits));
 });
