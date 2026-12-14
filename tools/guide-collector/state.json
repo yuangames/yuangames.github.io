@@ -634,24 +634,831 @@
       "skippedReason": "duplicate"
     },
     "red-dead-redemption-2": {
-      "sourceUrl": "",
-      "contentHash": "",
-      "pages": 0,
-      "publishedAt": null,
+      "sourceUrl": "https://gamersky.com/handbook/201904/1177379.shtml",
+      "contentHash": "63380105675b0add533b7bed6ca650ef896acb9b101eb9347671a873c2d8d5f7",
+      "pages": [
+        {
+          "page": 1,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 2,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_2.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 3,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_3.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 4,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_4.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 5,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_5.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 6,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_6.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 7,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_7.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 8,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_8.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 9,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_9.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 10,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_10.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 11,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_11.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 12,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_12.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 13,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_13.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 14,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_14.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 15,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_15.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 16,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_16.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 17,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_17.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 18,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_18.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 19,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_19.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 20,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_20.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 21,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_21.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 22,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_22.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 23,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_23.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 24,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_24.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 25,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_25.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 26,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_26.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 27,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_27.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 28,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_28.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 29,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_29.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 30,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_30.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 31,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_31.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 32,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_32.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 33,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_33.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 34,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_34.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 35,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_35.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 36,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_36.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 37,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_37.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 38,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_38.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 39,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_39.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 40,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_40.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 41,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_41.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 42,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_42.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 43,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_43.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 44,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_44.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 45,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_45.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 46,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_46.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 47,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_47.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 48,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_48.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 49,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_49.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 50,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_50.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 51,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_51.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 52,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_52.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 53,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_53.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 54,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_54.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 55,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_55.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 56,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_56.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 57,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_57.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 58,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_58.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 59,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_59.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 60,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_60.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 61,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_61.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 62,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_62.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 63,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_63.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 64,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_64.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 65,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_65.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 66,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_66.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 67,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_67.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 68,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_68.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 69,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_69.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 70,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_70.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 71,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_71.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 72,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_72.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 73,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_73.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 74,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_74.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 75,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_75.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 76,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_76.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 77,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_77.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 78,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_78.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 79,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_79.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 80,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_80.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 81,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_81.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 82,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_82.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 83,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_83.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 84,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_84.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 85,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_85.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 86,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_86.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 87,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_87.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 88,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_88.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 89,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_89.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 90,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_90.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 91,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_91.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 92,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_92.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 93,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_93.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 94,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_94.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 95,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_95.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 96,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_96.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 97,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_97.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 98,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_98.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 99,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_99.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 100,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_100.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 101,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_101.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 102,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_102.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 103,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_103.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 104,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_104.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 105,
+          "sourceUrl": "https://www.gamersky.com/handbook/201904/1177379_105.shtml",
+          "splitMode": "source-page"
+        }
+      ],
+      "publishedAt": "2026-12-14",
       "forced": false,
-      "fetchedAt": null,
-      "authorization": null,
-      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=red-dead-redemption-2）"
+      "fetchedAt": "2026-12-14T02:18:49.309Z",
+      "authorization": "manual-review",
+      "skippedReason": null
     },
     "god-of-war": {
-      "sourceUrl": "",
-      "contentHash": "",
-      "pages": 0,
-      "publishedAt": null,
+      "sourceUrl": "https://gamersky.com/handbook/201804/1038924.shtml",
+      "contentHash": "d907ccfeb392ef87911b782d2a145bc46262e8b384195953934435fef363a1ac",
+      "pages": [
+        {
+          "page": 1,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 2,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_2.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 3,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_3.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 4,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_4.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 5,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_5.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 6,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_6.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 7,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_7.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 8,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_8.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 9,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_9.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 10,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_10.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 11,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_11.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 12,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_12.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 13,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_13.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 14,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_14.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 15,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_15.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 16,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_16.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 17,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_17.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 18,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_18.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 19,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_19.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 20,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_20.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 21,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_21.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 22,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_22.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 23,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_23.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 24,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_24.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 25,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_25.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 26,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_26.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 27,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_27.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 28,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_28.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 29,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_29.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 30,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_30.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 31,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_31.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 32,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_32.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 33,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_33.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 34,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_34.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 35,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_35.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 36,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_36.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 37,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_37.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 38,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_38.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 39,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_39.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 40,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_40.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 41,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_41.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 42,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_42.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 43,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_43.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 44,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_44.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 45,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_45.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 46,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_46.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 47,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_47.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 48,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_48.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 49,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_49.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 50,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_50.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 51,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_51.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 52,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_52.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 53,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_53.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 54,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_54.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 55,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_55.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 56,
+          "sourceUrl": "https://www.gamersky.com/handbook/201804/1038924_56.shtml",
+          "splitMode": "source-page"
+        }
+      ],
+      "publishedAt": "2026-12-14",
       "forced": false,
-      "fetchedAt": null,
-      "authorization": null,
-      "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=god-of-war）"
+      "fetchedAt": "2026-12-14T02:20:38.229Z",
+      "authorization": "manual-review",
+      "skippedReason": null
     },
     "black-myth-wukong": {
       "sourceUrl": "",
@@ -662,6 +1469,357 @@
       "fetchedAt": null,
       "authorization": null,
       "skippedReason": "处理失败：unknown-channel：无法判定渠道：picks 条目缺少 channel 或可识别的 sourceUrl（当前条目 series=black-myth-wukong）"
+    },
+    "elden-ring": {
+      "sourceUrl": "https://gamersky.com/handbook/202202/1463050.shtml",
+      "contentHash": "fd49907e015d7868d5c6407e34c260eca9a8cfbd7569dae2b81d705769de875c",
+      "pages": [
+        {
+          "page": 1,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 2,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_2.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 3,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_3.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 4,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_4.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 5,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_5.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 6,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_6.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 7,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_7.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 8,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_8.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 9,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_9.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 10,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_10.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 11,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_11.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 12,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_12.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 13,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_13.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 14,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_14.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 15,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_15.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 16,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_16.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 17,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_17.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 18,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_18.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 19,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_19.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 20,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_20.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 21,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_21.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 22,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_22.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 23,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_23.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 24,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_24.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 25,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_25.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 26,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_26.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 27,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_27.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 28,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_28.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 29,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_29.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 30,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_30.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 31,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_31.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 32,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_32.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 33,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_33.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 34,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_34.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 35,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_35.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 36,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_36.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 37,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_37.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 38,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_38.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 39,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_39.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 40,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_40.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 41,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_41.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 42,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_42.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 43,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_43.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 44,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_44.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 45,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_45.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 46,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_46.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 47,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_47.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 48,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_48.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 49,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_49.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 50,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_50.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 51,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_51.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 52,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_52.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 53,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_53.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 54,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_54.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 55,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_55.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 56,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_56.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 57,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_57.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 58,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_58.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 59,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_59.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 60,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_60.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 61,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_61.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 62,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_62.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 63,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_63.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 64,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_64.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 65,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_65.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 66,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_66.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 67,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_67.shtml",
+          "splitMode": "source-page"
+        },
+        {
+          "page": 68,
+          "sourceUrl": "https://www.gamersky.com/handbook/202202/1463050_68.shtml",
+          "splitMode": "source-page"
+        }
+      ],
+      "publishedAt": "2026-12-14",
+      "forced": false,
+      "fetchedAt": "2026-12-14T02:17:15.989Z",
+      "authorization": "manual-review",
+      "skippedReason": null
     }
   }
 }
