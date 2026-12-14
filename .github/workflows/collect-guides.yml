@@ -182,38 +182,7 @@ jobs:
           # GITHUB_TOKEN 产生的 push 不会触发新的工作流运行，deploy.yml 就不会被唤起。
           # 配了 PAT（COLLECTOR_PUSH_TOKEN，classic、repo 权限）才推得动部署。
           PUSH_TOKEN: ${{ secrets.COLLECTOR_PUSH_TOKEN }}
-        run: |
-          set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          # 首次运行时 guides 素材目录还不存在，pathspec 会致命退出；先确保目录存在。
-          mkdir -p site/src/assets/guides
-          # -- 之后是路径而非选项，避免与分支名或未来 git 选项混淆。
-          git add -- site/src/content/articles site/src/assets/guides tools/guide-collector/state.json tools/guide-collector/data/picks.json
-          if [ -z "$(git status --porcelain --untracked-files=no)" ]; then
-            echo '没有变更，跳过提交'
-            exit 0
-          fi
-          git commit -m 'collect(guides): 自动采集攻略'
-
-          # 从网页复制 PAT 常带入尾部换行/空白，会使 git 报 URL malformed；这里统一剔除所有空白。
-          TOKEN="$(printf '%s' "${PUSH_TOKEN}" | tr -d '[:space:]')"
-          if [ -z "${TOKEN}" ]; then
-            echo '::error::COLLECTOR_PUSH_TOKEN 为空：无法触发部署，本轮不推送' >&2
-            exit 1
-          fi
-          # 只打印长度与前 4 位用于排查，绝不回显完整令牌
-          echo "PAT 校验：长度 ${#TOKEN}，前缀 ${TOKEN:0:4}"
-          if [[ ! "${TOKEN}" =~ ^[A-Za-z0-9_-]+$ ]]; then
-            echo '::warning::PAT 含非法字符，应为 ghp_ 或 github_pat_ 形式的字母数字串'
-          fi
-
-          # 用 Authorization 头而非把令牌拼进 URL：彻底绕开 URL 解析，且不落盘任何凭据文件。
-          AUTH="$(printf 'x-access-token:%s' "${TOKEN}" | base64 | tr -d '\n')"
-          if ! git -c http.extraHeader="Authorization: Basic ${AUTH}" push origin HEAD:main; then
-            echo '::error::PAT 推送失败：本轮攻略未发布，请重跑工作流' >&2
-            exit 1
-          fi
+        run: bash tools/guide-collector/scripts/commit-collection.sh
 
       # 有提交时由 deploy.yml 汇总数据量与部署结果；这里只报无变更与失败，避免一条消息发两次。
       - name: Notify WeCom

@@ -111,7 +111,7 @@
 | T16 | 本地模拟 fetchDetails 抛 429 | 新增用例通过：连续 3 次 429 即中止本轮，`calls=3`、`refreshed=0`、`errors=3`，旧数据保留 | 符合 |
 | T17 | 本地统计请求间隔分布 | 新增用例通过：`intervalMs=1000`、`jitterMs=300`、`random=0.5` 时间隔 1150，落在 [1000,1300]；生产默认基线 1200 加 [0,300] 抖动 | 符合 |
 | T18 | 本地模拟 429 后 200 | 新增用例通过：首次 429 退避 1 秒后成功（`calls=2`）；持续 429 时每通道 4 次请求、3 次退避后抛 `translation-request-failed` | 符合 |
-| T19 | 手动触发后读取运行日志与 state | 待回填 | 待回填 |
+| T19 | 手动触发后读取运行日志与 state | G1（run 49192772979）采集与站点构建均成功：发布 `elden-ring`、`god-of-war`、`red-dead-redemption-2` 共 3 篇，258 文件变更；但 Commit and push 被远端拒绝（`fetch first`），3 篇未上线。根因是攻略推送缺非快进兜底（runner 基于 `6fcf990`，远端已有 `49a5508`、`7fad1d7`、`69c1d83`）。已抽出 `tools/guide-collector/scripts/commit-collection.sh` 并接入工作流，补 `workflow.test.js` 6 条用例（111 条全过），待重跑确认 | 采集链路符合；推送失败已定位并修复，待重跑 |
 | T20 | 本地构造 game-list 新增条目 | 待回填 | 待回填 |
 
 ## 六、批次与审批
