@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-16",
   "games": [
     {
       "appid": "1547540",
@@ -59,6 +59,15 @@
     {
       "appid": null,
       "nameEn": "",
+      "nameCn": "给他爱6",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/gta6/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
       "nameCn": "海贼王：海洋盛宴",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/hzw-hzmwct/",
@@ -82,6 +91,15 @@
       "gamerskyUrl": "https://www.gamersky.com/z/island-sort/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-12-01"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "流放之路2",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/path-of-exile-2/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-16"
     },
     {
       "appid": null,
@@ -244,15 +262,6 @@
       "gamerskyUrl": "https://www.gamersky.com/z/dragon-quest-monsters-the-withered-world/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-12-06"
-    },
-    {
-      "appid": null,
-      "nameEn": "",
-      "nameCn": "GTA6",
-      "nameCnSource": "gamersky",
-      "gamerskyUrl": "https://www.gamersky.com/z/gta6/",
-      "matchStatus": "unmatched",
-      "updatedAt": "2026-11-30"
     }
   ]
 }
