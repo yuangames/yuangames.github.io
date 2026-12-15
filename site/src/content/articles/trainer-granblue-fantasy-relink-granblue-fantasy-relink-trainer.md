@@ -1,6 +1,6 @@
 ---
 title: "Granblue Fantasy: Relink 修改器"
-deck: "FLiNG 制作的《Granblue Fantasy: Relink》修改器，36 项功能，版本 v1.0-v2.0.x+，来源更新于 2026-09-26。"
+deck: "FLiNG 制作的《Granblue Fantasy: Relink》修改器，36 项功能，版本 v1.0-v2.1.x+，来源更新于 2026-12-12。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
@@ -15,8 +15,8 @@ game: "Granblue Fantasy: Relink"
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/granblue-fantasy-relink-trainer/"
-modVersion: "v1.0-v2.0.x+"
-sourceUpdatedAt: "2026-09-26"
+modVersion: "v1.0-v2.1.x+"
+sourceUpdatedAt: "2026-12-12"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/granblue-fantasy-relink-trainer/"}]
 descriptionParagraphs: ["Num 2 – Infinite Health","Num 3 – Max Skybound Art Gauge","Num 4 – Max Link"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/granblue-fantasy-relink-trainer/"

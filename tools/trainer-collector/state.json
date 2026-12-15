@@ -117,8 +117,8 @@
       "sourceId": "cyberpunk-2077-trainer-16095388215",
       "slug": "trainer-cyberpunk-2077-cyberpunk-2077-trainer",
       "publishedAt": "2026-11-29",
-      "contentUpdatedAt": "2026-12-01",
-      "hash": "3e9e5b8e4148429c6497526d32a5a4ff38e0387b8b05dd68c254036a24c1cdbc"
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "c975e90dd05c7df2b3d998a0649367e2e9a0a2d6ba377b026eba74b3465b2ece"
     },
     "hearts-of-iron-iv-trainer": {
       "sourceId": "hearts-of-iron-iv-trainer",
@@ -173,8 +173,8 @@
       "sourceId": "dying-light-2-stay-human-trainer-1675224644",
       "slug": "trainer-dying-light-2-stay-human-dying-light-2-stay-human-trainer",
       "publishedAt": "2026-11-30",
-      "contentUpdatedAt": "2026-12-01",
-      "hash": "ec483fc51c4472efd9bff555147817c2f328950468607d41de4300c4087bfcba"
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "3ad0e1c5f68fb334c1d3aa467b2e84b23207ada8625ac6feaaadd3b30557cb4e"
     },
     "total-war-warhammer-iii-trainer": {
       "sourceId": "total-war-warhammer-iii-trainer",
@@ -215,8 +215,8 @@
       "sourceId": "wartales-trainer",
       "slug": "trainer-wartales-wartales-trainer",
       "publishedAt": "2026-11-30",
-      "contentUpdatedAt": "2026-12-01",
-      "hash": "d13fac7f87e88a9fd4815b9e5363c23f80863b742ce6dd5ec71a17183d7963f8"
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "e9856c75ae417a210a261400b6bd35d00d84d24286366d802eba4c434f8933f1"
     },
     "the-legend-of-heroes-kuro-no-kiseki-ii-trainer": {
       "sourceId": "the-legend-of-heroes-kuro-no-kiseki-ii-trainer",
@@ -299,8 +299,8 @@
       "sourceId": "granblue-fantasy-relink-trainer",
       "slug": "trainer-granblue-fantasy-relink-granblue-fantasy-relink-trainer",
       "publishedAt": "2026-12-01",
-      "contentUpdatedAt": "2026-12-01",
-      "hash": "195f0f79533cd8fe976f439edabb777b8f5acd64f9b086016911781d5cfaca2a"
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "37f480758ed649ac4a4fcd7b653b1b1648382e3f80b305d5656a8cffdc19b5da"
     },
     "persona-3-reload-trainer": {
       "sourceId": "persona-3-reload-trainer",
@@ -1328,8 +1328,8 @@
       "sourceId": "the-outer-worlds-2-trainer",
       "slug": "trainer-the-outer-worlds-2-the-outer-worlds-2-trainer",
       "publishedAt": "2026-12-09",
-      "contentUpdatedAt": "2026-12-09",
-      "hash": "1463e0b183b5dbe26eae37037588a89fa0d2bd7ec8ffafcdfac0a7f224104a79"
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "e3e5a8f2f214d4905ed395a5522ebf8a225f6271fc17963eb61581f89ba424e7"
     },
     "shape-of-dreams-trainer": {
       "sourceId": "shape-of-dreams-trainer",
@@ -1400,17 +1400,157 @@
       "publishedAt": "2026-12-09",
       "contentUpdatedAt": "2026-12-09",
       "hash": "bdfa29b6f3c50f1706d7bd525d3eb0b61cb7a59bd087ef20cba9838b247c7a16"
+    },
+    "hollow-knight-silksong-trainer": {
+      "sourceId": "hollow-knight-silksong-trainer",
+      "slug": "trainer-hollow-knight-silksong-hollow-knight-silksong-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "171ad872263d00df30ae9cf8b77180d5cf58025f560ca41c6f394916c46f9dbd"
+    },
+    "pragmata-trainer": {
+      "sourceId": "pragmata-trainer",
+      "slug": "trainer-pragmata-pragmata-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "216ca43c555a77ef12a8aad35683b4d997329a1222de72c0023d6de7218fdfa1"
+    },
+    "eastern-era-trainer": {
+      "sourceId": "eastern-era-trainer",
+      "slug": "trainer-eastern-era-eastern-era-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "ebabf051ee1a9444bd84529cd6487290eba6a6887fa5067ca675b6e8146cdde2"
+    },
+    "heroes-of-might-and-magic-olden-era-trainer": {
+      "sourceId": "heroes-of-might-and-magic-olden-era-trainer",
+      "slug": "trainer-heroes-of-might-and-magic-olden-era-heroes-of-might-and-magi",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "7e4257b675b217dec69ff9edcd0baab4f7f714892ea69d53e90a1e00d3a043b6"
+    },
+    "directive-8020-trainer": {
+      "sourceId": "directive-8020-trainer",
+      "slug": "trainer-directive-8020-directive-8020-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "9fc90c1c3982d40f15b443e7d38549ebb1179081dea742c87f9d5beb34b8163e"
+    },
+    "subnautica-2-trainer": {
+      "sourceId": "subnautica-2-trainer",
+      "slug": "trainer-subnautica-2-subnautica-2-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "11f2944fe0b41f533f3991938e55eee60c10428a758cbc4679866156e0d85bbb"
+    },
+    "windrose-trainer": {
+      "sourceId": "windrose-trainer",
+      "slug": "trainer-windrose-windrose-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "54cc2c95c27da50f14f0b786ed9cfb4d91c916ccdca5f6f832149a2aa11d98fd"
+    },
+    "psychic-kung-fu-master-trainer": {
+      "sourceId": "psychic-kung-fu-master-trainer",
+      "slug": "trainer-psychic-kung-fu-master-psychic-kung-fu-master-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "9020e6e5e7ab6a69861efb6649758599441cb6d6a9c2feb42c3704b2047c8813"
+    },
+    "007-first-light-trainer": {
+      "sourceId": "007-first-light-trainer",
+      "slug": "trainer-007-first-light-007-first-light-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "f2f63473582bf38eb5f7abe1b2d8931b21b660738263abe3acc37b3d63280c1b"
+    },
+    "dragon-quest-iii-hd-2d-remake-trainer": {
+      "sourceId": "dragon-quest-iii-hd-2d-remake-trainer",
+      "slug": "trainer-dragon-quest-iii-hd-2d-remake-dragon-quest-iii-hd-2d-remake-",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "d346571e86a7d041565ac129e9b1e1c2adb2dc6731525488011bbff449ab1412"
+    },
+    "gothic-1-remake-trainer": {
+      "sourceId": "gothic-1-remake-trainer",
+      "slug": "trainer-gothic-1-remake-gothic-1-remake-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "2bb2dce4ebddf67e0c5f3908f744787a99e5eb097764f891bc809e2dea09ce8b"
+    },
+    "romestead-trainer": {
+      "sourceId": "romestead-trainer",
+      "slug": "trainer-romestead-romestead-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "366b0f09a7d0751bdf367dfda6c3d3761596100710ec2e7bc96ce8561626cf3e"
+    },
+    "the-scroll-of-taiwu-beyond-the-dome-trainer": {
+      "sourceId": "the-scroll-of-taiwu-beyond-the-dome-trainer",
+      "slug": "trainer-the-scroll-of-taiwu-beyond-the-dome-the-scroll-of-taiwu-beyo",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "9127af7eec4c805febcce4acab141827f727e02e8803e81041dd5626c58c9fbe"
+    },
+    "the-adventures-of-elliot-the-millennium-tales-trainer": {
+      "sourceId": "the-adventures-of-elliot-the-millennium-tales-trainer",
+      "slug": "trainer-the-adventures-of-elliot-the-millennium-tales-the-adventures",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "48cd66f3e1648cd4ea9aff8c898bf9dca45ffadecf8bd406117c0d863f453a26"
+    },
+    "assassins-creed-black-flag-resynced-trainer": {
+      "sourceId": "assassins-creed-black-flag-resynced-trainer",
+      "slug": "trainer-assassins-creed-black-flag-resynced-assassins-creed-black-fl",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "040043f8ab3c25a6c1af382116cc6d4cde562226dedb99d3b7f0e96eb1c16f4e"
+    },
+    "echoes-of-aincrad-trainer": {
+      "sourceId": "echoes-of-aincrad-trainer",
+      "slug": "trainer-echoes-of-aincrad-echoes-of-aincrad-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "8cad04a38739b17789cb03b0a2f08c25a21d5914f824920606c3ba72fc5ec49b"
+    },
+    "kyoto-xanadu-the-blooming-phantom-trainer": {
+      "sourceId": "kyoto-xanadu-the-blooming-phantom-trainer",
+      "slug": "trainer-kyoto-xanadu-the-blooming-phantom-kyoto-xanadu-the-blooming-",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "9e0e3788fceea338c54ea70daba1f93df000e490d0600d5ed09d2991f516232e"
+    },
+    "bookshop-simulator-trainer": {
+      "sourceId": "bookshop-simulator-trainer",
+      "slug": "trainer-bookshop-simulator-bookshop-simulator-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "ca5fd2ec274f6266472a60370b117dbd378e3d99f8d178f69384fdf4211c5608"
+    },
+    "destiny-of-immortal-trainer": {
+      "sourceId": "destiny-of-immortal-trainer",
+      "slug": "trainer-destiny-of-immortal-destiny-of-immortal-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "e94e6a26fc9c37410bed67ca7e43ec2917d9555b3ca4f814883e2159d60e64ee"
+    },
+    "halo-campaign-evolved-trainer": {
+      "sourceId": "halo-campaign-evolved-trainer",
+      "slug": "trainer-halo-campaign-evolved-halo-campaign-evolved-trainer",
+      "publishedAt": "2026-12-16",
+      "contentUpdatedAt": "2026-12-16",
+      "hash": "9acc5d10a31f70ab87e41ffc475f5f102ed58b668c9d61973011e3eafbe10e8f"
     }
   },
   "retry": {},
   "abandoned": {
     "anno-117-pax-romana-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-12-09"
+      "at": "2026-12-16"
     },
     "galactic-civilizations-iv-supernova-trainer": {
       "reason": "forbidden-content",
-      "at": "2026-12-09"
+      "at": "2026-12-16"
     }
   }
 }
