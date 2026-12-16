@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "games": [
     {
       "appid": "1547540",
@@ -163,6 +163,15 @@
       "gamerskyUrl": "https://www.gamersky.com/z/call-of-duty-23/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "逃离",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/run-awa-y/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-17"
     },
     {
       "appid": null,
