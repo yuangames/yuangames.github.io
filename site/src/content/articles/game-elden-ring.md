@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-01'
-contentUpdatedAt: '2026-12-17'
+contentUpdatedAt: '2026-12-18'
 hero: '../../assets/games/game-elden-ring/cover.webp'
 heroAlt: "艾尔登法环（Elden Ring）官方封面图"
 heroCredit: "封面来源：byrutgame"
