@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "games": [
     {
       "appid": "1547540",
@@ -18,6 +18,15 @@
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/neverway/",
       "updatedAt": "2026-12-06",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "2799820",
+      "nameEn": "",
+      "nameCn": "全速以赴",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/fd/",
+      "updatedAt": "2026-12-20",
       "matchStatus": "matched"
     },
     {
