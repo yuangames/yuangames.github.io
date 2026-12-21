@@ -6891,6 +6891,627 @@
       "publishedAt": "2026-12-15",
       "retries": 0,
       "abandonedReason": null
+    },
+    "game-phantom-blade-zero|263420": {
+      "slug": "mod-phantom-blade-zero-263420",
+      "title": "自制带土壁纸",
+      "modAuthor": "小曾",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263420"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33507889_6bfad0946988345bb83f9f5e7a62808a.zip",
+          "size": "486.92KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD16552f96b856cd7c831204e424568c28.png",
+      "hash": "f9358e4eaaa8fc175c1b355a0725367d66fb67339f830b12ed28de45e9fd96e1",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-phantom-blade-zero|263419": {
+      "slug": "mod-phantom-blade-zero-263419",
+      "title": "自制壁纸",
+      "modAuthor": "小曾",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263419"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33507889_f6da612b54a344129f645eb436ddadaa.zip",
+          "size": "948.06KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD9e50ddaceecd7436510f5a179fcae363.png",
+      "hash": "4f2ca70d18c2a8cfd92c5f4529817634d72d1113a67763d751f1db2dbf5d68b3",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|263369": {
+      "slug": "mod-fallout-4-263369",
+      "title": "【转载】辐射4 创造引擎错误修复与性能优化",
+      "modAuthor": "StarryCrown",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263369"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Creation Engine Tweaks for Fallout 4.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_eac8d344a208a4abfd96390570bc6d52.zip",
+          "size": "2.33MB",
+          "version": "22"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9MY02t8lbADHDGojzu8_nYA1",
+          "code": "tkpy",
+          "size": "2.33MB",
+          "version": "22"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD72aaa69edde8da2c3113f81f924be8e8.png@webp",
+      "hash": "f4b3deaabfef9b4e36d7736b7b0383f41e31c5890a0fa0c17d8c6c0fc34f839d",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|261132": {
+      "slug": "mod-fallout-4-261132",
+      "title": "Joel DLSS 和 FSR3 帧生成与 Uspcaler（更新）",
+      "modAuthor": "joelthiese411",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261132"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_b7e4a26c8fcfb9a55646f4a1fa181c29.zip",
+          "size": "422B",
+          "version": "4.18"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/22944021_ebf393c8bd447e2548c67975448a14fd.7z",
+          "size": "713B",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202611/MODbf421689b4bc60d35b4e62b8a6e40900.png",
+      "hash": "c10c78b940bd52e6c80847c8403c8efef84dfc97689d98cf0eddfcc0d5ba924d",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|256153": {
+      "slug": "mod-fallout-4-256153",
+      "title": "FSR 3.1.5 抗锯齿（更新）",
+      "modAuthor": "StraightWhiteMen",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/256153"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_99a7511baca51620e3086ce177f6a03e.7z",
+          "size": "414.39KB",
+          "version": "1.4.8"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202608/_20260817105058_42497.7z",
+          "size": "413.38KB",
+          "version": "1.4.7"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202607/_20260717091856_21843.7z",
+          "size": "414.18KB",
+          "version": "1.4.5"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202607/_20260716100609_97062.7z",
+          "size": "411.57KB",
+          "version": "1.4.4.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202607/_20260715092543_98895.7z",
+          "size": "411.39KB",
+          "version": "1.4.4.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202607/_20260714095652_66321.7z",
+          "size": "411.56KB",
+          "version": "1.4.2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6a5596819cabb.png",
+      "hash": "3631db324e353bd38451d44c4048f24a61a2e39228dc490ba62bc205234821c9",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|263315": {
+      "slug": "mod-fallout-4-263315",
+      "title": "真镜内瞄准TTS（补档）",
+      "modAuthor": "XiFeiLi",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263315"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_af9eacda555487577c9a950f4ee9599d.zip",
+          "size": "13.47MB",
+          "version": "0.2.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD3a5fbf979a246f90396870613c382d26.png",
+      "hash": "849db1ddc3f83fc4db06dfda216507fd9af47455d1572062c41232669c8bd471",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|263311": {
+      "slug": "mod-fallout-4-263311",
+      "title": "伪镜内瞄准FTS（补档）",
+      "modAuthor": "XiFeiLi",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263311"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_4c29ab9d9f2430dcf05f965fa1ffbbf4.zip",
+          "size": "552.37KB",
+          "version": "0.10.3"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD917ff1dc6477e317ab4cd268ca74cf1e.png",
+      "hash": "2327bf619aa653a8e374feb8a5d59a72ddb47091464b0e3fef84f39ca42a95d6",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263291": {
+      "slug": "mod-stellar-blade-263291",
+      "title": "【转载】剑星 模组管理器2安装支持插件",
+      "modAuthor": "x2Double",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263291"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Mod Organizer 2 (MO2) Support - Installer.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_87c9d8c3d53802b304be1241a6545ce5.zip",
+          "size": "0.65MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9IaYZWuIZZ1jxozeKa2nK9A1",
+          "code": "4a8p",
+          "size": "0.65MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MODc8d3fb73fca6288e1b8cca8460840a85.png@webp",
+      "hash": "5b09428ab0c1038f71a083a052aee340f01c1eabe60f83386a3953cd89a663ff",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263225": {
+      "slug": "mod-stellar-blade-263225",
+      "title": "EVE长发（CNS）",
+      "modAuthor": "Satellux",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263225"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_ed26de532d357bebbced139a1d61e381.zip",
+          "size": "6.30MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODd8b0c7c500b0cd507411c41399d8ac1a.png",
+      "hash": "7994ceda3fc89969c2f827b4cc2de02f138949c806259790ab38258329f4cb71",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263224": {
+      "slug": "mod-stellar-blade-263224",
+      "title": "THICCified珍妮定制服装（替换）",
+      "modAuthor": "Grisvandra",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263224"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_fab4f61bebbe1e4f9e448de242719dd0.7z",
+          "size": "3.23MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD370088cd378f9861398b80c812aec3f8.png",
+      "hash": "5aa33b6d90a3bc803b7e7d4b83742fe5a80c57e3c4891148ea984c26405a557b",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263223": {
+      "slug": "mod-stellar-blade-263223",
+      "title": "TFD Raven (CNS)",
+      "modAuthor": "BPenguin",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263223"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_e0a0ad20b39bbcdd8b39df8f0e2547e4.zip",
+          "size": "63.60MB",
+          "version": "2.4.3"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD6f28330c065643e7be814ed821e8178b.png",
+      "hash": "f7d003c884966fe57794e439b494d6b0bca488ca41d53e5014e3b6365705800b",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263222": {
+      "slug": "mod-stellar-blade-263222",
+      "title": "周边最佳商店",
+      "modAuthor": "Framecore",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263222"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_4504feeb4fb0aeb2d179afadb7250885.zip",
+          "size": "25.45KB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODd62a5a1174314f0ef1107b831a71c7a6.png",
+      "hash": "800993bc6ead360e369e45ffa077edb35ee270c2800f363c97ace611f199d782",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263397": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263397",
+      "title": "【转载】巫师3：狂猎 智能威胁识别自动涂剑油",
+      "modAuthor": "ares0027",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263397"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Auto Apply Oils Reborn.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_c7c37c2948187b59b0f79e5f30896668.zip",
+          "size": "0.08MB",
+          "version": "1.0.14"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9N2o0efTOqMAzNLmXmflqyA1",
+          "code": "43mk",
+          "size": "0.08MB",
+          "version": "1.0.14"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD7ce1f56dcfa30d1c00af5469344c12c8.png@webp",
+      "hash": "24447e7aeb3aba577132cbcc1b03e257a26692e305b3e646ad85a5bcbdff1dd3",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263389": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263389",
+      "title": "【转载】巫师3：狂猎 物品数量显示与分类容量管理",
+      "modAuthor": "MrCementKnight",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263389"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "(Remastered) Item Quantity Management.7z",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_232dd65ba7bf8afec4f5d5aa2e021aeb.7z",
+          "size": "0.17MB",
+          "version": "1.0.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9MvfQdHTnBPrZDQQPU9S-HA1",
+          "code": "jbz7",
+          "size": "0.17MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD0341152c56b16ac0481a69aa2394da95.png@webp",
+      "hash": "e5ac9efa7a470372aad41df6977ca25f15ea98ddab621c61fc409d034916e2e6",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263388": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263388",
+      "title": "【转载】巫师3：狂猎 重制版附近容器便捷合并搜刮",
+      "modAuthor": "MrCementKnight",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263388"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "(Remastered) Convenient Looting Redux Plus.7z",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_15842ce162515ac30d901ef8a20d11a6.7z",
+          "size": "0.03MB",
+          "version": "1.0.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9Mux5FmG826aWiHZr4t59rA1",
+          "code": "n9bt",
+          "size": "0.03MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD6c3b54dd164b3a0d51182476c6efa150.png@webp",
+      "hash": "51fcbb7503f770b12bc4c0cf2b1bcf6e03134431bbc146b30c04f36d7b7ad1d3",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263297": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263297",
+      "title": "【转载】巫师3：狂猎 光追版室内蜡烛与火光照明重制",
+      "modAuthor": "Retnak",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263297"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Better Candles - Better Lighting (Remastered).zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_332a3c477d95e280cf13ca7d1bc8b416.zip",
+          "size": "1.56MB",
+          "version": "2"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9Ij6CA2QHyZFQ-ab5w3F2SA1",
+          "code": "4ixa",
+          "size": "1.56MB",
+          "version": "2"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MODcb83ebce2d7dec8eda37560ee0a1c931.png@webp",
+      "hash": "57a643b608421506b5ddc910f1ae65fa577ed129d0624c3f817fe8ff5cdae9fb",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263111": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263111",
+      "title": "【转载】巫师3：狂猎 移除屏幕污渍与环境遮挡特效",
+      "modAuthor": "PaulR0013",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263111"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Clean Screen Remastered.7z",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_f10f4975f19d7b5db7851f7075238977.7z",
+          "size": "0.01MB",
+          "version": "5.1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP99rGuphqGqpcv6IelFSzSfA1",
+          "code": "6vvf",
+          "size": "0.01MB",
+          "version": "5.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD0e0608d0f15dcd1c48aef4641efefa31.png@webp",
+      "hash": "030914d9b8fd369dc8d46cebb295462f9800e6da7305d82742213fe973d1f9ce",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-phantom-blade-zero|263384": {
+      "slug": "mod-phantom-blade-zero-263384",
+      "title": "【转载】影之刃零 风雷相生白山风雷剑强化",
+      "modAuthor": "jaggin1020",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263384"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Elemental Overflow - Baishan Stormswords Enhanced.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_63efeea08ca850a5a1b21c56740f489c.zip",
+          "size": "0.02MB",
+          "version": "1.0.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9MrcC-ufc1YyKuOOxE4IrCA1",
+          "code": "buw2",
+          "size": "0.02MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MODca39fb743f5710163231b07edb485859.png@webp",
+      "hash": "34ccd4e352e56909d8b713d8a63594e2ff3d91dd2f1bc9ce7944a2e4e46a6511",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-phantom-blade-zero|263106": {
+      "slug": "mod-phantom-blade-zero-263106",
+      "title": "影之刃零——齐天难度mod（可自调）",
+      "modAuthor": "kwonshl",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263106"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/25278084_6e491eac0ac97bb42aa999ebe573fca5.zip",
+          "size": "8.43MB",
+          "version": "4.6"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/25278084_198b14e12054bee4a396b6d784e35db2.zip",
+          "size": "8.44MB",
+          "version": "4.6"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODca270ebaa18d88f788d67806d44f492a.png",
+      "hash": "ad7852fe2ccc39a30ceb2fa6bdd74bc920e1d4c47e3c0349e3309da0c253bf01",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-phantom-blade-zero|263243": {
+      "slug": "mod-phantom-blade-zero-263243",
+      "title": "【转载】影之刃零 个人身形预设",
+      "modAuthor": "sbk",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263243"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Body Preset.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_54ed4736fa1f717a0c402633f3b1cd55.zip",
+          "size": "0.00MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9Hx_sVqr0a6Erq7_-rDQkpA1",
+          "code": "ty2n",
+          "size": "0.00MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD421e1c150d180a413bcd185d43ef159c.png@webp",
+      "hash": "6b4c6e4364c9167b021a9c06ea4836ba46950b6c74779ee8a773dcaf891576bc",
+      "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
     }
   },
   "retry": {
