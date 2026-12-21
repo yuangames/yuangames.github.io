@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-stellaris/cover.webp'
 heroAlt: "群星（Stellaris）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-stellaris/logo.webp","screenshots":["../../assets/games/game-stellaris/shot-1.webp","../../assets/games/game-stellaris/shot-2.webp","../../assets/games/game-stellaris/shot-3.webp","../../assets/games/game-stellaris/shot-4.webp"],"logoAlt":"群星（Stellaris）游戏 Logo","screenshotAlts":["群星（Stellaris）游戏截图 1","群星（Stellaris）游戏截图 2","群星（Stellaris）游戏截图 3","群星（Stellaris）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2016-05-09'
 criticRating: 78
 steamRating: 83.4
-steamReviewCount: 33821
+steamReviewCount: 33909
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语"],"subtitlesSource":"steam"}
-version: "v 4.6.1 + DLC | Galaxy Edition [Новая версия]"
-sourceUpdatedAt: "3 декабря 2026, 13:40"
+version: "v 4.6.2 Build 27144646 + DLC | Galaxy Edition [Новая версия]"
+sourceUpdatedAt: "14 декабря 2026, 14:03"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["模拟", "策略"]

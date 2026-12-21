@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-baldurs-gate-3/cover.webp'
 heroAlt: "博德之门3（Baldur's Gate 3）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-baldurs-gate-3/logo.webp","screenshots":["../../assets/games/game-baldurs-gate-3/shot-1.webp","../../assets/games/game-baldurs-gate-3/shot-2.webp","../../assets/games/game-baldurs-gate-3/shot-3.webp","../../assets/games/game-baldurs-gate-3/shot-4.webp"],"logoAlt":"博德之门3（Baldur's Gate 3）游戏 Logo","screenshotAlts":["博德之门3（Baldur's Gate 3）游戏截图 1","博德之门3（Baldur's Gate 3）游戏截图 2","博德之门3（Baldur's Gate 3）游戏截图 3","博德之门3（Baldur's Gate 3）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2023-08-03'
 criticRating: 96
 steamRating: 96.3
-steamReviewCount: 85933
+steamReviewCount: 86244
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"subtitlesSource":"steam"}
-version: "v 4.1.1.7631656 / Build 25605617 + DLC + ToolKit | Digital Deluxe Edition [Новая версия]"
-sourceUpdatedAt: "30 сентября 2026, 13:21"
+version: "v 4.1.1.7854485 + DLC + ToolKit | Digital Deluxe Edition [Новая версия]"
+sourceUpdatedAt: "14 декабря 2026, 15:46"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "角色扮演", "策略"]

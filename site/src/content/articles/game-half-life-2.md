@@ -1,16 +1,16 @@
 ---
-title: "半衰期2"
+title: "半条命2"
 subtitle: "Half-Life 2"
 deck: "Valve 开发、Valve 发行，2004 年 11 月 16 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-half-life-2/cover.webp'
-heroAlt: "半衰期2（Half-Life 2）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
-images: {"logo":"../../assets/games/game-half-life-2/logo.webp","screenshots":["../../assets/games/game-half-life-2/shot-1.webp","../../assets/games/game-half-life-2/shot-2.webp","../../assets/games/game-half-life-2/shot-3.webp","../../assets/games/game-half-life-2/shot-4.webp"],"logoAlt":"半衰期2（Half-Life 2）游戏 Logo","screenshotAlts":["半衰期2（Half-Life 2）游戏截图 1","半衰期2（Half-Life 2）游戏截图 2","半衰期2（Half-Life 2）游戏截图 3","半衰期2（Half-Life 2）游戏截图 4"]}
+heroAlt: "半条命2（Half-Life 2）官方封面图"
+heroCredit: "封面来源：byrutgame"
+images: {"logo":"../../assets/games/game-half-life-2/logo.webp","screenshots":["../../assets/games/game-half-life-2/shot-1.webp","../../assets/games/game-half-life-2/shot-2.webp","../../assets/games/game-half-life-2/shot-3.webp","../../assets/games/game-half-life-2/shot-4.webp"],"logoAlt":"半条命2（Half-Life 2）游戏 Logo","screenshotAlts":["半条命2（Half-Life 2）游戏截图 1","半条命2（Half-Life 2）游戏截图 2","半条命2（Half-Life 2）游戏截图 3","半条命2（Half-Life 2）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,8 +20,8 @@ publisher: "Valve"
 publisherSource: "steam"
 releaseDate: '2004-11-16'
 criticRating: 96
-steamRating: 96.3
-steamReviewCount: 9227
+steamRating: 96.4
+steamReviewCount: 9246
 languages: {"interface":["英语","法语","德语","意大利语","韩语","西班牙语 - 西班牙","俄语","简体中文","繁体中文","荷兰语","丹麦语","芬兰语","日语","挪威语","波兰语","葡萄牙语 - 葡萄牙","瑞典语","泰语","保加利亚语","捷克语","希腊语","匈牙利语","葡萄牙语 - 巴西","罗马尼亚语","西班牙语 - 拉丁美洲","土耳其语","乌克兰语"],"interfaceSource":"steam","audio":["英语","法语","德语","意大利语","韩语","西班牙语 - 西班牙","俄语","简体中文","繁体中文","荷兰语","丹麦语","芬兰语","日语","挪威语","波兰语","葡萄牙语 - 葡萄牙","瑞典语","泰语","保加利亚语","捷克语","希腊语","匈牙利语","葡萄牙语 - 巴西","罗马尼亚语","西班牙语 - 拉丁美洲","土耳其语","乌克兰语"],"audioSource":"steam","subtitles":["英语","法语","德语","意大利语","韩语","西班牙语 - 西班牙","俄语","简体中文","繁体中文","荷兰语","丹麦语","芬兰语","日语","挪威语","波兰语","葡萄牙语 - 葡萄牙","瑞典语","泰语","保加利亚语","捷克语","希腊语","匈牙利语","葡萄牙语 - 巴西","罗马尼亚语","西班牙语 - 拉丁美洲","土耳其语","乌克兰语"],"subtitlesSource":"steam"}
 version: "v Build 19307283 - 20th Anniversary [Новая версия]"
 sourceUpdatedAt: "24 июля 2025, 13:03"

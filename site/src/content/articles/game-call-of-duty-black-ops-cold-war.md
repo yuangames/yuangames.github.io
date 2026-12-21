@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-call-of-duty-black-ops-cold-war/cover.webp'
 heroAlt: "Call of Duty®: Black Ops Cold War（Call of Duty: Black Ops Cold War）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-call-of-duty-black-ops-cold-war/logo.webp","screenshots":["../../assets/games/game-call-of-duty-black-ops-cold-war/shot-1.webp","../../assets/games/game-call-of-duty-black-ops-cold-war/shot-2.webp","../../assets/games/game-call-of-duty-black-ops-cold-war/shot-3.webp","../../assets/games/game-call-of-duty-black-ops-cold-war/shot-4.webp"],"logoAlt":"Call of Duty®: Black Ops Cold War（Call of Duty: Black Ops Cold War）游戏 Logo","screenshotAlts":["Call of Duty®: Black Ops Cold War（Call of Duty: Black Ops Cold War）游戏截图 1","Call of Duty®: Black Ops Cold War（Call of Duty: Black Ops Cold War）游戏截图 2","Call of Duty®: Black Ops Cold War（Call of Duty: Black Ops Cold War）游戏截图 3","Call of Duty®: Black Ops Cold War（Call of Duty: Black Ops Cold War）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -20,8 +20,8 @@ publisher: "Activision"
 publisherSource: "steam"
 releaseDate: '2023-03-08'
 criticRating: null
-steamRating: 73.7
-steamReviewCount: 3857
+steamRating: 73.8
+steamReviewCount: 3876
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.34.1.15931218 [Новая версия]"
 sourceUpdatedAt: "29 марта 2024, 12:58"

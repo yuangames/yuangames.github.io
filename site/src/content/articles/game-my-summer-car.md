@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-my-summer-car/cover.webp'
 heroAlt: "我的夏季汽车（My Summer Car）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-my-summer-car/logo.webp","screenshots":["../../assets/games/game-my-summer-car/shot-1.webp","../../assets/games/game-my-summer-car/shot-2.webp","../../assets/games/game-my-summer-car/shot-3.webp","../../assets/games/game-my-summer-car/shot-4.webp"],"logoAlt":"我的夏季汽车（My Summer Car）游戏 Logo","screenshotAlts":["我的夏季汽车（My Summer Car）游戏截图 1","我的夏季汽车（My Summer Car）游戏截图 2","我的夏季汽车（My Summer Car）游戏截图 3","我的夏季汽车（My Summer Car）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -20,7 +20,7 @@ publisher: "Amistech Games"
 publisherSource: "steam"
 releaseDate: '2025-01-08'
 criticRating: null
-steamRating: 89.8
+steamRating: 89.5
 steamReviewCount: 392
 languages: {"interface":["英语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语"],"subtitlesSource":"steam"}
 version: "v Build 20171487 [Новая версия]"

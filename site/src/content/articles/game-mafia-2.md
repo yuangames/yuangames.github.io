@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-mafia-2/cover.webp'
 heroAlt: "Mafia II (Classic)（Mafia 2）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-mafia-2/logo.webp","screenshots":["../../assets/games/game-mafia-2/shot-1.webp","../../assets/games/game-mafia-2/shot-2.webp","../../assets/games/game-mafia-2/shot-3.webp","../../assets/games/game-mafia-2/shot-4.webp"],"logoAlt":"Mafia II (Classic)（Mafia 2）游戏 Logo","screenshotAlts":["Mafia II (Classic)（Mafia 2）游戏截图 1","Mafia II (Classic)（Mafia 2）游戏截图 2","Mafia II (Classic)（Mafia 2）游戏截图 3","Mafia II (Classic)（Mafia 2）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2011-03-22'
 criticRating: 77
 steamRating: 85.3
-steamReviewCount: 1458
+steamReviewCount: 1459
 languages: {"interface":["英语","法语","德语","意大利语","西班牙语 - 西班牙","捷克语","波兰语","俄语"],"interfaceSource":"steam","audio":["英语","法语","德语","意大利语","西班牙语 - 西班牙","捷克语","波兰语","俄语"],"audioSource":"steam","subtitles":["英语","法语","德语","意大利语","西班牙语 - 西班牙","捷克语","波兰语","俄语"],"subtitlesSource":"steam"}
 version: "v 1.0.0.1u5a + DLC - Director's Cut [Новая версия]"
 sourceUpdatedAt: "2 августа 2022, 04:14"

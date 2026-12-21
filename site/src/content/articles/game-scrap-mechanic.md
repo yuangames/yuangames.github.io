@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-scrap-mechanic/cover.webp'
 heroAlt: "废品机械师（Scrap Mechanic）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-scrap-mechanic/logo.webp","screenshots":["../../assets/games/game-scrap-mechanic/shot-1.webp","../../assets/games/game-scrap-mechanic/shot-2.webp","../../assets/games/game-scrap-mechanic/shot-3.webp","../../assets/games/game-scrap-mechanic/shot-4.webp"],"logoAlt":"废品机械师（Scrap Mechanic）游戏 Logo","screenshotAlts":["废品机械师（Scrap Mechanic）游戏截图 1","废品机械师（Scrap Mechanic）游戏截图 2","废品机械师（Scrap Mechanic）游戏截图 3","废品机械师（Scrap Mechanic）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2026-07-24'
 criticRating: null
 steamRating: 83.3
-steamReviewCount: 4291
+steamReviewCount: 4295
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","简体中文","日语","韩语","俄语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","简体中文","日语","韩语","俄语"],"subtitlesSource":"steam"}
-version: "v 1.0.7a | 901 + DLC [Новая версия]"
-sourceUpdatedAt: "15 ноября 2026, 12:06"
+version: "v 1.1.0 | 917 + DLC [Новая версия]"
+sourceUpdatedAt: "19 декабря 2026, 19:00"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "模拟"]

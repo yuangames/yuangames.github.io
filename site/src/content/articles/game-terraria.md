@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-22'
 hero: '../../assets/games/game-terraria/cover.webp'
 heroAlt: "泰拉瑞亚（Terraria）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-terraria/logo.webp","screenshots":["../../assets/games/game-terraria/shot-1.webp","../../assets/games/game-terraria/shot-2.webp","../../assets/games/game-terraria/shot-3.webp","../../assets/games/game-terraria/shot-4.webp"],"logoAlt":"泰拉瑞亚（Terraria）游戏 Logo","screenshotAlts":["泰拉瑞亚（Terraria）游戏截图 1","泰拉瑞亚（Terraria）游戏截图 2","泰拉瑞亚（Terraria）游戏截图 3","泰拉瑞亚（Terraria）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2011-05-16'
 criticRating: 83
 steamRating: 98
-steamReviewCount: 171838
+steamReviewCount: 172215
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语","繁体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.4.6.2 [Новая версия]"
 sourceUpdatedAt: "2 декабря 2026, 13:01"
