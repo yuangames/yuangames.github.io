@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-23'
 hero: '../../assets/games/game-scrap-mechanic/cover.webp'
 heroAlt: "废品机械师（Scrap Mechanic）官方封面图"
 heroCredit: "封面来源：byrutgame"

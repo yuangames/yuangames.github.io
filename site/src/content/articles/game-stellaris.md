@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-23'
 hero: '../../assets/games/game-stellaris/cover.webp'
 heroAlt: "群星（Stellaris）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2016-05-09'
 criticRating: 78
 steamRating: 83.4
-steamReviewCount: 33909
+steamReviewCount: 33921
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语"],"subtitlesSource":"steam"}
 version: "v 4.6.2 Build 27144646 + DLC | Galaxy Edition [Новая версия]"
 sourceUpdatedAt: "14 декабря 2026, 14:03"

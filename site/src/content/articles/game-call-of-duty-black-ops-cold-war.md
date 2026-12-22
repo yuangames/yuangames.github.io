@@ -1,12 +1,12 @@
 ---
 title: "Call of Duty®: Black Ops Cold War"
 subtitle: "Call of Duty: Black Ops Cold War"
-deck: "Treyarch 开发、Activision 发行，2023 年 3 月 8 日 发售的动作作品。"
+deck: "Treyarch 开发、Activision 发行，2023 年 3 月 9 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-23'
 hero: '../../assets/games/game-call-of-duty-black-ops-cold-war/cover.webp'
 heroAlt: "Call of Duty®: Black Ops Cold War（Call of Duty: Black Ops Cold War）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -18,10 +18,10 @@ developer: "Treyarch"
 developerSource: "steam"
 publisher: "Activision"
 publisherSource: "steam"
-releaseDate: '2023-03-08'
+releaseDate: '2023-03-09'
 criticRating: null
-steamRating: 73.8
-steamReviewCount: 3876
+steamRating: 73.7
+steamReviewCount: 3878
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.34.1.15931218 [Новая версия]"
 sourceUpdatedAt: "29 марта 2024, 12:58"

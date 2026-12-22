@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-23'
 hero: '../../assets/games/game-mafia-2/cover.webp'
 heroAlt: "Mafia II (Classic)（Mafia 2）官方封面图"
 heroCredit: "封面来源：byrutgame"

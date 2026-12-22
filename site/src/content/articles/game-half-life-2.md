@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-23'
 hero: '../../assets/games/game-half-life-2/cover.webp'
 heroAlt: "半条命2（Half-Life 2）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2004-11-16'
 criticRating: 96
 steamRating: 96.4
-steamReviewCount: 9246
+steamReviewCount: 9250
 languages: {"interface":["英语","法语","德语","意大利语","韩语","西班牙语 - 西班牙","俄语","简体中文","繁体中文","荷兰语","丹麦语","芬兰语","日语","挪威语","波兰语","葡萄牙语 - 葡萄牙","瑞典语","泰语","保加利亚语","捷克语","希腊语","匈牙利语","葡萄牙语 - 巴西","罗马尼亚语","西班牙语 - 拉丁美洲","土耳其语","乌克兰语"],"interfaceSource":"steam","audio":["英语","法语","德语","意大利语","韩语","西班牙语 - 西班牙","俄语","简体中文","繁体中文","荷兰语","丹麦语","芬兰语","日语","挪威语","波兰语","葡萄牙语 - 葡萄牙","瑞典语","泰语","保加利亚语","捷克语","希腊语","匈牙利语","葡萄牙语 - 巴西","罗马尼亚语","西班牙语 - 拉丁美洲","土耳其语","乌克兰语"],"audioSource":"steam","subtitles":["英语","法语","德语","意大利语","韩语","西班牙语 - 西班牙","俄语","简体中文","繁体中文","荷兰语","丹麦语","芬兰语","日语","挪威语","波兰语","葡萄牙语 - 葡萄牙","瑞典语","泰语","保加利亚语","捷克语","希腊语","匈牙利语","葡萄牙语 - 巴西","罗马尼亚语","西班牙语 - 拉丁美洲","土耳其语","乌克兰语"],"subtitlesSource":"steam"}
 version: "v Build 19307283 - 20th Anniversary [Новая версия]"
 sourceUpdatedAt: "24 июля 2025, 13:03"

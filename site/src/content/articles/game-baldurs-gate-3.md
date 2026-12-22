@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-23'
 hero: '../../assets/games/game-baldurs-gate-3/cover.webp'
 heroAlt: "博德之门3（Baldur's Gate 3）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2023-08-03'
 criticRating: 96
 steamRating: 96.3
-steamReviewCount: 86244
+steamReviewCount: 86271
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","波兰语","俄语","简体中文","土耳其语","葡萄牙语 - 巴西","意大利语","西班牙语 - 拉丁美洲","繁体中文","乌克兰语","韩语","日语"],"subtitlesSource":"steam"}
 version: "v 4.1.1.7854485 + DLC + ToolKit | Digital Deluxe Edition [Новая версия]"
 sourceUpdatedAt: "14 декабря 2026, 15:46"

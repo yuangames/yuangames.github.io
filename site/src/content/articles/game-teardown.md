@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-23'
 hero: '../../assets/games/game-teardown/cover.webp'
 heroAlt: "拆解（Teardown）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,8 +20,8 @@ publisher: "Tuxedo Labs"
 publisherSource: "steam"
 releaseDate: '2022-04-21'
 criticRating: 80
-steamRating: 93.3
-steamReviewCount: 2615
+steamRating: 93.4
+steamReviewCount: 2617
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","波兰语","俄语","简体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","波兰语","俄语","简体中文"],"subtitlesSource":"steam"}
 version: "v 2.3.0 Build 27227031 + DLC | Ultimate Edition [Новая версия]"
 sourceUpdatedAt: "19 декабря 2026, 12:26"
