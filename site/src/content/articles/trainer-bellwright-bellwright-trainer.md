@@ -1,6 +1,6 @@
 ---
 title: "Bellwright 修改器"
-deck: "FLiNG 制作的《Bellwright》修改器，27 项功能，版本 Early Access+，来源更新于 2026-06-15。"
+deck: "FLiNG 制作的《Bellwright》修改器，27 项功能，版本 Early Access+，来源更新于 2026-12-22。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
@@ -16,7 +16,7 @@ modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/bellwright-trainer/"
 modVersion: "Early Access+"
-sourceUpdatedAt: "2026-06-15"
+sourceUpdatedAt: "2026-12-22"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/bellwright-trainer/"}]
 descriptionParagraphs: ["Num 2 – Infinite Stamina","Num 3 – Infinite Jumps","Num 4 – Infinite Equipment Durability"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/bellwright-trainer/"

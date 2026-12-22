@@ -1,6 +1,6 @@
 ---
 title: "Halo: Campaign Evolved 修改器"
-deck: "FLiNG 制作的《Halo: Campaign Evolved》修改器，16 项功能，版本 v1.0-v20260729+，来源更新于 2026-07-31。"
+deck: "FLiNG 制作的《Halo: Campaign Evolved》修改器，16 项功能，版本 v1.0-v20261217+，来源更新于 2026-12-22。"
 desk: 'trainers'
 kicker: '修改器'
 byline: ['yuangames-trainers']
@@ -15,8 +15,8 @@ game: "Halo: Campaign Evolved"
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/halo-campaign-evolved-trainer/"
-modVersion: "v1.0-v20260729+"
-sourceUpdatedAt: "2026-07-31"
+modVersion: "v1.0-v20261217+"
+sourceUpdatedAt: "2026-12-22"
 downloadLinks: [{"type":"page","label":"FLiNG Trainer 下载页","url":"https://flingtrainer.com/trainer/halo-campaign-evolved-trainer/"}]
 descriptionParagraphs: ["Num 2 – Infinite Shield","Num 3 – Infinite Ammo","Num 4 – No Reload"]
 descriptionSourceUrl: "https://flingtrainer.com/trainer/halo-campaign-evolved-trainer/"
