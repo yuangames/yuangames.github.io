@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-13'
-contentUpdatedAt: '2026-12-13'
+contentUpdatedAt: '2026-12-24'
 hero: '../../assets/games/game-grand-theft-auto-san-andreas/cover.webp'
 heroAlt: "Grand Theft Auto: San Andreas – The Definitive Edition（Grand Theft Auto: San Andreas）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2023-01-19'
 criticRating: null
 steamRating: 68.8
-steamReviewCount: 2278
+steamReviewCount: 2292
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文"],"subtitlesSource":"steam"}
 version: "v 3.0 [Новая версия]"
 sourceUpdatedAt: "1 июня 2026, 16:10"

@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-23'
+contentUpdatedAt: '2026-12-24'
 hero: '../../assets/games/game-terraria/cover.webp'
 heroAlt: "泰拉瑞亚（Terraria）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2011-05-16'
 criticRating: 83
 steamRating: 98
-steamReviewCount: 172243
+steamReviewCount: 172274
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语","繁体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","日语","韩语","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.4.6.2 [Новая версия]"
 sourceUpdatedAt: "2 декабря 2026, 13:01"
