@@ -1,0 +1,37 @@
+---
+title: "对马岛之魂 导演剪辑版全流程攻略（第 81 页）"
+deck: "对马岛之魂 导演剪辑版全流程图文攻略：按关卡顺序整理的路线、解谜与 Build 要点，配图为 Steam 官方实机素材。"
+desk: "guides"
+kicker: "攻略"
+byline: ["yuangames-games"]
+date: "2026-12-24"
+hero: "../../assets/guides/ghost-of-tsushima-directors-cut/cover.webp"
+heroAlt: "对马岛之魂 导演剪辑版 Steam 官方封面素材"
+heroCredit: "实机画面 · 本站整理"
+heroFocus: "center"
+format: "report"
+featured: false
+series: "ghost-of-tsushima-directors-cut"
+page: 81
+sourceLine: "资料来源：游民星空"
+subtitle: "对马岛之魂 导演剪辑版"
+platforms: ["Windows"]
+storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2561570/?l=schinese"}]
+tags: ["攻略","全流程攻略"]
+---
+
+第81页：浮世草：酒的价值
+
+展开
+
+## 浮世草：酒的价值
+
+这条主线会在你靠近附近村庄时触发。
+
+与这里的村民交谈，然后埋伏在附近的芦苇丛中，等待蒙古军的到来。
+
+你只需要击杀所有的蒙古士兵，即可顺利完成这条任务。
+
+不过这里会出现三波敌人，数量较多，因此你需要尽可能保留实力，战斗到最后获得胜利。
+
+奖励：决心护身符I
