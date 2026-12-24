@@ -1,16 +1,16 @@
 ---
-title: "辐射"
+title: "ATOM RPG：末日题材独立游戏"
 subtitle: "ATOM RPG: Post-apocalyptic indie game"
 deck: "AtomTeam 开发、AtomTeam 发行，2018 年 12 月 19 日 发售的角色扮演作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-17'
-contentUpdatedAt: '2026-12-17'
+contentUpdatedAt: '2026-12-25'
 hero: '../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/cover.webp'
-heroAlt: "辐射（ATOM RPG: Post-apocalyptic indie game）官方封面图"
+heroAlt: "ATOM RPG：末日题材独立游戏（ATOM RPG: Post-apocalyptic indie game）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/logo.webp","screenshots":["../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-1.webp","../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-2.webp","../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-3.webp","../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-4.webp"],"logoAlt":"辐射（ATOM RPG: Post-apocalyptic indie game）游戏 Logo","screenshotAlts":["辐射（ATOM RPG: Post-apocalyptic indie game）游戏截图 1","辐射（ATOM RPG: Post-apocalyptic indie game）游戏截图 2","辐射（ATOM RPG: Post-apocalyptic indie game）游戏截图 3","辐射（ATOM RPG: Post-apocalyptic indie game）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/logo.webp","screenshots":["../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-1.webp","../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-2.webp","../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-3.webp","../../assets/games/game-atom-rpg-post-apocalyptic-indie-game/shot-4.webp"],"logoAlt":"ATOM RPG：末日题材独立游戏（ATOM RPG: Post-apocalyptic indie game）游戏 Logo","screenshotAlts":["ATOM RPG：末日题材独立游戏（ATOM RPG: Post-apocalyptic indie game）游戏截图 1","ATOM RPG：末日题材独立游戏（ATOM RPG: Post-apocalyptic indie game）游戏截图 2","ATOM RPG：末日题材独立游戏（ATOM RPG: Post-apocalyptic indie game）游戏截图 3","ATOM RPG：末日题材独立游戏（ATOM RPG: Post-apocalyptic indie game）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,11 +20,11 @@ publisher: "AtomTeam"
 publisherSource: "steam"
 releaseDate: '2018-12-19'
 criticRating: 70
-steamRating: 90.7
-steamReviewCount: 1059
+steamRating: 90.6
+steamReviewCount: 1063
 languages: {"interface":["英语","俄语","简体中文","西班牙语 - 西班牙","法语","意大利语","德语","繁体中文","乌克兰语","波兰语","葡萄牙语 - 巴西","日语","捷克语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","俄语","简体中文","西班牙语 - 西班牙","法语","意大利语","德语","繁体中文","乌克兰语","波兰语","葡萄牙语 - 巴西","日语","捷克语"],"subtitlesSource":"steam"}
-version: "v 1.2.3 Build 27085271 [Новая версия]"
-sourceUpdatedAt: "16 декабря 2026, 11:52"
+version: "v 1.2.4 Build 27652005 [Новая версия]"
+sourceUpdatedAt: "24 декабря 2026, 19:19"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["角色扮演"]

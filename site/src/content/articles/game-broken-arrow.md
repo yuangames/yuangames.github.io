@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-20'
-contentUpdatedAt: '2026-12-20'
+contentUpdatedAt: '2026-12-25'
 hero: '../../assets/games/game-broken-arrow/cover.webp'
 heroAlt: "断箭（Broken Arrow）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2025-06-19'
 criticRating: null
 steamRating: 36.1
-steamReviewCount: 4345
+steamReviewCount: 4354
 languages: {"interface":["英语","俄语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","简体中文","土耳其语","乌克兰语"],"interfaceSource":"steam","audio":["英语","俄语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","简体中文","土耳其语","乌克兰语"],"audioSource":"steam","subtitles":["英语","俄语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","简体中文","土耳其语","乌克兰语"],"subtitlesSource":"steam"}
-version: "v 1.5.0.1 | Vanguard Edition [Новая версия]"
-sourceUpdatedAt: "19 декабря 2026, 13:55"
+version: "v 1.5.0.2 Build 27569374 + DLC | Vanguard Edition [Новая версия]"
+sourceUpdatedAt: "24 декабря 2026, 14:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["策略"]

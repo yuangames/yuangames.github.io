@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-19'
-contentUpdatedAt: '2026-12-19'
+contentUpdatedAt: '2026-12-25'
 hero: '../../assets/games/game-zero-sievert/cover.webp'
 heroAlt: "零西沃特（ZERO Sievert）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Modern Wolf"
 publisherSource: "steam"
 releaseDate: '2024-10-23'
 criticRating: 81
-steamRating: 71.2
-steamReviewCount: 1977
-languages: {"interface":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语"],"interfaceSource":"steam","audio":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语"],"audioSource":"steam","subtitles":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语"],"subtitlesSource":"steam"}
-version: "v 1.5.1 Build 27426666 [Новая версия]"
-sourceUpdatedAt: "18 декабря 2026, 13:30"
+steamRating: 71.1
+steamReviewCount: 2005
+languages: {"interface":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语","繁体中文"],"interfaceSource":"steam","audio":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语","繁体中文"],"audioSource":"steam","subtitles":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语","繁体中文"],"subtitlesSource":"steam"}
+version: "v 1.5.2 Build 27578822 [Новая версия]"
+sourceUpdatedAt: "23 декабря 2026, 20:06"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]

@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-24'
-contentUpdatedAt: '2026-12-24'
+contentUpdatedAt: '2026-12-25'
 hero: '../../assets/games/game-mud-and-blood/cover.webp'
 heroAlt: "泥泞与鲜血（Mud and Blood）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "urbgames"
 publisherSource: "steam"
 releaseDate: '2026-12-21'
 criticRating: null
-steamRating: 87
-steamReviewCount: 877
+steamRating: 86.9
+steamReviewCount: 881
 languages: {"interface":["英语"],"interfaceSource":"steam","audio":["英语"],"audioSource":"steam","subtitles":["英语"],"subtitlesSource":"steam"}
 version: "v Build 27563334 [Новая версия]"
-sourceUpdatedAt: "23 декабря 2026, 13:39"
+sourceUpdatedAt: "24 декабря 2026, 13:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "策略"]

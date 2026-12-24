@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-25'
 hero: '../../assets/games/game-hollow-knight-silksong/cover.webp'
 heroAlt: "空洞骑士：丝之歌（Hollow Knight: Silksong）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-hollow-knight-silksong/logo.webp","screenshots":["../../assets/games/game-hollow-knight-silksong/shot-1.webp","../../assets/games/game-hollow-knight-silksong/shot-2.webp","../../assets/games/game-hollow-knight-silksong/shot-3.webp","../../assets/games/game-hollow-knight-silksong/shot-4.webp"],"logoAlt":"空洞骑士：丝之歌（Hollow Knight: Silksong）游戏 Logo","screenshotAlts":["空洞骑士：丝之歌（Hollow Knight: Silksong）游戏截图 1","空洞骑士：丝之歌（Hollow Knight: Silksong）游戏截图 2","空洞骑士：丝之歌（Hollow Knight: Silksong）游戏截图 3","空洞骑士：丝之歌（Hollow Knight: Silksong）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -20,11 +20,11 @@ publisher: "Team Cherry"
 publisherSource: "steam"
 releaseDate: '2025-09-04'
 criticRating: 90
-steamRating: 76.6
-steamReviewCount: 97559
+steamRating: 77.4
+steamReviewCount: 99842
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"subtitlesSource":"steam"}
-version: "v 1.0.30000 / Build 22479045 [Новая версия]"
-sourceUpdatedAt: "28 марта 2026, 14:35"
+version: "v 1.1.33502 + Sea of Sorrow [Новая версия]"
+sourceUpdatedAt: "24 декабря 2026, 19:42"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "冒险", "独立"]

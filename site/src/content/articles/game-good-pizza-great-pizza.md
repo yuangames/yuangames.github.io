@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-23'
-contentUpdatedAt: '2026-12-23'
+contentUpdatedAt: '2026-12-25'
 hero: '../../assets/games/game-good-pizza-great-pizza/cover.webp'
 heroAlt: "可口的比萨，美味的比萨 - 治愈系料理模拟（Good Pizza, Great Pizza）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "TapBlaze"
 publisherSource: "steam"
 releaseDate: '2023-01-06'
 criticRating: null
-steamRating: 72.7
-steamReviewCount: 601
+steamRating: 72.6
+steamReviewCount: 603
 languages: {"interface":["英语","法语","意大利语","西班牙语 - 西班牙","日语","葡萄牙语 - 巴西","俄语","简体中文","德语","韩语","繁体中文","波兰语","土耳其语","西班牙语 - 拉丁美洲","阿拉伯语","葡萄牙语 - 葡萄牙","印度尼西亚语","乌克兰语","泰语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","西班牙语 - 西班牙","日语","葡萄牙语 - 巴西","俄语","简体中文","德语","韩语","繁体中文","波兰语","土耳其语","西班牙语 - 拉丁美洲","阿拉伯语","葡萄牙语 - 葡萄牙","印度尼西亚语","乌克兰语","泰语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","西班牙语 - 西班牙","日语","葡萄牙语 - 巴西","俄语","简体中文","德语","韩语","繁体中文","波兰语","土耳其语","西班牙语 - 拉丁美洲","阿拉伯语","葡萄牙语 - 葡萄牙","印度尼西亚语","乌克兰语","泰语"],"subtitlesSource":"steam"}
-version: "v 5.64.0 [Новая версия]"
-sourceUpdatedAt: "22 декабря 2026, 18:24"
+version: "v 5.64.1 [Новая версия]"
+sourceUpdatedAt: "24 декабря 2026, 19:37"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["休闲", "独立", "模拟"]

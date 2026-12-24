@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-24'
-contentUpdatedAt: '2026-12-24'
+contentUpdatedAt: '2026-12-25'
 hero: '../../assets/games/game-rum-and-gun/cover.webp'
 heroAlt: "Rum & Gun（Rum and Gun）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -24,7 +24,7 @@ steamRating: 92.2
 steamReviewCount: 398
 languages: {"interface":["英语"],"interfaceSource":"steam","audio":["英语"],"audioSource":"steam","subtitles":["英语"],"subtitlesSource":"steam"}
 version: "v 1.7.5 Build 27602591 [Новая версия]"
-sourceUpdatedAt: "23 декабря 2026, 19:56"
+sourceUpdatedAt: "24 декабря 2026, 17:43"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
