@@ -1,16 +1,16 @@
 ---
-title: "烟花狂热 - 爆炸模拟器"
+title: "Fireworks Mania - 爆炸模拟器"
 subtitle: "Fireworks Mania - An Explosive Simulator"
 deck: "Laumania ApS 开发、Laumania ApS 发行，2020 年 12 月 17 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-25'
-contentUpdatedAt: '2026-12-25'
+contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-fireworks-mania-an-explosive-simulator/cover.webp'
-heroAlt: "烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）官方封面图"
+heroAlt: "Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-fireworks-mania-an-explosive-simulator/logo.webp","screenshots":["../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-1.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-2.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-3.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-4.webp"],"logoAlt":"烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏 Logo","screenshotAlts":["烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 1","烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 2","烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 3","烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-fireworks-mania-an-explosive-simulator/logo.webp","screenshots":["../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-1.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-2.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-3.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-4.webp"],"logoAlt":"Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏 Logo","screenshotAlts":["Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 1","Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 2","Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 3","Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -24,7 +24,7 @@ steamRating: 94.1
 steamReviewCount: 306
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","保加利亚语","丹麦语","荷兰语","日语","韩语","挪威语","波兰语","俄语","简体中文","土耳其语","越南语","捷克语","芬兰语","葡萄牙语 - 葡萄牙","瑞典语","立陶宛语","白俄罗斯语","印地语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","保加利亚语","丹麦语","荷兰语","日语","韩语","挪威语","波兰语","俄语","简体中文","土耳其语","越南语","捷克语","芬兰语","葡萄牙语 - 葡萄牙","瑞典语","立陶宛语","白俄罗斯语","印地语"],"subtitlesSource":"steam"}
 version: "v Build 27599428 [Новая версия]"
-sourceUpdatedAt: "23 декабря 2026, 20:04"
+sourceUpdatedAt: "25 декабря 2026, 18:17"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "休闲", "独立", "模拟"]

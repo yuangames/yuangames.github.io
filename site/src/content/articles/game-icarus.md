@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-15'
-contentUpdatedAt: '2026-12-15'
+contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-icarus/cover.webp'
 heroAlt: "翼星求生（Icarus）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2021-12-03'
 criticRating: null
 steamRating: 38.7
-steamReviewCount: 2616
+steamReviewCount: 2626
 languages: {"interface":["英语","法语","德语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","日语","韩语","简体中文","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","德语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","日语","韩语","简体中文","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","德语","葡萄牙语 - 巴西","俄语","西班牙语 - 拉丁美洲","日语","韩语","简体中文","繁体中文"],"subtitlesSource":"steam"}
-version: "v 3.1.0.161510 Build 27305688 + DLC - Complete Edition [Новая версия]"
-sourceUpdatedAt: "14 декабря 2026, 15:46"
+version: "v 3.1.2.161811 Build 27490282 + DLC - Complete Edition [Новая версия]"
+sourceUpdatedAt: "25 декабря 2026, 12:50"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "模拟"]

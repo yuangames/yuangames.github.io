@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-24'
-contentUpdatedAt: '2026-12-24'
+contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-sumerians/cover.webp'
 heroAlt: "苏美尔人（Sumerians）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -24,7 +24,7 @@ steamRating: 86.7
 steamReviewCount: 315
 languages: {"interface":["英语","西班牙语 - 西班牙","法语","德语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","西班牙语 - 西班牙","法语","德语"],"subtitlesSource":"steam"}
 version: "v 1.0.14 Build 27551878 [Новая версия]"
-sourceUpdatedAt: "23 декабря 2026, 19:55"
+sourceUpdatedAt: "25 декабря 2026, 18:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟", "策略"]

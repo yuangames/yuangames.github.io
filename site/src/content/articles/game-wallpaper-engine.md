@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-19'
-contentUpdatedAt: '2026-12-19'
+contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-wallpaper-engine/cover.webp'
 heroAlt: "壁纸引擎（Wallpaper Engine）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2018-11-16'
 criticRating: null
 steamRating: 97
-steamReviewCount: 438190
+steamReviewCount: 438751
 languages: {"interface":["英语","德语","简体中文","波兰语","葡萄牙语 - 巴西","法语","意大利语","西班牙语 - 西班牙","芬兰语","日语","韩语","瑞典语","泰语","繁体中文","土耳其语","葡萄牙语 - 葡萄牙","俄语","丹麦语","捷克语","阿拉伯语","乌克兰语","印度尼西亚语","波斯语","保加利亚语","荷兰语","希腊语","匈牙利语","马来语","挪威语","罗马尼亚语","西班牙语 - 拉丁美洲","越南语","白俄罗斯语","菲律宾语","希伯来语","立陶宛语","斯洛伐克语","斯洛文尼亚语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","德语","简体中文","波兰语","葡萄牙语 - 巴西","法语","意大利语","西班牙语 - 西班牙","芬兰语","日语","韩语","瑞典语","泰语","繁体中文","土耳其语","葡萄牙语 - 葡萄牙","俄语","丹麦语","捷克语","阿拉伯语","乌克兰语","印度尼西亚语","波斯语","保加利亚语","荷兰语","希腊语","匈牙利语","马来语","挪威语","罗马尼亚语","西班牙语 - 拉丁美洲","越南语","白俄罗斯语","菲律宾语","希伯来语","立陶宛语","斯洛伐克语","斯洛文尼亚语"],"subtitlesSource":"steam"}
-version: "v 2.9.50 [Новая версия]"
-sourceUpdatedAt: "18 декабря 2026, 16:15"
+version: "v 2.9.74 [Новая версия]"
+sourceUpdatedAt: "25 декабря 2026, 19:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "独立", "动画制作和建模", "设计和插画", "照片编辑", "实用工具"]

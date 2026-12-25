@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-25'
+contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-hollow-knight-silksong/cover.webp'
 heroAlt: "空洞骑士：丝之歌（Hollow Knight: Silksong）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2025-09-04'
 criticRating: 90
 steamRating: 77.4
-steamReviewCount: 99842
+steamReviewCount: 99908
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"subtitlesSource":"steam"}
 version: "v 1.1.33502 + Sea of Sorrow [Новая версия]"
-sourceUpdatedAt: "24 декабря 2026, 19:42"
+sourceUpdatedAt: "25 декабря 2026, 17:41"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "冒险", "独立"]
