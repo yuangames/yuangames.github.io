@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-valheim"
+steamAppid: 892970
 modAuthor: "DontShoot"
 sourceName: "游侠网"
 sourceUrl: "https://patch.ali213.net/showpatch/158993.html"

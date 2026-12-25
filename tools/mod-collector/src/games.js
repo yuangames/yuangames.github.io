@@ -9,13 +9,13 @@ export const normalizeName = (value) =>
     .replace(/[\s\p{P}\p{S}]+/gu, '')
     .toLowerCase();
 
-/** 只解析 title / subtitle 两个标量字段，足够做名称匹配。 */
+/** 只解析 title / subtitle / steamAppid 三个标量字段，足够做名称匹配与游戏身份回填。 */
 function parseFrontmatter(text) {
   const match = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text);
   if (!match) return {};
   const result = {};
   for (const line of match[1].split(/\r?\n/)) {
-    const field = /^(title|subtitle)\s*:\s*(.*)$/.exec(line.trim());
+    const field = /^(title|subtitle|steamAppid)\s*:\s*(.*)$/.exec(line.trim());
     if (!field) continue;
     let value = field[2].trim();
     if (value.length >= 2 && ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'")))) {
@@ -26,15 +26,17 @@ function parseFrontmatter(text) {
   return result;
 }
 
-/** 读取 site/src/content/articles 下的 game-*.md，建立 slug -> 标题/副标题索引。 */
+/** 读取 site/src/content/articles 下的 game-*.md，建立 slug -> 标题/副标题/appid 索引。 */
 export async function loadGameIndex(articlesDir) {
   const files = (await fs.readdir(articlesDir)).filter((name) => /^game-.*\.md$/.test(name)).sort();
   const index = [];
   for (const file of files) {
     const slug = file.slice(0, -3);
     const text = await fs.readFile(path.join(articlesDir, file), 'utf8');
-    const { title = '', subtitle = '' } = parseFrontmatter(text);
-    index.push({ slug, title, subtitle });
+    const { title = '', subtitle = '', steamAppid = '' } = parseFrontmatter(text);
+    // 1. 优先读显式 steamAppid；2. 旧文章没有该字段时从 storeLinks 的 Steam 链接兜底解析。
+    const legacyAppid = /store\.steampowered\.com\/app\/(\d+)/.exec(text)?.[1] ?? '';
+    index.push({ slug, title, subtitle, appid: /^\d+$/.test(steamAppid) ? steamAppid : legacyAppid });
   }
   return index;
 }
@@ -68,19 +70,20 @@ export function matchGame({ gameName, gameEname } = {}, index = [], aliases = {}
 
   for (const game of index) {
     const names = articleNames(game);
+    const appid = /^\d+$/.test(String(game.appid ?? '')) ? String(game.appid) : '';
     if (sourceNames.some((source) => names.some((name) => name.value === source))) {
-      exact.push({ slug: game.slug, title: game.title, matchedBy: 'exact' });
+      exact.push({ slug: game.slug, title: game.title, appid, matchedBy: 'exact' });
       continue;
     }
     if (sourceNames.some((source) => normalizedAliases.get(source) === game.slug)) {
-      alias.push({ slug: game.slug, title: game.title, matchedBy: 'alias' });
+      alias.push({ slug: game.slug, title: game.title, appid, matchedBy: 'alias' });
       continue;
     }
     const baseHit = sourceNames.some((source) =>
       names.some((name) => name.value.length > source.length
         && name.value.startsWith(source)
         && BASE_NAME_SUFFIX.test(name.value.slice(source.length))));
-    if (baseHit) baseName.push({ slug: game.slug, title: game.title, matchedBy: 'base-name' });
+    if (baseHit) baseName.push({ slug: game.slug, title: game.title, appid, matchedBy: 'base-name' });
   }
 
   const best = exact.length ? exact : alias.length ? alias : baseName;

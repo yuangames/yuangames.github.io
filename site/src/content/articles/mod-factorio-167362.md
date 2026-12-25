@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-factorio"
+steamAppid: 427520
 modAuthor: "XXXUAN"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/167362"

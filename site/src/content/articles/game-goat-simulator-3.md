@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 декабря 2026, 13:32"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "休闲", "模拟"]
+steamAppid: 850190
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/850190/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/30173-goat-simulator-3.html"}]
 pcMinimum: {"os":"Windows 10","processor":"i5 4690k","memory":"8 GB RAM","graphics":"GTX 1050 Ti (4GB VRAM) DirectX 版本: 11","storage":"需要 12 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"i5 9400F","memory":"16 GB RAM","graphics":"GTX 1070 (8GB VRAM) DirectX 版本: 11","storage":"需要 12 GB 可用空间","directx":"","notes":"","source":"steam"}

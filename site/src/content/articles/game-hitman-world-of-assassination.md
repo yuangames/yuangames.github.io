@@ -28,6 +28,7 @@ sourceUpdatedAt: "30 ноября 2026, 22:35"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险"]
+steamAppid: 1659040
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1659040/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/7935-hitman-world-of-assassination.html"}]
 pcMinimum: {"os":"OS 64-bit Windows 10","processor":"Intel CPU Core i5-2500K 3.3GHz / AMD CPU Phenom II X4 940","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 660 / Radeon HD 7870 DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"OS 64-bit Windows 10","processor":"Intel CPU Core i7 4790 4 GHz","memory":"16 GB RAM","graphics":"Nvidia GPU GeForce GTX 1070 / AMD GPU Radeon RX Vega 56 8GB DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}

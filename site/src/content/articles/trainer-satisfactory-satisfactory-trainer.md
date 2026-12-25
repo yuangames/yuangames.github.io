@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Satisfactory"
+game: "game-satisfactory"
+steamAppid: 526870
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/satisfactory-trainer/"

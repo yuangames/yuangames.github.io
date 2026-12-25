@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-stellar-blade"
+steamAppid: 3489700
 modAuthor: "x2Double"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/263291"

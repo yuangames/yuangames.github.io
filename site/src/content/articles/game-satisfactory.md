@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 декабря 2026, 12:28"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "模拟", "策略"]
+steamAppid: 526870
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/526870/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6021-satisfactory.html"}]
 pcMinimum: {"os":"Windows 10 or later (64-Bit)","processor":"i5-3570 3.4 GHz 4 Core","memory":"8 GB RAM","graphics":"Nvidia GTX 1650/GTX 1050-ti, or AMD RX 470/RX 570, or equivalent performance & VRAM","storage":"需要 20 GB 可用空间","directx":"","notes":"Internet connection required for multiplayer.","source":"steam"}
 pcRecommended: {"os":"Windows 11 or later (64-Bit)","processor":"Ryzen 5 5600X﻿ or ﻿i5-12400 ﻿or equivalent performance, 6 physical cores minimum","memory":"16 GB RAM","graphics":"Nvidia RTX 2070﻿ or RX 5700, or equivalent performance & VRAM","storage":"需要 20 GB 可用空间","directx":"","notes":"Internet connection required for multiplayer.","source":"steam"}

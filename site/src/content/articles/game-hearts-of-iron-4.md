@@ -28,6 +28,7 @@ sourceUpdatedAt: "28 ноября 2026, 13:11"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["模拟", "策略"]
+steamAppid: 1348661
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1348661/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4129-hearts-of-iron-4.html"}]
 pcMinimum: {"os":"Windows® 7 64 Bit | Windows® 8.1 64 Bit | Windows® 10 Home 64 Bit","processor":"Intel® Core™ i5 750 | AMD® FX 4300","memory":"4 GB RAM","graphics":"Nvidia® GeForce™ GTX 470 (1.28GB) | AMD® HD 5850 (1GB) | Intel Iris Xe G7 (Tiger Lake) | AMD® Radeon™ RX Vega 11 | Steam Deck DirectX 版本: 9.0","storage":"需要 2 GB 可用空间 声卡: Direct X- compatible soundcard","directx":"","notes":"Mouse and keyboard are required. / Latest available WHQL drivers from both manufacturers/ Internet Connection or LAN for multiplayer, Up to 32 other players in multiplayer mode.","source":"steam"}
 pcRecommended: {"os":"Windows® 10 Home 64 bit","processor":"Intel® Core™ i5 2500K | AMD® Ryzen 3 2200G","memory":"6 GB RAM","graphics":"Nvidia® GeForce™ GTX 570 (1.28GB) | AMD® Radeon™ HD 7970 (3GB) | Intel Iris Xe G7 (Tiger Lake) DirectX 版本: 9.0","storage":"需要 2 GB 可用空间 声卡: Direct X- compatible soundcard","directx":"","notes":"Mouse and keyboard are required. / Latest available WHQL drivers from both manufacturers/ Internet Connection or LAN for multiplayer, Up to 32 other players in multiplayer mode.","source":"steam"}

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-no-mans-sky"
+steamAppid: 275850
 modAuthor: "Reikokuu and Babscoole"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/262025"

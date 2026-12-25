@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-euro-truck-simulator-2"
+steamAppid: 227300
 modAuthor: "海阔天空1"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/353362"

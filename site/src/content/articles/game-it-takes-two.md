@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 мая 2026, 14:38"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1426210
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1426210/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/17152-it-takes-two.html"}]
 pcMinimum: {"os":"Windows 8.1 64-bit or Windows 10 64-bit","processor":"Intel Core i3-2100T or AMD FX 6100","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 660 or AMD R7 260x DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 50 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 8.1 64-bit or Windows 10 64-bit","processor":"Intel Core i5 3570K or AMD Ryzen 3 1300x","memory":"16 GB RAM","graphics":"Nvidia GeForce GTX 980 or AMD R9 290X DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 50 GB 可用空间","directx":"","notes":"","source":"steam"}

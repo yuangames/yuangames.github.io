@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 декабря 2026, 16:45"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1144200
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1144200/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2950-ready-or-not.html"}]
 pcMinimum: {"os":"Windows 10, Windows 11","processor":"Intel Core i5-4430 / AMD FX-6300","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB DirectX 版本: 11","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"64-bit Windows 10, 64-bit Windows 11","processor":"AMD Ryzen 5-1600 / Intel Core i5-7600K","memory":"8 GB RAM","graphics":"Nvidia GTX 1060 6GB or better DirectX 版本: 11","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}

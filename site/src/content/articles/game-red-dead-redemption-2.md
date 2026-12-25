@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 мая 2024, 17:19"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1174180
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1174180/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/17-red-dead-redemption-2.html"}]
 pcMinimum: {"os":"Windows 10 - 64-bit","processor":"Intel® Core™ i5-2500K / AMD FX-6300","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB 网络: 宽带互联网连接","storage":"需要 150 GB 可用空间 声卡: Direct X Compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 - 64-bit","processor":"Intel® Core™ i7-4770K / AMD Ryzen 5 1500X","memory":"12 GB RAM","graphics":"Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB 网络: 宽带互联网连接","storage":"需要 150 GB 可用空间 声卡: Direct X Compatible","directx":"","notes":"","source":"steam"}

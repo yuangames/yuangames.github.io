@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Star Wars Outlaws"
+game: "game-star-wars-outlaws"
+steamAppid: 2842040
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/star-wars-outlaws-trainer/"

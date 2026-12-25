@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 августа 2023, 18:53"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 1672970
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1672970/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/14437-minecraft.html"}]
 pcMinimum: {"os":"Windows 10 (November 2019 Update or higher), 8 or 7 (64-bit with the latest updates; some functionality not supported on Windows 7 and 8)","processor":"Core i5 2.8GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 660 or AMD Radeon HD 7870 or equivalent DX11 GPU DirectX 版本: 11","storage":"需要 6 GB 可用空间","directx":"","notes":"Performance increases with higher-end systems. Not supported on Windows 10S.","source":"steam"}
 pcRecommended: {"os":"Windows 10 (November 2019 Update or higher), 8 or 7 (64-bit with the latest updates; some functionality not supported on Windows 7 and 8)","processor":"Core i5 2.8GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 660 or AMD Radeon HD 7870 or equivalent DX11 GPU DirectX 版本: 11","storage":"需要 6 GB 可用空间","directx":"","notes":"Performance increases with higher-end systems. Not supported on Windows 10S.","source":"steam"}

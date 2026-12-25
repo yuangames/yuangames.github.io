@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-farming-simulator-22"
+steamAppid: 1248130
 modAuthor: "RTXJOHTAJA94"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/221281"

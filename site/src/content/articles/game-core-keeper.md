@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 14:36"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["动作", "冒险", "独立", "角色扮演", "模拟"]
+steamAppid: 1621690
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1621690/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/21317-core-keeper.html"}]
 sourceUrl: "https://byrutgame.org/21317-core-keeper.html"
 descriptionParagraphs: ["在Core Keeper中踏上冒险之旅，您将沉浸在未知的氛围中，需要以考古学家的身份进行探索，尽可能多地发现新的遗物和古文物。主角醒来后发现自己身处一个陌生的、类似洞穴的地方，为了实现既定目标，他必须穿过各种怪物和阻碍前进的障碍。","玩家将操控主角，置身于一个充满冒险精神和珍贵宝藏的像素世界，必须在危险的环境中生存并进行探索。在Core Keeper中，游戏玩法偏向于采集资源和矿物，这些资源和矿物可以用来提升和发展主角。玩家有机会建造并美化自己的基地，在那里可以休息并制作生活或推进故事情节所必需的物品，故事情节以一系列任务的形式呈现。","在各个地点移动并发现环境中的各种元素时，您可以积极互动并拾取物品，以便进一步将其加工成更有用的资源，这些资源在保卫探索者的防御工事或与怪物战斗时非常有用。旅行的目的是找到角色想要获得的古董珍品。"]

@@ -28,6 +28,7 @@ sourceUpdatedAt: "7 сентября 2026, 11:57"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 552520
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/552520/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/5220-far-cry-5.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i5-2400 @ 3.1 GHz or AMD FX-6300 @ 3.5 GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 670 or AMD R9 270 (2GB VRAM with Shader Model 5.0 or better) DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"Game contains EasyAntiCheat anti-cheat technology, and Denuvo and VMProtect anti-tamper technology.","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i7-4770 @ 3.4 GHz or AMD Ryzen 5 1600 @ 3.2 GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 970 or AMD R9 290X (4GB VRAM with Shader Model 5.0 or better) DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"Game contains EasyAntiCheat anti-cheat technology, and Denuvo and VMProtect anti-tamper technology.","source":"steam"}

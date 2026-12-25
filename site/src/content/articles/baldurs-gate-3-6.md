@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "baldurs-gate-3"
 page: 6
+game: "game-baldurs-gate-3"
+steamAppid: 1086940
 sourceLine: "资料来源：游民星空"
 subtitle: "博德之门 3"
 developer: "Larian Studios"

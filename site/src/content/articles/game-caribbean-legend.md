@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 16:08"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]
+steamAppid: 2230980
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2230980/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/37769-caribbean-legend.html"}]
 pcMinimum: {"os":"Windows 10 (22H2) or Windows 11, 64-bit","processor":"Intel Core i5-8400 or AMD Ryzen 5 2600","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1060 (6 GB) or AMD Radeon RX 5500 XT (8 GB)","storage":"需要 50 GB 可用空间","directx":"","notes":"A GPU with Vulkan 1.3 support is required.","source":"steam"}
 pcRecommended: {"os":"Windows 10 (22H2) or Windows 11, 64-bit","processor":"Intel Core i5-10400F or AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060 (6 GB) or AMD Radeon RX 5600 XT (6 GB)","storage":"需要 50 GB 可用空间","directx":"","notes":"","source":"steam"}

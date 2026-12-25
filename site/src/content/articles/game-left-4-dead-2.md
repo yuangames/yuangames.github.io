@@ -27,6 +27,7 @@ sourceUpdatedAt: "29 ноября 2026, 19:23"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["动作"]
+steamAppid: 550
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/550/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4455-left-4-dead-2.html"}]
 pcMinimum: {"os":"Windows® 7 32/64-bit / Vista 32/64 / XP","processor":"Pentium 4 3.0GHz","memory":"2 GB RAM","graphics":"Video card with 128 MB, Shader model 2.0. ATI X800, NVidia 6600 or better DirectX 版本: 9.0c","storage":"需要 13 GB 可用空间 声卡: DirectX 9.0c compatible sound card","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 7 32/64-bit / Vista 32/64 / XP","processor":"Intel core 2 duo 2.4GHz","memory":"2 GB RAM","graphics":"Video Card Shader model 3.0. NVidia 7600, ATI X1600 or better DirectX 版本: 9.0c","storage":"需要 13 GB 可用空间 声卡: DirectX 9.0c compatible sound card","directx":"","notes":"","source":"steam"}

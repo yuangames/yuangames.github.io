@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-american-truck-simulator"
+steamAppid: 270880
 modAuthor: "校长跳楼喊加油"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/75244"

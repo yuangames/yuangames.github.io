@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-dying-light-the-beast"
+steamAppid: 3008130
 modAuthor: "飞天大鹅"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/285281"

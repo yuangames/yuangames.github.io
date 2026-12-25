@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-battlefield-6"
+steamAppid: 2807960
 modAuthor: "tainiubilexiaomi"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/269937"

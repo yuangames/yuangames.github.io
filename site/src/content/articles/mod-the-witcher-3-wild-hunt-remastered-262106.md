@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-the-witcher-3-wild-hunt-remastered"
+steamAppid: 292030
 modAuthor: "Teiji"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/262106"

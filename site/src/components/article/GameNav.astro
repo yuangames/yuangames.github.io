@@ -1,0 +1,58 @@
+---
+// 同游戏导航大纲（ADR-0013）：桌面为左侧粘性栏，窄屏为正文顶部的可折叠条。
+import { site } from '../../config';
+import { t } from '../../i18n';
+import type { GameNav } from '../../lib/game-nav-core';
+import GameNavGroups from './GameNavGroups.astro';
+
+interface Props {
+  nav: GameNav;
+  variant: 'desktop' | 'mobile';
+}
+const { nav, variant } = Astro.props;
+const ui = t(Astro.currentLocale ?? site.locale);
+const headingId = `game-nav-${variant}-heading`;
+---
+
+{
+  variant === 'desktop' ? (
+    <nav data-game-nav="desktop" aria-labelledby={headingId} class="game-nav-desktop">
+      <h2 id={headingId} class="border-b-2 border-current pb-2 font-mono text-xs font-semibold uppercase">
+        {ui.gameNavTitle}
+      </h2>
+      <p class="font-ui mt-3 text-sm leading-tight font-bold">{nav.gameName}</p>
+      <div class="mt-4">
+        <GameNavGroups nav={nav} />
+      </div>
+    </nav>
+  ) : (
+    <details data-game-nav="mobile" class="game-nav-mobile border-border border-y py-3">
+      <summary class="font-ui cursor-pointer text-sm leading-snug font-bold">
+        {ui.gameNavTitle} · {nav.gameName}
+      </summary>
+      <div class="mt-4">
+        <GameNavGroups nav={nav} />
+      </div>
+    </details>
+  )
+}
+
+<script>
+  const feedbackFrom = (button: HTMLButtonElement) => ({
+    game: button.dataset.feedbackGame ?? '',
+    appid: button.dataset.feedbackAppid ?? '',
+    slug: button.dataset.feedbackSlug ?? '',
+    nameEn: button.dataset.feedbackNameEn ?? '',
+    type: button.dataset.feedbackType ?? '',
+    content: button.dataset.feedbackContent ?? '',
+  });
+
+  document.addEventListener('click', (event) => {
+    const target =
+      event.target instanceof Element
+        ? event.target.closest<HTMLButtonElement>('[data-game-nav-feedback]')
+        : null;
+    if (!target) return;
+    window.dispatchEvent(new CustomEvent('feedback:open', { detail: feedbackFrom(target) }));
+  });
+</script>

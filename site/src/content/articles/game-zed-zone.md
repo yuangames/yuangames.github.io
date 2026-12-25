@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 19:32"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立", "角色扮演", "模拟"]
+steamAppid: 1211600
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1211600/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/24157-zed-zone.html"}]
 pcMinimum: {"os":"Win XP","processor":"INTEL i3/ AMD R3","memory":"2 GB RAM","graphics":"Nvidia GTX 660 DirectX 版本: 10","storage":"需要 300 MB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Win 10","processor":"INTEL i7/ AMD R7","memory":"8 GB RAM","graphics":"Nvidia GTX 1060 DirectX 版本: 11","storage":"需要 500 MB 可用空间","directx":"","notes":"","source":"steam"}

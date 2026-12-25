@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 ноября 2026, 13:54"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "模拟"]
+steamAppid: 1465360
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1465360/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6949-snowrunner.html"}]
 pcMinimum: {"os":"Windows 7/8/10 (64-bit)","processor":"Intel i3-4130 3.4 GHz / AMD Ryzen 3 2200U 3.4 GHz","memory":"8 GB RAM","graphics":"2 GB, GeForce GTX 660 / Radeon R9 270","storage":"需要 50 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7/8/10 (64-bit)","processor":"Intel i7-8700 3.2 GHz / AMD Ryzen 7 2700 3.2 GHz","memory":"16 GB RAM","graphics":"4 GB, GeForce GTX 970 / Radeon RX 580","storage":"需要 50 GB 可用空间","directx":"","notes":"","source":"steam"}

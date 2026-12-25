@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Soulmask"
+game: "game-soulmask"
+steamAppid: 2646460
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/soulmask-trainer/"

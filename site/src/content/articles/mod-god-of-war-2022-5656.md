@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-god-of-war-2022"
+steamAppid: 1593500
 modAuthor: "哔哔机"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/5656"

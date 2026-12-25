@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-black-myth-wukong"
+steamAppid: 2358720
 modAuthor: "亭儿姐姐在微笑"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/258318"

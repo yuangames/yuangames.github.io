@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Assassin’s Creed Shadows"
+game: "game-assassins-creed-shadows"
+steamAppid: 3159330
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/assassins-creed-shadows-trainer/"

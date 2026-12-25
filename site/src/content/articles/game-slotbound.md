@@ -28,6 +28,7 @@ sourceUpdatedAt: "10 декабря 2026, 18:11"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["独立", "策略"]
+steamAppid: 4459590
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4459590/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/59576-slotbound.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit)","processor":"Intel Core i3-6100 / AMD Ryzen 3 1200","memory":"4 GB RAM","graphics":"NVIDIA GTX 750 Ti / AMD Radeon HD 7850 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 2 GB 可用空间 声卡: DirectX compatible 支持 VR: Not supported","directx":"","notes":"Internet connection required for online leaderboards.","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 (64-bit)","processor":"Intel Core i5-8400 / AMD Ryzen 5 2600","memory":"8 GB RAM","graphics":"NVIDIA GTX 1060 / AMD RX 580 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 2 GB 可用空间 声卡: DirectX compatible 支持 VR: Not supported","directx":"","notes":"Internet connection required for online leaderboards.","source":"steam"}

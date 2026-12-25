@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 марта 2026, 14:40"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2001120
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2001120/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/42634-split-fiction.html"}]
 pcMinimum: {"os":"64 bit Windows 10/11","processor":"Intel Core i5-6600K or AMD Ryzen 5 2600X","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 970 - 4GB or Radeon RX 470 - 4GB DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 85 GB 可用空间","directx":"","notes":"Resolution: 1920x1080 Native FPS: 30 Graphics Settings Preset: Low","source":"steam"}
 pcRecommended: {"os":"64 bit Windows 10/11","processor":"Intel Core i7-11700k or AMD Ryzen 7 5800X","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3070 - 8GB or AMD Radeon 6700 XT - 12GB DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 85 GB 可用空间","directx":"","notes":"Resolution: 2560x1440 Native FPS: 60 Graphics Settings Preset: High","source":"steam"}

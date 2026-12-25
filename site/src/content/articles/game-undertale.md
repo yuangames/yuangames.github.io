@@ -27,6 +27,7 @@ sourceUpdatedAt: "28 ноября 2026, 14:14"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "角色扮演"]
+steamAppid: 391540
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/391540/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3426-undertale.html"}]
 pcRecommended: {"os":"Windows XP, Vista, 7, or 10","processor":"2GHz+","memory":"3 GB RAM","graphics":"512MB","storage":"需要 200 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/3426-undertale.html"

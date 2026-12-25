@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "elden-ring"
 page: 10
+game: "game-elden-ring"
+steamAppid: 1245620
 sourceLine: "资料来源：游民星空"
 subtitle: "艾尔登法环"
 developer: "FromSoftware, Inc."

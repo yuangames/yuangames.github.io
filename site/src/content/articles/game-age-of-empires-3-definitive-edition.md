@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 15:41"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["策略"]
+steamAppid: 933110
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/933110/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11009-age-of-empires-3-definitive-edition.html"}]
 pcMinimum: {"os":"Windows 10 version 18362.0 or higher","processor":"Intel i3-2105 @ 3.1GHz or AMD Phenom II X4 973 with an average CPU Passmark score of 1830 or better","memory":"8 GB RAM","graphics":"GeForce GT 430, Radeon HD 5570, or Intel HD 4400 with an average Passmark G3D Mark of 570 or better @720p DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 42 GB 可用空间","directx":"","notes":"2 GB VRAM","source":"steam"}
 pcRecommended: {"os":"Windows 10 version 18362.0 or higher","processor":"Intel i5-3300 @ 3.0GHz or AMD FX-8350 or equivalent with an average CPU Passmark score of 4100 or better","memory":"16 GB RAM","graphics":"GeForce GTX 980 or Radeon R9 Fury or equivalent with an average Passmark G3D Mark of 9500 or better @1080p DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 42 GB 可用空间","directx":"","notes":"4 GB VRAM","source":"steam"}

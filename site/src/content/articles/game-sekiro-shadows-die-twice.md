@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 09:02"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 814380
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/814380/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1889-sekiro-shadows-die-twice.html"}]
 pcMinimum: {"os":"Windows 7 64-bit | Windows 8 64-bit | Windows 10 64-bit","processor":"Intel Core i3-2100 | AMD FX-6300","memory":"4 GB RAM","graphics":"NVIDIA GeForce GTX 760 | AMD Radeon HD 7950 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 25 GB 可用空间 声卡: DirectX 11 Compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 64-bit | Windows 8 64-bit | Windows 10 64-bit","processor":"Intel Core i5-2500K | AMD Ryzen 5 1400","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 970 | AMD Radeon RX 570 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 25 GB 可用空间 声卡: DirectX 11 Compatible","directx":"","notes":"","source":"steam"}

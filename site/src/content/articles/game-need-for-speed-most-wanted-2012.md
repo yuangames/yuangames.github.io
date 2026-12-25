@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 04:44"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "竞速"]
+steamAppid: 1262560
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1262560/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16389-need-for-speed-most-wanted-2012.html"}]
 pcMinimum: {"os":"Windows Vista (Service Pack 2 and all available windows updates) 32-bit","processor":"2 GHz Dual Core (Core 2 Duo 2.4 GHZ or Althon X2 2.7 GHz)","memory":"2 GB RAM","graphics":"DirectX 10.1 compatible with 512 MB RAM (ATI RADEON 3000, 4000, 5000 OR 6000 series, with ATI RADEON 3870 or higher performance)","storage":"需要 20 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 (Service Pack 1 and all available windows updates) 64-bit","processor":"Quad-Core CPU","memory":"4 GB RAM","graphics":"DirectX 11 compatible with 1024 MB RAM (NVIDIA GEFORCE GTX 560 or ATI RADEON 6950)","storage":"需要 20 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"","source":"steam"}

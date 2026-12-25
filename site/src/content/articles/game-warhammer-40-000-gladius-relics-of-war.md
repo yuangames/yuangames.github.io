@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 13:14"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["策略"]
+steamAppid: 489630
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/489630/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/249-warhammer-40000-gladius-relics-of-war.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit)","processor":"Intel Core i3 or equivalent","memory":"4 GB RAM","graphics":"Vulkan support with 3 GB VRAM (Nvidia GeForce 900 series / AMD Radeon RX 400 series)","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit)","processor":"Intel Core i5 or equivalent","memory":"8 GB RAM","graphics":"Vulkan support with 3 GB VRAM (Nvidia GeForce 900 series / AMD Radeon RX 400 series)","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}

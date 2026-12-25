@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 сентября 2025, 12:51"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["竞速"]
+steamAppid: 1293830
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1293830/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3472-forza-horizon-4.html"}]
 pcMinimum: {"os":"Windows 10 version 15063.0 or higher","processor":"Intel i3-4170 @ 3.7Ghz OR Intel i5 750 @ 2.67Ghz","memory":"8 GB RAM","graphics":"NVidia 650TI OR AMD R7 250x DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 80 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 version 15063.0 or higher","processor":"Intel i7-3820 @ 3.6Ghz","memory":"12 GB RAM","graphics":"NVidia GTX 970 OR NVidia GTX 1060 3GB OR AMD R9 290x OR AMD RX 470 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 100 GB 可用空间","directx":"","notes":"","source":"steam"}

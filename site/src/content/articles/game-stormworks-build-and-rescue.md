@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 18:58"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["模拟"]
+steamAppid: 573090
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/573090/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4098-stormworks-build-and-rescue.html"}]
 pcMinimum: {"os":"Windows 7 / 8 / 10","processor":"Intel Core i5-4440 / AMD Ryzen 3 1200","memory":"4 GB RAM","graphics":"Intel HD 6000 / GeForce 550 / AMD R7 250 (AMD Radeon HD 7750) 网络: 宽带互联网连接","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 / 8 / 10","processor":"Intel Core i7-6700K / Ryzen 7 3700X","memory":"8 GB RAM","graphics":"GeForce 750 Ti / AMD RX 550 网络: 宽带互联网连接","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}

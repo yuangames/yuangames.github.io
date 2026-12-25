@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 июля 2025, 20:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 2000950
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2000950/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/30-call-of-duty-modern-warfare-2019-pc.html"}]
 pcMinimum: {"os":"Windows®10 64-bit （v.1709或更高版本）","processor":"Intel® Core™ i3-4340或AMD FX-6300","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 670/NVIDIA® GeForce® GTX 1650或AMD Radeon™ HD 7950 - 兼容DirectX 12.0系统 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 175 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10 64-bit最新更新版本","processor":"Intel® Core™ i5-2500K或AMD Ryzen™ R5 1600X处理器","memory":"12 GB RAM","graphics":"NVIDIA® GeForce® GTX 970/NVIDIA® GeForce® GTX 1660或AMD Radeon™ R9 390/AMD Radeon™ RX 580 - 兼容DirectX 12.0系统 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 175 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 декабря 2026, 16:39"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险"]
+steamAppid: 275850
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/275850/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/997-no-mans-sky.html"}]
 pcMinimum: {"os":"Windows 10/11 (64-bit versions)","processor":"Intel Core i3","memory":"8 GB RAM","graphics":"Nvidia GTX 1060 3GB, AMD RX 470 4GB, Intel UHD graphics 630","storage":"需要 15 GB 可用空间 支持 VR: SteamVR","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/997-no-mans-sky.html"

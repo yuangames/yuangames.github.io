@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 марта 2021, 16:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2369390
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2369390/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16598-far-kraj-6.html"}]
 pcMinimum: {"os":"Windows 10 (20H1 version or newer, 64-bit versions)","processor":"AMD Ryzen 3 1200 @ 3. GHz or Intel Core i5-4460 @ 3.1 GHz (AVX, AVX2 and SSE 4.2 support required)","memory":"8 GB RAM","graphics":"AMD RX 460 (4 GB) or NVIDIA GeForce GTX 960 (4 GB) DirectX 版本: 12","storage":"需要 170 GB 可用空间","directx":"","notes":"Please note that the minimum requirement for running the HD Texture Pack for Far Cry 6 is 12GB of VRAM. For 4K configurations, you will need 16GB of VRAM. If you download and run the HD Texture Pack with lower VRAM capabilities, you will encounter performance issues while playing.","source":"steam"}
 pcRecommended: {"os":"Windows 10 (20H1 version or newer, 64-bit versions)","processor":"AMD Ryzen 5 3600X @ 3.8 GHz or Intel Core i7-7700 @ 3.6 GHz (AVX, AVX2 and SSE 4.2 support required)","memory":"16 GB RAM","graphics":"AMD RX Vega 64 (8 GB) or NVIDIA GeForce GTX 1080 (8 GB) DirectX 版本: 12","storage":"需要 170 GB 可用空间","directx":"","notes":"Please note that the minimum requirement for running the HD Texture Pack for Far Cry 6 is 12GB of VRAM. For 4K configurations, you will need 16GB of VRAM. If you download and run the HD Texture Pack with lower VRAM capabilities, you will encounter performance issues while playing.","source":"steam"}

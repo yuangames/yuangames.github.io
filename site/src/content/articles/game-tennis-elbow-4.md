@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 19:57"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["独立", "模拟", "体育"]
+steamAppid: 760640
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/760640/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/27046-tennis-elbow-4.html"}]
 pcMinimum: {"os":"Windows 10/8/7/Vista","processor":"1.5 Ghz Intel Pentium Core i3 or equivalent","memory":"4 GB RAM","graphics":"1-GB DirectX 11 GPU or IGP: GeForce GTX 280 / Intel UHD Graphics 620 / Radeon HD 5750, or equivalent DirectX 版本: 11","storage":"需要 4 GB 可用空间","directx":"","notes":"Low range IGPs are not supported ; the game runs on Intel HD5000 but the framerate is around 40-50 fps even on minimum settings.","source":"steam"}
 pcRecommended: {"os":"Windows 10/7","processor":"3 Ghz Intel Pentium Core i5 or equivalent","memory":"6 GB RAM","graphics":"4-GB DirectX 11 GPU: GeForce GTX 1060 / Radeon R9 390, or equivalent DirectX 版本: 11","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

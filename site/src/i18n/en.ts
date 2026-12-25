@@ -176,6 +176,20 @@ export default {
   feedbackClose: 'Close feedback',
   feedbackEsc: 'Esc',
 
+  // Game nav outline (ADR-0013)
+  gameNavTitle: 'Game nav',
+  gameNavGameDetail: 'Game details',
+  gameNavGuideDetail: 'Guide details',
+  gameNavModDetail: 'MOD details',
+  gameNavTrainerDetail: 'Trainer details',
+  gameNavCurrent: 'Current page',
+  gameNavEmpty: 'Nothing yet, send feedback',
+  gameNavMore: (count: number) => `Show all ${count}`,
+  gameNavFeedbackGame: (game: string) => `No game entry for ${game} yet; please add the game details.`,
+  gameNavFeedbackGuide: (game: string) => `No guide for ${game} yet; please add a guide.`,
+  gameNavFeedbackMod: (game: string) => `No MOD for ${game} yet; please add a MOD.`,
+  gameNavFeedbackTrainer: (game: string) => `No trainer for ${game} yet; please add a trainer.`,
+
   // Article comments: giscus on GitHub Discussions; a GitHub account is required.
   commentsTitle: 'Comments',
   commentsNotice: 'Comments are hosted on GitHub Discussions and require a GitHub account.',

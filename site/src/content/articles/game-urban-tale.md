@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 16:41"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "休闲", "独立", "角色扮演", "模拟"]
+steamAppid: 1000770
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1000770/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/21813-urban-tale.html"}]
 pcMinimum: {"os":"Windows Vista or greater","processor":"2 GHz","memory":"2 GB RAM","graphics":"256 mb video memory, shader model 3.0+ DirectX 版本: 10","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/21813-urban-tale.html"

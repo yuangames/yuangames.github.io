@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 января 2024, 17:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1222700
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1222700/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6215-a-way-out.html"}]
 pcMinimum: {"os":"Windows 7 64-bit, 8.1 64-bit or Windows 10 64-bit","processor":"Intel core i3-2100T @ 2.5GHz/AMD FX 6100, or better","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 650Ti 2GB, AMD Radeon HD 7750 2GB","storage":"需要 25 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 64-bit, 8.1 64-bit or Windows 10 64-bit","processor":"Intel Core i5 3570K; AMD Ryzen 3 1300x or equivalent","memory":"16 GB RAM","graphics":"Nvidia GTX 960; AMD R9 290 or equivalent","storage":"需要 25 GB 可用空间","directx":"","notes":"","source":"steam"}

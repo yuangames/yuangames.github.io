@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 15:38"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "模拟"]
+steamAppid: 2248760
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2248760/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/34775-car-for-sale-simulator-2023.html"}]
 pcMinimum: {"os":"Windows (64-bit) 10","processor":"Intel Core i5-2500 @ 3,3 GHz (4 CPUs)","memory":"8 GB RAM","graphics":"NVidia GeForce GTX 1050 DirectX 版本: 11","storage":"需要 5 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows (64-bit) 10","processor":"Intel Core i5-6500 @ 3,2 GHz (4 CPUs)","memory":"16 GB RAM","graphics":"NVidia GeForce GTX 1060 DirectX 版本: 11","storage":"需要 5 GB 可用空间","directx":"","notes":"","source":"steam"}

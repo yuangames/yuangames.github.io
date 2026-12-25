@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 17:43"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 1210800
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1210800/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/19917-rum-and-gun.html"}]
 pcMinimum: {"os":"Windows 7","processor":"x86-compatible, 2.5 GHz","memory":"2 GB RAM","graphics":"Anything compatible with WebGL 1.0","storage":"需要 300 MB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 or newer","processor":"x64-compatible, 3.0GHz","memory":"4 GB RAM","graphics":"Nvidia GeForce GT 510 or equivalent","storage":"需要 300 MB 可用空间","directx":"","notes":"","source":"steam"}

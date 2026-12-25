@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 19:08"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险", "休闲", "独立", "角色扮演"]
+steamAppid: 588040
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/588040/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/13668-will-a-wonderful-world.html"}]
 pcMinimum: {"os":"Windows 7","processor":"Intel Core i3 2.00 GHz 或等效 AMD 处理器","memory":"4 GB RAM","graphics":"Intel® HD Graphics 3000","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/13668-will-a-wonderful-world.html"

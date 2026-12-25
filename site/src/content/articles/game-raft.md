@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 июля 2026, 11:54"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "模拟"]
+steamAppid: 648800
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/648800/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4514-raft.html"}]
 pcMinimum: {"os":"Windows 7 or later","processor":"Intel Core i5 2.6GHz or similar","memory":"6 GB RAM","graphics":"GeForce GTX 700 series or similar DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 10 GB 可用空间","directx":"","notes":"64-bit operating system is required","source":"steam"}
 pcRecommended: {"os":"Windows 7 or later","processor":"Intel Core i5-6600 3.3GHz or similar","memory":"8 GB RAM","graphics":"GeForce GTX 1050 series or similar DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 10 GB 可用空间","directx":"","notes":"64-bit operating system is required","source":"steam"}

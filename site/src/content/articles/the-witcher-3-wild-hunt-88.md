@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "the-witcher-3-wild-hunt"
 page: 88
+game: "game-the-witcher-3-wild-hunt-remastered"
+steamAppid: 3043720
 sourceLine: "资料来源：游民星空"
 subtitle: "The Witcher 3: Wild Hunt - Remastered"
 developer: "CD PROJEKT RED"

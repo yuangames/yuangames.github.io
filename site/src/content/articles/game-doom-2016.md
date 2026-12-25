@@ -28,6 +28,7 @@ sourceUpdatedAt: "13 января 2026, 14:26"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 379720
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/379720/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6227-doom-2016.html"}]
 pcMinimum: {"os":"Windows 7/8.1/10 (64-bit versions)","processor":"Intel Core i5-2400/AMD FX-8320 or better","memory":"8 GB RAM","graphics":"NVIDIA GTX 670 2GB/AMD Radeon HD 7870 2GB or better","storage":"需要 55 GB 可用空间","directx":"","notes":"Requires Steam activation and broadband internet connection for Multiplayer and SnapMap","source":"steam"}
 pcRecommended: {"os":"Windows 7/8.1/10 (64-bit versions)","processor":"Intel Core i7-3770/AMD FX-8350 or better","memory":"8 GB RAM","graphics":"NVIDIA GTX 970 4GB/AMD Radeon R9 290 4GB or better","storage":"需要 55 GB 可用空间","directx":"","notes":"Requires Steam activation and broadband internet connection for Multiplayer and SnapMap","source":"steam"}

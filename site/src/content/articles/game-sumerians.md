@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 19:55"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟", "策略"]
+steamAppid: 1079510
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1079510/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/14795-sumerians.html"}]
 sourceUrl: "https://byrutgame.org/14795-sumerians.html"
 descriptionParagraphs: ["苏美尔人的游戏过程以公元前3000年美索不达米亚的历史为背景，当时正值聚居地迅速扩张和苏美尔城市发展的时期。玩家将扮演统治者的角色，着手建造自己的城市，管理资源，规划未来的基础设施，并努力掌控经济。","在游戏过程中，您只需要改善城市、进行建设和发展经济。这里没有战争或袭击，但会有许多由居民或自然造成的障碍。游戏从河边的一个小村庄开始。用户可以利用市民来种植粮食，并在初始摊位和市场上获得必要的物资。在寺庙中可以雇佣神职人员，以吸引新的市民，并提升宗教声誉。","工人需要冶炼来赚取工资，而建造城墙可以建造某些建筑并提升房屋的等级。村民们可以从事手工业、销售商品、成为农民或从事其他有利于经济发展的工作。通过灌溉渠可以扩大农业用地。为了在沙漠中实现较高的生活水平，需要提供用水、建立警戒区并改善居民的生活条件。"]

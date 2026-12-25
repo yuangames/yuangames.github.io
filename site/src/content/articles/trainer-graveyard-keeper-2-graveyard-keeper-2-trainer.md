@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Graveyard Keeper 2"
+game: "game-graveyard-keeper-2"
+steamAppid: 4358690
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/graveyard-keeper-2-trainer/"

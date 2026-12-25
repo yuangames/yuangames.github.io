@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 сентября 2026, 23:17"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 1971870
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1971870/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/35062-mortal-kombat-1.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel® Core™ i5-6600 | AMD Ryzen™ 3 3100 or Ryzen™ 5 2600","memory":"8 GB RAM","graphics":"Nvidia GeForce® GTX 1660 or AMD Radeon™ RX 590 or Intel® Arc™ A750 DirectX 版本: 12","storage":"需要 140 GB 可用空间","directx":"","notes":"SSD (Preferred for full online cross-play capabilities), HDD (Supported), 1080p/Low","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 64-bit","processor":"Intel® Core™ i5-8400 | AMD Ryzen™ 5 3600X","memory":"8 GB RAM","graphics":"Nvidia GeForce® GTX 2080 Ti or AMD Radeon™ RX 5700 XT or Intel® Arc™ A770 DirectX 版本: 12","storage":"需要 140 GB 可用空间","directx":"","notes":"SSD, 1440p/High","source":"steam"}

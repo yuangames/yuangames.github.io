@@ -28,6 +28,7 @@ sourceUpdatedAt: "6 января 2026, 16:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1030840
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1030840/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6944-mafia-definitive-edition.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel Core-i5 2550K 3.4GHz / AMD FX 8120 3.1 GHz","memory":"6 GB RAM","graphics":"NVIDIA GeForce GTX 660 / AMD Radeon HD 7870 DirectX 版本: 11","storage":"需要 50 GB 可用空间 声卡: DirectX Compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Intel Core-i7 3770 3.4GHz / AMD FX-8350 4.2GHz","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 DirectX 版本: 11","storage":"需要 50 GB 可用空间 声卡: DirectX Compatible","directx":"","notes":"","source":"steam"}

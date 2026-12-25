@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Door Kickers 2: Task Force North"
+game: "game-door-kickers-2-task-force-north"
+steamAppid: 1239080
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/door-kickers-2-task-force-north-trainer/"

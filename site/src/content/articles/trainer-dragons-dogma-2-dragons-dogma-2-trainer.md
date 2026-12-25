@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Dragon’s Dogma 2"
+game: "game-dragons-dogma-2"
+steamAppid: 2054970
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/dragons-dogma-2-trainer/"

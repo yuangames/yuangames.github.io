@@ -27,6 +27,7 @@ sourceUpdatedAt: "28 ноября 2026, 17:06"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "模拟"]
+steamAppid: 451340
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/451340/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/518-gold-mining-simulator.html"}]
 pcMinimum: {"os":"Windows 7 (64-bit) or Newer. Doesn't support Mac OS.","processor":"Intel Core i5","memory":"8 GB RAM","graphics":"NVidia GeForce GTX 760 DirectX 版本: 11","storage":"需要 19 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 (64-bit) or Newer. Doesn't support Mac OS.","processor":"Intel Core i7","memory":"16 GB RAM","graphics":"NVidia GeForce GTX 970 DirectX 版本: 11","storage":"需要 19 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 13:49"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1166940
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1166940/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/15987-dead-static-drive.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel Core i5-4590 or AMD Ryzen 3 1200","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 960 / 1050 Ti or AMD Radeon R9 270X / RX 460 (2–4 GB VRAM) DirectX 版本: 11","storage":"需要 5 GB 可用空间","directx":"","notes":"These specs are estimates and may be updated before launch","source":"steam"}
 pcRecommended: {"os":"Windows 10 or 11 64-bit","processor":"Intel Core i5-9600K or AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1660 Super / RTX 2060 / RTX 3060 or AMD Radeon RX 6600 / 6700 XT (6–12 GB VRAM) DirectX 版本: 12","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}

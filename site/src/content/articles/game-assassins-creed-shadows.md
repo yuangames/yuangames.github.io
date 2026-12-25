@@ -28,6 +28,7 @@ sourceUpdatedAt: "25 июля 2026, 10:21"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 3159330
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3159330/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/39657-assassins-creed-shadows.html"}]
 pcMinimum: {"os":"Windows 10/11","processor":"INTEL® Core TM i7 8700K AMD RYZEN 5 3600","memory":"16 GB RAM","graphics":"NVIDIA® GEFORCE GTX 1650 4GB / AMD RX-5500 XT 8GB / INTEL® ARC TM A380 6GB (REBAR ON)\" DirectX 版本: 12","storage":"需要 115 GB 可用空间","directx":"","notes":"The game must be installed on a SSD.","source":"steam"}
 pcRecommended: {"os":"Windows 10/11","processor":"Intel® Core™ i5 11600k/AMD Ryzen™ 5 5600x","memory":"16 GB RAM","graphics":"Nvidia® GeForce RTX™ 3060Ti 8GB/AMD Radeon™ RX 6700 XT 12GB/Intel® Arc™ B580 12GB (REBAR ON) DirectX 版本: 12","storage":"需要 115 GB 可用空间","directx":"","notes":"The game must be installed on a SSD.","source":"steam"}

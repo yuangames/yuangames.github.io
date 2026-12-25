@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 07:10"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 374320
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/374320/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1937-dark-souls-3.html"}]
 pcMinimum: {"os":"Windows 7 SP1 64bit, Windows 8.1 64bit Windows 10 64bit","processor":"Intel Core i3-2100 / AMD® FX-6300","memory":"4 GB RAM","graphics":"NVIDIA® GeForce GTX 750 Ti / ATI Radeon HD 7950 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 25 GB 可用空间 声卡: DirectX 11 sound device","directx":"","notes":"Internet connection required for online play and product activation","source":"steam"}
 pcRecommended: {"os":"Windows 7 SP1 64bit, Windows 8.1 64bit Windows 10 64bit","processor":"Intel Core i7-3770 / AMD® FX-8350","memory":"8 GB RAM","graphics":"NVIDIA® GeForce GTX 970 / ATI Radeon R9 series DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 25 GB 可用空间 声卡: DirectX 11 sound device","directx":"","notes":"Internet connection required for online play and product activation","source":"steam"}

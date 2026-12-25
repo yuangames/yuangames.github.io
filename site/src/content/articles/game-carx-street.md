@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 декабря 2026, 14:10"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["大型多人在线", "竞速", "模拟", "体育"]
+steamAppid: 1114150
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1114150/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/7045-carx-street.html"}]
 pcMinimum: {"os":"Windows 10 or higher","processor":"Ryzen 5 2600 @ 3.4 GHz / Intel® Core™ I5-8400 @ 2.5 GHz","memory":"8 GB RAM","graphics":"Nvidia Geforce GTX 1050 TI 4 Gb / Radeon RX 570 8 Gb DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 20 GB 可用空间 声卡: Sound card compatible with DirectX® 9.0с","directx":"","notes":"SSD required","source":"steam"}
 pcRecommended: {"os":"Windows 10 or higher","processor":"Ryzen 7 5800x @ 3.8 GHz / Intel® Core™ i5-10600 @ 4.1 GHz","memory":"16 GB RAM","graphics":"Nvidia Geforce RTX 2060 Super 8 Gb / Radeon RX 5700 XT 8 Gb DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 20 GB 可用空间 声卡: Sound card compatible with DirectX® 9.0с","directx":"","notes":"SSD required","source":"steam"}

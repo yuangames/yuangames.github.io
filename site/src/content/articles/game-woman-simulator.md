@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 октября 2026, 18:15"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "独立", "角色扮演", "模拟", "体育"]
+steamAppid: 4072240
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4072240/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/58093-woman-simulator.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel core i3 / Ryzen 3","memory":"8 GB RAM","graphics":"GTX 1660 / RX 5500 XT","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 / 11","processor":"Intel core i5 / Ryzen 5","memory":"16 GB RAM","graphics":"RTX 3060 / Radeon RX 6600 XT","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-atomic-heart"
+steamAppid: 668580
 modAuthor: "Null993"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/169608"

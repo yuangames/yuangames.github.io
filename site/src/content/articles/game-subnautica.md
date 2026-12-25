@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 октября 2025, 12:22"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "独立"]
+steamAppid: 264710
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/264710/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2964-subnautica.html"}]
 pcMinimum: {"os":"Windows Vista SP2 or newer, 64-bit","processor":"Intel Haswell 2 cores / 4 threads @ 2.5Ghz or equivalent","memory":"4 GB RAM","graphics":"Intel HD 4600 or equivalent - This includes most GPUs scoring greater than 950 points in the 3DMark Fire Strike benchmark DirectX 版本: 11","storage":"需要 20 GB 可用空间 支持 VR: SteamVR. Keyboard or gamepad required","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows Vista SP2 or newer, 64-bit","processor":"Intel Haswell 4 cores / 4 threads @ 3.2Ghz or equivalent","memory":"8 GB RAM","graphics":"Nvidia GTX 550 Ti or equivalent, 2GB VRAM DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}

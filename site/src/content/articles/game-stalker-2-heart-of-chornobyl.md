@@ -28,6 +28,7 @@ sourceUpdatedAt: "27 октября 2026, 13:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 1643320
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1643320/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/9692-stalker-2-heart-of-chornobyl-pc.html"}]
 pcMinimum: {"os":"Windows 10 x64 / Windows 11 x64","processor":"Intel Core i7-7700K / AMD Ryzen 5 1600X","memory":"16 GB RAM","graphics":"Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB / Intel Arc A750","storage":"需要 160 GB 可用空间","directx":"","notes":"Graphics Preset: LOW / Resolution: 1080p / Target FPS: 30. 16 GB Dual Channel RAM. SSD required. The listed specifications were evaluated using TSR and comparable technologies.","source":"steam"}
 pcRecommended: {"os":"Windows 10 x64 / Windows 11 x64","processor":"Intel Core i7-11700 / AMD Ryzen 7 5800X","memory":"32 GB RAM","graphics":"Nvidia GeForce RTX 3070 Ti / Nvidia GeForce RTX 4070 / AMD Radeon RX 6800 XT","storage":"需要 160 GB 可用空间","directx":"","notes":"Graphics Preset: HIGH / Resolution: 1440p / Target FPS: 60. 32 GB Dual Channel RAM. SSD required. The above specifications were tested with TSR, DLSS, FSR and XeSS.","source":"steam"}

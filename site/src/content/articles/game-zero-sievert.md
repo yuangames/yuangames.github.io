@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 20:06"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1782120
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1782120/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/21343-zero-sievert.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core 2 Duo E8400","memory":"4 GB RAM","graphics":"Integrated GPU","storage":"需要 300 MB 可用空间","directx":"","notes":"May struggle on older laptops","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"1.7 GHz Dual Core CPU","memory":"4 GB RAM","graphics":"NVIDIA GeForce GTX 260, ATI Radeon 4870 HD","storage":"需要 300 MB 可用空间","directx":"","notes":"Everything that's not 7+ years old","source":"steam"}

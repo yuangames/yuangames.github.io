@@ -46,6 +46,7 @@ export function renderTrainerArticle({ trainer, slug, date }) {
     `format: 'brief'`,
     'featured: false',
     gameRef ? `game: ${scalar(gameRef)}` : null,
+    trainer.steamAppid ? `steamAppid: ${trainer.steamAppid}` : null,
     trainer.modAuthor ? `modAuthor: ${scalar(trainer.modAuthor)}` : null,
     trainer.sourceName ? `sourceName: ${scalar(trainer.sourceName)}` : null,
     trainer.sourceUrl ? `sourceUrl: ${scalar(trainer.sourceUrl)}` : null,

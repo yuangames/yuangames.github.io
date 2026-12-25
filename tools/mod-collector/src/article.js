@@ -40,6 +40,7 @@ export function renderModArticle({ mod, slug, date }) {
     `format: 'brief'`,
     'featured: false',
     mod.game ? `game: ${scalar(mod.game)}` : null,
+    mod.steamAppid ? `steamAppid: ${mod.steamAppid}` : null,
     mod.modAuthor ? `modAuthor: ${scalar(mod.modAuthor)}` : null,
     mod.sourceName ? `sourceName: ${scalar(mod.sourceName)}` : null,
     mod.sourceUrl ? `sourceUrl: ${scalar(mod.sourceUrl)}` : null,

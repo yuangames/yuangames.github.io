@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 мая 2026, 05:54"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1941540
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1941540/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16617-mafia-the-old-country.html"}]
 pcMinimum: {"os":"Windows 10 / 11","processor":"AMD Ryzen 7 2700X / Intel Core i7-9700K","memory":"16 GB RAM","graphics":"AMD Radeon RX 5700 XT / NVIDIA RTX 2070 DirectX 版本: 12","storage":"需要 55 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system. Requires SSD ; Graphic Preset: Medium ; Resolution: 1080p","source":"steam"}
 pcRecommended: {"os":"Windows 10 / 11","processor":"AMD Ryzen 7 5800X / Intel Core i7-12700K","memory":"32 GB RAM","graphics":"AMD Radeon RX 6950 XT / NVIDIA RTX 3080 Ti DirectX 版本: 12","storage":"需要 55 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system. Requires SSD ; Graphic Preset: High ; Resolution: 1440p","source":"steam"}

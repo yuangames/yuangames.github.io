@@ -72,6 +72,8 @@ export function renderArticle({ game, images, slug, date = today() }) {
   ]);
   const sourceUrl = [game.sourceUrl, game.url, game.storeUrl]
     .find((value) => typeof value === 'string' && /^https?:\/\//i.test(value)) ?? '';
+  // 跨栏目同游戏导航的游戏身份键，取 Steam appid；非数字时省略，不写脏值。
+  const appid = /^\d+$/.test(String(game.appid ?? '')) ? String(game.appid) : '';
 
   const lines = [
     '---',
@@ -113,6 +115,7 @@ export function renderArticle({ game, images, slug, date = today() }) {
     typeof game.isConfirmed3A === 'boolean' ? `isConfirmed3A: ${game.isConfirmed3A}` : null,
     list(game.platforms) ? `platforms: ${list(game.platforms)}` : null,
     list(game.genres) ? `genres: ${list(game.genres)}` : null,
+    appid ? `steamAppid: ${appid}` : null,
     `storeLinks: ${JSON.stringify(
       [
         { label: 'Steam 商店页', href: game.storeUrl },

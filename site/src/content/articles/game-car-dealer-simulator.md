@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 14:18"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "独立", "模拟"]
+steamAppid: 2404880
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2404880/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/47016-car-dealer-simulator.html"}]
 pcMinimum: {"os":"Microsoft Windows 10/11 64-bit","processor":"Intel Core i3 3.0 GHz or Ryzen 5 3000","memory":"8 GB RAM","graphics":"GeForce GTX 970 / Radeon RX 570 DirectX 版本: 11","storage":"需要 22 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}
 pcRecommended: {"os":"Microsoft Windows 10/11 64-bit","processor":"Intel Core i7 3.5 Ghz or Ryzen 7 5000 or higher","memory":"16 GB RAM","graphics":"GeForce RTX 3070 / Radeon RX 6800 DirectX 版本: 11","storage":"需要 22 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 февраля 2021, 05:12"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1546970
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1546970/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/7102-grand-theft-auto-3.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel® Core™ i5-6600K / AMD FX-6300","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 760 2GB / AMD Radeon R9 280 3GB 网络: 宽带互联网连接","storage":"需要 5 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel® Core™ i7-6600K / AMD Ryzen 5 2600","memory":"16 GB RAM","graphics":"Nvidia GeForce GTX 970 4GB / AMD Radeon RX 570 4GB 网络: 宽带互联网连接","storage":"需要 5 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 14:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["策略"]
+steamAppid: 1604270
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1604270/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/23965-broken-arrow.html"}]
 pcMinimum: {"os":"Windows 10 x64","processor":"Intel Core i7-6700 (4* 3400) / AMD Ryzen 3 2200G (4 * 3500)","memory":"8 GB RAM","graphics":"GeForce GTX 1650 (4096 MB) / Radeon RX 570 (4096 MB)","storage":"需要 85 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 x64","processor":"Intel Core i9-9900k (8 * 3600) / AMD Ryzen 7 5800X3D (8 * 3400)","memory":"16 GB RAM","graphics":"GeForce RTX 3080 (10240 MB) / Radeon RX 6800 XT (16384 MB)","storage":"需要 85 GB 可用空间","directx":"","notes":"","source":"steam"}

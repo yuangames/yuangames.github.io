@@ -13,6 +13,7 @@ format: "report"
 featured: false
 series: "horizon-forbidden-west"
 page: 31
+steamAppid: 2539940
 sourceLine: "资料来源：游民星空"
 subtitle: "地平线：西之绝境"
 developer: "Madmind Studio"

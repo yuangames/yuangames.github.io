@@ -28,6 +28,7 @@ sourceUpdatedAt: "25 июня 2026, 11:09"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 990080
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/990080/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16756-hogwarts-legacy.html"}]
 pcMinimum: {"os":"64-bit Windows 10","processor":"Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz)","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB DirectX 版本: 12","storage":"需要 85 GB 可用空间","directx":"","notes":"SSD (Preferred), HDD (Supported), 720p/30 fps, Low Quality Settings","source":"steam"}
 pcRecommended: {"os":"64-bit Windows 10","processor":"Intel Core i7-8700 (3.2Ghz) or AMD Ryzen 5 3600 (3.6 Ghz)","memory":"16 GB RAM","graphics":"NVIDIA GeForce 1080 Ti or AMD Radeon RX 5700 XT or INTEL Arc A770 DirectX 版本: 12","storage":"需要 85 GB 可用空间","directx":"","notes":"SSD, 1080p/60 fps, High Quality Settings","source":"steam"}

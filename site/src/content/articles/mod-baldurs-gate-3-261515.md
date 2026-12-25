@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-baldurs-gate-3"
+steamAppid: 1086940
 modAuthor: "Sailor Cat"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/261515"

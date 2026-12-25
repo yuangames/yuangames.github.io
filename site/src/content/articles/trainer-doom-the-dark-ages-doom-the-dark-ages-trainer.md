@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "DOOM: The Dark Ages"
+game: "game-doom-the-dark-ages"
+steamAppid: 3017860
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/doom-the-dark-ages-trainer/"

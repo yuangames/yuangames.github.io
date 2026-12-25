@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 03:32"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 33230
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/33230/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4232-assassins-creed-2-deluxe-edition.html"}]
 pcMinimum: {"os":"Windows® XP (32-64 bits) /Windows Vista®(32-64 bits)*","processor":"Intel Core® 2 Duo 1.8 GHZ or AMD Athlon X2 64 2.4GHZ","memory":"1.5 GB Windows® XP / 2 GB Windows Vista® - Windows 7®","graphics":"256 MB DirectX® 9.0–compliant card with Shader Model 3.0 or higher (see supported list) DirectX®: DirectX 9.0","storage":"8 GB free space Sound: DirectX 9.0 –compliant sound card Supported Peripherals: Keyboard, mouse, optional controller * This product does not support Windows® 98/ME/2000/NT Supported Video Cards at Time of Release: ATI® RADEON® X1950, HD 2000/3000/4000/5000 series NVIDIA GeForce® 7/8/9/100/200 series","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® XP (32-64 bits) /Windows Vista®(32-64 bits)*","processor":"Intel Core® 2 Duo E6700 2.6 GHz or AMD Athlon 64 X2 6000+ or better","memory":"1.5 GB Windows® XP / 2 GB Windows Vista® - Windows 7®","graphics":"GeForce 8800 GT or ATI Radeon HD 4700 or better DirectX®: DirectX 9.0","storage":"8 GB free space Sound: 5.1 sound card Supported Peripherals: Keyboard, mouse, joystick optional (Xbox 360® Controller for Windows recommended)","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 16:01"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "冒险", "独立", "模拟"]
+steamAppid: 1637320
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1637320/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/28555-dome-keeper.html"}]
 pcMinimum: {"os":"Windows 7 or newer","processor":"2.5Ghz or better","memory":"2 GB RAM","graphics":"Support for OpenGL 3.3","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/28555-dome-keeper.html"

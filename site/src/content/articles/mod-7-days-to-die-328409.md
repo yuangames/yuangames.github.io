@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-7-days-to-die"
+steamAppid: 251570
 modAuthor: "老罗菜玩"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/328409"

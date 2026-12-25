@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 ноября 2026, 13:00"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 2828710
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2828710/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/49156-valor-mortis.html"}]
 pcMinimum: {"os":"Windows 10/11","processor":"Ryzen 5 3600 / Core i5-10600K","memory":"16 GB RAM","graphics":"RX 5600 XT / GTX 1660Ti DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"SSD required. 30FPS @ 1080p on Low (with upscaling).","source":"steam"}
 pcRecommended: {"os":"Windows 10/11","processor":"Ryzen 7 5800X / Core i5-13400","memory":"16 GB RAM","graphics":"RX 6800 / RTX 3070 DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"SSD required. 60FPS @ 1440p on Medium (with upscaling).","source":"steam"}

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-clair-obscur-expedition-33"
+steamAppid: 1903340
 modAuthor: "VynnGfx"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/258548"

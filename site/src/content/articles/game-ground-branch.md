@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 13:19"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立", "模拟"]
+steamAppid: 16900
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/16900/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/8489-ground-branch.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel Core i5-9400F / AMD Ryzen 5 2600","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"SSD recommended","source":"steam"}
 pcRecommended: {"os":"Windows 11 64-bit","processor":"Intel Core i5-12600K / AMD Ryzen 5 5600X","memory":"32 GB RAM","graphics":"NVIDIA GeForce RTX 4070 / AMD Radeon RX 7800 XT DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}

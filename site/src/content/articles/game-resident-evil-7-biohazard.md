@@ -28,6 +28,7 @@ sourceUpdatedAt: "13 мая 2026, 11:22"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 418370
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/418370/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6500-resident-evil-7-biohazard.html"}]
 pcMinimum: {"os":"WINDOWS® 10 (64-BIT Required)","processor":"Intel® Core™ i5-4460, 2.70GHz or AMD FX™-6300 or better","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460 DirectX 版本: 12","storage":"需要 24 GB 可用空间 声卡: DirectSound compatible (must support DirectX® 9.0c or higher)","directx":"","notes":"Hardware specification target 1080P/30FPS. May require reduction in Texture Quality settings or turning Texture streaming to OFF due to high VRAM requirements. *Internet connection required for game activation.","source":"steam"}
 pcRecommended: {"os":"WINDOWS® 10 (64-BIT Required) / Windows 11 (64-BIT Required)","processor":"Intel® Core™ i7 3770 3.4GHz or AMD equivalent or better","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 1060 with 3GB VRAM DirectX 版本: 12","storage":"需要 24 GB 可用空间 声卡: DirectSound compatible (must support DirectX® 9.0c or higher)","directx":"","notes":"Hardware specification target 1080P/60FPS. *Internet connection required for game activation.","source":"steam"}

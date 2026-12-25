@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 13:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险"]
+steamAppid: 1284190
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1284190/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/17613-the-planet-crafter.html"}]
 pcMinimum: {"os":"Windows 10 - 64-bit","processor":"英特尔酷睿双核 2.4GHz 或同等性能","memory":"4 GB RAM","graphics":"3GB VRAM","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11 - 64-bit","processor":"英特尔 HD 显卡 5000 或以上，需支持 OpenGL","memory":"8 GB RAM","graphics":"6GB VRAM","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

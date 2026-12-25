@@ -28,6 +28,7 @@ sourceUpdatedAt: "26 июня 2026, 12:01"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 1771300
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1771300/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/9492-kingdom-come-deliverance-2.html"}]
 pcMinimum: {"os":"Windows 10 64-bit (or newer)","processor":"Intel Core i5-8400, AMD Ryzen 5 2600","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1060 (6GB), AMD Radeon RX 580","storage":"需要 100 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit (or newer)","processor":"Intel Core i7-13700K, AMD Ryzen 7 7800X3D","memory":"32 GB RAM","graphics":"NVIDIA GeForce RTX 4070, AMD Radeon RX 7800 XT","storage":"需要 100 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}

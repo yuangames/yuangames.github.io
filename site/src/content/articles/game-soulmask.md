@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 12:38"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "角色扮演", "模拟"]
+steamAppid: 2646460
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2646460/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/39531-soulmask.html"}]
 pcMinimum: {"os":"64bit -win10","processor":"Intel Core i5-8400 / AMD Ryzen 3 3300X","memory":"16 GB RAM","graphics":"GTX 970 4GB / AMD RX 580 4GB DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 25 GB 可用空间 声卡: on board","directx":"","notes":"SSD(preferred)","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit version) / Windows 11","processor":"Intel Core i7-9700 / AMD Ryzen 7 3700X","memory":"24 GB RAM","graphics":"RTX 3060 / AMD 6700XT DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 25 GB 可用空间 声卡: on board","directx":"","notes":"SSD is highly recommended","source":"steam"}

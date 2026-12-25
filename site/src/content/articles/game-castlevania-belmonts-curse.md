@@ -28,6 +28,7 @@ sourceUpdatedAt: "11 декабря 2026, 13:46"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 4231820
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4231820/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/52923-castlevania-belmonts-curse.html"}]
 pcMinimum: {"os":"Windows11","processor":"Intel Core i5 8400","memory":"16 GB RAM","graphics":"nVidia Geforce GTX1650 DirectX 版本: 11","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows11","processor":"Intel Core i5 10400","memory":"16 GB RAM","graphics":"nVidia Geforce RTX3060 DirectX 版本: 11","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}

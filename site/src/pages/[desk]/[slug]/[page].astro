@@ -4,6 +4,7 @@
 import { getEntry } from 'astro:content';
 import ArticleView from '../../../components/article/ArticleView.astro';
 import { getArticles, getRelatedPool, getSeriesPages, type Article } from '../../../lib/content';
+import { getGameNav } from '../../../lib/game-nav';
 
 export async function getStaticPaths() {
   return (await getArticles())
@@ -25,7 +26,8 @@ const gameEntry = (article.data.desk.id === 'mods' || article.data.desk.id === '
   ? await getEntry('articles', article.data.game)
   : undefined;
 const modGame = gameEntry && !gameEntry.data.draft ? gameEntry : undefined;
+const gameNav = await getGameNav(article);
 const pool = await getRelatedPool(article);
 ---
 
-<ArticleView article={article} pages={pages} game={modGame} pool={pool} />
+<ArticleView article={article} pages={pages} game={modGame} pool={pool} gameNav={gameNav} />

@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 14:30"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "休闲", "独立", "角色扮演"]
+steamAppid: 1942280
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1942280/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/28684-brotato.html"}]
 pcMinimum: {"os":"Windows 7+","processor":"2 Ghz","memory":"4 GB RAM","graphics":"128MB, OpenGL 3+","storage":"需要 200 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/28684-brotato.html"

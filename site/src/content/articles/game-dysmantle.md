@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 15:21"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险", "独立", "角色扮演", "模拟"]
+steamAppid: 846770
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/846770/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1583-dysmantle.html"}]
 pcMinimum: {"os":"Windows Vista / 7 / 8 / 10 / 11","processor":"64-bit","memory":"2048 MB RAM","graphics":"SM 4.0+ DirectX 版本: 11","storage":"需要 768 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/1583-dysmantle.html"

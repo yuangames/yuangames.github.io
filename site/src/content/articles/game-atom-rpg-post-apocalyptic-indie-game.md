@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 19:19"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["角色扮演"]
+steamAppid: 552620
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/552620/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/26-atom-rpg-post-apocalyptic-indie-game.html"}]
 pcMinimum: {"os":"Windows 64-bit (10 21H1+ or 11)","processor":"Intel Core 2 Duo / AMD Phenom II","memory":"2 GB RAM","graphics":"NVIDIA GeForce GTX 260 / Radeon HD 4670 1GB / Intel HD 4600 DirectX 版本: 10","storage":"需要 10 GB 可用空间 声卡: DirectX compatible sound card","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 64-bit (10 21H1+ or 11)","processor":"Intel Core i5 / AMD FX","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 660 / Radeon HD 7850 DirectX 版本: 11","storage":"需要 10 GB 可用空间 声卡: DirectX compatible sound card","directx":"","notes":"","source":"steam"}

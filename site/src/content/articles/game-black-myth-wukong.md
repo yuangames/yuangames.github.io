@@ -28,6 +28,7 @@ sourceUpdatedAt: "30 апреля 2026, 10:25"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 2358720
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2358720/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16759-black-myth-wukong.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel Core i5-8400 / AMD Ryzen 5 1600","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB DirectX 版本: 11","storage":"需要 130 GB 可用空间 声卡: 兼容 Windows 的音频设备","directx":"","notes":"支持机械硬盘（HDD），推荐使用固态硬盘（SSD）。以上配置均在启用DLSS/FSR/Xess技术的情况下进行测试。","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Intel Core i7-9700 / AMD Ryzen 5 5500","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060 / AMD Radeon RX 5700 XT / INTEL Arc A750 DirectX 版本: 12","storage":"需要 130 GB 可用空间 声卡: 兼容 Windows 的音频设备","directx":"","notes":"需要使用固态硬盘（SSD）。以上配置均在启用DLSS/FSR/Xess技术的情况下进行测试。","source":"steam"}

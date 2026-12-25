@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 ноября 2026, 13:04"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟", "体育"]
+steamAppid: 4080220
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4080220/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/57039-ea-sports-fc-27.html"}]
 pcMinimum: {"os":"Windows 10/11 - 64-Bit (Latest Update).","processor":"AMD Ryzen 5 1600 or Intel Core i5 6600k","memory":"DDR4 Dual Channel 8 GB RAM","graphics":"AMD RX 570 or Nvidia GTX 1050 Ti DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 100 GB 可用空间","directx":"","notes":"Estimated performance when set to \"\"Low\"\" preset: 1280x720 @ 60 FPS SSD Recommended","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 - 64-Bit (Latest Update).","processor":"AMD Ryzen 7 2700X or Intel Core i7 6700","memory":"Dual Channel 12 GB RAM","graphics":"AMD RX 5600 XT or Nvidia GTX 1660 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 100 GB 可用空间","directx":"","notes":"Estimated performance when set to \"\"Medium\"\" preset: 1920x1080 @ 60 FPS SSD Required","source":"steam"}

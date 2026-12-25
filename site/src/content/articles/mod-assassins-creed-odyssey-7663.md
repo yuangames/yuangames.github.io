@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-assassins-creed-odyssey"
+steamAppid: 812140
 modAuthor: "泥梅是巴"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/7663"

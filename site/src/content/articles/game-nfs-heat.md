@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 ноября 2025, 12:55"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "竞速", "体育"]
+steamAppid: 1222680
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1222680/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/15-nfs-heat.html"}]
 pcMinimum: {"os":"Windows 10","processor":"FX-6350 or Equivalent; Core i5-3570 or Equivalent","memory":"8 GB RAM","graphics":"AMD: Radeon 7970/Radeon R9 280x or Equivalent; NVIDIA: GeForce GTX 760 or Equivalent DirectX 版本: 11","storage":"需要 50 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Ryzen 3 1300X or Equivalent; Core i7-4790 or Equivalent","memory":"16 GB RAM","graphics":"AMD: Radeon RX 480 or Equivalent; NVIDIA: GeForce GTX 1060 or Equivalent DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 50 GB 可用空间","directx":"","notes":"","source":"steam"}

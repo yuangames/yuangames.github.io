@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-stellar-blade"
+steamAppid: 3489700
 modAuthor: "我是太阳1"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/246563"

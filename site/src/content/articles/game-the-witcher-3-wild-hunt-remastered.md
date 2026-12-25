@@ -28,6 +28,7 @@ sourceUpdatedAt: "27 ноября 2026, 15:12"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]
+steamAppid: 292030
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/292030/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4483-the-witcher-3-wild-hunt-remastered.html"}]
 pcMinimum: {"os":"64-bit Windows 11","processor":"Core i5-8400 / Ryzen 5 2600","memory":"12 GB RAM","graphics":"GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580","storage":"需要 60 SSD GB 可用空间","directx":"","notes":"VRAM 6 GB","source":"steam"}
 pcRecommended: {"os":"64-bit Windows 11","processor":"Intel Core i7 8700K / AMD Ryzen 5 3600X","memory":"16 GB RAM","graphics":"RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580","storage":"需要 60 SSD GB 可用空间","directx":"","notes":"VRAM 8 GB","source":"steam"}

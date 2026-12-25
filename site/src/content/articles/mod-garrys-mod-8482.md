@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-garrys-mod"
+steamAppid: 4000
 modAuthor: "快快快加速"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/8482"

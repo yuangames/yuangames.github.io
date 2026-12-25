@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-fallout-4"
+steamAppid: 377160
 modAuthor: "GRY2048"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/214556"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 июля 2026, 13:22"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲"]
+steamAppid: 1817070
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1817070/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/25527-marvels-spider-man-remastered-pc.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel Core i3-4160, 3.6 GHz or AMD equivalent","memory":"8 GB RAM","graphics":"NVIDIA GTX 950 or AMD Radeon RX 470 DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz","memory":"16 GB RAM","graphics":"NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"","source":"steam"}

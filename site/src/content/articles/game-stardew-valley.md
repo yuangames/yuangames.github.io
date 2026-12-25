@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 февраля 2025, 19:30"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "角色扮演", "模拟"]
+steamAppid: 413150
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/413150/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2799-stardew-valley.html"}]
 pcMinimum: {"os":"Windows Vista or greater","processor":"2 Ghz","memory":"2 GB RAM","graphics":"256 mb video memory, shader model 3.0+ DirectX 版本: 10","storage":"需要 500 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/2799-stardew-valley.html"

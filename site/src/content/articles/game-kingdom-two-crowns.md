@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 13:35"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["冒险", "独立", "模拟", "策略"]
+steamAppid: 701160
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/701160/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/149-kingdom-two-crowns.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel 4th Gen Dual Core 2.0Ghz","memory":"2 GB RAM","graphics":"Nvida GTX Series 8 DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"The game can likely run on lower rated hardware, but we can't guarantee the performance or provide support.","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel 7th Gen","memory":"4 GB RAM","graphics":"Nvidia GTX Series 10 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"This recommended is based on what many of us tested the game on while in development. We're confident it supports a smooth experience.","source":"steam"}

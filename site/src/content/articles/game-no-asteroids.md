@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 19:02"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["休闲", "独立", "模拟"]
+steamAppid: 5527800
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/5527800/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/60063-no-asteroids.html"}]
 pcMinimum: {"os":"Windows 10（64 位）","processor":"4 核，Intel Core i5-7400 / AMD Ryzen 3 1200","memory":"8 GB RAM","graphics":"支持 DirectX 11、2 GB 显存的显卡：GeForce GTX 1050 / Radeon RX 560 / Intel Iris Xe DirectX 版本: 11","storage":"需要 1 GB 可用空间","directx":"","notes":"鼠标和键盘或控制器。在线合作需要联网。","source":"steam"}
 pcRecommended: {"os":"Windows 10 / 11（64 位）","processor":"Intel Core i5-10400 / AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"GeForce GTX 1660 / Radeon RX 5600 XT，4 GB 显存 DirectX 版本: 11","storage":"需要 1 GB 可用空间","directx":"","notes":"鼠标和键盘或控制器。在线合作需要联网。","source":"steam"}

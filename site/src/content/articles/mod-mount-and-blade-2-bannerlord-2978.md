@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-mount-and-blade-2-bannerlord"
+steamAppid: 261550
 modAuthor: "Renycia"
 sourceName: "骑砍中文站"
 sourceUrl: "https://bbs.mountblade.com.cn/download_2978.html"

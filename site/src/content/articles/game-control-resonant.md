@@ -28,6 +28,7 @@ sourceUpdatedAt: "10 декабря 2026, 19:58"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 3669870
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3669870/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/51742-control-resonant.html"}]
 pcMinimum: {"os":"Windows 10 / 11 (64 bit)","processor":"Intel i5-8500 / AMD Ryzen 5 3500","memory":"16 GB RAM","graphics":"Geforce GTX 1070 / Radeon RX 5600 XT / Intel Arc A580","storage":"需要 120 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}
 pcRecommended: {"os":"Windows 10 / 11 (64 bit)","processor":"Intel Core i7-10700 / AMD Ryzen 7 3700X","memory":"16 GB RAM","graphics":"Geforce RTX 3060 Ti / Radeon RX 6700 XT / Intel Arc B580","storage":"需要 120 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 18:29"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立"]
+steamAppid: 361420
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/361420/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3580-astroneer.html"}]
 pcMinimum: {"os":"Windows 7 (仅限 64 位), Windows 8 (仅限 64 位), Windows 10 (仅限 64 位)","processor":"X64 双核 CPU，2+ GHz","memory":"4 GB RAM","graphics":"1 GB 独显 DirectX 版本: 11","storage":"需要 2 GB 可用空间 声卡: Any","directx":"","notes":"Internet connection required for online multiplayer","source":"steam"}
 pcRecommended: {"os":"Windows 7 (仅限 64 位), Windows 8 (仅限 64 位), Windows 10 (仅限 64 位)","processor":"X64 四核 CPU，3+ GHz","memory":"8 GB RAM","graphics":"2 GB 独显 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间 声卡: Any","directx":"","notes":"","source":"steam"}

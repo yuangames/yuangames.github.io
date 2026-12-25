@@ -28,6 +28,7 @@ sourceUpdatedAt: "8 октября 2026, 09:30"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1693980
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1693980/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/29656-dead-space-remake.html"}]
 pcMinimum: {"os":"Window 10 64-bit +","processor":"Ryzen 5 2600x, Core i5 8600","memory":"16 GB RAM","graphics":"AMD RX 5700, GTX 1070 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 50 GB 可用空间","directx":"","notes":"50GB SATA SSD","source":"steam"}
 pcRecommended: {"os":"Window 10 64-bit +","processor":"Ryzen 5 5600X,Core i5 11600K","memory":"16 GB RAM","graphics":"Radeon RX 6700 XT, Geforce RTX 2070 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 50 GB 可用空间","directx":"","notes":"50GB SSD PCIe compatible","source":"steam"}

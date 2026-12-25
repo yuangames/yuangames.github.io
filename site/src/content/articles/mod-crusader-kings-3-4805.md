@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-crusader-kings-3"
+steamAppid: 1158310
 modAuthor: "郝哥"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/4805"

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-phantom-blade-zero"
+steamAppid: 4115450
 modAuthor: "FengYeLy"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/262758"

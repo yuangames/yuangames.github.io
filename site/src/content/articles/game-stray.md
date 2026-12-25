@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 августа 2023, 15:54"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "独立"]
+steamAppid: 1332010
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1332010/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/7848-stray.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5-2300 | AMD FX-6350","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB DirectX 版本: 12","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i5-8400 | AMD Ryzen 5 2600","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB DirectX 版本: 12","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}

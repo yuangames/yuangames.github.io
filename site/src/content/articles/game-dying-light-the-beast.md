@@ -28,6 +28,7 @@ sourceUpdatedAt: "7 ноября 2026, 23:27"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 3008130
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3008130/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/42632-dying-light-the-beast.html"}]
 pcMinimum: {"os":"Windows 10 or newer","processor":"Intel i5-9600K / AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce 1060 / AMD Radeon 5500 XT / Intel ARC A750","storage":"需要 70 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}
 pcRecommended: {"os":"Windows 10 or newer","processor":"Intel i5-13400F / AMD Ryzen 7 7700","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3070 TI / AMD Radeon 6750 XT / Intel ARC B580","storage":"需要 70 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}

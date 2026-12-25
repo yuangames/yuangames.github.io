@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-black-myth-wukong"
+steamAppid: 2358720
 modAuthor: "塔克熊"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/216215"

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-oxygen-not-included"
+steamAppid: 457140
 modAuthor: "听风"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/255368"

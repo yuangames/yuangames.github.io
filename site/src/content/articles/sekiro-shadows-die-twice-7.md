@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "sekiro-shadows-die-twice"
 page: 7
+game: "game-sekiro-shadows-die-twice"
+steamAppid: 814380
 sourceLine: "资料来源：游民星空"
 subtitle: "只狼：影逝二度"
 developer: "FromSoftware, Inc."

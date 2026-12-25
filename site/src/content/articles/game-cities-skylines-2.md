@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 декабря 2026, 12:03"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟"]
+steamAppid: 949230
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/949230/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/36889-cities-skylines-ii.html"}]
 pcMinimum: {"os":"Windows® 10 Home 64 Bit","processor":"Intel® Core™ i7-6700K | AMD® Ryzen™ 5 2600X","memory":"8 GB RAM","graphics":"Nvidia® GeForce™ GTX 970 (4 GB) | AMD® Radeon™ RX 480 (8 GB)","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10 Home 64 Bit | Windows® 11","processor":"Intel® Core™ i5-12600K | AMD® Ryzen™ 7 5800X","memory":"16 GB RAM","graphics":"Nvidia® GeForce™ RTX 3080 (10 GB) | AMD® Radeon™ RX 6800 XT (16 GB)","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}

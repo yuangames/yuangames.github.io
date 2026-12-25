@@ -28,6 +28,7 @@ sourceUpdatedAt: "26 ноября 2026, 12:29"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["模拟", "策略"]
+steamAppid: 255710
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/255710/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4899-cities-skylines.html"}]
 pcMinimum: {"os":"Windows® 10 Home 64 Bit","processor":"Intel® Core™ I7 930 | AMD® FX 6350","memory":"8 GB RAM","graphics":"Nvidia® GeForce™ GTS 450 (1 GB) | AMD® R7 250 (2 GB) | Intel Iris Xe G7 (Tiger Lake) DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10 Home 64 bit","processor":"Intel® Core™ I7 2700K | AMD® Ryzen 7 2700X","memory":"16 GB RAM","graphics":"Nvidia® GeForce™ GTX 580 (1.5 GB) | AMD® Radeon™ RX 560 (4 GB) DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

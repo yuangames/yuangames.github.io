@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 ноября 2026, 07:35"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 4115450
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4115450/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/39976-phantom-blade-zero.html"}]
 pcMinimum: {"os":"Windows 10/11 (需要 64 位处理器和操作系统)","processor":"Intel Core i7-8700K / AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 XT 8GB DirectX 版本: 12","storage":"需要 145 GB 可用空间","directx":"","notes":"1080p / 30 FPS（开启超分辨率重建）；游戏须安装在 SSD 上。","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 (需要 64 位处理器和操作系统)","processor":"Intel Core i5-10600K / AMD Ryzen 5 5600X","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 Ti 8GB / AMD Radeon RX 6700 XT 12GB DirectX 版本: 12","storage":"需要 145 GB 可用空间","directx":"","notes":"1440p / 60 FPS（开启超分辨率重建）；游戏须安装在 SSD 上。","source":"steam"}

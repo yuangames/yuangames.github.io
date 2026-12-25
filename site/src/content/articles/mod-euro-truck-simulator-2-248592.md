@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-euro-truck-simulator-2"
+steamAppid: 227300
 modAuthor: "GodBeCrazy"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/248592"

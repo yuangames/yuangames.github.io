@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 августа 2026, 12:42"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 3751950
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3751950/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/54392-assassins-creed-black-flag-resynced.html"}]
 pcMinimum: {"os":"Windows 10 (64 bit only), Windows 11","processor":"Intel Core i7-8700K 3.7 GHz, AMD Ryzen 5 3600 3.6 GHz","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1660 (6GB), AMD Radeon RX5500XT (8GB) or Intel ARC A580 (8GB) DirectX 版本: 12","storage":"需要 65 GB 可用空间","directx":"","notes":"SSD with DRAM cache required","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64 bit only), Windows 11","processor":"Intel Core i5-10600K 4.1 GHz, AMD Ryzen 5 3600 3.6 GHz","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 (12GB),AMD Radeon RX6600XT (8GB), or Intel ARC B580 (12GB) DirectX 版本: 12","storage":"需要 65 GB 可用空间","directx":"","notes":"SSD with DRAM cache required","source":"steam"}

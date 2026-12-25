@@ -15,6 +15,7 @@ developer: "Basically Games"
 publisher: "Basically Games, LLC"
 platforms: ["Windows", "macOS", "Linux"]
 genres: ["动作", "独立", "策略", "抢先体验"]
+steamAppid: 1275890
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1275890/?l=schinese"}]
 pcMinimum: ["需要 64 位处理器和操作系统", "操作系统 *: Windows 7 (SP1+) or newer (64-bit only)", "处理器: 1.5 GHz or greater", "内存: 4 GB RAM", "显卡: AMD Radeon HD 8330 or equivalent", "DirectX 版本: 10", "存储空间: 需要 600 MB 可用空间", "声卡: Yes", "附注事项: As this game is currently in early access, these requirements may change over time."]
 pcRecommended: ["需要 64 位处理器和操作系统"]

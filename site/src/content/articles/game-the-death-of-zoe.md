@@ -26,6 +26,7 @@ sourceUpdatedAt: "23 декабря 2026, 20:07"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立"]
+steamAppid: 1544420
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1544420/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/27642-the-death-of-zoe.html"}]
 pcMinimum: {"os":"Windows 8, 8.1, 10","processor":"Intel Core i3","memory":"6 GB RAM","graphics":"NVIDIA GeForce GTX 460 or AMD Radeon HD 5770","storage":"需要 5 GB 可用空间","directx":"","notes":"ʕ•́ᴥ•̀ʔ","source":"steam"}
 pcRecommended: {"os":"Windows 8, 8.1, 10","processor":"Intel Core i5-2300 / AMD FX-4350","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 780 or ATI Radeon R9 series DirectX 版本: 11","storage":"需要 5 GB 可用空间","directx":"","notes":"ʕ•́ᴥ•̀ʔ","source":"steam"}

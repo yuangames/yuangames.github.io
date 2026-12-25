@@ -28,6 +28,7 @@ sourceUpdatedAt: "12 декабря 2026, 22:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "休闲", "独立"]
+steamAppid: 4150720
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4150720/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/59716-drunken-goddess-reflux.html"}]
 pcMinimum: {"os":"Windows10/11 64bit","processor":"Core i5-9400","memory":"8 GB RAM","graphics":"GeForce GTX1050 Ti 4GB","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/59716-drunken-goddess-reflux.html"

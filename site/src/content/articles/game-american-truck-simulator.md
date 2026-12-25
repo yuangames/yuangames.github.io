@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 ноября 2026, 13:35"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "模拟"]
+steamAppid: 270880
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/270880/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1798-american-truck-simulator.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel Core i5-6400 or AMD Ryzen 3 1200 or similar","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM)","storage":"需要 25 GB 可用空间","directx":"","notes":"Disk Space for American Truck Simulator base game","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Intel Core i5-9600 or AMD Ryzen 5 3600 or similar","memory":"12 GB RAM","graphics":"NVIDIA GeForce GTX 1660 or AMD Radeon RX 590 (2GB VRAM)","storage":"需要 25 GB 可用空间","directx":"","notes":"Disk Space for American Truck Simulator base game","source":"steam"}

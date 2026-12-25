@@ -28,6 +28,7 @@ sourceUpdatedAt: "27 августа 2022, 11:25"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1030830
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1030830/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6942-mafia-2-definitive-edition.html"}]
 pcMinimum: {"os":"Windows 8.1 64-bit","processor":"Intel i5-2500K or AMD FX-8120","memory":"6 GB RAM","graphics":"2GB NVIDIA GeForce GTX 660 or 2GB AMD Radeon HD7870","storage":"需要 50 GB 可用空间 声卡: DirectX Compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 8.1 64-bit","processor":"Intel i7-3770 or AMD FX 8350","memory":"8 GB RAM","graphics":"4GB NVIDIA GeForce GTX 780 or 4GB AMD Radeon R9 290X","storage":"需要 50 GB 可用空间 声卡: DirectX Compatible","directx":"","notes":"","source":"steam"}

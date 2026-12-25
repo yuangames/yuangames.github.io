@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 октября 2026, 15:34"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作"]
+steamAppid: 287390
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/287390/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/282-metro-last-light-redux.html"}]
 pcMinimum: {"os":"Windows 10 or Windows 11 (64-bit)","processor":"Intel Core i5-4690, AMD Ryzen 3 1200, or better","memory":"4 GB RAM","graphics":"Nvidia GTX 750 Ti 2 GB, AMD Radeon R7 260X 2 GB, or better DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 or Windows 11 (64-bit)","processor":"Intel Core i5-8600, AMD Ryzen 5 3600, or better","memory":"8 GB RAM","graphics":"Nvidia GTX 1660 6 GB, AMD Radeon RX 590 8 GB, or better DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}

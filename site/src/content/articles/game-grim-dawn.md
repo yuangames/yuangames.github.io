@@ -28,6 +28,7 @@ sourceUpdatedAt: "30 ноября 2026, 18:22"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 219990
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/219990/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1705-grim-dawn.html"}]
 pcMinimum: {"os":"Windows XP / Windows Vista / Windows 7 / Windows 8 / Windows 10","processor":"x86 compatible 2.3GHz or faster processor (Intel 2nd generation core i-series or equivalent)","memory":"2 GB RAM","graphics":"512MB NVIDIA GeForce 6800 series or ATI Radeon X800 series or better DirectX 版本: 9.0c","storage":"需要 5 GB 可用空间 声卡: DirectX 9.0c compatible 16-bit sound card","directx":"","notes":"4GB of memory is required to host multiplayer games","source":"steam"}
 pcRecommended: {"os":"Windows 7 / Windows 10","processor":"x86 compatible 3.2GHz or faster processor (Intel 4th generation core i-series or better)","memory":"6 GB RAM","graphics":"1.5GB NVIDIA GeForce 500 series or ATI Radeon 6000 series or better DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 5 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 13:34"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 3681010
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3681010/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/52569-nioh-3.html"}]
 pcMinimum: {"os":"Windows® 11","processor":"Intel Core i5-10400, AMD Ryzen 5 2600 6 核／12 线程以上","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1060 VRAM 6GB, AMD Radeon RX 5600 XT (Rev. 2.0) VRAM 6GB DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 125 GB 可用空间 声卡: 48000Hz 16bit 立体声","directx":"","notes":"内存建议采用多通道配置。必须使用 SSD。若 SSD 性能不足，可能会影响游戏体验。在图形设置为最轻量时，可实现 1080p・30fps 的游戏体验（使用升频）。 可使用帧生成功能。※遵循 Windows® 11 的系统要求","source":"steam"}
 pcRecommended: {"os":"Windows® 11","processor":"Intel Core i5-10600K, AMD Ryzen 5 5600X 6 核／12 线程以上","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 Ti VRAM 8GB, AMD Radeon RX 6700 XT VRAM 12GB DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 125 GB 可用空间 声卡: 48000Hz 16bit 立体声","directx":"","notes":"内存建议采用多通道配置。必须使用 SSD，建议使用 NVMe 接口的 SSD。在图形设置为标准时，可实现 1080p・60fps 的游戏体验（使用升频）。 可使用帧生成功能。※遵循 Windows® 11 的系统要求","source":"steam"}

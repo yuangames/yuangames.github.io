@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-hollow-knight-silksong"
+steamAppid: 1030300
 modAuthor: "浮生真君"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/262255"

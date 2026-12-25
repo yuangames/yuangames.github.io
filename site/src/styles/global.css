@@ -387,3 +387,38 @@
     padding-top: 1.5rem;
   }
 }
+
+/*
+  同游戏导航大纲（ADR-0013）：≥76rem 时文章整体让出左侧 10rem 粘性栏（攻略三栏合计约 71.5rem，
+  留出两侧留白）；以下不启用网格，大纲收为正文顶部的折叠条。
+*/
+.game-nav-desktop {
+  display: none;
+}
+.game-nav-mobile {
+  margin-block-end: 2rem;
+}
+@media (min-width: 76rem) {
+  .article-shell--nav {
+    display: grid;
+    grid-template-columns: 10rem minmax(0, 1fr);
+    column-gap: 1.5rem;
+    align-items: start;
+    margin-inline: auto;
+  }
+  .article-shell--nav-brief {
+    max-width: calc(10rem + 1.5rem + var(--content-width));
+  }
+  .article-shell--nav-rail {
+    max-width: calc(10rem + 1.5rem + var(--article-width));
+  }
+  .article-shell--nav .game-nav-desktop {
+    position: sticky;
+    top: 5rem;
+    display: block;
+    align-self: start;
+  }
+  .game-nav-mobile {
+    display: none;
+  }
+}

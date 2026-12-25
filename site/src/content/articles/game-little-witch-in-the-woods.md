@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 16:01"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "休闲", "独立", "角色扮演", "模拟"]
+steamAppid: 1594940
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1594940/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/20394-little-witch-in-the-woods.html"}]
 pcMinimum: {"os":"Win 10 x64","processor":"Dual Core i5 2.5 GHz","memory":"8 GB RAM","graphics":"GeForce GTX 560 DirectX 版本: 11","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Win 10 x64","processor":"Quad Core 3.0 GHz","memory":"8 GB RAM","graphics":"GeForce GTX 660 DirectX 版本: 12","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

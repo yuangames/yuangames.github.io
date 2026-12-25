@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 августа 2026, 19:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]
+steamAppid: 377160
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/377160/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6176-fallout-4.html"}]
 pcMinimum: {"os":"Windows 7/8/10 (64-bit OS required)","processor":"Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GTX 550 Ti 2GB/AMD Radeon HD 7870 2GB or equivalent","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7/8/10 (64-bit OS required)","processor":"Intel Core i7 4790 3.6 GHz/AMD FX-9590 4.7 GHz or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GTX 780 3GB/AMD Radeon R9 290X 4GB or equivalent","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -26,6 +26,7 @@ sourceUpdatedAt: "3 июля 2021, 16:48"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲"]
+steamAppid: 5189950
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/5189950/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/19179-winx-club.html"}]
 pcMinimum: {"os":"Windows 10","processor":"5th-gen Intel Core i5 or equivalent","memory":"8 GB RAM","graphics":"GTX 1060 or equivalent DirectX 版本: 11","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 or later","processor":"8th-gen Intel Core i5 or equivalent","memory":"16 GB RAM","graphics":"RTX 2060 or equivalent DirectX 版本: 11","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}

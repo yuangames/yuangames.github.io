@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 июля 2026, 13:05"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 476600
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/476600/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/459-call-of-duty-ww2.html"}]
 pcMinimum: {"os":"Windows 7 64-Bit or later","processor":"CPU: Intel® Core™ i3 3225 3.3 GHz or AMD Ryzen™ 5 1400","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 660 @ 2 GB / GTX 1050 or ATI® Radeon™ HD 7850 @ 2GB / AMD RX 550 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 90 GB 可用空间 声卡: DirectX Compatible","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/459-call-of-duty-ww2.html"

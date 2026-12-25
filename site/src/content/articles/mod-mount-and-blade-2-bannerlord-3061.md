@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-mount-and-blade-2-bannerlord"
+steamAppid: 261550
 modAuthor: "战争艺术团队 汉化作者： 福隆德斯伯格、空知海、陈生一、幽灵鲨"
 sourceName: "骑砍中文站"
 sourceUrl: "https://bbs.mountblade.com.cn/download_3061.html"

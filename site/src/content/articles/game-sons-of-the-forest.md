@@ -28,6 +28,7 @@ sourceUpdatedAt: "6 октября 2025, 16:09"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "模拟"]
+steamAppid: 1326470
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1326470/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16772-sons-of-the-forest.html"}]
 pcMinimum: {"os":"64-bit Windows 10","processor":"INTEL CORE I5-8400 or AMD RYZEN 3 3300X","memory":"12 GB RAM","graphics":"NVIDIA GeForce GTX 1060 3GB or AMD Radeon RX 570 4GB DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"SSD (Preferred)","source":"steam"}
 pcRecommended: {"os":"64-bit Windows 10","processor":"INTEL CORE I7-8700K or AMD RYZEN 5 3600X","memory":"16 GB RAM","graphics":"NVIDIA GeForce 1080Ti or AMD Radeon RX 5700 XT DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"SSD (Preferred)","source":"steam"}

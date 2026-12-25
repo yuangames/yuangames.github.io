@@ -87,6 +87,8 @@ jobs:
           COLLECTOR_MAPPING_PAGES: ${{ vars.COLLECTOR_MAPPING_PAGES || 'all' }}
           # 免费公共翻译接口：简介与兜底译名都从这里翻译，不依赖大模型。
           COLLECTOR_TRANSLATOR_URL: ${{ secrets.COLLECTOR_TRANSLATOR_URL }}
+          # 反馈处理流程派发时带上的 appid；不在基础映射里时按 appid 直查 Steam 补映射。
+          FEEDBACK_APPID: ${{ github.event.client_payload.appid }}
 
       # 先验证再推送：frontmatter 有问题就在这一步失败，而不是等部署时才发现。
       - name: Verify site build

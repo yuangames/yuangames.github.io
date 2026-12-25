@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 13:29"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演", "策略"]
+steamAppid: 919360
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/919360/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16009-alaloth-champions-of-the-four-kingdoms.html"}]
 pcMinimum: {"os":"Windows 7","processor":"Core i3 2100 / AMD Phenom X2 550","memory":"2 GB RAM","graphics":"NVIDIA GTX 770 / AMD Radeon 7970 DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/16009-alaloth-champions-of-the-four-kingdoms.html"

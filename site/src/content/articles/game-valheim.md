@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 декабря 2026, 21:20"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 892970
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/892970/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/8434-valheim.html"}]
 pcMinimum: {"os":"Windows 10 or later","processor":"2.6 GHz Quad Core or similar","memory":"8 GB RAM","graphics":"GeForce GTX 950 or Radeon HD 7970 DirectX 版本: 11","storage":"需要 1 GB 可用空间","directx":"","notes":"The following languages have been partially translated by the community: Svenska, Italiano, Romanian, български, македонски, Suomi, Dansk, íslenska, Lietuvių kalba, čeština, Magyar nyelv, Português europeu, 한국어 (불완전한), Norsk, ภาษาไทย, ქართული ენა, Abenaki, Slovenčina","source":"steam"}
 pcRecommended: {"os":"Windows 10 or later","processor":"i5 3GHz or Ryzen 5 3GHz","memory":"16 GB RAM","graphics":"GeForce GTX 1060 or Radeon RX 580 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}

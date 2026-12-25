@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2023, 23:02"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟"]
+steamAppid: 675010
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/675010/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3231-mudrunner.html"}]
 pcMinimum: {"os":"Windows Vista/7/8/10 (64-bit)","processor":"Intel® Pentium Dual Core 2.0GHz or equivalent","memory":"2 GB RAM","graphics":"NVIDIA GeForce 9600 GT or equivalent","storage":"需要 1 GB 可用空间","directx":"","notes":"INTERNET CONNECTION REQUIRED FOR GAME ACTIVATION AND ONLINE GAME. Gamepad Microsoft Xbox Controller for Windows. Confirmed Steering Wheel support for Logitech G25/G27 - Other models have not been tested.","source":"steam"}
 pcRecommended: {"os":"Windows Vista/7/8/10 (64-bit)","processor":"Intel® Core 2 Duo 2.5GHz or equivalent","memory":"4 GB RAM","graphics":"NVIDIA GeForce GTX 470 or equivalent","storage":"需要 1 GB 可用空间","directx":"","notes":"INTERNET CONNECTION REQUIRED FOR GAME ACTIVATION AND ONLINE GAME. Gamepad Microsoft Xbox Controller for Windows. Confirmed Steering Wheel support for Logitech G25/G27 - Other models have not been tested.","source":"steam"}

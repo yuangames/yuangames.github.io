@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 декабря 2026, 12:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 3010850
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3010850/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/39933-gears-of-war-e-day.html"}]
 pcMinimum: {"os":"Windows 10 64-bit 22H 19045.7291","processor":"AMD Ryzen 5 2600X / Intel i7‑6850K / i5‑10400","memory":"12 GB RAM","graphics":"Hardware Ray Tracing capable GPU is required. NVIDIA GeForce RTX 5050 / NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600 / Radeon RX 9060 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 115 GB 可用空间 声卡: Windows compatible audio device","directx":"","notes":"Storage: SSD required (solid-state drive)","source":"steam"}
 pcRecommended: {"os":"Windows 11 64bit (25H2) or newer","processor":"AMD Ryzen 5 5600 / Intel i5-11600K","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 115 GB 可用空间 声卡: Windows compatible audio device","directx":"","notes":"Storage: SSD required (solid-state drive)","source":"steam"}

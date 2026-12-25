@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-no-mans-sky"
+steamAppid: 275850
 modAuthor: "wim95 - NooBzPoWaH - Backing vocals by Babscoole"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/260657"

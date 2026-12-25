@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 августа 2026, 12:26"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 668580
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/668580/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1958-atomic-heart.html"}]
 pcMinimum: {"os":"Windows 10 (20H1 version or newer, 64-bit versions)","processor":"AMD Ryzen 3 1200 or Intel Core i5-2500","memory":"8 GB RAM","graphics":"4 GB VRAM, AMD Radeon R9 380 or NVIDIA GeForce GTX 960 DirectX 版本: 12","storage":"需要 90 GB 可用空间","directx":"","notes":"30 FPS, 1920x1080 in low","source":"steam"}
 pcRecommended: {"os":"Windows 10 (20H1 version or newer, 64-bit versions)","processor":"AMD Ryzen 5 2600X or Intel Core i7-7700K","memory":"16 GB RAM","graphics":"8 GB VRAM, AMD RX 6700 XT or NVIDIA GeForce RTX 2070 DirectX 版本: 12","storage":"需要 90 GB 可用空间","directx":"","notes":"SSD recommended, 60 FPS, 1920x1080 in ultra","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 20:25"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["角色扮演", "策略"]
+steamAppid: 839770
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/839770/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/180-phoenix-point.html"}]
 pcMinimum: {"os":"Win 10, 8 and 7 SP1+ (64 bit)","processor":"Intel Core i3 / AMD Phenom II X4","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 950 / AMD Radeon R9 270x DirectX 版本: 11","storage":"需要 30 GB 可用空间 声卡: DirectSound Compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Win 10, 8 and 7 SP1+ (64 bit)","processor":"Intel Core i5 3GHz / AMD Ryzen 3 3.1 GHz or better","memory":"16 GB RAM","graphics":"Nvidia GeForce GTX 1060 / AMD Radeon RX 480 DirectX 版本: 11","storage":"需要 30 GB 可用空间 声卡: DirectSound Compatible","directx":"","notes":"","source":"steam"}

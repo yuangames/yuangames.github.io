@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-assassins-creed-valhalla"
+steamAppid: 2208920
 modAuthor: "断桥殇1"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/208695"

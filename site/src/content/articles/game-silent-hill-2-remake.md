@@ -28,6 +28,7 @@ sourceUpdatedAt: "31 января 2025, 14:57"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2124490
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2124490/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/31355-silent-hill-2-remake.html"}]
 pcMinimum: {"os":"Windows 10 x64","processor":"Intel Core i7-6700K | AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA® GeForce® GTX 1070 Ti or AMD Radeon™ RX 5700 or Intel® Arc™ A750 DirectX 版本: 12","storage":"需要 50 GB 可用空间 声卡: Windows Compatible Audio Device.","directx":"","notes":"Playing on minimum requirements should enable to play on Low/Medium quality settings in FullHD (1080p) in stable 30 FPS. SSD is recommended.","source":"steam"}
 pcRecommended: {"os":"Windows 10 x64","processor":"Intel Core i7-8700K | AMD Ryzen 5 3600X","memory":"16 GB RAM","graphics":"NVIDIA® GeForce® 2080RTX or AMD Radeon™ 6800XT DirectX 版本: 12","storage":"需要 50 GB 可用空间 声卡: Windows Compatible Audio Device.","directx":"","notes":"Playing on recommended requirements should enable to play on Medium quality settings in 60 FPS or High quality settings in 30 FPS, in FullHD (or 4k using DLSS or similar technology). SSD is recommended.","source":"steam"}

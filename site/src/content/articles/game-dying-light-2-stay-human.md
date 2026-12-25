@@ -28,6 +28,7 @@ sourceUpdatedAt: "12 декабря 2026, 14:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 534380
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/534380/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2566-dying-light-2-stay-human.html"}]
 pcMinimum: {"os":"Windows® 10","processor":"Intel Core i3-9100 / AMD Ryzen 3 2300X","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 1050 Ti / AMD Radeon™ RX 560 (4GB VRAM)","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10","processor":"AMD / Intel CPU running at 3.6 GHz or higher: AMD Ryzen 5 3600X or Intel i5-8600K or newer","memory":"16 GB RAM","graphics":"NVIDIA® GeForce RTX™ 2060 6GB or AMD RX Vega 56 8GB or newer","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}

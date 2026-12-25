@@ -28,6 +28,7 @@ sourceUpdatedAt: "25 сентября 2026, 19:25"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["休闲", "独立", "模拟"]
+steamAppid: 4000
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4000/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/895-garrys-mod.html"}]
 pcMinimum: {"os":"Windows® 10","processor":"2 GHz Processor or better","memory":"4 GB RAM","graphics":"1GB dedicated VRAM or better DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 10 GB 可用空间 声卡: DirectX® 9 compatible","directx":"","notes":"Mouse, Keyboard, Monitor","source":"steam"}
 pcRecommended: {"os":"Windows® 10/11","processor":"2.5 GHz Processor or better","memory":"8 GB RAM","graphics":"4GB dedicated VRAM or better DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 25 GB 可用空间","directx":"","notes":"","source":"steam"}

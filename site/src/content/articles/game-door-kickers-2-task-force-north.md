@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 11:51"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "独立", "模拟", "策略"]
+steamAppid: 1239080
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1239080/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11878-door-kickers-2-task-force-north.html"}]
 pcMinimum: {"os":"Windows 10","processor":"quad-core","memory":"4 GB RAM","graphics":"Integrated Intel HD 630 or better (OpenGL 3.1 / DirectX 10 compatible video card)","storage":"需要 2 GB 可用空间","directx":"","notes":"mouse with 3 buttons and scroll wheel","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"i9","memory":"4 GB RAM","graphics":"Any dedicated video card newer than 2017","storage":"需要 2 GB 可用空间","directx":"","notes":"mouse with 3 buttons and scroll wheel","source":"steam"}

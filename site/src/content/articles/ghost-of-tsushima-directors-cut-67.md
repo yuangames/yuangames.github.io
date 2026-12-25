@@ -13,6 +13,7 @@ format: "report"
 featured: false
 series: "ghost-of-tsushima-directors-cut"
 page: 67
+steamAppid: 2561570
 sourceLine: "资料来源：游民星空"
 subtitle: "对马岛之魂 导演剪辑版"
 platforms: ["Windows"]

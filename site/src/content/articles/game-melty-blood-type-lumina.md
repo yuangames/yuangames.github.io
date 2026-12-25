@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 14:33"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 1372280
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1372280/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/21105-melty-blood-type-lumina.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5, 3.2 GHz","memory":"4 GB RAM","graphics":"Nvidia GeForce GTX 680 / Radeon HD 7970 DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 12 GB 可用空间","directx":"","notes":"Display Resolution 1280x720 and above recommended.","source":"steam"}
 sourceUrl: "https://byrutgame.org/21105-melty-blood-type-lumina.html"

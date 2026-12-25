@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 15:17"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟"]
+steamAppid: 1264250
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1264250/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11111-fishing-north-atlantic.html"}]
 pcMinimum: {"os":"Windows 8.1 64-bit","processor":"3 GHz Dual Core","memory":"4 GB RAM","graphics":"DirectX 11 compatible graphics card with 2 GB VRAM (Nvidia Geforce GTX 750 or better or comparable AMD card) DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 12 GB 可用空间","directx":"","notes":"These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases.","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Quad-Core Processor with 3 GHz or better recommended","memory":"8 GB RAM","graphics":"DirectX 12 compatible graphics card with 3 GB+ RAM (Nvidia Geforce GTX 1060 or better or comparable AMD card) DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 12 GB 可用空间","directx":"","notes":"These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases.","source":"steam"}

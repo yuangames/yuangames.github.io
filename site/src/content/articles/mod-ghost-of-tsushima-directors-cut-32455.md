@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-ghost-of-tsushima-directors-cut"
+steamAppid: 2215430
 modAuthor: "猿神铠甲"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/32455"

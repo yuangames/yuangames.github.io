@@ -1,0 +1,108 @@
+---
+// 同游戏导航大纲的分组列表：桌面侧栏与移动端折叠条共用同一套分组渲染。
+import { site } from '../../config';
+import { t } from '../../i18n';
+import { FEEDBACK_TYPE_BY_DESK, type GameNav } from '../../lib/game-nav-core';
+
+interface Props {
+  nav: GameNav;
+}
+const { nav } = Astro.props;
+const ui = t(Astro.currentLocale ?? site.locale);
+const labels = {
+  games: ui.gameNavGameDetail,
+  guides: ui.gameNavGuideDetail,
+  mods: ui.gameNavModDetail,
+  trainers: ui.gameNavTrainerDetail,
+};
+const templates = {
+  games: ui.gameNavFeedbackGame,
+  guides: ui.gameNavFeedbackGuide,
+  mods: ui.gameNavFeedbackMod,
+  trainers: ui.gameNavFeedbackTrainer,
+};
+const PREVIEW = 5;
+---
+
+<ul class="space-y-4">
+  {
+    nav.groups.map((group) => {
+      const label = labels[group.desk];
+      if (group.active) {
+        return (
+          <li>
+            <span
+              class="font-ui text-primary border-primary block border-l-2 pl-3 text-sm leading-snug font-bold"
+              aria-current="page"
+            >
+              {label}
+              <span class="sr-only">（{ui.gameNavCurrent}）</span>
+            </span>
+          </li>
+        );
+      }
+      if (group.count === 0) {
+        return (
+          <li>
+            <button
+              type="button"
+              data-game-nav-feedback
+              data-feedback-game={nav.feedback.game}
+              data-feedback-appid={nav.feedback.appid}
+              data-feedback-slug={nav.feedback.slug}
+              data-feedback-name-en={nav.feedback.nameEn}
+              data-feedback-type={FEEDBACK_TYPE_BY_DESK[group.desk]}
+              data-feedback-content={templates[group.desk](nav.gameName)}
+              class="font-ui hover:text-primary group block w-full text-left text-sm leading-snug font-bold"
+            >
+              {label}
+              <span class="text-muted group-hover:text-primary mt-0.5 block font-mono text-[0.625rem] font-normal">
+                {ui.gameNavEmpty}
+              </span>
+            </button>
+          </li>
+        );
+      }
+      const visible = group.items.slice(0, PREVIEW);
+      const rest = group.items.slice(PREVIEW);
+      return (
+        <li>
+          <p class="font-ui text-sm leading-snug font-bold">
+            {label}
+            <span class="text-muted ms-1 font-mono text-[0.625rem] font-normal">{group.count}</span>
+          </p>
+          <ul class="border-border mt-2 space-y-1.5 border-l pl-3">
+            {visible.map((item) => (
+              <li>
+                <a class="font-ui hover:text-primary text-[0.8125rem] leading-snug no-underline" href={item.href}>
+                  {item.title}
+                </a>
+              </li>
+            ))}
+            {rest.length > 0 && (
+              <li>
+                <details class="group/more">
+                  <summary class="text-muted hover:text-primary cursor-pointer font-mono text-[0.625rem] leading-relaxed">
+                    {ui.gameNavMore(group.count)}
+                  </summary>
+                  <ul class="mt-1.5 space-y-1.5">
+                    {rest.map((item) => (
+                      <li>
+                        <a
+                          class="font-ui hover:text-primary text-[0.8125rem] leading-snug no-underline"
+                          href={item.href}
+                        >
+                          {item.title}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              </li>
+            )}
+          </ul>
+        </li>
+      );
+    })
+  }
+</ul>

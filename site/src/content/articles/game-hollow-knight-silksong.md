@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 19:42"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1030300
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1030300/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/15907-hollow-knight-silksong.html"}]
 pcMinimum: {"os":"Windows 10 version 21H1 (build 19043) or newer","processor":"Intel Core i3-3240, AMD FX-4300","memory":"4 GB RAM","graphics":"GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB) DirectX 版本: 10","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 version 21H1 (build 19043) or newer","processor":"Intel Core i5-3470","memory":"8 GB RAM","graphics":"GeForce GTX 1050 (2GB), Radeon R9 380 (2GB) DirectX 版本: 10","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}

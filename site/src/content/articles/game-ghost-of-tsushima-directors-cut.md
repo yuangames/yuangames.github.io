@@ -28,6 +28,7 @@ sourceUpdatedAt: "8 июля 2026, 14:04"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2215430
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2215430/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2014-ghost-of-tsushima-directors-cut-pc.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i3-7100 or AMD Ryzen 3 1200","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 960 or AMD Radeon RX 5500 XT","storage":"需要 75 GB 可用空间","directx":"","notes":"SSD Recommended","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i5-8600 or AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060 or AMD Radeon RX 5600 XT","storage":"需要 75 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}

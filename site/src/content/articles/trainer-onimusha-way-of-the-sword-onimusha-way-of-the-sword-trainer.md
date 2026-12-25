@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Onimusha: Way of the Sword"
+game: "game-onimusha-way-of-the-sword"
+steamAppid: 2638890
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/onimusha-way-of-the-sword-trainer/"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "27 ноября 2026, 13:48"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["角色扮演"]
+steamAppid: 560130
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/560130/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2474-pillars-of-eternity-2-deadfire.html"}]
 pcMinimum: {"os":"Windows Vista 64-bit or newer","processor":"Intel Core i3-2100T @ 2.50 GHz / AMD Phenom II X3 B73","memory":"4 GB RAM","graphics":"DirectX 11 Compatible","storage":"需要 45 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit or newer","processor":"Intel Core i5-2400 @ 3.10 GHz / AMD Phenom II X6 1100T","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 960","storage":"需要 45 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"","source":"steam"}

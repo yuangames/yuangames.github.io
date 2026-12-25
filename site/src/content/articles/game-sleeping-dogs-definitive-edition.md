@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 августа 2025, 14:13"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险", "竞速"]
+steamAppid: 307690
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/307690/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6567-sleeping-dogs-definitive-edition.html"}]
 pcMinimum: {"os":"Windows Vista 64bit, Window 7 64bit, Windows 8 64bit (32bit O/S not supported)","processor":"Core 2 Duo 2.4GHz or Athlon X2 2.7GHz","memory":"4 GB RAM","graphics":"DirectX 10 or 11 compatible card, ATI Radeon 3870 or higher, NVIDIA GeForce 8800 GT or higher with 512MB graphics memory, Intel HD Graphics 2500 or higher DirectX 版本: 10","storage":"需要 20 GB 可用空间 声卡: DirectX compatible sound card","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows Vista 64bit, Window 7 64bit, Windows 8 64bit (32bit O/S not supported)","processor":"Core i5-2300, Phenom II X4 940 or better","memory":"8 GB RAM","graphics":"DirectX 10 or 11 compatible card, ATI Radeon 7750, NVIDIA GeForce GTX 560 or higher with 1GB graphics memory, Intel HD Graphics 4000 or higher DirectX 版本: 11","storage":"需要 20 GB 可用空间 声卡: DirectX compatible sound card","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 апреля 2023, 10:27"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 2208920
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2208920/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/9129-assassins-creed-valhalla.html"}]
 pcMinimum: {"os":"Windows 10 (versions 64 bits uniquement)","processor":"AMD Ryzen 3 1200 3.1 GHz / Intel Core i5-4460 3.2 GHz","memory":"8 GB RAM","graphics":"AMD R9 380 /NVIDIA GeForce GTX 960 DirectX 版本: 12","storage":"需要 160 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 (versions 64 bits uniquement)","processor":"AMD Ryzen 5 1600 3.2 GHz / Intel Core i7-4790 3.6 GHz","memory":"8 GB RAM","graphics":"AMD R9 380 /NVIDIA GeForce GTX 960 DirectX 版本: 12","storage":"需要 160 GB 可用空间","directx":"","notes":"","source":"steam"}

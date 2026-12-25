@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 15:28"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["竞速", "模拟"]
+steamAppid: 1190000
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1190000/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/18974-car-mechanic-simulator-2021.html"}]
 pcMinimum: {"os":"Windows(64-bit) 8.1 / 10","processor":"Intel Core i5 4690 / AMD Ryzen 5 1500X","memory":"8 GB RAM","graphics":"NVidia GeForce GTX 760 2GB DirectX 版本: 11","storage":"需要 35 GB 可用空间","directx":"","notes":"GAME DOES NOT SUPPORT Intel Integrated Graphics Cards","source":"steam"}
 pcRecommended: {"os":"Windows(64-bit) 8.1 / 10","processor":"Intel Core i5 6600K / AMD Ryzen 7 1700X","memory":"16 GB RAM","graphics":"NVidia GeForce GTX 1070 8GB DirectX 版本: 11","storage":"需要 35 GB 可用空间","directx":"","notes":"GAME DOES NOT SUPPORT Intel Integrated Graphics Cards","source":"steam"}

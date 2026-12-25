@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-fallout-new-vegas"
+steamAppid: 22380
 modAuthor: "春白"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/162844"

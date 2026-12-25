@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 15:46"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "角色扮演", "策略"]
+steamAppid: 1086940
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1086940/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11008-baldurs-gate-3-pc.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite","memory":"8 GB RAM","graphics":"Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM) DirectX 版本: 11","storage":"需要 150 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Intel i7 8700K / AMD r5 3600","memory":"16 GB RAM","graphics":"Nvidia 2060 Super / RX 5700 XT / Intel Arc A580 (8GB+ of VRAM) DirectX 版本: 11","storage":"需要 150 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}

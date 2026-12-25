@@ -28,6 +28,7 @@ sourceUpdatedAt: "28 августа 2026, 16:18"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险"]
+steamAppid: 2129530
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2129530/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/50292-reanimal-pc.html"}]
 pcMinimum: {"os":"Windows 10/11","processor":"Ryzen 5 2400G / Core i5-9400F","memory":"8 GB RAM","graphics":"GeForce GTX 1060 / Radeon RX 480 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 18 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10/11","processor":"Ryzen 5 3600X / Core i7-7700KTBD","memory":"16 GB RAM","graphics":"GeForce RTX 2060 / Radeon RX 6600XTTBD DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 18 GB 可用空间","directx":"","notes":"","source":"steam"}

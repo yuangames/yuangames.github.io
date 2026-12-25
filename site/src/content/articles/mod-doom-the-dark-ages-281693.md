@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-doom-the-dark-ages"
+steamAppid: 3017860
 modAuthor: "街头的黎明"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/281693"

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-my-summer-car"
+steamAppid: 516750
 modAuthor: "ELS122"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/260990"

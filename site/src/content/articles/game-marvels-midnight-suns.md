@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 10:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演", "策略"]
+steamAppid: 368260
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/368260/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/23964-marvels-midnight-suns.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"AMD Ryzen 3-2200G / Intel Core i5-4430","memory":"8 GB RAM","graphics":"AMD RX 470 / GeForce GTX 960 - 4GB DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"AMD Ryzen 5-2600X / Intel Core i7-6700","memory":"16 GB RAM","graphics":"AMD RX 5700 / GeForce GTX 1070 DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}

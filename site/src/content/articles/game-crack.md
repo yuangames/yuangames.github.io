@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 декабря 2026, 13:25"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["冒险", "模拟"]
+steamAppid: 4312190
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4312190/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/58866-crack.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel i5-6600 / Ryzen 5 1600","memory":"8 GB RAM","graphics":"GTX 1050 Ti / RX 570, 4 GB VRAM DirectX 版本: 11","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 64-bit","processor":"Intel i5-10400 / Ryzen 5 3600","memory":"16 GB RAM","graphics":"GTX 1660 Super / RTX 2060 / RX 5600 XT, 6 GB DirectX 版本: 12","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -818,6 +818,7 @@ async function main() {
       nameTable,
       dryRun,
       today: today(),
+      feedbackAppid: process.env.FEEDBACK_APPID ?? '',
     });
   } catch (error) {
     mappingReport = { ok: false, errors: [{ stage: 'mapping', reason: error.message }] };

@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 19:37"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "模拟", "策略"]
+steamAppid: 1148490
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1148490/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/24117-second-front.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit), version 21H1 (build 19043) or later","processor":"64-bit Intel or AMD dual-core processor or better","memory":"4 GB RAM","graphics":"2GB of VRAM DirectX 版本: 11","storage":"需要 8 GB 可用空间 声卡: DirectX-compatible sound card","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11 (64-bit)","processor":"Intel or AMD, Dual Core or better","memory":"4 GB RAM","graphics":"NVIDIA or AMD DirectX 11 graphics card with 4 GB of VRAM DirectX 版本: 11","storage":"需要 8 GB 可用空间 声卡: Direct X- compatible soundcard.","directx":"","notes":"","source":"steam"}

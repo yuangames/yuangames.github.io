@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-elden-ring"
+steamAppid: 1245620
 modAuthor: "阿米诺斯物业"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/34537"

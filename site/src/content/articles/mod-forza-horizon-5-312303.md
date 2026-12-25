@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-forza-horizon-5"
+steamAppid: 1551360
 modAuthor: "游戏高手123"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/312303"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 ноября 2026, 17:56"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "独立", "模拟"]
+steamAppid: 5266240
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/5266240/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/59147-potato-please.html"}]
 pcMinimum: {"os":"Windows 10/11 64-bit","processor":"Intel Core i5-8400 or AMD Ryzen 5 2600","memory":"8 GB RAM","graphics":"GeForce GTX 1060 or Radeon RX 580","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 64-bit","processor":"Intel Core i5-10400 or AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2070 or AMD Radeon RX 5700 XT","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

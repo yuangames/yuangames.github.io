@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 июля 2025, 12:10"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1888930
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1888930/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/5258-the-last-of-us-part-1-pc.html"}]
 pcMinimum: {"os":"Windows 10 (Version 1909 or Newer)","processor":"AMD Ryzen 5 1500X, Intel Core i7-4770K","memory":"16 GB RAM","graphics":"AMD Radeon RX 470 (4 GB), AMD Radeon RX 6500 XT (4 GB), NVIDIA GeForce GTX 970 (4 GB), NVIDIA GeForce GTX 1050 Ti (4 GB)","storage":"需要 100 GB 可用空间","directx":"","notes":"SSD Recommended","source":"steam"}
 pcRecommended: {"os":"Windows 10 (Version 1909 or Newer)","processor":"AMD Ryzen 5 3600X, Intel Core i7-8700","memory":"16 GB RAM","graphics":"AMD Radeon RX 5700 XT (8 GB), AMD Radeon RX 6600 XT (8 GB), NVIDIA GeForce RTX 2070 SUPER (8 GB), NVIDIA GeForce RTX 3060 (8 GB)","storage":"需要 100 GB 可用空间","directx":"","notes":"SSD Recommended","source":"steam"}

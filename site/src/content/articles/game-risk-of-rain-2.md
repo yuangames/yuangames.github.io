@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 11:52"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立"]
+steamAppid: 632360
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/632360/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/630-risk-of-rain-2.html"}]
 pcMinimum: {"os":"Windows 7 or newer, 64-bit","processor":"Intel Core i3-6100 / AMD FX-8350","memory":"4 GB RAM","graphics":"GTX 580 / AMD HD 7870 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 or newer, 64-bit","processor":"Intel Core i5-4670K / AMD Ryzen 5 1500X","memory":"4 GB RAM","graphics":"GTX 680 / AMD HD 7970 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

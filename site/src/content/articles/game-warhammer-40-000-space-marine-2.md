@@ -28,6 +28,7 @@ sourceUpdatedAt: "27 ноября 2026, 15:12"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 2183900
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2183900/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/32094-warhammer-40000-space-marine-2.html"}]
 pcMinimum: {"os":"Windows 10 (1903 min)/11 64-bit","processor":"AMD Ryzen 5 2600X / Intel Core i5-8600K","memory":"8 GB RAM","graphics":"6 GB VRAM, AMD Radeon RX 580 / Nvidia GeForce GTX 1060 DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"SSD required. 30 FPS in 1920x1080 with \"Low\" preset.","source":"steam"}
 pcRecommended: {"os":"Windows 10 (1903 min)/11 64-bit","processor":"AMD Ryzen 7 5800X / Intel Core i7-12700","memory":"16 GB RAM","graphics":"8 GB VRAM, AMD Radeon RX 6800 XT / Nvidia GeForce RTX 3070 DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"SSD required. 60 FPS in 1920x1080 with the \"Ultra\" preset.","source":"steam"}

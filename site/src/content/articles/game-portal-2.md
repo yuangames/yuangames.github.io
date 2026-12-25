@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 21:13"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["动作", "冒险"]
+steamAppid: 620
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/620/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1032-portal-2.html"}]
 pcMinimum: {"os":"Windows 7 / Vista / XP","processor":"3.0 GHz P4、Dual Core 2.0 以上或 AMD64X2 以上","memory":"2 GB RAM","graphics":"显卡必须拥有 128 MB 以上显存，并支持 Pixel Shader 2.0b（ATI Radeon X800 以上/ NVIDIA GeForce 7600 以上/ Intel HD Graphics 2000 以上）。 DirectX 版本: 9.0c","storage":"需要 8 GB 可用空间 声卡: 兼容 DirectX 9.0c","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/1032-portal-2.html"

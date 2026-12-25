@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 07:42"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 582160
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/582160/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4552-assassins-creed-origins.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i5-2400s @ 2.5 GHz or AMD FX-6350 @ 3.9 GHz or equivalent","memory":"6 GB RAM","graphics":"NVIDIA GeForce GTX 660 or AMD R9 270 (2048 MB VRAM with Shader Model 5.0 or better) DirectX 版本: 11","storage":"需要 42 GB 可用空间","directx":"","notes":"Video Preset: Lowest (720p). Game contains Denuvo and VMProtect anti-piracy technology.","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i7- 3770 @ 3.5 GHz or AMD FX-8350 @ 4.0 GHz","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 760 or AMD R9 280X (3GB VRAM with Shader Model 5.0 or better)","storage":"需要 42 GB 可用空间","directx":"","notes":"Video Preset: High (1080p). Game contains Denuvo and VMProtect anti-piracy technology.","source":"steam"}

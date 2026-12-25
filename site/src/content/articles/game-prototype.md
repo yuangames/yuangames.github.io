@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 октября 2025, 16:42"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 10150
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/10150/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3240-prototype.html"}]
 pcMinimum: {"os":"Windows® XP (with Service Pack 3) or Windows Vista®","processor":"Intel® Core™2 Duo 2.6 GHz or AMD Athlon™ 64 X2 4000+ or better","memory":"Vista 2 GB RAM / XP 1 GB RAM","graphics":"All NVIDIA® GeForce® 7800 GT 256 MB and better chipsets. All ATI Radeon™ X1800 256 MB and better chipsets DirectX®: Microsoft DirectX 9.0c","storage":"8GB of free hard drive space Sound: DirectX® 9.0c compliant sound card","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/3240-prototype.html"

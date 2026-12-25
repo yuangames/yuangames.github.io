@@ -234,6 +234,27 @@ const strings = {
     nameEnInput.value = '';
   };
 
+  type FeedbackPrefill = {
+    game?: string;
+    appid?: string;
+    slug?: string;
+    nameEn?: string;
+    type?: string;
+    content?: string;
+  };
+
+  const resetFields = () => {
+    clearSelection();
+    input.value = '';
+    typeSelect.value = '';
+    suggestedCn.value = '';
+    suggestedEn.value = '';
+    content.value = '';
+    active = -1;
+    input.removeAttribute('aria-activedescendant');
+    setExpanded(false);
+  };
+
   const setStatus = (message: string) => {
     status.textContent = message;
   };
@@ -314,13 +335,21 @@ const strings = {
     input.focus();
   };
 
-  const open = async () => {
+  const open = async (prefill: FeedbackPrefill | null = null) => {
     if (dialog.open) return;
     dialog.showModal();
-    clearSelection();
-    input.value = '';
-    active = -1;
-    setExpanded(false);
+    resetFields();
+    if (prefill) {
+      input.value = prefill.game ?? '';
+      appidInput.value = prefill.appid ?? '';
+      slugInput.value = prefill.slug ?? '';
+      nameEnInput.value = prefill.nameEn ?? '';
+      typeSelect.value = prefill.type ?? '';
+      content.value = prefill.content ?? '';
+      setStatus('');
+      input.focus();
+      return;
+    }
     if (!games) {
       setStatus(strings.loading || '');
       const data = await loadGames();
@@ -334,7 +363,11 @@ const strings = {
     input.focus();
   };
 
-  openButton.addEventListener('click', open);
+  openButton.addEventListener('click', () => void open());
+  window.addEventListener('feedback:open', (event) => {
+    const detail = event instanceof CustomEvent ? (event.detail as FeedbackPrefill | null) : null;
+    void open(detail && typeof detail === 'object' ? detail : null);
+  });
   closeButton.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', (event) => {
     if (event.target === dialog) dialog.close();

@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Mount & Blade II: Bannerlord"
+game: "game-mount-and-blade-2-bannerlord"
+steamAppid: 261550
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/mount-blade-ii-bannerlord-trainer/"

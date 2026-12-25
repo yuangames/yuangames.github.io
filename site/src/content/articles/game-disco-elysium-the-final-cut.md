@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 14:13"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["角色扮演"]
+steamAppid: 632470
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/632470/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2826-disco-elysium-the-final-cut.html"}]
 pcMinimum: {"os":"Windows 7","processor":"Intel Core 2 Duo","memory":"2 GB RAM","graphics":"DirectX 11 compatible video card (integrated or dedicated with min 512MB memory) DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7/8/10","processor":"Intel Core i7 or AMD 1800 equivalent","memory":"8 GB RAM","graphics":"NVIDIA Geforce 1060 or equivalent DirectX 版本: 11","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}

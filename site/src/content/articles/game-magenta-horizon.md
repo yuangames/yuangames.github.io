@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 18:25"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 2109060
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2109060/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/21701-magenta-horizon.html"}]
 pcMinimum: {"os":"Window 10","processor":"Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz 2.20 GHz","memory":"3 GB RAM","graphics":"NVIDIA GeForce GTX 1050 Ti DirectX 版本: 10","storage":"需要 5 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/21701-magenta-horizon.html"

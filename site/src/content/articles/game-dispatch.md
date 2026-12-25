@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 15:41"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "独立", "策略"]
+steamAppid: 2592160
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2592160/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/42633-dispatch.html"}]
 pcMinimum: {"os":"Windows 10（64位）或更高版本","processor":"2.0 GHz","memory":"2 GB RAM","graphics":"Nvidia GTX 970 或类似显卡 DirectX 版本: 11","storage":"需要 15 GB 可用空间 声卡: DirectX 兼容","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit) or later","processor":"Processor: Intel(R) Core(TM) i5-7400 CPU / AMD Ryzen 5 2600 or higher","memory":"16 GB RAM","graphics":"NVIDIA GTX 1050 / AMD Radeon RX 580 DirectX 版本: 11","storage":"需要 15 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"","source":"steam"}

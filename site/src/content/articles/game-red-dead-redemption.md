@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 мая 2025, 17:24"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 2668510
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2668510/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/531-red-dead-redemption.html"}]
 pcMinimum: {"os":"Windows 10 64-Bit","processor":"Intel® Core™ i5-4670 / AMD FX-9590","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 960 / AMD Radeon R7 360 DirectX 版本: 12","storage":"需要 12 GB 可用空间 声卡: Direct X Compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-Bit","processor":"Intel® Core™ i5-8500 / AMD Ryzen 5 3500X","memory":"8 GB RAM","graphics":"NVIDIA RTX 2070 / AMD RX 5700 XT DirectX 版本: 12","storage":"需要 12 GB 可用空间 声卡: Direct X Compatible","directx":"","notes":"SSD recommended","source":"steam"}

@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "The Outer Worlds 2"
+game: "game-the-outer-worlds-2"
+steamAppid: 1449110
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/the-outer-worlds-2-trainer/"

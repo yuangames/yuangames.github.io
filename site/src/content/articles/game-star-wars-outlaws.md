@@ -28,6 +28,7 @@ sourceUpdatedAt: "6 сентября 2026, 09:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2842040
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2842040/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/39974-star-wars-outlaws.html"}]
 pcMinimum: {"os":"Windows 10, Windows 11 (64-bit versions)","processor":"AMD Ryzen 5 3600 @ 3.6 GHz, Intel Core i7-8700K @ 3.70 GHz, or better","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1660 (6 GB), AMD RX 5600XT (6 GB), Intel Arc A750 (8 GB, with ReBAR on) or better DirectX 版本: 12","storage":"需要 65 GB 可用空间","directx":"","notes":"SSD Required. Visual settings: 1080p at 30 frames per second, Low graphics preset, Upscaler set to Quality","source":"steam"}
 pcRecommended: {"os":"Windows 10, Windows 11 (64-bit versions)","processor":"AMD Ryzen 5 5600X @ 3.7 GHz, Intel Core i5-10400 @ 2.9 GHz, or better","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 Ti (8 GB), AMD Radeon RX 6700 XT (12 GB) or better DirectX 版本: 12","storage":"需要 65 GB 可用空间","directx":"","notes":"SSD Required. Visual settings: 1080p at 60 frames per second, High graphics preset, Upscaler set to Quality","source":"steam"}

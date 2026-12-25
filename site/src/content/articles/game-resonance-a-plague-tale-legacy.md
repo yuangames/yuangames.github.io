@@ -28,6 +28,7 @@ sourceUpdatedAt: "6 октября 2026, 15:27"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2713000
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2713000/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/47736-resonance-a-plague-tale-legacy.html"}]
 pcMinimum: {"os":"Windows 10/11 64-bit","processor":"AMD Ryzen 3 3100 / Intel Core i3-12100","memory":"16 GB RAM","graphics":"6 GB VRAM, AMD Radeon RX 5500 XT / Nvidia GeForce GTX 1060 DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"SSD Required. CPU with 4 Cores / 8 Threads required. GPU with DX12.1 / Shader Model 6.6 required. 30 FPS in 1920x1080 with \"Low\" preset.","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 64-bit","processor":"AMD Ryzen 5 5600X / Intel Core i5-12400F","memory":"16 GB RAM","graphics":"8GB VRAM, AMD Radeon RX 6700 XT / Nvidia GeForce RTX 3060 Ti DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"SSD Required. CPU with 4 Cores / 8 Threads required. GPU with DX12.1 / Shader Model 6.6 required. 60 FPS in 1920x1080 with the \"Ultra\" preset.","source":"steam"}

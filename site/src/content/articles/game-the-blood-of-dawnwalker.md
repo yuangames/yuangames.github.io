@@ -28,6 +28,7 @@ sourceUpdatedAt: "27 ноября 2026, 13:47"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 3751260
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3751260/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/47740-the-blood-of-dawnwalker.html"}]
 pcMinimum: {"os":"Windows 10, DirectX12","processor":"Intel Core i5-11400F / AMD Ryzen 7 2700X","memory":"16 GB RAM","graphics":"NVIDIA GTX 1060 / Radeon RX 580 DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"VRAM: 6GB // Storage on SSD","source":"steam"}
 pcRecommended: {"os":"Windows 10, DirectX12","processor":"Intel Core i7-11700K / AMD Ryzen 7 5700X","memory":"16 GB RAM","graphics":"NVIDIA RTX 4060 / Radeon RX 7600 XT / Intel Arc B580 DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"VRAM: 8GB // Storage on SSD","source":"steam"}

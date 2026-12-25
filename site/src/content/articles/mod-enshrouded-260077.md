@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-enshrouded"
+steamAppid: 1203620
 modAuthor: "SellTheWorldGames"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/260077"

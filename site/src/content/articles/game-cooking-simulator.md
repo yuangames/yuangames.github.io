@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 декабря 2026, 14:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "模拟"]
+steamAppid: 641320
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/641320/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2233-cooking-simulator.html"}]
 pcMinimum: {"os":"Windows 7 x64","processor":"i5 3550 / FX-8350","memory":"6 GB RAM","graphics":"GTX 660Ti 3GB / R9 270X 4GB DirectX 版本: 11","storage":"需要 6 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 x64","processor":"i5 4570 / Ryzen 7 1700x","memory":"16 GB RAM","graphics":"GTX 1060 6GB / RX 480 GB 8GB DirectX 版本: 11","storage":"需要 6 GB 可用空间","directx":"","notes":"","source":"steam"}

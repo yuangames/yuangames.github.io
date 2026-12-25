@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 12:26"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立", "竞速", "模拟", "策略"]
+steamAppid: 1167630
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1167630/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11096-teardown.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Quad Core CPU","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1060 or similar. 4 Gb VRAM.","storage":"需要 12 GB 可用空间","directx":"","notes":"Integrated graphics cards not supported.","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i7 or better","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1080 or similar. 4 Gb VRAM.","storage":"需要 12 GB 可用空间","directx":"","notes":"","source":"steam"}

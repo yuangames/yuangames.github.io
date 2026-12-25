@@ -46,6 +46,7 @@
 | --- | --- | --- |
 | `title` | 来源详情页 | mod 名称，必填 |
 | `game` | 来源页对应游戏 | 存游戏条目 slug 文本；缺失或无法关联则跳过 |
+| `steamAppid` | 关联游戏条目 | 该游戏的 Steam appid；同游戏导航大纲用它按游戏聚合 |
 | `modAuthor` | 来源详情页 | 必填；缺失即质量门不过，计入重试 |
 | `sourceName` / `sourceUrl` | 来源站 | 必填，页面可见；跨源合并时保持主来源不变 |
 | `sources` | 跨源合并 | 可选；同一 mod 的多个来源站 `{name, url}`，仅合并条目出现 |
@@ -73,6 +74,7 @@
 
 - `title`：mod 名称，保留来源站原始命名，不自行改写。
 - `game`：所属**游戏条目**的 slug（如 `game-the-witcher-3-wild-hunt-remastered`），采集器校验其存在。
+- `steamAppid`：关联游戏条目的 Steam appid，采集器从游戏条目写入，用于跨栏目同游戏导航。
 - `modAuthor`：mod 作者/发布者名。
 
 ### 5.2 下载信息

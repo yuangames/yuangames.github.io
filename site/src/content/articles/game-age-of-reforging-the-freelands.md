@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 15:25"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "角色扮演", "策略"]
+steamAppid: 1161830
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1161830/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/24370-age-of-reforging-the-freelands.html"}]
 pcMinimum: {"os":"Windows 7/8/10 (64 bits)","processor":"Intel Core i5-3450 (3.1 GHz) / AMD FX-6300 X6 (3.5 GHz)","memory":"16 GB RAM","graphics":"2 GB, GeForce GTX 660/Radeon HD 7870","storage":"需要 60 GB 可用空间 声卡: N/A","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7/8/10 (64 bits)","processor":"Intel Core i5-4690 (3.5 GHz)/AMD FX-8300 (3.3 GHz)","memory":"16 GB RAM","graphics":"4 GB, GeForce GTX 1060 / Radeon RX 480","storage":"需要 60 GB 可用空间 声卡: N/A","directx":"","notes":"","source":"steam"}

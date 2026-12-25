@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 ноября 2026, 14:55"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["冒险", "独立", "模拟", "策略"]
+steamAppid: 305620
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/305620/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2414-the-long-dark.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Dual-Core Intel i5 CPU @ 2GHz+","memory":"4 GB RAM","graphics":"Intel 4xxx Series w/ 512MB VRAM or better","storage":"需要 7 GB 可用空间 声卡: Any on-board chip will work.","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel i7 CPU @ 2.6GHz or higher","memory":"8 GB RAM","graphics":"nVidia GTX 555 w/ 1GB VRAM or better","storage":"需要 7 GB 可用空间 声卡: Ideally, something with Surround capabilities.","directx":"","notes":"","source":"steam"}

@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "black-myth-wukong"
 page: 4
+game: "game-black-myth-wukong"
+steamAppid: 2358720
 sourceLine: "资料来源：游民星空"
 subtitle: "黑神话：悟空"
 developer: "Game Science"

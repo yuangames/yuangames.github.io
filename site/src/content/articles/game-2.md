@@ -28,6 +28,7 @@ sourceUpdatedAt: "10 июня 2026, 17:04"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟"]
+steamAppid: 3314070
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3314070/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4828-sims-2.html"}]
 pcMinimum: {"os":"Windows 10","processor":"i3 3220, Ryzen 3 1200, AMD FX6300","memory":"4 GB RAM","graphics":"NVIDIA GTX 600, AMD Radeon HD 7000, Intel HD Graphics 620","storage":"需要 17 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"i3 3220, Ryzen 3 1200, AMD FX6300","memory":"4 GB RAM","graphics":"NVIDIA GTX 600, AMD Radeon HD 7000, Intel HD Graphics 620","storage":"需要 17 GB 可用空间","directx":"","notes":"","source":"steam"}

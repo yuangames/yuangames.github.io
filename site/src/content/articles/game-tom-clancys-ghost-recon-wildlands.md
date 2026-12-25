@@ -28,6 +28,7 @@ sourceUpdatedAt: "25 марта 2026, 13:55"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 460930
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/460930/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3322-tom-clancys-ghost-recon-wildlands.html"}]
 pcMinimum: {"os":"Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS","processor":"Intel Core i5-2400S @ 2.5 GHz or AMD FX-4320 @ 4 GHz or equivalent","memory":"6 GB RAM","graphics":"NVIDIA GeForce GTX660 / AMD R9 270X (2GB VRAM with Shader Model 5.0 or better)","storage":"需要 50 GB 可用空间 声卡: DirectX-compatible using the latest drivers","directx":"","notes":"Game contains EasyAntiCheat anti-cheat technology and Denuvo anti-tamper technology.","source":"steam"}
 pcRecommended: {"os":"Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS","processor":"Intel Core i7- 3770@ 3.5 GHz or AMD FX-8350 @ 4 GHz or better","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX970/GTX 1060 or AMD R9 390/RX480 (4GB VRAM with Shader Model 5.0 or better)","storage":"需要 50 GB 可用空间 声卡: DirectX-compatible using the latest drivers","directx":"","notes":"Game contains EasyAntiCheat anti-cheat technology and Denuvo anti-tamper technology.","source":"steam"}

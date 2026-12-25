@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 марта 2023, 21:21"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作"]
+steamAppid: 412020
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/412020/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/467-metro-exodus-gold-edition.html"}]
 pcMinimum: {"os":"Windows 7/8/10","processor":"Intel Core i5-4440 or equivalent","memory":"8 GB RAM","graphics":"GeForce GTX 670 / GeForce GTX 1050 / AMD Radeon HD 7870 DirectX 版本: 11","storage":"需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"Enhanced Edition requires Nvidia RTX or AMD RX GPU","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i7-4770k or equivalent","memory":"8 GB RAM","graphics":"GeForce GTX 1070 / GeForce RTX 2060 / AMD RX VEGA 56 DirectX 版本: 12","storage":"需要 59 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"Enhanced Edition requires Nvidia RTX or AMD RX GPU","source":"steam"}

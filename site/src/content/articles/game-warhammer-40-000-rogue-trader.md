@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 11:41"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险", "独立", "角色扮演", "策略"]
+steamAppid: 2186680
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2186680/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/30553-warhammer-40000-rogue-trader.html"}]
 pcMinimum: {"os":"Win10","processor":"Intel(R) Core(TM) i5-4590T CPU @ 2.00GHz","memory":"8 GB RAM","graphics":"AMD Radeon RX Vega 6 / Intel HD Graphics 630 DirectX 版本: 11","storage":"需要 40 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Win10","processor":"Intel(R) Core(TM) i5-6400 CPU @ 2.70GHz","memory":"16 GB RAM","graphics":"AMD Radeon RX 570 / NVIDIA GeForce GTX 1050 Ti DirectX 版本: 11","storage":"需要 40 GB 可用空间","directx":"","notes":"","source":"steam"}

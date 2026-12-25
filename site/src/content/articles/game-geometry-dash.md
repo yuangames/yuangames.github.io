@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 октября 2026, 16:26"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "独立"]
+steamAppid: 322170
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/322170/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3702-geometry-dash.html"}]
 pcMinimum: {"os":"Windows XP","processor":"2.0+ GHz","memory":"512 MB RAM","graphics":"OpenGL 2.0 support","storage":"需要 100 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/3702-geometry-dash.html"

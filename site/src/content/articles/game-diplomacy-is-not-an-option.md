@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 13:26"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "独立", "模拟", "策略"]
+steamAppid: 1272320
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1272320/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/17501-diplomacy-is-not-an-option.html"}]
 pcMinimum: {"os":"Windows 10, 11 64 bit","processor":"Intel Core i5 6400 / AMD X8 FX-8300","memory":"16 GB RAM","graphics":"GeForce GTX 1070 / AMD Radeon RX Vega 56 DirectX 版本: 11","storage":"需要 15 GB 可用空间 声卡: DirectX 11 compatible","directx":"","notes":"mouse wheel","source":"steam"}
 pcRecommended: {"os":"Windows 10, 11 64 bit","processor":"Intel Core i5 7400 / AMD Ryzen 3 2300X","memory":"32 GB RAM","graphics":"GeForce GTX 2060 / AMD Radeon RX 5600 DirectX 版本: 11","storage":"需要 15 GB 可用空间 声卡: DirectX 11 compatible","directx":"","notes":"mouse wheel","source":"steam"}

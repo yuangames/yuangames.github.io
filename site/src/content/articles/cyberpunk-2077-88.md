@@ -13,6 +13,7 @@ format: "report"
 featured: false
 series: "cyberpunk-2077"
 page: 88
+steamAppid: 1091500
 sourceLine: "资料来源：游民星空"
 subtitle: "赛博朋克 2077"
 developer: "CD PROJEKT RED"

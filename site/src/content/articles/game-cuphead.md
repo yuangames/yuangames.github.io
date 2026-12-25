@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 октября 2025, 17:34"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "独立"]
+steamAppid: 268910
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/268910/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4470-cuphead.html"}]
 pcMinimum: {"os":"Windows 7","processor":"Intel Core2 Duo E8400, 3.0GHz or AMD Athlon 64 X2 6000+, 3.0GHz or higher","memory":"3 GB RAM","graphics":"Geforce 9600 GT or AMD HD 3870 512MB or higher DirectX 版本: 11","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/4470-cuphead.html"

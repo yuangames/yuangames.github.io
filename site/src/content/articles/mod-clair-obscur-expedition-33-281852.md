@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-clair-obscur-expedition-33"
+steamAppid: 1903340
 modAuthor: "塔克熊"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/281852"

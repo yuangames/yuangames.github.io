@@ -28,6 +28,7 @@ sourceUpdatedAt: "12 августа 2026, 14:23"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2651280
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2651280/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/25526-marvels-spider-man-2-pc1.html"}]
 pcMinimum: {"os":"Windows 10/11 (version 1909 or higher)","processor":"Intel Core i3-8100 or AMD Ryzen 3 3100","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1650 or AMD Radeon RX 5500 XT","storage":"需要 140 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 (version 1909 or higher)","processor":"Intel Core i5-8400 or AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 or AMD Radeon RX 5700","storage":"需要 140 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}

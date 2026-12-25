@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 июня 2026, 18:35"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 289650
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/289650/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4332-assassins-creed-unity.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i5-2500K @ 3.3 GHz or AMD FX-8350 @ 4.0 GHz","memory":"6 GB RAM","graphics":"NVIDIA GeForce GTX 680 or AMD Radeon HD 7970 (2 GB VRAM)","storage":"需要 50 GB 可用空间 声卡: DirectX 9.0c compatible sound card with latest drivers","directx":"","notes":"Windows-compatible keyboard and mouse required, optional controller","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit versions only)","processor":"Intel Core i7-3770 @ 3.4 GHz or AMD FX-8350 @ 4.0 GHz or better","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 780 or AMD Radeon R9 290X (3 GB VRAM)","storage":"需要 50 GB 可用空间 声卡: DirectX 9.0c compatible sound card with latest drivers","directx":"","notes":"Supported video cards at the time of release: NVIDIA GeForce GTX 680 or better, GeForce GTX 700 series; AMD Radeon HD7970 or better, Radeon R9 200 series Note: Laptop versions of these cards may work but are NOT officially supported.","source":"steam"}

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-dark-souls-3"
+steamAppid: 374320
 modAuthor: "天天爱玩游戏"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/939"

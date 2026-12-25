@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-dragons-dogma-2"
+steamAppid: 2054970
 modAuthor: "你干嘛哈哈哎呦~！"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/24146"

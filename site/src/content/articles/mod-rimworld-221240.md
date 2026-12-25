@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-rimworld"
+steamAppid: 294100
 modAuthor: "杜尔奇13"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/221240"

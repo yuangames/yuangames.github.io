@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 декабря 2026, 12:44"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["模拟", "策略"]
+steamAppid: 529340
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/529340/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/20385-victoria-3.html"}]
 pcMinimum: {"os":"Windows® 10 Home 64 Bit","processor":"Intel® Core™ i5-3470 | AMD® FX™ 9370 (AVX support required)","memory":"8 GB RAM","graphics":"Nvidia® GeForce™ GTX 660 (2GB) | AMD® Radeon™ R7 370 (2GB) or Intel® Iris® Xe Graphics or AMD® Radeon™ Vega 8","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10 64 Bit or Windows® 11","processor":"Intel® Core™ i5-6600K | AMD® Ryzen™ 5 2600X (AVX support required)","memory":"16 GB RAM","graphics":"Nvidia® GeForce™ GTX 1660 (6GB) | AMD® Radeon™ RX 5600 XT (6GB) | Intel® Arc™ A580 (8GB)","storage":"需要 10 GB 可用空间","directx":"","notes":"","source":"steam"}

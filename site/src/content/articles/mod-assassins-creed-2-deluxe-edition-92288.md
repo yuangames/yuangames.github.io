@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-assassins-creed-2-deluxe-edition"
+steamAppid: 33230
 modAuthor: "维度浪客"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/92288"

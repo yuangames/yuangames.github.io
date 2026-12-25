@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 15:28"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "角色扮演", "模拟"]
+steamAppid: 1702010
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1702010/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/23952-sengoku-dynasty.html"}]
 pcMinimum: {"os":"Windows 10 (x64)","processor":"Intel Core i5-8400, AMD Ryzen 5 2600","memory":"12 GB RAM","graphics":"NVIDIA GeForce GTX 1650, 4 GB or AMD Radeon RX 570, 4 GB or Intel Arc A750, 8 GB DirectX 版本: 12","storage":"需要 15 GB 可用空间","directx":"","notes":"Low 720p @ 30 FPS","source":"steam"}
 pcRecommended: {"os":"Windows 10 (x64)","processor":"Intel Core i5-12600K or AMD Ryzen 5 7600X","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 TI, 8 GB or AMD Radeon RX 6700 XT, 16 GB DirectX 版本: 12","storage":"需要 15 GB 可用空间","directx":"","notes":"Epic 1080p @ 60 FPS","source":"steam"}

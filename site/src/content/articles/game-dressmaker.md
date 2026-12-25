@@ -28,6 +28,7 @@ sourceUpdatedAt: "11 декабря 2026, 17:23"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["休闲", "模拟"]
+steamAppid: 4019220
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4019220/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/50027-dressmaker.html"}]
 pcMinimum: {"os":"Windows 10 or later","processor":"Intel Core i5 or AMD Ryzen","memory":"8 GB RAM","graphics":"Intel UHD 630 or Better DirectX 版本: 11","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/50027-dressmaker.html"

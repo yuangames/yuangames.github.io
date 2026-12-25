@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 04:50"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 220240
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/220240/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/5043-far-cry-3.html"}]
 pcMinimum: {"os":"Windows XP, Windows Vista","processor":"Intel Core®2 Duo E6700 @ 2.6 GHz or AMD Athlon64 X2 6000+ @ 3.0Ghz or better","memory":"4 GB RAM","graphics":"512MB Video RAM (1GB Video RAM), DirectX9c (DirectX11) Shader Model 3.0 (Shader Model 5.0) DirectX®:9.0c","storage":"15 GB HD space Sound:DirectX Compatible (Recommended Surround Sound 5.1 capable) Other Requirements:Broadband Internet connection Additional:*Supported Video Cards at Time of Release: AMD Radeon™ HD 2900 / 3000 / 4000 / 5000 / 6000 / 7000 series, NVIDIA® GeForce® 8800 GTX / 9 / 200 / 400 / 500 / 600 series. Laptop versions of these cards may work, but are not supported. These chipsets are the only ones that will run this game. For the most up-to-date minimum requirement listings, please visit the FAQ on our support website at . Requires a UPlay account","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/5043-far-cry-3.html"

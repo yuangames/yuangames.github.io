@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 15:46"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "模拟"]
+steamAppid: 1149460
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1149460/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16563-icarus.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit versions)","processor":"Intel i5 8400","memory":"16 GB RAM","graphics":"Nvidia GTX 1060 6GB DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 70 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit versions)","processor":"Intel i7-9700","memory":"32 GB RAM","graphics":"NVIDIA RTX 3060ti DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 70 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 ноября 2026, 18:38"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险"]
+steamAppid: 3321460
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3321460/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/18647-crimson-desert.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Ryzen 5 2600X / i5-8500","memory":"16 GB RAM","graphics":"RX 5500 XT / GTX 1060 DirectX 版本: 12","storage":"需要 180 GB 可用空间 声卡: Windows Compatible Audio Device","directx":"","notes":"必须使用SSD。","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Ryzen 5 5600 / i5-11600K","memory":"16 GB RAM","graphics":"RX 6700 XT / RTX 2080 DirectX 版本: 12","storage":"需要 180 GB 可用空间 声卡: Windows Compatible Audio Device","directx":"","notes":"必须使用SSD。","source":"steam"}

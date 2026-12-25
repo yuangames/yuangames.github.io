@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-stellaris"
+steamAppid: 281990
 modAuthor: "jxb12306"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/211482"

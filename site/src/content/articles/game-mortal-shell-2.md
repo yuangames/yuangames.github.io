@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 декабря 2026, 12:39"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 2584270
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2584270/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/56405-mortal-shell-2.html"}]
 pcMinimum: {"os":"Windows 10 / 11","processor":"Intel Core i7-10700K @ 3.8 GHz or better or AMD Ryzen 5 3600 @ 3.6 GHz or better","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060 SUPER 8 GB or AMD Radeon RX 6600 8 GB DirectX 版本: 12","storage":"需要 70 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}
 sourceUrl: "https://byrutgame.org/56405-mortal-shell-2.html"

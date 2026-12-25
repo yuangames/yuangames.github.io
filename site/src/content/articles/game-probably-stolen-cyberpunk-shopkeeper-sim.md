@@ -28,6 +28,7 @@ sourceUpdatedAt: "12 декабря 2026, 13:05"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "角色扮演", "模拟", "策略"]
+steamAppid: 4348910
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4348910/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/56734-probably-stolen-cyberpunk-shopkeeper-sim.html"}]
 pcMinimum: {"os":"Win 10, x64","processor":"Intel Core i3 or equivalent","memory":"8 GB RAM","graphics":"GTX 650ti equivalent or higher DirectX 版本: 10","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/56734-probably-stolen-cyberpunk-shopkeeper-sim.html"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "10 декабря 2026, 12:34"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "休闲", "独立", "模拟"]
+steamAppid: 2027330
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2027330/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/36508-gorebox.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz","memory":"4 GB RAM","graphics":"GeForce GT 1030 DirectX 版本: 10","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/36508-gorebox.html"

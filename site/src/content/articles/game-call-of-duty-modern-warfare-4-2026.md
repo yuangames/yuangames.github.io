@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 октября 2026, 13:00"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 4435490
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4435490/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/58080-call-of-duty-modern-warfare-4-2026.html"}]
 pcMinimum: {"os":"Windows® 10 64位（最新更新）*","processor":"AMD 锐龙™ 5 1400或英特尔® 酷睿™ i5-6600","memory":"8 GB RAM","graphics":"AMD Radeon™ RX 470, NVIDIA® GeForce® GTX 970 / 1060或Intel® Arc™ A580 网络: 宽带互联网连接","storage":"需要 115 GB 可用空间 声卡: 兼容DirectX","directx":"","notes":"*可能不支持兼容Windows®操作系统的试用版、Beta版或Insider预览版。固态硬盘在发布时需要有115GB的可用空间","source":"steam"}
 pcRecommended: {"os":"Windows® 11 64位（最新更新）*","processor":"AMD 锐龙™ 5 3600或英特尔® 酷睿™ i7-8700K","memory":"16 GB RAM","graphics":"AMD Radeon™ RX 6600XT或NVIDIA® GeForce® RTX 3060或Intel® Arc™ B580 网络: 宽带互联网连接","storage":"需要 115 GB 可用空间 声卡: 兼容DirectX","directx":"","notes":"*可能不支持兼容Windows®操作系统的试用版、Beta版或Insider预览版。固态硬盘在发布时需要有115GB的可用空间","source":"steam"}

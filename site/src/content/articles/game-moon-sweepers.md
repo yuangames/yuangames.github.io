@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 декабря 2026, 14:57"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "休闲", "独立", "模拟", "策略"]
+steamAppid: 5335510
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/5335510/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/58813-moon-sweepers.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5-8400 / AMD Ryzen 5 2600","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1650 / AMD Radeon RX 570 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i5-10400 / AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1660 Super / AMD Radeon RX 5600 XT DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

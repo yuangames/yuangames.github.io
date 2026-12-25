@@ -28,6 +28,7 @@ sourceUpdatedAt: "11 ноября 2026, 16:43"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["策略"]
+steamAppid: 289070
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/289070/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4600-sid-meiers-civilization-6.html"}]
 pcMinimum: {"os":"Windows 7x64 / Windows 8.1x64 / Windows 10x64","processor":"Intel Core i3 2.5 Ghz or AMD Phenom II 2.6 Ghz or greater","memory":"4 GB RAM","graphics":"1 GB & AMD 5570 or nVidia 450 or Intel Integrated Graphics 530 DirectX 版本: 11","storage":"需要 17 GB 可用空间 声卡: DirectX Compatible Sound Device","directx":"","notes":"Initial installation requires one-time Internet connection for Steam authentication; software installations required (included with the game) include Steam Client, Microsoft Visual C++ 2012 and 2015 Runtime Libraries, and Microsoft DirectX. Internet connection and acceptance of Steam™ Subscriber Agreement required for activation. See for details.","source":"steam"}
 pcRecommended: {"os":"Windows 7x64 / Windows 8.1x64 / Windows 10x64","processor":"Fourth Generation Intel Core i5 2.5 Ghz or AMD FX8350 4.0 Ghz or greater","memory":"8 GB RAM","graphics":"2GB & AMD 7970 or nVidia 770 or greater DirectX 版本: 11","storage":"需要 23 GB 可用空间 声卡: DirectX Compatible Sound Device","directx":"","notes":"","source":"steam"}

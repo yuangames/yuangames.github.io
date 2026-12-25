@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 декабря 2026, 20:08"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "角色扮演", "模拟"]
+steamAppid: 4358690
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4358690/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/57340-graveyard-keeper-2.html"}]
 pcMinimum: {"os":"Windows 10 x64 or higher","processor":"Intel Core i3 (13 gen) or similar","memory":"6 GB RAM","graphics":"GeForce GTX 1650 or similar DirectX 版本: 12","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 x64 or higher","processor":"Intel Core i5 (13 gen) or similar","memory":"8 GB RAM","graphics":"GeForce RTX 3060 or similar DirectX 版本: 12","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

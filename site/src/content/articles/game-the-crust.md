@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 18:25"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["模拟", "策略"]
+steamAppid: 1465470
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1465470/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/24388-the-crust.html"}]
 pcMinimum: {"os":"Windows 7 64-bit or newer","processor":"Intel i5-4590K or equivalent AMD-Hardware","memory":"8 GB RAM","graphics":"GeForce 1060 or equivalent with 6GB of video RAM DirectX 版本: 11","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 64-bit or newer","processor":"Intel i5-7700 or equivalent AMD-Hardware","memory":"16 GB RAM","graphics":"GeForce 1070 or equivalent with 8GB of video RAM DirectX 版本: 12","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}

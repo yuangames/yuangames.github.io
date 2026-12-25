@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 13:02"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "休闲", "模拟", "免费开玩"]
+steamAppid: 1222670
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1222670/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/14439-the-sims-4.html"}]
 pcMinimum: {"os":"需要 64 位。Windows 10","processor":"3.3 GHz Intel Core i3-3220（2 核、4 线程）、AMD Ryzen 3 1200 3.1 GHz （4 核）或更高版本","memory":"4 GB RAM","graphics":"128 MB 显存且支持 Pixel Shader 3.0。支持的显卡：NVIDIA GeForce 6600 或更高版本，ATI Radeon X1300 或更高版本，Intel GMA X4500 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 26 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"64 位 Windows 10","processor":"Intel core i5（4 核），AMD Ryzen 5 或更高版本","memory":"8 GB RAM","graphics":"1 GB 显存、NVIDIA GTX 650、AMD Radeon HD 7750 或更高版本 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 51 GB 可用空间","directx":"","notes":"","source":"steam"}

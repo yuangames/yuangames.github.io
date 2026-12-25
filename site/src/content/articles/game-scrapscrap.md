@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 16:14"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["模拟"]
+steamAppid: 5279840
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/5279840/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/60442-scrapscrap.html"}]
 pcMinimum: {"os":"Windows 10 64 位","processor":"6 核 / 12 线程 CPU, Intel Core i5-10400 或 AMD Ryzen 5 3600","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1660 或 AMD Radeon RX 5600 XT (6 GB VRAM) DirectX 版本: 11","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 64 位","processor":"8 核 / 16 线程 CPU, Intel Core i7-12700 或 AMD Ryzen 7 5800X","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 或 AMD Radeon RX 6700 XT (8 GB VRAM) DirectX 版本: 11","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

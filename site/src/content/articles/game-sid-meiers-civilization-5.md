@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 03:33"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["策略"]
+steamAppid: 8930
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/8930/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2373-sid-meiers-civilization-5.html"}]
 pcMinimum: {"os":"Windows® Vista SP2/ Windows® 7","processor":"Intel Core 2 Duo 1.8 GHz or AMD Athlon X2 64 2.0 GHz","memory":"2GB RAM","graphics":"256 MB ATI HD2600 XT or better, 256 MB nVidia 7900 GS or better, or Core i3 or better integrated graphics DirectX®: DirectX® version 9.0c","storage":"8 GB Free Sound: DirectX 9.0c-compatible sound card Note: Optimized for the touch-screen Ultrabook™ device","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® Vista SP2/ Windows® 7","processor":"1.8 GHz Quad Core CPU","memory":"4 GB RAM","graphics":"512 MB ATI 4800 series or better, 512 MB nVidia 9800 series or better DirectX®: DirectX® version 11","storage":"8 GB Free Sound: DirectX 9.0c-compatible sound card Note: Optimized for the touch-screen Ultrabook™ device","directx":"","notes":"","source":"steam"}

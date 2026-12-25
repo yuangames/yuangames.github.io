@@ -28,6 +28,7 @@ sourceUpdatedAt: "30 мая 2023, 13:31"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 1593500
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1593500/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4476-god-of-war-2022-pc.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel i5-2500k (4 core 3.3 GHz) or AMD Ryzen 3 1200 (4 core 3.1 GHz)","memory":"8 GB RAM","graphics":"NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB) DirectX 版本: 11","storage":"需要 70 GB 可用空间","directx":"","notes":"DirectX feature level 11_1 required","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel i5-6600k (4 core 3.5 GHz) or AMD Ryzen 5 2400 G (4 core 3.6 GHz)","memory":"8 GB RAM","graphics":"NVIDIA GTX 1060 (6 GB) or AMD RX 570 (4 GB) DirectX 版本: 11","storage":"需要 70 GB 可用空间","directx":"","notes":"DirectX feature level 11_1 required","source":"steam"}

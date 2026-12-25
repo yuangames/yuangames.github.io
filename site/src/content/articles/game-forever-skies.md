@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 12:45"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "模拟"]
+steamAppid: 1641960
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1641960/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/23969-forever-skies.html"}]
 pcMinimum: {"os":"Windows 10/11","processor":"Intel Core i5-7600 / AMD Ryzen 5 1600","memory":"12 GB RAM","graphics":"RX 580 8GB VRAM / GeForce GTX 1060 6GB VRAM / Intel Arc A750 DirectX 版本: 12","storage":"需要 31 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"System requirements may change during the development of the game.","source":"steam"}
 pcRecommended: {"os":"Windows 10/11","processor":"Intel Core i7-7700K / AMD Ryzen 7 3800X or better","memory":"16 GB RAM","graphics":"RX 5700-XT / GeForce RTX 2070 / Intel Arc A770 or better DirectX 版本: 12","storage":"需要 31 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"System requirements may change during the development of the game.","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 октября 2026, 09:05"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 1285190
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1285190/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/39977-borderlands-4.html"}]
 pcMinimum: {"os":"Windows 10 / Windows 11","processor":"Intel Core i7-9700 / AMD Ryzen 7 2700X","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2070 / AMD Radeon RX 5700 XT / Intel Arc A580","storage":"需要 100 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system. Requires 8 CPU Cores for processor. Requires 8 GB VRAM for graphics. SSD storage required","source":"steam"}
 pcRecommended: {"os":"Windows 10 / Windows 11","processor":"Intel Core i7-12700 / AMD Ryzen 7 5800X","memory":"32 GB RAM","graphics":"NVIDIA GeForce RTX 3080 / AMD Radeon RX 6800 XT / Intel Arc B580","storage":"需要 100 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system. SSD storage required","source":"steam"}

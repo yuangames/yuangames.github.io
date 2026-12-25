@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "The Blood of Dawnwalker"
+game: "game-the-blood-of-dawnwalker"
+steamAppid: 3751260
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/the-blood-of-dawnwalker-trainer/"

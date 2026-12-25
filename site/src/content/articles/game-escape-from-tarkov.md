@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 октября 2026, 15:46"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "大型多人在线", "角色扮演", "模拟"]
+steamAppid: 3932890
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3932890/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/632-escape-from-tarkov.html"}]
 pcMinimum: {"os":"Windows 10","processor":"AMD Ryzen 5 3600 or similar","memory":"16 GB RAM","graphics":"GTX 1660 or similar DirectX 版本: 11","storage":"需要 80 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i7-14700F or better","memory":"64 GB RAM","graphics":"RTX 4070 or better DirectX 版本: 11","storage":"需要 80 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -57,6 +57,12 @@ export function validateFrontmatter(fm) {
   for (const field of ['developer', 'publisher', 'subtitle']) {
     if (fm[field] !== undefined) need(typeof fm[field] === 'string' && fm[field].trim(), `${field} 必须是字符串`);
   }
+  if (fm.game !== undefined) {
+    need(typeof fm.game === 'string' && /^game-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(fm.game), `game 必须是游戏条目 slug：${String(fm.game)}`);
+  }
+  if (fm.steamAppid !== undefined) {
+    need(Number.isInteger(fm.steamAppid) && fm.steamAppid > 0, `steamAppid 必须是正整数：${String(fm.steamAppid)}`);
+  }
   if (fm.releaseDate !== undefined) {
     need(typeof fm.releaseDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(fm.releaseDate), 'releaseDate 必须是 YYYY-MM-DD');
   }
@@ -202,6 +208,10 @@ export function assembleSeries({
       featured: false,
       series: pick.series,
       page,
+      ...(pick.gameSlug ? { game: pick.gameSlug } : {}),
+      ...(Number.isInteger(Number(pick.steamAppid)) && Number(pick.steamAppid) > 0
+        ? { steamAppid: Number(pick.steamAppid) }
+        : {}),
       sourceLine,
       ...(meta.nameEn ? { subtitle: meta.nameEn } : {}),
       ...(meta.developer ? { developer: meta.developer } : {}),

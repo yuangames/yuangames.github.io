@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-fallout-4"
+steamAppid: 377160
 modAuthor: "tiYGNAylJS"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/26381"

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-stellar-blade"
+steamAppid: 3489700
 modAuthor: "JOPS444"
 sourceName: "游民星空"
 sourceUrl: "https://down.gamersky.com/pc/202604/2125203.shtml"

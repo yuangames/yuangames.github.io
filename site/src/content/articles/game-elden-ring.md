@@ -28,6 +28,7 @@ sourceUpdatedAt: "26 октября 2026, 17:10"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 1245620
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1245620/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16609-elden-ring.html"}]
 pcMinimum: {"os":"Windows 10","processor":"INTEL CORE I5-8400 or AMD RYZEN 3 3300X","memory":"12 GB RAM","graphics":"NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB DirectX 版本: 12","storage":"需要 60 GB 可用空间 声卡: Windows Compatible Audio Device","directx":"","notes":"估计性能：1080p / 稳定 30fps+ / 中等质量设置。 实际性能可能因您的配置和设置而异。 系统要求可能会发生变化。","source":"steam"}
 pcRecommended: {"os":"Windows 10/11","processor":"INTEL CORE I7-8700K or AMD RYZEN 5 3600X","memory":"16 GB RAM","graphics":"NVIDIA GEFORCE GTX 1070 8 GB or AMD RADEON RX VEGA 56 8 GB DirectX 版本: 12","storage":"需要 60 GB 可用空间 声卡: Windows Compatible Audio Device","directx":"","notes":"估计性能：1080p / 60fps / 高等质量设置。 实际性能可能因您的配置和设置而异。 系统要求可能会发生变化。","source":"steam"}

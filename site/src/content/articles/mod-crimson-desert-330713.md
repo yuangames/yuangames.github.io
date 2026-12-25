@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-crimson-desert"
+steamAppid: 3321460
 modAuthor: "时光能..不..能倒流"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/330713"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 марта 2024, 12:58"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 1985810
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1985810/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11373-call-of-duty-black-ops-cold-war.html"}]
 pcMinimum: {"os":"Windows® 10 64位元（1803或更新的版本）","processor":"Intel® Core™ i3-4340 或 AMD FX-6300*","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 670 / NVIDIA® GeForce® GTX 1650 或 AMD Radeon™ HD 7950 - DirectX 12.0 相容系統 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 175 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10 64位元（最近一次的更新檔）","processor":"Intel® Core™ i5-2500K 或 AMD Ryzen™ R5 1600X處理器","memory":"12 GB RAM","graphics":"NVIDIA® GeForce® GTX 970 / NVIDIA® GeForce® GTX 1660 Super 或 AMD Radeon™ R9 390 / AMD Radeon™ RX 580 - DirectX 12.0 相容系統 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 175 GB 可用空间","directx":"","notes":"","source":"steam"}

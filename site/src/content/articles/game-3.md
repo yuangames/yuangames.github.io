@@ -28,6 +28,7 @@ sourceUpdatedAt: "26 августа 2026, 19:00"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["策略"]
+steamAppid: 4921760
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4921760/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6178-geroi-mecha-i-magii-3.html"}]
 pcMinimum: {"os":"Windows 11","processor":"1.8 GHz","memory":"2 GB RAM","graphics":"3D graphics card compatible with DirectX 9.0c DirectX 版本: 9.0c","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"1.8 GHz","memory":"2 GB RAM","graphics":"3D graphics card compatible with DirectX 9.0c DirectX 版本: 9.0c","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}

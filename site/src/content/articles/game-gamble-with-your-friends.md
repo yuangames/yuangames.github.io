@@ -28,6 +28,7 @@ sourceUpdatedAt: "28 августа 2026, 17:57"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "模拟"]
+steamAppid: 3892270
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3892270/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/54647-gamble-with-your-friends.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Core i5 6600","memory":"8 GB RAM","graphics":"GTX 970 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i7 8700","memory":"8 GB RAM","graphics":"GTX 1070 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}

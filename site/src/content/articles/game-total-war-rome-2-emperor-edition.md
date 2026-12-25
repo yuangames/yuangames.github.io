@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 февраля 2026, 17:31"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["策略"]
+steamAppid: 214950
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/214950/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4-total-war-rome-2-emperor-edition.html"}]
 pcMinimum: {"os":"XP/ Vista / Windows 7 / Windows 8","processor":"2 GHz Intel Dual Core processor / 2.6 GHz Intel Single Core processor","memory":"2GB RAM","graphics":"512 MB DirectX 9.0c compatible card (shader model 3, vertex texture fetch support). DirectX®:9.0c","storage":"35 GB HD space Additional:Screen Resolution - 1024x768 Microsoft no longer supports Windows 10 or older versions","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7 / Windows 8","processor":"2nd Generation Intel Core i5 processor (or greater)","memory":"4GB RAM","graphics":"1024 MB DirectX 11 compatible graphics card. DirectX®:11","storage":"35 GB HD space Additional:Screen Resolution - 1920x1080 Microsoft no longer supports Windows 10 or older versions","directx":"","notes":"","source":"steam"}

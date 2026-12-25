@@ -54,6 +54,8 @@ storeLinks:
 | `series` | 多页必填 | 小写 kebab-case（正则 `^[a-z0-9]+(?:-[a-z0-9]+)*$`），与 `picks.json` 的 `series` 一致；缺省即单页文章 |
 | `page` | 多页必填 | 正整数，从 1 起；同系列连续编号 |
 | `sourceLine` | 多页必填 | 纯文本站名，如「资料来源：游民星空」；**不含 URL、不含可点击链接**（schema 有正则约束） |
+| `game` | 否 | 已收录游戏条目的 slug（如 `game-baldurs-gate-3`）；该游戏在游戏库无条目时省略 |
+| `steamAppid` | 否 | 该游戏的 Steam appid，取 `picks.json`；同游戏导航大纲用它按游戏聚合 |
 | `developer` / `publisher` / `releaseDate` / `genres` / `platforms` / `storeLinks` | 否 | 复用游戏信息区，与该游戏库条目保持同名同值，便于互链 |
 | `heroCredit` | 是 | 中性文案（如「实机画面 · 本站整理」），**不出现任何源站站名与链接** |
 

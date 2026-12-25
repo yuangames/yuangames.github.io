@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 19:07"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["冒险", "独立", "角色扮演"]
+steamAppid: 1207650
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1207650/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/14346-suzerain.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core 2 Quad Q6600 @ 2.4 GHz, AMD FX 8120 @ 3.1 GHz or equivalent","memory":"4 GB RAM","graphics":"Nvidia GeForce 900 series, AMD Radeon RX 400 series or equivalent DirectX 版本: 9.0c","storage":"需要 2 GB 可用空间 声卡: 100% DirectX 9.0c compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel i7 920 @ 2.7 GHz, AMD Phenom II 945 @ 3.0 GHz or equivalent","memory":"8 GB RAM","graphics":"Nvidia GeForce 10 series,AMD Radeon RX 500 series or equivalent DirectX 版本: 9.0c","storage":"需要 4 GB 可用空间 声卡: 100% DirectX 9.0c compatible","directx":"","notes":"Dedicated Video RAM: 2048 MB","source":"steam"}

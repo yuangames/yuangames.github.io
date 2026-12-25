@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 19:00"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "模拟"]
+steamAppid: 387990
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/387990/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1358-scrap-mechanic.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit) or later","processor":"Intel Core i5-1235U or equivalent","memory":"8 GB RAM","graphics":"Intel Iris Xe Graphics or equivalent DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i5-12500, AMD Ryzen 5 5600","memory":"16 GB RAM","graphics":"NVIDIA RTX 3060 (12 GB VRAM), AMD RX 6700 XT (12 GB VRAM) DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}

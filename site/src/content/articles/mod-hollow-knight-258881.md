@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-hollow-knight"
+steamAppid: 367520
 modAuthor: "DarkHacker572015"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/258881"

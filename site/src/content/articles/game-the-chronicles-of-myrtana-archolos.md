@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 14:26"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]
+steamAppid: 1467450
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1467450/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/17488-the-chronicles-of-myrtana-archolos.html"}]
 pcMinimum: {"os":"Windows 7","processor":"Dual-Core 2.0 Ghz CPU","memory":"2 GB RAM","graphics":"256 MB DirectX-compatible GPU DirectX 版本: 8.1","storage":"需要 6 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i5-750 / AMD Phenom II","memory":"4 GB RAM","graphics":"NVIDIA GTX 680 / AMD R9 280X DirectX 版本: 11","storage":"需要 6 GB 可用空间","directx":"","notes":"","source":"steam"}

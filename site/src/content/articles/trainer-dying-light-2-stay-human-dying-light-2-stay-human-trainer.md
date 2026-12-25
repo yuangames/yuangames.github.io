@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Dying Light 2 Stay Human"
+game: "game-dying-light-2-stay-human"
+steamAppid: 534380
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/dying-light-2-stay-human-trainer-1675224644/"

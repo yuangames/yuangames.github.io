@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 декабря 2026, 12:10"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["竞速", "模拟", "体育"]
+steamAppid: 2483190
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2483190/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/52423-forza-horizon-6.html"}]
 pcMinimum: {"os":"Windows 10 22H2 (version 19045) or higher","processor":"Intel i5-8400 OR AMD Ryzen 5 1600","memory":"16 GB RAM","graphics":"Nvidia GTX 1650 OR AMD RX 6500 XT OR Intel Arc A380 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 167 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}
 pcRecommended: {"os":"Windows 10 22H2 (version 19045) or higher","processor":"Intel i5-12400F OR AMD Ryzen 5 5600X","memory":"16 GB RAM","graphics":"NVIDIA RTX 3060 Ti OR AMD RX 6700 XT OR Intel Arc A580 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 167 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}

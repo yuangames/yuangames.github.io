@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 ноября 2026, 18:53"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 3527290
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3527290/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/47463-peak.html"}]
 pcMinimum: {"os":"Win 10","processor":"Intel Core i5 @ 2.5 GHz or equivalent","memory":"8 GB RAM","graphics":"GTX 1060 or RX 6600 XT DirectX 版本: 12","storage":"需要 16 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}
 pcRecommended: {"os":"Win 11","processor":"Intel Core i5 @ 3.0 GHz or AMD Ryzen 5 or equivalent","memory":"16 GB RAM","graphics":"RTX 2060 or RX 7600xt or equivalent DirectX 版本: 12","storage":"需要 16 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}

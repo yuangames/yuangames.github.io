@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 декабря 2026, 20:52"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["冒险", "休闲", "独立", "竞速", "模拟", "体育"]
+steamAppid: 2929250
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2929250/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/57631-over-the-hill.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5-7400 / AMD Ryzen 5 2600","memory":"8 GB RAM","graphics":"Nvidia GTX 1070 / AMD Radeon RX 5600 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"Specs tested on FullHD resolution","source":"steam"}
 sourceUrl: "https://byrutgame.org/57631-over-the-hill.html"

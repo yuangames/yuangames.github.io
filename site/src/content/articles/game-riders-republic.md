@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 13:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["大型多人在线", "体育"]
+steamAppid: 2290180
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2290180/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/19041-riders-republic.html"}]
 pcMinimum: {"os":"Windows 10 (64 bit only)","processor":"Intel i5-4460 / AMD Ryzen 5 1400","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 970 (4GB) / AMD RX 470 (4 GB) DirectX 版本: 12","storage":"需要 20 GB 可用空间 声卡: DirectX® compatible sound card with latest drivers","directx":"","notes":"Windows Compatible Mouse & Keyboard. Online conneciton required. Controller highly recommended","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64 bit only)","processor":"Intel i7-4790 / AMD Ryzen 5 1600","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 1060 (6 GB) / AMD Radeon RX 570 (8 GB) DirectX 版本: 12","storage":"需要 20 GB 可用空间 声卡: DirectX® compatible sound card with latest drivers","directx":"","notes":"Windows Compatible Mouse & Keyboard. Onmline Connection required. Controller highly recommended","source":"steam"}

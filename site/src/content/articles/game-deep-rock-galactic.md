@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 декабря 2026, 16:15"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 548430
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/548430/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2941-deep-rock-galactic.html"}]
 pcMinimum: {"os":"Windows 7 64 Bit","processor":"Intel i5, 3rd gen (or equivalent)","memory":"6 GB RAM","graphics":"NVIDIA GeForce GTX 660 or AMD Radeon HD 7870 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64 Bit","processor":"Intel i5, 7th gen (or equivalent)","memory":"8 GB RAM","graphics":"NVIDIA 970 / AMD Radeon 290 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 3 GB 可用空间","directx":"","notes":"","source":"steam"}

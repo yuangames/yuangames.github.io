@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 17:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立"]
+steamAppid: 1943950
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1943950/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/28902-escape-the-backrooms.html"}]
 pcMinimum: {"os":"Windows 8 / 10 / 11 - 64 bit","processor":"Intel Core i3","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 650 DirectX 版本: 11","storage":"需要 25 GB 可用空间 声卡: Any","directx":"","notes":"要求可能在未来的更新中发生变化。","source":"steam"}
 pcRecommended: {"os":"Windows 11 64-bit","processor":"Intel Core i5-10400 / AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600 DirectX 版本: 11","storage":"需要 25 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Red Dead Redemption 2"
+game: "game-red-dead-redemption-2"
+steamAppid: 1174180
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/red-dead-redemption-2-trainer/"

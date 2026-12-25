@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 13:23"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "独立", "模拟", "策略"]
+steamAppid: 602960
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/602960/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4261-barotrauma.html"}]
 pcMinimum: {"os":"Windows 7/8.1/10 (64-bit versions)","processor":"Dual Core 2.4 GHz","memory":"4 GB RAM","graphics":"2 GB memory (dedicated VRAM or shared RAM), Shader Model 2.0+ DirectX 版本: 11","storage":"需要 2 GB 可用空间","directx":"","notes":"64-bit operating system is required","source":"steam"}
 pcRecommended: {"os":"Windows 7/8.1/10 (64-bit versions)","processor":"Quad Core 3.0 GHz","memory":"8 GB RAM","graphics":"GeForce GTX 950 or Radeon R9 370 or equivalent with at least 2 GB VRAM DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 2 GB 可用空间","directx":"","notes":"64-bit operating system is required","source":"steam"}

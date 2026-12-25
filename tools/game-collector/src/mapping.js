@@ -89,6 +89,8 @@ export async function updateMapping({
   intervalMs = config.mapping.requestIntervalMs,
   jitterMs = config.mapping.jitterMs ?? 0,
   random = Math.random,
+  // 反馈派发传入的 Steam appid：不在映射里时按 appid 直查并补入主映射，供后续采集使用。
+  feedbackAppid = '',
   fetchDetails = defaultFetchDetails,
   steamCollector = collectNewReleases,
   gamerskyCollector = collectGamersky,
@@ -147,6 +149,36 @@ export async function updateMapping({
 
   let nextMain = upsertGames(mapping, [...steamEntries, ...gamerskyMain], { today });
   let nextSoon = upsertGames(comingSoon, gamersky.comingSoon ?? [], { today });
+
+  const feedbackId = /^[1-9]\d*$/.test(String(feedbackAppid ?? '')) ? String(feedbackAppid) : '';
+  let feedbackAdded = 0;
+  if (feedbackId && !nextMain.games.some((entry) => String(entry.appid) === feedbackId)) {
+    try {
+      const cn = await fetchDetails(feedbackId, 'schinese');
+      await waitJitter(intervalMs);
+      const en = await fetchDetails(feedbackId, 'english');
+      if (cn && en) {
+        const classified = classifyDetails(cn);
+        if (classified.status === 'released') {
+          const addedEntry = buildMappingEntry({
+            appid: feedbackId,
+            cn,
+            en,
+            releaseDate: classified.releaseDate,
+            today,
+          });
+          nextMain = upsertGames(nextMain, [addedEntry], { today });
+          feedbackAdded = 1;
+        } else {
+          errors.push({ stage: 'feedback', appid: feedbackId, reason: `steam 未正式发售：${classified.status}` });
+        }
+      } else {
+        errors.push({ stage: 'feedback', appid: feedbackId, reason: 'steam 未返回完整的中英文数据' });
+      }
+    } catch (error) {
+      errors.push({ stage: 'feedback', appid: feedbackId, reason: error.message });
+    }
+  }
 
   const stale = nextMain.games
     .filter((entry) => daysSince(entry.updatedAt, today) >= refreshAfterDays)
@@ -222,6 +254,7 @@ export async function updateMapping({
   return {
     ok: errors.length === 0,
     added: nextMain.games.filter((entry) => !beforeMain.has(entryKey(entry)) && !promotedKeys.has(entryKey(entry))).length,
+    feedbackAdded,
     soonAdded: nextSoon.games.filter((entry) => !beforeSoon.has(entryKey(entry))).length,
     refreshed: refreshed.length,
     promoted: promoted.length,

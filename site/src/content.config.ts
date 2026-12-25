@@ -119,6 +119,8 @@ const articles = defineCollection({
       // the game entry's slug when the collector resolves one, otherwise the display name; the
       // page renders a link only when a matching entry exists.
       game: z.string().optional(),
+      // 跨栏目同游戏导航（ADR-0013）的游戏身份键，取 Steam appid；解析不出时修改器以展示名兜底。
+      steamAppid: z.number().int().positive().optional(),
       modAuthor: z.string().optional(),
       modVersion: z.string().optional(), // raw version string from the source page
       downloadLinks: z.array(modDownloadLinkSchema).optional(),

@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 11:52"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 1466060
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1466060/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/20546-tainted-grail-the-fall-of-avalon.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"i5 8th gen or AMD equivalent","memory":"12 GB RAM","graphics":"GTX 1060 6GB or AMD equivalent DirectX 版本: 11","storage":"需要 31 GB 可用空间","directx":"","notes":"Low settings, 30 FPS, Full HD, SSD Strongly Recommended","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 (64-bit)","processor":"i7 13th gen","memory":"16 GB RAM","graphics":"RTX 2070 Super DirectX 版本: 11","storage":"需要 31 GB 可用空间","directx":"","notes":"Ultra settings, 60 FPS, Full HD, SSD Strongly Recommended","source":"steam"}

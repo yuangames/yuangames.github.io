@@ -28,6 +28,7 @@ sourceUpdatedAt: "13 ноября 2026, 00:15"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "竞速", "模拟", "体育"]
+steamAppid: 4078430
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4078430/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/51743-star-wars-galactic-racer.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5-8400 / AMD Ryzen 5 2600","memory":"12 GB RAM","graphics":"Nvidia RTX 2060 / Intel Arc A580 / AMD Radeon RX 5600 XT 6GB","storage":"需要 50 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}
 sourceUrl: "https://byrutgame.org/51743-star-wars-galactic-racer.html"

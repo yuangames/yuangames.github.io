@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 19:37"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["休闲", "独立", "模拟"]
+steamAppid: 770810
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/770810/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/23508-good-pizza-great-pizza.html"}]
 pcMinimum: {"os":"Windows 7/8/10","processor":"1.4 GHz","memory":"2 GB RAM","graphics":"Intel HD graphics","storage":"需要 300 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/23508-good-pizza-great-pizza.html"

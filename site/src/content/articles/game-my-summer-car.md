@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 января 2026, 14:24"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "竞速", "模拟"]
+steamAppid: 516750
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/516750/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1206-my-summer-car-pc.html"}]
 pcMinimum: {"os":"64bit versions of Windows 7, Windows 8, Windows 10","processor":"+3 GHZ dual core processor","memory":"6 GB RAM","graphics":"Nvidia GTX 960 or AMD equivalent DirectX 版本: 9.0","storage":"需要 1 GB 可用空间 声卡: DirectX Compatible Soundcard","directx":"","notes":"High CPU single core performance required","source":"steam"}
 pcRecommended: {"os":"64bit versions of Windows 7, Windows 8, Windows 10","processor":"Intel Core i5 or AMD equivalent","memory":"8 GB RAM","graphics":"Nvidia GTX 1070 or AMD equivalent DirectX 版本: 9.0","storage":"需要 1 GB 可用空间 声卡: DirectX Compatible Soundcard","directx":"","notes":"High CPU single core performance required","source":"steam"}

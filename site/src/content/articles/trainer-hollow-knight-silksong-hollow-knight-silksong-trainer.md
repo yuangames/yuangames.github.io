@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Hollow Knight: Silksong"
+game: "game-hollow-knight-silksong"
+steamAppid: 1030300
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/hollow-knight-silksong-trainer/"

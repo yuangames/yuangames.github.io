@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 декабря 2026, 16:15"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "独立", "动画制作和建模", "设计和插画", "照片编辑", "实用工具"]
+steamAppid: 431960
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/431960/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/15889-wallpaper-engine.html"}]
 pcMinimum: {"os":"Windows 10, Windows 11","processor":"1.66 GHz Intel i5 or equivalent","memory":"1024 MB RAM","graphics":"HD Graphics 4000 or above DirectX 版本: 11","storage":"需要 512 MB 可用空间","directx":"","notes":"Windows N 版本需要 Microsoft 提供的“Media Feature Pack”。","source":"steam"}
 pcRecommended: {"os":"Windows 10, Windows 11","processor":"2.0 GHz Intel i7 or equivalent","memory":"2048 MB RAM","graphics":"NVIDIA GeForce GTX 660, AMD HD7870, 2 GB VRAM or above DirectX 版本: 11","storage":"需要 1024 MB 可用空间","directx":"","notes":"移动应用程序需要 Android 10 或更高版本","source":"steam"}

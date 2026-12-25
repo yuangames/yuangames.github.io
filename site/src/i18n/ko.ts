@@ -165,6 +165,20 @@ const ko: Strings = {
   feedbackClose: '피드백 닫기',
   feedbackEsc: 'Esc',
 
+  // 동일 게임 내비게이션 개요(ADR-0013)
+  gameNavTitle: '게임 내비',
+  gameNavGameDetail: '게임 정보',
+  gameNavGuideDetail: '가이드 정보',
+  gameNavModDetail: 'MOD 정보',
+  gameNavTrainerDetail: '트레이너 정보',
+  gameNavCurrent: '현재 위치',
+  gameNavEmpty: '아직 없음 · 피드백 보내기',
+  gameNavMore: (count: number) => `전체 ${count}개 보기`,
+  gameNavFeedbackGame: (game: string) => `${game}의 게임 정보가 아직 없습니다. 게임 정보를 추가해 주세요.`,
+  gameNavFeedbackGuide: (game: string) => `${game}의 가이드가 아직 없습니다. 가이드 내용을 추가해 주세요.`,
+  gameNavFeedbackMod: (game: string) => `${game}의 MOD가 아직 없습니다. MOD 내용을 추가해 주세요.`,
+  gameNavFeedbackTrainer: (game: string) => `${game}의 트레이너가 아직 없습니다. 트레이너 내용을 추가해 주세요.`,
+
   // 기사 댓글: GitHub Discussions의 giscus, GitHub 계정 필요.
   commentsTitle: '댓글',
   commentsNotice: '댓글은 GitHub Discussions에 저장되며 GitHub 계정이 필요합니다.',

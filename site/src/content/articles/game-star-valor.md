@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 19:45"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立", "角色扮演"]
+steamAppid: 833360
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/833360/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1516-star-valor.html"}]
 pcMinimum: {"os":"Windows 7","processor":"2.0 Ghz","memory":"2 GB RAM","graphics":"Intel HD 4000 DirectX 版本: 9.0","storage":"需要 3 GB 可用空间 声卡: Yes","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7","processor":"2.0 Ghz Dual Core CPU","memory":"4 GB RAM","graphics":"Any GPU with 256MB memory DirectX 版本: 9.0","storage":"需要 3 GB 可用空间 声卡: Yes","directx":"","notes":"","source":"steam"}

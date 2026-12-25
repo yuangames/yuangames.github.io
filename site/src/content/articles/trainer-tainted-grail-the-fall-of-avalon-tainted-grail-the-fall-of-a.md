@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Tainted Grail: The Fall of Avalon"
+game: "game-tainted-grail-the-fall-of-avalon"
+steamAppid: 1466060
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/tainted-grail-the-fall-of-avalon-trainer/"

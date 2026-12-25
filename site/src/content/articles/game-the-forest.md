@@ -28,6 +28,7 @@ sourceUpdatedAt: "7 октября 2025, 13:04"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "模拟"]
+steamAppid: 242760
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/242760/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/94-the-forest.html"}]
 pcMinimum: {"os":"Windows 7","processor":"Intel Dual-Core 2.4 GHz","memory":"4 GB RAM","graphics":"NVIDIA GeForce 8800GT DirectX 版本: 9.0","storage":"需要 5 GB 可用空间 声卡: DirectX®-compatible 支持 VR: SteamVR or Oculus PC","directx":"","notes":"32bit windows users need to ensure they have at least 4gb of ram usable on their system.","source":"steam"}
 pcRecommended: {"os":"Windows 7","processor":"Quad Core Processor","memory":"4 GB RAM","graphics":"NVIDIA GeForce GTX 560 DirectX 版本: 9.0","storage":"需要 5 GB 可用空间 声卡: DirectX®-compatible","directx":"","notes":"","source":"steam"}

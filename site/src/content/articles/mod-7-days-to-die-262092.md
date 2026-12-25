@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-7-days-to-die"
+steamAppid: 251570
 modAuthor: "AdaInTheLab"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/262092"

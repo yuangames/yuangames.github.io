@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 июля 2025, 13:03"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["动作"]
+steamAppid: 220
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/220/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1336-half-life-2.html"}]
 pcMinimum: {"os":"Windows 7、Vista、XP","processor":"1.7 Ghz","memory":"512 MB RAM","graphics":"DirectX 8.1 级显卡（需要支持 SSE）","storage":"需要 6500 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/1336-half-life-2.html"

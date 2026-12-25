@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 15:06"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["动作", "休闲", "独立", "模拟"]
+steamAppid: 1118200
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1118200/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/661-people-playground.html"}]
 pcMinimum: {"os":"Windows 7 SP2+","processor":"2 GHz","memory":"4 GB RAM","graphics":"Graphics card with DX10 (shader model 4.0) capabilities DirectX 版本: 10","storage":"需要 500 MB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"3 GHz","memory":"8 GB RAM","graphics":"Graphics card with DX10 (shader model 4.0) capabilities DirectX 版本: 12","storage":"需要 5 GB 可用空间","directx":"","notes":"This game offers enough freedom to be able to slow down any computer. The better your processor, the more you can do.","source":"steam"}

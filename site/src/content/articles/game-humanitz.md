@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 15:41"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 1766060
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1766060/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/32738-humanitz.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5-8600K","memory":"16 GB RAM","graphics":"Nvidia GTX 1060","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i7-9700K","memory":"16 GB RAM","graphics":"Nvidia RTX 2060","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}

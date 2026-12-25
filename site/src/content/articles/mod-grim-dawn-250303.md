@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-grim-dawn"
+steamAppid: 219990
 modAuthor: "3dm冥神的宠儿"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/250303"

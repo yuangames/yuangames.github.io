@@ -28,6 +28,7 @@ sourceUpdatedAt: "8 июля 2026, 14:27"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 239140
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/239140/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6443-dying-light.html"}]
 pcMinimum: {"os":"Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit","processor":"Intel® Core™ i5-2500 @3.3 GHz / AMD FX-8320 @3.5 GHz","memory":"4 GB RAM DDR3","graphics":"NVIDIA® GeForce® GTX 560 / AMD Radeon™ HD 6870 (1GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)","storage":"40 GB free space","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 7 64-bit / Windows® 8 64-bit / Windows® 8.1 64-bit","processor":"Intel® Core™ i5-4670K @3.4 GHz / AMD FX-8350 @4.0 GHz","memory":"8 GB RAM DDR3","graphics":"NVIDIA® GeForce® GTX 780 / AMD Radeon™ R9 290 (2GB VRAM) DirectX®: Version 11 Sound: DirectX® compatible Additional Notes: Laptop versions of graphics cards may work but are NOT officially supported. Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)","storage":"40 GB free space","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 13:34"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 2288340
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2288340/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/51739-ace-combat-8-wings-of-theve.html"}]
 pcMinimum: {"os":"Windows 11","processor":"Intel Core i7-10700K / AMD Ryzen 5 3600X","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060[6 GB] / AMD Radeon RX 6600 XT[8 GB] DirectX 版本: 12","storage":"需要 150 GB 可用空间","directx":"","notes":"This game requires an SSD, a hardware ray tracing-enabled graphics card, and DirectX 12 with Shader Model 6.6 or higher. Estimated performance: 1920×1080(Upscale)/30fps with graphics settings at \"Low\". Framerate might drop in graphics-intensive scenes.","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i7-12700K / AMD Ryzen 5 5600X","memory":"32 GB RAM","graphics":"NVIDIA GeForce RTX 3070[8 GB] / AMD Radeon RX 6800 [16 GB] DirectX 版本: 12","storage":"需要 150 GB 可用空间","directx":"","notes":"This game requires an SSD, a hardware ray tracing-enabled graphics card, and DirectX 12 with Shader Model 6.6 or higher. Estimated performance: 1920x1080(Upscale)/60fps with graphics settings at \"MEDIUM\". Framerate might drop in graphics-intensive scenes.","source":"steam"}

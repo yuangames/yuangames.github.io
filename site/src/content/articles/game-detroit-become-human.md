@@ -28,6 +28,7 @@ sourceUpdatedAt: "30 сентября 2023, 10:07"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1222140
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1222140/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/5103-detroit-become-human.html"}]
 pcMinimum: {"os":"Windows 10 (64 bit)","processor":"Intel Core i5-2300 @ 2.8 GHz or AMD Ryzen 3 1200 @ 3.1GHz or AMD FX-8350 @ 4.2GHz","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 780 or AMD HD 7950 with 3GB VRAM minimum (Support of Vulkan 1.1 required)","storage":"需要 55 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64 bit)","processor":"Intel Core i5-6600 @ 3.3 GHz or AMD Ryzen 3 1300 X @ 3.4 GHz","memory":"12 GB RAM","graphics":"Nvidia GeForce GTX 1060 or AMD Radeon RX 580 with 4GB VRAM minimum (Support of Vulkan 1.1 required)","storage":"需要 55 GB 可用空间","directx":"","notes":"","source":"steam"}

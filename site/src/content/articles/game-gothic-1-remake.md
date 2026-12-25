@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 ноября 2026, 13:39"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 1297900
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1297900/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16767-gothic-1-remake.html"}]
 pcMinimum: {"os":"Windows 10 64bit / Windows 11 64bit","processor":"Intel Core i7-7700K / AMD Ryzen 5 1600X","memory":"16 GB RAM","graphics":"8 GB VRAM, AMD RX 6700 XT or NVIDIA GeForce RTX 2070 DirectX 版本: 12","storage":"需要 60 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"Needs an SSD or better NVMe disk","source":"steam"}
 pcRecommended: {"os":"Windows 10 64bit / Windows 11 64bit","processor":"Intel Core i7-7700K / AMD Ryzen 5 3600X","memory":"32 GB RAM","graphics":"12 GB VRAM, Nvidia GeForce RTX 3070 Ti / AMD Radeon RX 6800 XT DirectX 版本: 12","storage":"需要 60 GB 可用空间 声卡: DirectX compatible","directx":"","notes":"NVMe disk recommended","source":"steam"}

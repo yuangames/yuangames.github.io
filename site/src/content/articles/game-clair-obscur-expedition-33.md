@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 июля 2026, 13:22"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 1903340
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1903340/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/40082-clair-obscur-expedition-33.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i7-8700K / AMD Ryzen 5 1600X","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 5600 XT 6 GB / Intel Arc A380 6 GB DirectX 版本: 12","storage":"需要 55 GB 可用空间","directx":"","notes":"需要SSD。最低规格允许以1080p 30FPS低设置进行游戏。","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i7-12700K / AMD Ryzen 7 5800X","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060 Ti 8 GB / AMD Radeon RX 6800 XT 16 GB DirectX 版本: 12","storage":"需要 55 GB 可用空间","directx":"","notes":"需要SSD。推荐规格允许以1080p 60FPS高设置进行游戏。","source":"steam"}

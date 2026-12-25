@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-fallout-new-vegas"
+steamAppid: 22380
 modAuthor: "doitsujin - misyltoad - Sporif - Ph42oN - Lilium - Wall_SoGB"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/261824"

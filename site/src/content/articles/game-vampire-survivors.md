@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 18:55"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "休闲", "独立", "角色扮演"]
+steamAppid: 1794680
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1794680/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/23136-vampire-survivors.html"}]
 pcMinimum: {"os":"Windows 10 64bit","processor":"x64 architecture with SSE2 instruction set support","memory":"1 GB RAM","graphics":"DX11, DX12 capable","storage":"需要 2500 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/23136-vampire-survivors.html"

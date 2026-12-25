@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 декабря 2026, 13:12"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 1272650
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1272650/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4418-battlefield-4.html"}]
 pcMinimum: {"os":"Windows 8 32-bit","processor":"Processor (AMD): Athlon X2 2.8 GHz Processor (Intel): Core 2 Duo 2.4 GHz","memory":"4 GB RAM","graphics":"Graphics card (AMD): AMD Radeon HD 3870 Graphics card (NVIDIA): Nvidia GeForce 8800 GT 网络: 宽带互联网连接","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 8 64-bit","processor":"Processor (AMD): Six-core CPU Processor (Intel): Quad-core CPU","memory":"8 GB RAM","graphics":"Graphics card (AMD): AMD Radeon HD 7870 Graphics card (Nvidia): NVIDIA GeForce GTX 660 网络: 宽带互联网连接","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}

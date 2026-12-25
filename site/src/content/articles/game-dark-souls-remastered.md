@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 апреля 2024, 13:58"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 570940
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/570940/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/735-dark-souls-remastered.html"}]
 pcMinimum: {"os":"Windows 7 64-bit, Service Pack 1","processor":"Intel Core i5-2300 2.8 GHz / AMD FX-6300, 3.5 GHz","memory":"6 GB RAM","graphics":"GeForce GTX 460, 1 GB / Radeon HD 6870, 1 GB DirectX 版本: 11","storage":"需要 8 GB 可用空间 声卡: DirectX 11 sound device","directx":"","notes":"Low Settings, 60 FPS @ 1080p","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Intel Core i5-4570 3.2 GHz / AMD FX-8350 4.2 GHz","memory":"8 GB RAM","graphics":"GeForce GTX 660, 2 GB / Radeon HD 7870, 2 GB DirectX 版本: 11","storage":"需要 8 GB 可用空间 声卡: DirectX 11 sound device","directx":"","notes":"High Settings, 60 FPS @ 1080p","source":"steam"}

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-valheim"
+steamAppid: 892970
 modAuthor: "Jere Kuusela"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/261956"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 19:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "模拟", "策略"]
+steamAppid: 821250
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/821250/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1574-flotsam.html"}]
 pcMinimum: {"os":"Windows 7 SP1+","processor":"Intel Core i5 or equivalent","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 650 or equivalent","storage":"需要 600 MB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/1574-flotsam.html"

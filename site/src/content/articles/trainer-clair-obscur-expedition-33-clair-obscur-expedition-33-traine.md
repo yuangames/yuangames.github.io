@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Clair Obscur: Expedition 33"
+game: "game-clair-obscur-expedition-33"
+steamAppid: 1903340
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/clair-obscur-expedition-33-trainer/"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 июня 2025, 12:47"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 298110
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/298110/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4769-far-cry-4.html"}]
 pcMinimum: {"os":"Windows 10 (64-bit)","processor":"2.6 GHz Intel® Core™ i5-750 or 3.2 GHz AMD Phenom™ II X4 955","memory":"4 GB RAM","graphics":"NVIDIA GeForce GTX 460 or AMD Radeon HD5850 (1 GB VRAM) DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 30 GB 可用空间 声卡: DirectX-compatible (5.1 surround sound recommended)","directx":"","notes":"Windows-compatible keyboard, mouse, optional controller (Xbox 360 Controller for Windows recommended)","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit)","processor":"2.5 GHz Intel® Core™ i5-2400S or 4.0 GHz AMD FX-8350 or better","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 680 or AMD Radeon R9 290X or better (2 GB VRAM) DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 30 GB 可用空间 声卡: DirectX-compatible (5.1 surround sound recommended)","directx":"","notes":"Supported video cards at the time of release: NVIDIA GeForce GTX 460 or better, GeForce GTX 700 series; AMD Radeon HD5850 or better, Radeon R9 series. Note: Laptop versions of these cards may work but are NOT officially supported.","source":"steam"}

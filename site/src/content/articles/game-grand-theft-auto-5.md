@@ -28,6 +28,7 @@ sourceUpdatedAt: "25 июля 2026, 11:24"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 271590
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/271590/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2363-grand-theft-auto-5.html"}]
 pcMinimum: {"os":"Windows 10 64 位","processor":"Intel Core 2 Quad CPU Q6600 @ 2.40GHz (4 个 CPU) / AMD Phenom 9850 Quad-Core 处理器 (4 个 CPU) @ 2.5GHz","memory":"4 GB RAM","graphics":"NVIDIA 9800 GT 1GB / AMD HD 4870 1GB (DX 10、10.1、11) 声卡：100% DirectX 10 兼容","storage":"需要 125 GB 可用空间 声卡: 100% DirectX 10 兼容","directx":"","notes":"系统需求会因为陆续推出之下载内容与提供的程序变更而有所改变。如需最新兼容性信息，请洽硬件制造商和参阅 AGP 显示适配器等可能不兼容。未于上方列出的规格，游戏发行商可能不支持。 其他需求：安装游戏和进行在线游戏时需登入至 Rockstar Games Social Club (需年满十三岁) 网络；启动游戏、进行在线游戏和定期资格验证需有因特网联机；需安装的软件包括 Rockstar Games Social Club 平台、DirectX、Chromium 和 Microsoft Visual C++ 2008 sp1 可转散发套件，以及可辨识资格、数字权利管理、系统和可供其他支持用途使用的验证软件。 需透过因特网使用限单次使用的序码注册；每组序码限一个 ROCKSTAR GAMES SOCIAL CLUB 账户 (需年满十三岁) 注册使用；每个 SOCIAL CLUB 账户仅限使用一组 PC 登入数据；序码一经使用即不可转让；SOCIAL CLUB 账户为不可转让之账户。 合作伙伴需求：购买此软件前，请先查看本网站的服务条款。","source":"steam"}
 pcRecommended: {"os":"Windows 10 64 位","processor":"Intel Core i5 3470 @ 3.2GHZ (4 个 CPU) / AMD X8 FX-8350 @ 4GHZ (8 个 CPU)","memory":"8 GB RAM","graphics":"NVIDIA GTX 660 2GB / AMD HD7870 2GB","storage":"需要 125 GB 可用空间 声卡: 100% DirectX 10 兼容","directx":"","notes":"","source":"steam"}

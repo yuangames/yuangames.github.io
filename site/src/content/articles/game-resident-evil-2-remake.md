@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 октября 2023, 09:29"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 883710
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/883710/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/259-resident-evil-2-remake-pc.html"}]
 pcMinimum: {"os":"WINDOWS® 10 (64-BIT Required)","processor":"Intel® Core™ i5-4460 or AMD FX™-6300 or better","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460 DirectX 版本: 12","storage":"需要 26 GB 可用空间","directx":"","notes":"This game is expected to run at 1080p/30 FPS. If you have don't have enough graphics memory to run the game at your selected texture quality, you must go to Options > Graphics and lower the texture quality or shadow quality, or decrease the resolution. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)","source":"steam"}
 pcRecommended: {"os":"WINDOWS® 10 (64-BIT Required)","processor":"Intel® Core™ i7-3770 or AMD FX™-9590 or better","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480 with 3GB VRAM DirectX 版本: 12","storage":"需要 26 GB 可用空间","directx":"","notes":"This game is expected to run at 1080p/60 FPS. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)","source":"steam"}

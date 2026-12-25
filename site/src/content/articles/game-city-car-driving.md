@@ -28,6 +28,7 @@ sourceUpdatedAt: "25 мая 2026, 17:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "竞速", "模拟"]
+steamAppid: 493490
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/493490/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/5509-city-car-driving.html"}]
 pcMinimum: {"os":"Windows 7 SP1 / 8 / 8.1 / 10 (64 Bit)","processor":"Intel Pentium Dual Core 3.2 千兆赫 / AMD Athlon II X4 3.1 千兆赫","memory":"4 GB RAM","graphics":"AMD Radeon R7 240 / nVidia GeForce GT 740 DirectX 版本: 11","storage":"需要 10 GB 可用空间 声卡: 同DirectX可以兼容的任何声卡。 支持 VR: SteamVR or Oculus PC. Keyboard or gamepad required","directx":"","notes":"注意!!!不保证有集成显示卡笔记本上与电脑上的程序工作! Oculus Rift & HTC Vive的推荐系统配置要求，被设备制造商指定的。","source":"steam"}
 pcRecommended: {"os":"Windows 7 SP1 / 8 / 8.1 / 10 (64 Bit)","processor":"Intel Core i3 3.2 千兆赫 / AMD FX 4xxx 3.6 千兆赫","memory":"8 GB RAM","graphics":"AMD Radeon R7 250X / nVidia GeForce GTX 750 DirectX 版本: 11","storage":"需要 10 GB 可用空间 声卡: 同DirectX可以兼容的任何声卡。","directx":"","notes":"注意!!!不保证有集成显示卡笔记本上与电脑上的程序工作! Oculus Rift & HTC Vive的推荐系统配置要求，被设备制造商指定的。","source":"steam"}

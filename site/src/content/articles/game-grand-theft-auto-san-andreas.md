@@ -28,6 +28,7 @@ sourceUpdatedAt: "1 июня 2026, 16:10"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 1547000
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1547000/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/14442-grand-theft-auto-san-andreas.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel® Core™ i5-6600K / AMD FX-6300","memory":"8GB GB RAM","graphics":"Nvidia GeForce GTX 760 2GB / AMD Radeon R9 280 3GB","storage":"需要 19 GB 可用空间 声卡: Direct X Compatible","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel® Core™ i7-6600K / AMD Ryzen 5 2600","memory":"16 GB RAM","graphics":"Nvidia GeForce GTX 970 4GB / AMD Radeon RX 570 4GB","storage":"需要 19 GB 可用空间 声卡: Direct X Compatible","directx":"","notes":"","source":"steam"}

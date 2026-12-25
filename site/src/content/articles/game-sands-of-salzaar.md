@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 16:41"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "角色扮演", "策略"]
+steamAppid: 1094520
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1094520/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/12842-sands-of-salzaar.html"}]
 pcMinimum: {"os":"Windows 8 / Windows 10 64 bit","processor":"2.50GHz","memory":"4 GB RAM","graphics":"HD4400 DirectX 版本: 11","storage":"需要 4 GB 可用空间","directx":"","notes":"1920x1080 屏幕分辨率","source":"steam"}
 sourceUrl: "https://byrutgame.org/12842-sands-of-salzaar.html"

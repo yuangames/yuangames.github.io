@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 сентября 2026, 10:15"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 1623730
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1623730/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/20392-palworld.html"}]
 pcMinimum: {"os":"Windows 10 (64-Bit)","processor":"Intel Core i5-9400F","memory":"16 GB RAM","graphics":"GeForce GTX 1660 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"SSD Required - Performance may vary depending on the amount of active Pals.","source":"steam"}
 pcRecommended: {"os":"Windows 11 (64-Bit)","processor":"Intel Core i5-12400 / AMD Ryzen 5 5600X","memory":"32 GB RAM","graphics":"GeForce RTX 3060 Ti / Radeon RX 6700 XT DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 40 GB 可用空间","directx":"","notes":"SSD Required - Performance may vary depending on the amount of active Pals.","source":"steam"}

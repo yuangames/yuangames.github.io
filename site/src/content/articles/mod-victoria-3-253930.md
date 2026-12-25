@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-victoria-3"
+steamAppid: 529340
 modAuthor: "bamcat"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/253930"

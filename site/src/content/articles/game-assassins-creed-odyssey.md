@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 08:22"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 812140
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/812140/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4231-assassins-creed-odyssey.html"}]
 pcMinimum: {"os":"Windows 10 (64bit versions only)","processor":"AMD FX 6300 @ 3.8 GHz, Ryzen 3 - 1200, Intel Core i5 2400 @ 3.1 GHz (MORE DETAILS HERE)","memory":"8 GB RAM","graphics":"AMD Radeon R9 285, NVIDIA GeForce GTX 660 (2GB VRAM with Shader Model 5.0) (MORE DETAILS HERE) DirectX 版本: 11","storage":"需要 46+ GB 可用空间","directx":"","notes":"Video Preset: Lowest (720p)","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64bit versions only)","processor":"AMD FX-8350 @ 4.0 GHz, Ryzen 5 - 1400, Intel Core i7-3770 @ 3.5 GHz or better (MORE DETAILS HERE)","memory":"8 GB RAM","graphics":"AMD Radeon R9 290, NVIDIA GeForce GTX 970 (4GB VRAM with Shader Model 5.0) or better (MORE DETAILS HERE)","storage":"需要 46+ GB 可用空间","directx":"","notes":"Video Preset: High (1080p)","source":"steam"}

@@ -81,6 +81,7 @@ const buildMod = ({ detail, source, candidate, downloadLinks, descriptionParagra
   title: detail.title,
   deck: detail.description || descriptionParagraphs[0] || detail.title,
   game: candidate.game,
+  steamAppid: candidate.steamAppid || '',
   gameTitle: candidate.gameTitle,
   modAuthor: detail.modAuthor,
   sourceName: source.name,

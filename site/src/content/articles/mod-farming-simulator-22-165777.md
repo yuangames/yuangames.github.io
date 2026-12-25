@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-farming-simulator-22"
+steamAppid: 1248130
 modAuthor: "我的世界的方块"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/165777"

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-mortal-kombat-1"
+steamAppid: 1971870
 modAuthor: "thethiny"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/260802"

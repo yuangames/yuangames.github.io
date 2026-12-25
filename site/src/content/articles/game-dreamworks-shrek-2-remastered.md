@@ -28,6 +28,7 @@ sourceUpdatedAt: "26 ноября 2026, 21:07"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险"]
+steamAppid: 2523740
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2523740/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/58698-dreamworks-shrek-2-remastered.html"}]
 pcMinimum: {"os":"Windows 11 (64-bit)","processor":"Intel i5-10400 / Ryzen 5 3600","memory":"8 GB RAM","graphics":"NVIDIA 1060 / AMD RX 570 DirectX 版本: 12","storage":"需要 15 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 11 (64-bit)","processor":"AMD Ryzen 5 3600X / Intel Core i5-10400","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1070 / AMD Radeon RX 5700 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 15 GB 可用空间","directx":"","notes":"","source":"steam"}

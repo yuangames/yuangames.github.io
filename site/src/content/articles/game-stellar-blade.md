@@ -28,6 +28,7 @@ sourceUpdatedAt: "8 мая 2026, 23:48"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 3489700
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3489700/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16794-stellar-blade.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel® Core™ i5-7600k Processor / AMD Ryzen™ 5 1600X Processor","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1060 6GB or AMD Radeon RX 580 8GB DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"1080P. Graphics Quality Preset “Low”. 60FPS Target. HDD Supported, SSD Recommended.","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit","processor":"Intel® Core™ i5-8400 Processor / AMD Ryzen™ 5 3600X Processor","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060 SUPER or AMD Radeon RX 5700 XT DirectX 版本: 12","storage":"需要 75 GB 可用空间","directx":"","notes":"1440p. Graphics Quality Preset “Medium”.  60FPS Target. SSD Required.","source":"steam"}

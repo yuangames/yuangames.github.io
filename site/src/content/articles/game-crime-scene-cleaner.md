@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 декабря 2026, 15:30"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "模拟"]
+steamAppid: 1040200
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1040200/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16480-crime-scene-cleaner.html"}]
 pcMinimum: {"os":"Windows 10/11","processor":"i5-7500 or similar","memory":"16 GB RAM","graphics":"GTX 1060 (Integrated Graphic Cards are not supported)","storage":"需要 35 GB 可用空间","directx":"","notes":"不支持集成显卡。Intel ARC系列可能尚未支持。","source":"steam"}
 pcRecommended: {"os":"Windows 10/11","processor":"i5-10600 or similar","memory":"16 GB RAM","graphics":"RTX 2070 SUPER (Integrated Graphic Cards are not supported)","storage":"需要 35 GB 可用空间","directx":"","notes":"不支持集成显卡。Intel ARC系列可能尚未支持。","source":"steam"}

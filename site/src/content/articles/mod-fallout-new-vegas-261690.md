@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-fallout-new-vegas"
+steamAppid: 22380
 modAuthor: "yeluoshuangcheng"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/261690"

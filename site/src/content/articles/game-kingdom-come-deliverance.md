@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 апреля 2026, 17:12"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 379430
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/379430/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/24-kingdom-come-deliverance.html"}]
 pcMinimum: {"os":"OS 64-bit Windows 7 or 64-bit Windows 8 (8.1) or Windows 10","processor":"Intel CPU Core i5-2500K 3.3GHz, AMD CPU Phenom II X4 940","memory":"8 GB RAM","graphics":"Nvidia GPU GeForce GTX 660, AMD GPU Radeon HD 7870 DirectX 版本: 11","storage":"需要 70 GB 可用空间 声卡: Integrated","directx":"","notes":"SSD recommended","source":"steam"}
 pcRecommended: {"os":"OS 64-bit Windows 7 or 64-bit Windows 8 (8.1) or Windows 10","processor":"Intel CPU Core i7 3770 3,4 GHz, AMD CPU AMD FX-8350 4 GHz","memory":"16 GB RAM","graphics":"Nvidia GPU GeForce GTX 1060, AMD GPU Radeon RX 580 DirectX 版本: 11","storage":"需要 90 GB 可用空间 声卡: Creative SOUND BLASTER Zx","directx":"","notes":"SSD recommended","source":"steam"}

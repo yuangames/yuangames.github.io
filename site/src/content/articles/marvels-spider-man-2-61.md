@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "marvels-spider-man-2"
 page: 61
+game: "game-marvels-spider-man-remastered"
+steamAppid: 1817070
 sourceLine: "资料来源：游民星空"
 subtitle: "漫威蜘蛛侠 2"
 developer: "Insomniac Games"

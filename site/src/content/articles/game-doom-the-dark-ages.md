@@ -28,6 +28,7 @@ sourceUpdatedAt: "6 декабря 2026, 15:01"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 3017860
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3017860/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/39921-doom-the-dark-ages.html"}]
 pcMinimum: {"os":"Windows 10 64-Bit / Windows 11 64-Bit","processor":"AMD Zen 2 or Intel 10th Generation CPU @3.2Ghz with 8 cores / 16 threads or better (examples: AMD Ryzen 7 3700X or better, or Intel Core i7 10700K or better)","memory":"16 GB RAM","graphics":"NVIDIA or AMD hardware Raytracing-capable GPU with 8GB dedicated VRAM or better (examples: NVIDIA RTX 2060 SUPER or better, AMD RX 6600 or better)","storage":"需要 100 GB 可用空间","directx":"","notes":"1080p / 60 FPS / Low Quality Settings, NVME SSD storage required","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-Bit / Windows 11 64-Bit","processor":"AMD Zen 3 or Intel 12th Generation CPU @3.2Ghz with 8 cores / 16 threads or better (examples: AMD Ryzen 7 5700X or better, or Intel Core i7 12700K or better)","memory":"32 GB RAM","graphics":"NVIDIA or AMD hardware Raytracing-capable GPU with 10GB dedicated VRAM or better (examples: NVIDIA RTX 3080 or better, AMD RX 6800 or better)","storage":"需要 100 GB 可用空间","directx":"","notes":"1440p / 60 FPS / High Quality Settings, NVME SSD storage required","source":"steam"}

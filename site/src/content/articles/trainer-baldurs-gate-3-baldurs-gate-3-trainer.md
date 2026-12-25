@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Baldur’s Gate 3"
+game: "game-baldurs-gate-3"
+steamAppid: 1086940
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/baldurs-gate-3-trainer/"

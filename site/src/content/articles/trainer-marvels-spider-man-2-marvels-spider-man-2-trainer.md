@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Marvel’s Spider-Man 2"
+game: "game-marvels-spider-man-2"
+steamAppid: 2651280
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/marvels-spider-man-2-trainer/"

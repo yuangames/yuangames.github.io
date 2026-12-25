@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Warhammer 40,000: Rogue Trader"
+game: "game-warhammer-40-000-rogue-trader"
+steamAppid: 2186680
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/warhammer-40000-rogue-trader-trainer/"

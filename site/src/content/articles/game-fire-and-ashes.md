@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 17:42"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1751730
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1751730/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/27289-fire-and-ashes.html"}]
 pcMinimum: {"os":"Windows 10, Windows 11 64Bit","processor":"Intel Core i5-4440 or equivalent","memory":"8 GB RAM","graphics":"GeForce GTX 1060 or equivalent DirectX 版本: 11","storage":"需要 30 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}
 pcRecommended: {"os":"Windows 10, Windows 11 64Bit","processor":"Intel Core i7-4770k or equivalent","memory":"8 GB RAM","graphics":"GeForce RTX 3060 or equivalent DirectX 版本: 11","storage":"需要 30 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}

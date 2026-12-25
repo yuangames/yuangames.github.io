@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 17:22"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["休闲", "独立", "模拟", "策略"]
+steamAppid: 5245810
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/5245810/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/58381-forgetax.html"}]
 pcMinimum: {"os":"Windows 10 64-bit","processor":"Intel Core i5-6600 / AMD Ryzen 3 1200","memory":"8 GB RAM","graphics":"GTX 960 / Radeon RX 560 DirectX 版本: 11","storage":"需要 2 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 64-bit","processor":"Intel Core i5-8400 / AMD Ryzen 5 2600","memory":"16 GB RAM","graphics":"GTX 1060 / Radeon RX 580 DirectX 版本: 11","storage":"需要 2 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system","source":"steam"}

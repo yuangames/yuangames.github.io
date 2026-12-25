@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 декабря 2026, 17:34"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["策略"]
+steamAppid: 1839950
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1839950/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/24145-terminator-dark-fate-defiance.html"}]
 pcMinimum: {"os":"64-bit Windows 10","processor":"Intel Core i5 or equivalent","memory":"8 GB RAM","graphics":"Geforce GTX 750 (2GB) DirectX 版本: 11","storage":"需要 25 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"64-bit Windows 11","processor":"Intel Core i7 or equivalent","memory":"16 GB RAM","graphics":"Geforce GTX 1060 (6Gb) DirectX 版本: 11","storage":"需要 25 GB 可用空间 声卡: DirectX Compatible Sound Card","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 14:17"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["独立", "角色扮演", "模拟", "策略"]
+steamAppid: 248390
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/248390/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1485-craft-the-world.html"}]
 pcMinimum: {"os":"Windows 7","processor":"2.0 GHz Dual Core CPU","memory":"4 GB RAM","graphics":"Intel Graphics DirectX 版本: 9.0","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"2.4 Ghz Dual Core CPU","memory":"8 GB RAM","graphics":"512 MB graphics memory (Radeon HD 4600, GeForce 8600) DirectX 版本: 11","storage":"需要 2 GB 可用空间","directx":"","notes":"","source":"steam"}

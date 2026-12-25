@@ -28,6 +28,7 @@ sourceUpdatedAt: "18 декабря 2026, 13:38"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["独立", "模拟", "策略"]
+steamAppid: 975370
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/975370/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/10961-dwarf-fortress.html"}]
 pcMinimum: {"os":"XP SP3 or later","processor":"Dual Core CPU - 2.4GHz+","memory":"4 GB RAM","graphics":"1GB of VRAM: Intel HD 3000 GPU / AMD HD 5450 / Nvidia 9400 GT","storage":"需要 500 MB 可用空间","directx":"","notes":"Requires 64 bit processor and operating system","source":"steam"}
 sourceUrl: "https://byrutgame.org/10961-dwarf-fortress.html"

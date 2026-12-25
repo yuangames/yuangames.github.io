@@ -13,7 +13,8 @@
 | `byline` | 是 | `['yuangames-trainers']` |
 | `date` | 是 | 来源页发布日期 |
 | `hero` / `heroAlt` / `heroCredit` | 是 | 来源头图，中文 alt，来源署名 |
-| `game` | 是 | 所属游戏名文本；不强制匹配站内游戏条目 |
+| `game` | 是 | 命中游戏库条目时存其 slug，否则保留所属游戏展示名文本 |
+| `steamAppid` | 否 | 解析到游戏身份时写入的 Steam appid；解析不出时省略，由展示名兜底 |
 | `modAuthor` | 是 | 修改器作者 |
 | `sourceName` | 是 | `FLiNG Trainer` |
 | `sourceUrl` | 是 | 来源详情页 |

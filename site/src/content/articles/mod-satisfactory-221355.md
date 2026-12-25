@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-satisfactory"
+steamAppid: 526870
 modAuthor: "Foggypath"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/221355"

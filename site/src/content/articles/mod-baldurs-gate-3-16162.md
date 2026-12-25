@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-baldurs-gate-3"
+steamAppid: 1086940
 modAuthor: "蒲公英骑士"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/16162"

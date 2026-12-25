@@ -16,6 +16,7 @@ developer: "Snail Games USA"
 publisher: "Snail Games USA"
 platforms: ["Windows"]
 genres: ["动作", "冒险", "休闲", "大型多人在线", "角色扮演", "策略"]
+steamAppid: 593600
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/593600/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1899-pixark.html"}]
 pcMinimum: ["需要 64 位处理器和操作系统", "操作系统 *: Windows 7/8.1/10 (64-bit versions)", "处理器: Intel Core i5-2400/AMD FX-8320 or better", "内存: 4 GB RAM", "显卡: NVIDIA GTX 660 2GB/AMD Radeon HD 7870 2GB or better", "DirectX 版本: 10", "网络: 宽带互联网连接", "存储空间: 需要 15 GB 可用空间", "附注事项: Requires broadband internet connection for multiplayer"]
 pcRecommended: ["需要 64 位处理器和操作系统"]

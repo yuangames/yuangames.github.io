@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 16:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "独立", "模拟"]
+steamAppid: 5427110
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/5427110/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/60598-lost-bitcoin.html"}]
 pcMinimum: {"os":"Windows 10（64 位）","processor":"Intel Core i5-7500 / AMD Ryzen 5 1600","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 DirectX 版本: 11","storage":"需要 5 GB 可用空间","directx":"","notes":"在线合作需要联网。","source":"steam"}
 pcRecommended: {"os":"Windows 10/11（64 位）","processor":"Intel Core i5-10400 / AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 2060 / GTX 1660 Super / AMD Radeon RX 5600 XT DirectX 版本: 11","storage":"需要 5 GB 可用空间","directx":"","notes":"在线合作需要联网。","source":"steam"}

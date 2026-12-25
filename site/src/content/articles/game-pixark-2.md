@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 20:08"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "大型多人在线", "角色扮演", "策略"]
+steamAppid: 593600
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/593600/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1899-pixark.html"}]
 pcMinimum: {"os":"Windows 7/8.1/10 (64-bit versions)","processor":"Intel Core i5-2400/AMD FX-8320 or better","memory":"4 GB RAM","graphics":"NVIDIA GTX 660 2GB/AMD Radeon HD 7870 2GB or better DirectX 版本: 10 网络: 宽带互联网连接","storage":"需要 15 GB 可用空间","directx":"","notes":"Requires broadband internet connection for multiplayer","source":"steam"}
 sourceUrl: "https://byrutgame.org/1899-pixark.html"

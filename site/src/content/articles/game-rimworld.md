@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 декабря 2026, 14:44"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "模拟", "策略"]
+steamAppid: 294100
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/294100/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4659-rimworld.html"}]
 pcMinimum: {"os":"Windows 7","processor":"Core 2 Duo","memory":"4 GB RAM","graphics":"Intel HD Graphics 4000 or other shader model 4.0","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/4659-rimworld.html"

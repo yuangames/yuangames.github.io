@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-stalker-2-heart-of-chornobyl"
+steamAppid: 1643320
 modAuthor: "Kab0tyn"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/262074"

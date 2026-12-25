@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 сентября 2026, 12:37"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 2807960
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2807960/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16689-battlefield-6.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5-8400, AMD Ryzen 5 2600","memory":"16 GB RAM","graphics":"Nvidia RTX 2060, AMD Radeon RX 5600 XT 6GB, Intel Arc A380 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 55 GB 可用空间 声卡: No Recommendation 支持 VR: Not Supported","directx":"","notes":"TPM 2.0 Enabled UEFI SECURE BOOT Enabled HVCI Capable VBS Capable","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i7-10700, AMD Ryzen 7 3700X","memory":"16 GB RAM","graphics":"Nvidia RTX 3060Ti, AMD Radeon RX 6700-XT, Intel Arc B580 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 80 GB 可用空间 声卡: No Recommendation 支持 VR: Not Supported","directx":"","notes":"TPM 2.0 Enabled UEFI SECURE BOOT Enabled HVCI Capable VBS Capable","source":"steam"}

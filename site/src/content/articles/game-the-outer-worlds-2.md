@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 13:20"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 1449110
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1449110/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/42636-the-outer-worlds-2.html"}]
 pcMinimum: {"os":"Windows 10/11 with updates","processor":"AMD Ryzen 5 2600 / Intel i5-8400","memory":"16 GB RAM","graphics":"AMD RX 5700 / Nvidia GTX 1070 / Intel Arc A580 DirectX 版本: 12","storage":"需要 110 GB 可用空间","directx":"","notes":"SSD required. Performance scales with higher-end systems.","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 with updates","processor":"AMD Ryzen 5 5600X / Intel Core i7-10700K","memory":"16 GB RAM","graphics":"AMD Radeon RX 6800 XT / Nvidia RTX 3080 DirectX 版本: 12","storage":"需要 110 GB 可用空间","directx":"","notes":"SSD required. Performance scales with higher-end systems.","source":"steam"}

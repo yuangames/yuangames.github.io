@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-enshrouded"
+steamAppid: 1203620
 modAuthor: "YUKU010"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/347344"

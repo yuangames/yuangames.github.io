@@ -28,6 +28,7 @@ sourceUpdatedAt: "11 декабря 2026, 17:28"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "策略"]
+steamAppid: 2272360
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2272360/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/49149-warhammer-40000-dawn-of-war-4.html"}]
 pcMinimum: {"os":"Windows 11","processor":"Intel Core i5-10600K, AMD Ryzen 5 2600X","memory":"16 GB RAM","graphics":"Nvidia GeForce GTX 1660, AMD RadeonRX 5700, (>6GB VRAM)","storage":"需要 125 GB 可用空间","directx":"","notes":"Storage: 125GB SSD","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i7-12700, AMD Ryzen 5 7600X","memory":"32 GB RAM","graphics":"Nvidia GeForce RTX 3060 Ti, AMD Radeon RX 9060, (>8GB VRAM)","storage":"需要 125 GB 可用空间","directx":"","notes":"Storage: 125GB NVMe SSD","source":"steam"}

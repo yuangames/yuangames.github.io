@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 ноября 2026, 13:37"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 2638890
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2638890/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/42635-onimusha-way-of-the-sword.html"}]
 pcMinimum: {"os":"Windows 11","processor":"Intel Core i5-8400 / AMD Ryzen 3 3100","memory":"16 GB RAM","graphics":"GeForce GTX 1660(6GB) / Radeon RX 5500 XT(8GB) DirectX 版本: 12","storage":"需要 50 GB 可用空间","directx":"","notes":"在画质为“低”的情况下，可在1080p（使用超分辨率）中以30帧体验游戏。 ※在高负载场景中，帧率可能会有所下降。 ※必须使用SSD固态硬盘 ※内容及规格可能会在不另行通知的情况下变更。 ※超分辨率技术支持Nvidia的DLSS 4.5和AMD的FSR 3.1。 ※超分辨率是在使用DLSS 4.0 / FSR 3.1状态下进行测量的。 ※游玩时若有其他应用程序同时运行（如录制视频、直播等），建议根据使用环境增加内存容量。","source":"steam"}
 pcRecommended: {"os":"Windows 11","processor":"Intel Core i5-10400 / AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"GeForce RTX 2060 Super (8GB) / Radeon RX 6600(8GB) DirectX 版本: 12","storage":"需要 50 GB 可用空间","directx":"","notes":"在画质为“中”的情况下，可在1080p（使用超分辨率）中以60帧体验游戏。 ※在高负载场景中，帧率可能会有所下降。 ※必须使用SSD固态硬盘 ※内容及规格可能会在不另行通知的情况下变更。 ※超分辨率技术支持Nvidia的DLSS 4.5和AMD的FSR 3.1。 ※超分辨率是在使用DLSS 4.0 / FSR 3.1状态下进行测量的。 ※游玩时若有其他应用程序同时运行（如录制视频、直播等），建议根据使用环境增加内存容量。","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 13:29"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 1601970
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1601970/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1213-tunguska-the-visitation.html"}]
 pcMinimum: {"os":"Windows 7, 8, 10","processor":"Intel Core i7","memory":"4 GB RAM","graphics":"GeForce GT 1030 DirectX 版本: 9.0","storage":"需要 5 GB 可用空间 声卡: Integrated sound card","directx":"","notes":"Integrated Display Adapters and Laptops are not optimal for this game. Best played on desktop PCs.","source":"steam"}
 sourceUrl: "https://byrutgame.org/1213-tunguska-the-visitation.html"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 декабря 2026, 13:32"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["休闲", "独立", "模拟", "策略"]
+steamAppid: 427520
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/427520/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1946-factorio.html"}]
 pcMinimum: {"os":"Windows 11, 10","processor":"Quad core 3Ghz+","memory":"8 GB RAM","graphics":"DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 DirectX 版本: 11","storage":"需要 5 GB 可用空间","directx":"","notes":"Normal sprite resolution, Low quality compression, 1080p resolution","source":"steam"}
 pcRecommended: {"os":"Windows 11, 10","processor":"Quad core 4Ghz+ from 2020 or newer","memory":"16 GB RAM","graphics":"DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc DirectX 版本: 11","storage":"需要 10 GB 可用空间","directx":"","notes":"High sprite resolution, High quality compression","source":"steam"}

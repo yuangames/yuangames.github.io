@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Warhammer 40,000: Space Marine 2"
+game: "game-warhammer-40-000-space-marine-2"
+steamAppid: 2183900
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/warhammer-40000-space-marine-2-trainer/"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 июля 2025, 11:39"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 2531310
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2531310/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2426-the-last-of-us-part-2-remastered.html"}]
 pcMinimum: {"os":"Windows 10/11 64-bit (version 1909 or higher)","processor":"Intel Core i3-8100, AMD Ryzen 3 1300X","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1650, AMD Radeon RX 5500XT","storage":"需要 150 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 64-bit (version 1909 or higher)","processor":"Intel Core i5-8600, AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA GeForce RTX 3060, AMD Radeon RX 5700","storage":"需要 150 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}

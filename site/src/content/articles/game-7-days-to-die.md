@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 декабря 2026, 20:58"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "冒险", "独立", "角色扮演", "模拟", "策略"]
+steamAppid: 251570
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/251570/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/995-7-days-to-die.html"}]
 pcMinimum: {"os":"Windows 10 or higher (64-bit)","processor":"2.8 Ghz Quad Core CPU","memory":"8 GB RAM","graphics":"2 GB Dedicated Memory DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 15 GB 可用空间 声卡: Sound Card: DirectX® Compatible","directx":"","notes":"Running a Dedicated Server and Client on the same computer will double ram requirements. Also future releases may require more hard drive space.","source":"steam"}
 pcRecommended: {"os":"Windows 10 or higher (64-bit)","processor":"3.2 Ghz Quad Core CPU or faster","memory":"12 GB RAM","graphics":"4 GB Dedicated Memory DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 15 GB 可用空间 声卡: Sound Card: DirectX® Compatible","directx":"","notes":"Running a Dedicated Server and Client on the same computer will double ram requirements. Also future releases may require more hard drive space.","source":"steam"}

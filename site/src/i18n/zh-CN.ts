@@ -167,6 +167,20 @@ export default {
   feedbackClose: '关闭反馈',
   feedbackEsc: 'Esc',
 
+  // 同游戏导航大纲（ADR-0013）
+  gameNavTitle: '游戏导航',
+  gameNavGameDetail: '游戏详情',
+  gameNavGuideDetail: '攻略详情',
+  gameNavModDetail: 'MOD详情',
+  gameNavTrainerDetail: '修改器详情',
+  gameNavCurrent: '当前位置',
+  gameNavEmpty: '暂无内容，点击反馈',
+  gameNavMore: (count: number) => `展开全部 ${count} 条`,
+  gameNavFeedbackGame: (game: string) => `《${game}》在游戏库暂无条目，请补充游戏详情。`,
+  gameNavFeedbackGuide: (game: string) => `《${game}》暂无攻略，请补充攻略内容。`,
+  gameNavFeedbackMod: (game: string) => `《${game}》暂无 MOD，请补充 MOD 内容。`,
+  gameNavFeedbackTrainer: (game: string) => `《${game}》暂无修改器，请补充修改器内容。`,
+
   // 文章评论：giscus + GitHub Discussions，需 GitHub 账号登录。
   commentsTitle: '评论',
   commentsNotice: '评论由 GitHub Discussions 提供，需使用 GitHub 账号登录。',

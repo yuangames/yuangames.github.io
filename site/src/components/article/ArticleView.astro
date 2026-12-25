@@ -17,6 +17,8 @@ import Rail from './Rail.astro';
 import Rundown from './Rundown.astro';
 import GameMeta from './GameMeta.astro';
 import GameGallery from './GameGallery.astro';
+import GameNav from './GameNav.astro';
+import type { GameNav as GameNavData } from '../../lib/game-nav-core';
 import ModMeta from './ModMeta.astro';
 import ModGallery from './ModGallery.astro';
 import Pager from './Pager.astro';
@@ -43,8 +45,10 @@ interface Props {
   // not fetch content). Absent for non-mod pieces and for drafts.
   game?: Article;
   pool: Item[];
+  // 同游戏导航大纲；非四栏目或解析不出游戏身份时为 null。
+  gameNav?: GameNavData | null;
 }
-const { article, pages = [], game: modGame, pool: relatedPool } = Astro.props;
+const { article, pages = [], game: modGame, pool: relatedPool, gameNav } = Astro.props;
 const locale = Astro.currentLocale ?? site.locale;
 const ui = t(locale);
 const item = await present(article, locale);
@@ -128,6 +132,9 @@ const jsonLd = [
   feedback={false}
 >
   <div class="article-wide">
+  <div class:list={[gameNav && 'article-shell--nav', gameNav && (beside ? 'article-shell--nav-rail' : 'article-shell--nav-brief')]}>
+  {gameNav && <GameNav nav={gameNav} variant="desktop" />}
+  <div class="min-w-0">
   {essay ? (
     <Plate
       class="plate--bottom flex min-h-[30rem] items-end px-4 py-8 sm:py-12"
@@ -234,6 +241,7 @@ const jsonLd = [
         -- a code block, a wide table -- would otherwise widen the whole page instead of
         scrolling inside its own box. */}
     <div class="article-body max-w-content min-w-0">
+      {gameNav && <GameNav nav={gameNav} variant="mobile" />}
       <GameMeta item={item} />
       {modEntry && <ModMeta item={item} game={modGame} />}
       <Content />
@@ -313,5 +321,7 @@ const jsonLd = [
       <Rundown items={reading} />
     </section>
   )}
+  </div>
+  </div>
   </div>
 </Base>

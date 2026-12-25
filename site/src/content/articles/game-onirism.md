@@ -28,6 +28,7 @@ sourceUpdatedAt: "23 декабря 2026, 14:29"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1057640
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1057640/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/20374-onirism.html"}]
 pcMinimum: {"os":"Windows 10 or later","processor":"2,4GHz","memory":"8 GB RAM","graphics":"NVIDIA GeForce GTX 1060 DirectX 版本: 11","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"3.50GHz","memory":"32 GB RAM","graphics":"NVIDIA GeForce GTX 3080 DirectX 版本: 12","storage":"需要 60 GB 可用空间","directx":"","notes":"","source":"steam"}

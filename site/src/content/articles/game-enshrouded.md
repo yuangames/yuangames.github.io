@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 декабря 2026, 13:23"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 1203620
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1203620/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/35663-enshrouded.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5-6400 (2.7 GHz 4 Core) / AMD Ryzen 5 1500X (3.5 GHz 4 Core) or equivalent","memory":"16 GB RAM","graphics":"NVIDIA GeForce GTX 1060 (req. 6GB VRAM) / AMD Radeon RX 580 (req. 6GB VRAM) / Intel ARC A380 网络: 宽带互联网连接","storage":"需要 60 GB 可用空间 声卡: on board","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel i7-8700 (3.7 GHz 6 Core) / AMD Ryzen 7 2700X (3.7 GHz 8 Core) or equivalent","memory":"16 GB RAM","graphics":"NVIDIA RTX 2070 Super (req. 6GB VRAM) / AMD Radeon RX 6700 XT (req. 6GB VRAM) / Intel ARC A770 网络: 宽带互联网连接","storage":"需要 60 GB 可用空间 声卡: on board","directx":"","notes":"建议使用固态硬盘（SSD）。","source":"steam"}

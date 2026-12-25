@@ -28,6 +28,7 @@ sourceUpdatedAt: "3 декабря 2026, 12:07"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "竞速", "模拟", "体育"]
+steamAppid: 1551360
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1551360/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11763-forza-horizon-5.html"}]
 pcMinimum: {"os":"Windows 10 version 18362.0 or higher","processor":"Intel i5-4460 or AMD Ryzen 3 1200","memory":"8 GB RAM","graphics":"NVidia GTX 970, AMD RX 470, OR Intel Arc A380 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 110 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 version 18362.0 or higher","processor":"Intel i5-8400 or AMD Ryzen 5 1500X","memory":"16 GB RAM","graphics":"NVidia GTX 1070, AMD RX 590, OR Intel Arc A750 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 110 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "20 ноября 2026, 13:11"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]
+steamAppid: 489830
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/489830/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1813-the-elder-scrolls-5-skyrim-special-edition-pc.html"}]
 pcMinimum: {"os":"Windows 7/8.1/10 (64-bit Version)","processor":"Intel i5-750/AMD Phenom II X4-945","memory":"8 GB RAM","graphics":"NVIDIA GTX 470 1GB /AMD HD 7870 2GB","storage":"需要 12 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 7/8.1/10 (64-bit Version)","processor":"Intel i5-2400/AMD FX-8320","memory":"8 GB RAM","graphics":"NVIDIA GTX 780 3GB /AMD R9 290 4GB","storage":"需要 12 GB 可用空间","directx":"","notes":"","source":"steam"}

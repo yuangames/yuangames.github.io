@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-cities-skylines"
+steamAppid: 255710
 modAuthor: "马达啦~"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/19081"

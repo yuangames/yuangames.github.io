@@ -58,6 +58,7 @@ export function buildCandidateReport({
       ...entry,
       ...detail,
       game: match.slug,
+      steamAppid: match.appid || '',
       gameTitle: match.title,
       matchedBy: match.matchedBy,
       ambiguous: match.ambiguous,

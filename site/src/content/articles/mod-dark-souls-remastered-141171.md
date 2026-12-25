@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-dark-souls-remastered"
+steamAppid: 570940
 modAuthor: "梅狸猫2.5"
 sourceName: "玩家动力"
 sourceUrl: "https://www.wanjiadongli.com/mods/141171"

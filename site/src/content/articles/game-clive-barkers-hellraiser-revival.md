@@ -28,6 +28,7 @@ sourceUpdatedAt: "27 ноября 2026, 19:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 1551980
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1551980/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/50891-clive-barkers-hellraiser-revival.html"}]
 pcMinimum: {"os":"Windows 10 64-bit + (22H2 update or later)","processor":"AMD Ryzen 5 1500X, Intel Core i5-8400","memory":"8 GB RAM","graphics":"AMD Radeon RX Vega 64 8GB, NVIDIA GeForce GTX 1660","storage":"需要 80 GB 可用空间","directx":"","notes":"SSD is recommended","source":"steam"}
 pcRecommended: {"os":"Windows 10 64-bit + (22H2 update or later)","processor":"AMD Ryzen 5 5600X, Intel Core i5-12400F","memory":"16 GB RAM","graphics":"AMD Radeon RX 6600 XT, NVIDIA RTX 3060","storage":"需要 80 GB 可用空间","directx":"","notes":"SSD is recommended","source":"steam"}

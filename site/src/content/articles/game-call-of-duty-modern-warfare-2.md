@@ -28,6 +28,7 @@ sourceUpdatedAt: "7 декабря 2026, 12:46"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]
+steamAppid: 3595230
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3595230/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/2192-call-of-duty-modern-warfare-2.html"}]
 pcMinimum: {"os":"Windows® 10 64 位（最新版本）","processor":"Intel® Core™ i3-6100 / Core™ i5-2500K 或 AMD Ryzen™ 3 1200","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 960 或 AMD Radeon™ RX 470 - DirectX 12.0 兼容系统 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 125 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10 64 位（最新版本）或 Windows® 11 64 位（最新版本）","processor":"Intel® Core™ i5-6600K / Core™ i7-4770 或 AMD Ryzen™ 5 1400","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 1060 或 AMD Radeon™ RX 580 - DirectX 12.0 兼容系统 或 Intel® Arc™ A770 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 125 GB 可用空间","directx":"","notes":"","source":"steam"}

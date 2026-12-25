@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 11:55"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "角色扮演", "策略"]
+steamAppid: 1527950
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1527950/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/19149-wartales.html"}]
 pcMinimum: {"os":"Windows 7 64bit","processor":"Intel Core i5 2.5 GHz / AMD Ryzen 5","memory":"8 GB RAM","graphics":"NVidia GTX 1050 / AMD RX550 DirectX 版本: 10","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64bit","processor":"Intel Core i7 2.8 GHz / AMD Ryzen 7","memory":"16 GB RAM","graphics":"NVidia GTX 1080 / AMD RX 5600 DirectX 版本: 10","storage":"需要 30 GB 可用空间","directx":"","notes":"","source":"steam"}

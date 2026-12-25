@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 19:29"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 1217060
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1217060/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/7741-gunfire-reborn.html"}]
 pcMinimum: {"os":"Windows 7及以上","processor":"Intel Core i5-6400 / AMD FX-8320","memory":"8 GB RAM","graphics":"GTX 960 / R9 280 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i5-7500 / AMD Ryzen 5 1400","memory":"8 GB RAM","graphics":"GTX 1060 / R9 390 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 4 GB 可用空间","directx":"","notes":"","source":"steam"}

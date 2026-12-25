@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 декабря 2026, 12:23"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["模拟"]
+steamAppid: 2300320
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2300320/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/42073-farming-simulator-25.html"}]
 pcMinimum: {"os":"Windows 10 64bit","processor":"Intel Core i5-6400, AMD Ryzen 5 1400, or better","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 1050Ti, AMD Radeon RX 470 graphics card or better (min 3GB VRAM, DX12 support) DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 50 GB 可用空间 声卡: Sound card 支持 VR: N/A","directx":"","notes":"These system requirements can´t cover all possible system configurations so issues could occur that avoid or influence the functionality in some cases.","source":"steam"}
 pcRecommended: {"os":"Windows 10 64bit","processor":"Intel Core i7-10700, AMD Ryzen 7 3800X, or better","memory":"12 GB RAM","graphics":"Nvidia GeForce RTX 2070, AMD Radeon RX 5700 XT, Intel Arc A750 graphics card or better (min 8GB VRAM, DX12 support) DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 50 GB 可用空间 声卡: Sound card 支持 VR: N/A","directx":"","notes":"These system requirements can´t cover all possible system configurations so issues could occur that influence the functionality in some cases.","source":"steam"}

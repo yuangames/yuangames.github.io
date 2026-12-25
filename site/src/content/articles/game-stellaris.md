@@ -28,6 +28,7 @@ sourceUpdatedAt: "14 декабря 2026, 14:03"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["模拟", "策略"]
+steamAppid: 281990
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/281990/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1149-stellaris.html"}]
 pcMinimum: {"os":"Windows® 10 Home 64 Bit","processor":"Intel® iCore™ i3-530 or AMD® FX-6350","memory":"4 GB RAM","graphics":"Nvidia® GeForce™ GTX 460 or AMD® ATI Radeon™ HD 5870 (1GB VRAM), or AMD® Radeon™ RX Vega 11 or Intel® HD Graphics 4600 DirectX 版本: 9.0c 网络: 宽带互联网连接","storage":"需要 10 GB 可用空间 声卡: Direct X 9.0c- compatible sound card","directx":"","notes":"Controller support: 3-button mouse, keyboard and speakers. Special multiplayer requirements: Internet Connection","source":"steam"}
 pcRecommended: {"os":"Windows® 10 Home 64 Bit","processor":"Intel® iCore™ i5-3570K or AMD® Ryzen™ 5 2400G","memory":"4 GB RAM","graphics":"Nvidia® GeForce™ GTX 560 Ti (1GB VRAM) or AMD® Radeon™ R7 370 (2 GB VRAM) DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 10 GB 可用空间 声卡: DirectX 9.0c-compatible sound card","directx":"","notes":"Controller support: 3-button mouse, keyboard and speakers. Special multiplayer requirements: Internet Connection","source":"steam"}

@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "red-dead-redemption-2"
 page: 49
+game: "game-red-dead-redemption-2"
+steamAppid: 1174180
 sourceLine: "资料来源：游民星空"
 subtitle: "荒野大镖客：救赎 2"
 developer: "Rockstar Games"

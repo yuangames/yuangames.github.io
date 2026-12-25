@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 12:17"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "模拟"]
+steamAppid: 1422130
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1422130/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/11051-simrail-the-railway-simulator.html"}]
 pcMinimum: {"os":"64-bit Windows 7 Service Pack 1, Windows 8 / 8.1 or Windows 10","processor":"Intel Core i5-4690 @ 3.5 GHz or AMD Ryzen 5 1500X @ 3.7 GHz","memory":"8 GB RAM","graphics":"NVIDIA GTX 970 | AMD Radeon RX 580 DirectX 版本: 11","storage":"需要 80 GB 可用空间","directx":"","notes":"SSD drive","source":"steam"}
 pcRecommended: {"os":"64-bit Windows 7 Service Pack 1, Windows 8 / 8.1 or Windows 10","processor":"Intel Core i7-4790 @ 3.6 GHz or AMD Ryzen 7 1700 @ 3.8 GHz","memory":"16 GB RAM","graphics":"NVIDIA GTX 1060 | AMD Radeon RX 590 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 80 GB 可用空间","directx":"","notes":"SSD drive","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "15 декабря 2026, 18:15"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["模拟", "策略"]
+steamAppid: 1601580
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1601580/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/20384-frostpunk-2.html"}]
 pcMinimum: {"os":"Windows 10/11 (64-bit)","processor":"AMD Ryzen 5 1600 / Intel Core i5-8400","memory":"8 GB RAM","graphics":"AMD RX 550 4 GB VRAM / NVIDIA GTX 1050Ti 4 GB VRAM / INTEL ARC A310 4GB VRAM DirectX 版本: 12","storage":"需要 30 GB 可用空间","directx":"","notes":"SSD required.","source":"steam"}
 pcRecommended: {"os":"Windows 10/11 (64-bit)","processor":"AMD Ryzen 7 3700x / Intel Core i7-10700","memory":"16 GB RAM","graphics":"AMD RX 5700 8 GB VRAM / NVIDIA 2060 Super RTX 8 GB VRAM / INTEL ARC A770 8GB VRAM DirectX 版本: 12","storage":"需要 30 GB 可用空间","directx":"","notes":"SSD required.","source":"steam"}

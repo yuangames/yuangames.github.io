@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-terraria"
+steamAppid: 105600
 modAuthor: "Cevin2006"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/196008"

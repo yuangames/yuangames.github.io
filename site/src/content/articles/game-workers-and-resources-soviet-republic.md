@@ -28,6 +28,7 @@ sourceUpdatedAt: "5 декабря 2026, 16:48"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟", "策略"]
+steamAppid: 784150
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/784150/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/3232-workers-and-resources-soviet-republic.html"}]
 pcMinimum: {"os":"Windows® 10 (64-bit)","processor":"Intel® Pentium® G3250 (dual-core) / AMD® FX-Series™ FX-9590 (quad-core)","memory":"6 GB RAM","graphics":"NVIDIA® GeForce® GTX 650 (2 GB) / AMD® Radeon™ HD 7770 (2 GB) DirectX 版本: 11","storage":"需要 9 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows® 10 (64-bit)","processor":"Intel® Core™ i3-4160 (dual-core) / AMD® Ryzen™ 3 2200G (quad-core)","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 760 (2 GB) / AMD® Radeon™ HD 7870 (2 GB) DirectX 版本: 12","storage":"需要 9 GB 可用空间","directx":"","notes":"","source":"steam"}

@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
+game: "game-stalker-2-heart-of-chornobyl"
+steamAppid: 1643320
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/s-t-a-l-k-e-r-2-heart-of-chornobyl-trainer/"

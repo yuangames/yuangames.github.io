@@ -28,6 +28,7 @@ sourceUpdatedAt: "30 января 2025, 17:55"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "角色扮演"]
+steamAppid: 22380
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/22380/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6938-fallout-new-vegas.html"}]
 sourceUrl: "https://byrutgame.org/6938-fallout-new-vegas.html"
 tags: ["动作", "角色扮演", "游戏库", "3A 候选"]

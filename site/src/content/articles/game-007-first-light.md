@@ -28,6 +28,7 @@ sourceUpdatedAt: "11 декабря 2026, 20:34"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]
+steamAppid: 3768760
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3768760/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/47282-007-first-light.html"}]
 pcMinimum: {"os":"MICROSOFT WINDOWS 10/11, 64-BIT","processor":"INTEL CORE i5 9500, AMD RYZEN 5 3500","memory":"16 GB RAM","graphics":"NVIDIA GFORCE GTX 1660, AMD RX 5700, INTEL DISCRETE GPU EQUIVALENT","storage":"需要 80 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}
 pcRecommended: {"os":"MICROSOFT WINDOWS 10/11, 64-BIT","processor":"INTEL CORE i5 13500, AMD RYZEN 5 7600","memory":"16 GB RAM","graphics":"NVIDIA GEFORCE RTX 3060 TI, AMD RX 6700 XT, INTEL DISCRETE GPU EQUIVALENT","storage":"需要 80 GB 可用空间","directx":"","notes":"SSD required","source":"steam"}

@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-left-4-dead-2"
+steamAppid: 550
 modAuthor: "小宇怀旧mod"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/261212"

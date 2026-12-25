@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-factorio"
+steamAppid: 427520
 modAuthor: "不完美的紫色"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/217524"

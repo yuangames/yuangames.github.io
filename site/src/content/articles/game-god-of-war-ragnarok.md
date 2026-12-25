@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 августа 2025, 11:48"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "角色扮演"]
+steamAppid: 2322010
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/2322010/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/25524-god-of-war-ragnarok-pc.html"}]
 pcMinimum: {"os":"Windows 10 20H1","processor":"Intel i5-4670k or AMD Ryzen 3 1200","memory":"8 GB RAM","graphics":"NVIDIA GTX 1060 (6GB) or AMD RX 5500 XT (8GB) or Intel Arc A750 DirectX 版本: 12","storage":"需要 190 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 20H1","processor":"Intel i5-8600 or AMD Ryzen 5 3600","memory":"16 GB RAM","graphics":"NVIDIA RTX 2060 Super or AMD RX 5700 or Intel Arc A770 DirectX 版本: 12","storage":"需要 190 GB 可用空间","directx":"","notes":"","source":"steam"}

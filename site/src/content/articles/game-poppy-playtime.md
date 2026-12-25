@@ -28,6 +28,7 @@ sourceUpdatedAt: "22 июля 2026, 16:50"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]
+steamAppid: 1721470
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1721470/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/21520-poppy-playtime.html"}]
 pcMinimum: {"os":"Windows 10","processor":"Intel Core i5","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 1060 / Radeon RX 580","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"Intel Core i5","memory":"8 GB RAM","graphics":"Nvidia GeForce GTX 1060 / Radeon RX 580","storage":"需要 20 GB 可用空间","directx":"","notes":"","source":"steam"}

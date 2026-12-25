@@ -28,6 +28,7 @@ sourceUpdatedAt: "17 декабря 2026, 14:38"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险", "独立", "角色扮演"]
+steamAppid: 1335830
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1335830/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/19148-lens-island.html"}]
 pcMinimum: {"os":"Windows 7 or higher (64-bit)","processor":"2.4 Ghz Dual Core CPU","memory":"8 GB RAM","graphics":"2 GB Dedicated Memory DirectX 版本: 11","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit)","processor":"2.8 Ghz QuadCore CPU or faster","memory":"16 GB RAM","graphics":"4+ GB Dedicated Memory DirectX 版本: 11","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}

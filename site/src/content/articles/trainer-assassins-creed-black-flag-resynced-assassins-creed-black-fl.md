@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Assassin’s Creed Black Flag Resynced"
+game: "game-assassins-creed-black-flag-resynced"
+steamAppid: 3751950
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/assassins-creed-black-flag-resynced-trainer/"

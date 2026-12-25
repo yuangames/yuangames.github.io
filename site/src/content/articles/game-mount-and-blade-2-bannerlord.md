@@ -28,6 +28,7 @@ sourceUpdatedAt: "12 ноября 2026, 12:59"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立", "角色扮演", "模拟", "策略"]
+steamAppid: 261550
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/261550/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/6157-mount-and-blade-2-bannerlord.html"}]
 pcMinimum: {"os":"Windows 7 (64-bit only)","processor":"Intel® Core™ i3-8100 / AMD Ryzen™ 3 1200","memory":"6 GB RAM","graphics":"Intel® UHD Graphics 630 / NVIDIA® GeForce® GTX 660 2GB / AMD Radeon™ HD 7850 2GB","storage":"需要 60 GB 可用空间","directx":"","notes":"集成显卡额外需要 2 GB 系统内存。以上仅为估算配置，可能会在游戏正式推出时发生变化。","source":"steam"}
 pcRecommended: {"os":"Windows 10 (64-bit only)","processor":"Intel® Core™ i5-9600K / AMD Ryzen™ 5 3600X","memory":"8 GB RAM","graphics":"NVIDIA® GeForce® GTX 1060 3GB / AMD Radeon™ RX 580","storage":"需要 60 GB 可用空间","directx":"","notes":"以上仅为估算配置，可能会在游戏正式推出时发生变化。","source":"steam"}

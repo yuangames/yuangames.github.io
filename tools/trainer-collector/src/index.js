@@ -63,7 +63,7 @@ async function collectCandidates(pages) {
   return candidates;
 }
 
-const buildTrainer = (detail, cover, gameSlug = '') => {
+const buildTrainer = (detail, cover, gameSlug = '', steamAppid = '') => {
   const downloadLinks = [trainerDownloadLink({ url: detail.url })].filter(Boolean);
   return {
     title: `${detail.gameName} 修改器`,
@@ -76,6 +76,7 @@ const buildTrainer = (detail, cover, gameSlug = '') => {
     }),
     gameName: detail.gameName,
     gameSlug,
+    steamAppid: /^\d+$/.test(String(steamAppid)) ? String(steamAppid) : '',
     modAuthor: detail.author || 'FLiNG',
     sourceName: 'FLiNG Trainer',
     sourceUrl: detail.url,
@@ -96,7 +97,11 @@ async function main() {
     return;
   }
   const state = await loadState();
-  const gameContext = await loadGameContext(config.paths.gameListFile, config.paths.publishedStateFile);
+  const gameContext = await loadGameContext(
+    config.paths.gameListFile,
+    config.paths.publishedStateFile,
+    config.paths.articles,
+  );
   const pages = args.pages || config.listPages;
   const limit = args.limit || config.limit;
   const candidates = await collectCandidates(pages);
@@ -121,10 +126,12 @@ async function main() {
       report.skipped.push({ sourceId: candidate.sourceId, reasons: ['missing:fields'] });
       continue;
     }
+    const matched = resolveGameSlug({ gameName: detail.gameName }, gameContext);
     const trainer = buildTrainer(
       detail,
       detail.cover || candidate.cover,
-      resolveGameSlug({ gameName: detail.gameName }, gameContext)?.slug ?? '',
+      matched?.slug ?? '',
+      matched?.appid ?? '',
     );
     const reasons = trainerQualityReasons(trainer);
     if (reasons.length > 0) {
@@ -182,10 +189,12 @@ async function main() {
       continue;
     }
     if (!detail.title || !detail.gameName || !detail.publishedAt) continue;
+    const matched = resolveGameSlug({ gameName: detail.gameName }, gameContext);
     const trainer = buildTrainer(
       detail,
       detail.cover || candidate.cover,
-      resolveGameSlug({ gameName: detail.gameName }, gameContext)?.slug ?? '',
+      matched?.slug ?? '',
+      matched?.appid ?? '',
     );
     const reasons = trainerQualityReasons(trainer);
     if (reasons.length > 0) continue;

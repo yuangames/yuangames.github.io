@@ -28,6 +28,7 @@ sourceUpdatedAt: "24 декабря 2026, 13:14"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "策略"]
+steamAppid: 1391530
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1391530/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/21972-mud-and-blood.html"}]
 pcMinimum: {"os":"Windows 7","processor":"i5 series or equivalent","memory":"1 GB RAM","graphics":"700 GeForce series or equivalent DirectX 版本: 10","storage":"需要 1 GB 可用空间 声卡: any","directx":"","notes":"16:9 required for full screen","source":"steam"}
 pcRecommended: {"os":"win10","processor":"i7 series or equivalent","memory":"2 GB RAM","graphics":"900/10x Geforce series DirectX 版本: 10","storage":"需要 1 GB 可用空间 声卡: any","directx":"","notes":"1080p, 16:9 recommended","source":"steam"}

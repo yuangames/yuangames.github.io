@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-kingdom-come-deliverance-2"
+steamAppid: 1771300
 modAuthor: "小l枫"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/256687"

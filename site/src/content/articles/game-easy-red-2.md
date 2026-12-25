@@ -28,6 +28,7 @@ sourceUpdatedAt: "21 декабря 2026, 13:47"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "独立", "模拟", "策略"]
+steamAppid: 1324780
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1324780/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/14392-easy-red-2.html"}]
 pcMinimum: {"os":"Windows 7 64bit","processor":"Intel Celeron G530 / AMD Athlon II X2 250","memory":"1500 MB RAM","graphics":"NVIDIA GeForce GT710 / AMD Radeon R5 240","storage":"需要 10 GB 可用空间","directx":"","notes":"1 GB of VRAM required","source":"steam"}
 pcRecommended: {"os":"Windows 10 64bit","processor":"Intel Core i3-2100","memory":"4 GB RAM","graphics":"NVDIA GeForce GTX 750 Ti / AMD Radeon R7 360","storage":"需要 10 GB 可用空间","directx":"","notes":"2 GB of VRAM required","source":"steam"}

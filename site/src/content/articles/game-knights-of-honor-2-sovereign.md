@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 11:55"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟", "策略"]
+steamAppid: 736820
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/736820/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/15988-knights-of-honor-2-sovereign.html"}]
 pcMinimum: {"os":"Windows 10/11","processor":"AMD FX-8350 or Intel Core i5-2500K","memory":"8 GB RAM","graphics":"Radeon HD 7870 / GeForce GTX 750-Ti DirectX 版本: 11","storage":"需要 14 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system.","source":"steam"}
 pcRecommended: {"os":"Windows 10/11","processor":"AMD Ryzen 3 3100 or Intel Core i5-6600k","memory":"16 GB RAM","graphics":"Radeon RX 580 / GeForce GTX 1660 DirectX 版本: 11","storage":"需要 14 GB 可用空间","directx":"","notes":"Requires a 64-bit processor and operating system. Solid State Drive (SSD) recommended.","source":"steam"}

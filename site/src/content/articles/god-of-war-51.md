@@ -13,6 +13,8 @@ format: "report"
 featured: false
 series: "god-of-war"
 page: 51
+game: "game-god-of-war-2022"
+steamAppid: 1593500
 sourceLine: "资料来源：游民星空"
 subtitle: "战神 (2018)"
 developer: "Santa Monica Studio"

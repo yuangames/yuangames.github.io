@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-palworld"
+steamAppid: 1623730
 modAuthor: "TomADiana"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/262006"

@@ -28,6 +28,7 @@ sourceUpdatedAt: "16 декабря 2026, 11:56"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "休闲", "独立", "角色扮演", "模拟", "策略"]
+steamAppid: 1158160
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1158160/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/16514-coral-island.html"}]
 pcMinimum: {"os":"Windows 10 64 bit","processor":"Intel i3 Processor","memory":"6 GB RAM","graphics":"Nvidia GeForce GTX 660 2GB DirectX 版本: 10","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10 64 bit","processor":"Intel i7 Processor/Ryzen 1700+","memory":"16 GB RAM","graphics":"Nvidia GeForce GTX960+ DirectX 版本: 10","storage":"需要 8 GB 可用空间","directx":"","notes":"","source":"steam"}

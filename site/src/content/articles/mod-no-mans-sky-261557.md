@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-no-mans-sky"
+steamAppid: 275850
 modAuthor: "Ethreon and Babscoole and EMPTYd and KuroPeach"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/261557"

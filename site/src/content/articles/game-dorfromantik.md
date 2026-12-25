@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 декабря 2026, 14:35"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["休闲", "独立", "模拟", "策略"]
+steamAppid: 1455840
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/1455840/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/14470-dorfromantik.html"}]
 pcMinimum: {"os":"Windows 7","processor":"2 GHz Dual Core (Intel / AMD)","memory":"3 GB RAM","graphics":"Nvidia GT550M | AMD Radeon R7/HD 5650 | Intel HD 520","storage":"需要 650 MB 可用空间 声卡: 用你的想像力自带音效吧 :)","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Windows 10","processor":"2.5 GHz Dual Core (Intel / AMD)","memory":"4 GB RAM","graphics":"Nvidia GT740M | AMD Radeon R8 | Intel HD 630","storage":"需要 650 MB 可用空间 声卡: 有就好:)。","directx":"","notes":"","source":"steam"}

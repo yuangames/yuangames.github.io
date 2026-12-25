@@ -28,6 +28,7 @@ sourceUpdatedAt: "19 октября 2026, 16:54"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "休闲", "独立", "模拟"]
+steamAppid: 4001890
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/4001890/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/56937-how-to-fish.html"}]
 pcMinimum: {"os":"Windows 10+","processor":"Intel Core i5-5257U, AMD Ryzen 3 1200 or equivalent","memory":"8 GB RAM","graphics":"GeForce GTX 1050, AMD RX 460 or equivalent 网络: 宽带互联网连接","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/56937-how-to-fish.html"

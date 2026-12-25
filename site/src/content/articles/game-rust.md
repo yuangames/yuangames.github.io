@@ -28,6 +28,7 @@ sourceUpdatedAt: "4 декабря 2026, 12:36"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险", "独立", "大型多人在线", "角色扮演"]
+steamAppid: 252490
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/252490/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1600-rust.html"}]
 pcMinimum: {"os":"Windows 11 64bit","processor":"AMD Ryzen 5 1400 or Intel Core i5-6600","memory":"12 GB RAM","graphics":"AMD Radeon RX 470, NVIDIA GeForce GTX 1060, Intel® Arc™ A580 DirectX 版本: 11 网络: 宽带互联网连接","storage":"需要 45 GB 可用空间","directx":"","notes":"SSD is highly recommended or expect longer than average load times.","source":"steam"}
 pcRecommended: {"os":"Windows 11 64bit","processor":"AMD Ryzen 7 3700X or Intel® Core i7-6700K","memory":"16 GB RAM","graphics":"AMD Radeon RX 6600XT, NVIDIA GeForce RTX 3060, Intel Arc B580 DirectX 版本: 12 网络: 宽带互联网连接","storage":"需要 45 GB 可用空间","directx":"","notes":"SSD Required","source":"steam"}

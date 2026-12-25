@@ -12,6 +12,7 @@ heroFocus: 'center'
 format: 'brief'
 featured: false
 game: "game-red-dead-redemption"
+steamAppid: 2668510
 modAuthor: "JnopiMercury"
 sourceName: "3DM MOD站"
 sourceUrl: "https://mod.3dmgame.com/mod/220988"

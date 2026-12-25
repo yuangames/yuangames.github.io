@@ -28,6 +28,7 @@ sourceUpdatedAt: "29 ноября 2026, 20:08"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "模拟", "策略"]
+steamAppid: 569480
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/569480/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/1545-kingdoms-and-castles.html"}]
 pcMinimum: {"os":"Microsoft Windows XP/Vista/7/8/8.1 (64-bit)","processor":"Intel Core 2 Duo, 2.0GHz or AMD Athlon 64 X2 6400+, 2.5GHz","memory":"4 GB RAM","graphics":"nVIDIA GeForce GTX 260 256mb or ATI Radeon HD 5670 256mb or Intel HD Graphics 4600 DirectX 版本: 11","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}
 pcRecommended: {"os":"Microsoft Windows XP/Vista/7/8/8.1 (64-bit)","processor":"Intel Core i5-3470, 2.7GHz or AMD FX-6300, 3.2Ghz","memory":"4 GB RAM","graphics":"nVIDIA GeForce GTX 660, 1gb or AMD Radeon HD 7870, 1gb","storage":"需要 1 GB 可用空间","directx":"","notes":"","source":"steam"}

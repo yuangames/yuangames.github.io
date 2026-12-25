@@ -255,3 +255,26 @@ test('回补请求间隔带随机抖动，避免固定节奏被限流', async ()
   assert.ok(waits.every((ms) => ms >= 1000 && ms <= 1300), JSON.stringify(waits));
   assert.ok(waits.includes(1150), JSON.stringify(waits));
 });
+test('反馈 appid 不在映射时按 appid 直查 Steam 并补入主映射', async () => {
+  const saved = {};
+  const report = await updateMapping({
+    mapping: emptyList(),
+    comingSoon: emptyList(),
+    nameTable: { pending: {} },
+    today: '2026-11-30',
+    sleep: noSleep,
+    fetchText: async () => '<html/>',
+    fetchDetails: async (_appid, language) => detail({ name: language === 'schinese' ? '赛博朋克 2077' : 'Cyberpunk 2077' }),
+    steamCollector: emptySteam,
+    gamerskyCollector: emptyGamersky,
+    feedbackAppid: '1091500',
+    saveMain: async (data) => { saved.main = data; },
+    saveSoon: async () => {},
+  });
+  assert.equal(report.ok, true);
+  assert.equal(report.feedbackAdded, 1);
+  assert.equal(saved.main.games.length, 1);
+  assert.equal(saved.main.games[0].appid, '1091500');
+  assert.equal(saved.main.games[0].nameCn, '赛博朋克 2077');
+  assert.equal(saved.main.games[0].nameEn, 'Cyberpunk 2077');
+});

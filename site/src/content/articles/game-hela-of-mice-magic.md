@@ -28,6 +28,7 @@ sourceUpdatedAt: "13 декабря 2026, 12:49"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立"]
+steamAppid: 3161310
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3161310/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/55441-hela-of-mice-magic.html"}]
 pcMinimum: {"os":"Windows 10 x64","processor":"Intel® Core i5-8600K / AMD Ryzen 5 2600","memory":"16 GB RAM","graphics":"NVIDIA® GeForce® GTX 1060 6 GB / AMD Radeon RX 580 8GB","storage":"需要 15 GB 可用空间","directx":"","notes":"Split-screen: Low graphics preset 1080p @ 30 fps","source":"steam"}
 pcRecommended: {"os":"Windows 11 x64","processor":"Intel® Core i7-12700K / AMD Ryzen 7 7800X3D","memory":"16 GB RAM","graphics":"Nvidia GeForce RTX 3070 / AMD Radeon RX 6700 XT","storage":"需要 15 GB 可用空间","directx":"","notes":"Single player: High graphics preset 1440p @ 40 fps, Split-screen: High graphics preset 1440p @ 30 fps","source":"steam"}

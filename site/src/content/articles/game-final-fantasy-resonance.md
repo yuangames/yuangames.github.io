@@ -28,6 +28,7 @@ sourceUpdatedAt: "9 декабря 2026, 19:48"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]
+steamAppid: 3259780
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/3259780/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/57040-final-fantasy-resonance.html"}]
 pcMinimum: {"os":"Windows® 11","processor":"AMD Ryzen™ 3 2300X / Intel® Core™ i3-8100","memory":"8 GB RAM","graphics":"AMD Radeon™ RX 6400 / Intel® Arc™ A580 / NVIDIA® GeForce® GTX 1650 DirectX 版本: 12","storage":"需要 15 GB 可用空间","directx":"","notes":"Display Resolution / Framerate：1920 × 1080 @ 30 FPS, Graphics Preset \"Low\"","source":"steam"}
 pcRecommended: {"os":"Windows® 11","processor":"AMD Ryzen™ 5 2500X / Intel® Core™ i3-8100","memory":"8 GB RAM","graphics":"AMD Radeon™ RX 5500 XT / Intel® Arc™ A580 / NVIDIA® GeForce® GTX 1650 DirectX 版本: 12","storage":"需要 15 GB 可用空间","directx":"","notes":"Display Resolution / Framerate：1920×1080 @ 60 FPS, Graphics Preset \"Highest\"","source":"steam"}

@@ -28,6 +28,7 @@ sourceUpdatedAt: "2 августа 2022, 00:58"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["策略"]
+steamAppid: 15170
 storeLinks: [{"label":"Steam 商店页","href":"https://store.steampowered.com/app/15170/?l=schinese"},{"label":"源站页面","href":"https://byrutgame.org/4094-heroes-of-might-and-magic-5.html"}]
 pcMinimum: {"os":"Windows® 2000/XP (only)","processor":"Pentium® 4 or AMD Athlon™ 1.5 GHz (Pentium® 4 2.4 GHz recommended)","memory":"512 MB (1 GB recommended)","graphics":"DirectX® 9 compliant w/ 64MB RAM (128 MB recommended) (see supported list*) DirectX Version: DirectX® 9 or higher Sound: DirectX® 9 compliant","storage":"2+ GB Multiplay: Broadband internet connection *Supported Video Cards at Time of Release: NVIDIA GeForce 4 / FX / 6 / 7 families (GeForce 4 MX NOT supported), ATI Radeon 8500 / 9000 / X families, Matrox Parhelia Laptop versions of these cards may work but are NOT supported. Originally released for Windows 7, the game can be played on Windows 10 and Windows 11 OS","directx":"","notes":"","source":"steam"}
 sourceUrl: "https://byrutgame.org/4094-heroes-of-might-and-magic-5.html"
