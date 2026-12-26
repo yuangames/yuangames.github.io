@@ -1,16 +1,16 @@
 ---
-title: "零西弗特"
+title: "零西沃特"
 subtitle: "ZERO Sievert"
 deck: "CABO Studio 开发、Modern Wolf 发行，2024 年 10 月 23 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-19'
-contentUpdatedAt: '2026-12-26'
+contentUpdatedAt: '2026-12-27'
 hero: '../../assets/games/game-zero-sievert/cover.webp'
-heroAlt: "零西弗特（ZERO Sievert）官方封面图"
+heroAlt: "零西沃特（ZERO Sievert）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-zero-sievert/logo.webp","screenshots":["../../assets/games/game-zero-sievert/shot-1.webp","../../assets/games/game-zero-sievert/shot-2.webp","../../assets/games/game-zero-sievert/shot-3.webp","../../assets/games/game-zero-sievert/shot-4.webp"],"logoAlt":"零西弗特（ZERO Sievert）游戏 Logo","screenshotAlts":["零西弗特（ZERO Sievert）游戏截图 1","零西弗特（ZERO Sievert）游戏截图 2","零西弗特（ZERO Sievert）游戏截图 3","零西弗特（ZERO Sievert）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-zero-sievert/logo.webp","screenshots":["../../assets/games/game-zero-sievert/shot-1.webp","../../assets/games/game-zero-sievert/shot-2.webp","../../assets/games/game-zero-sievert/shot-3.webp","../../assets/games/game-zero-sievert/shot-4.webp"],"logoAlt":"零西沃特（ZERO Sievert）游戏 Logo","screenshotAlts":["零西沃特（ZERO Sievert）游戏截图 1","零西沃特（ZERO Sievert）游戏截图 2","零西沃特（ZERO Sievert）游戏截图 3","零西沃特（ZERO Sievert）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,11 +20,11 @@ publisher: "Modern Wolf"
 publisherSource: "steam"
 releaseDate: '2024-10-23'
 criticRating: 81
-steamRating: 71
-steamReviewCount: 2012
+steamRating: 70.9
+steamReviewCount: 2016
 languages: {"interface":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语","繁体中文"],"interfaceSource":"steam","audio":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语","繁体中文"],"audioSource":"steam","subtitles":["英语","德语","西班牙语 - 西班牙","日语","韩语","葡萄牙语 - 巴西","简体中文","西班牙语 - 拉丁美洲","法语","意大利语","波兰语","俄语","土耳其语","繁体中文"],"subtitlesSource":"steam"}
-version: "v 1.5.2 Build 27578822 [Новая версия]"
-sourceUpdatedAt: "25 декабря 2026, 18:18"
+version: "v 1.5.2 Build 27653889 [Новая версия]"
+sourceUpdatedAt: "26 декабря 2026, 19:47"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]

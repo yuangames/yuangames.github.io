@@ -1,16 +1,16 @@
 ---
-title: "警察杂种"
+title: "混蛋警察"
 subtitle: "COP BASTARD"
 deck: "targim. 开发、Retrovibe 发行，2026 年 10 月 29 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-26'
-contentUpdatedAt: '2026-12-26'
+contentUpdatedAt: '2026-12-27'
 hero: '../../assets/games/game-cop-bastard/cover.webp'
-heroAlt: "警察杂种（COP BASTARD）官方封面图"
+heroAlt: "混蛋警察（COP BASTARD）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-cop-bastard/logo.webp","screenshots":["../../assets/games/game-cop-bastard/shot-1.webp","../../assets/games/game-cop-bastard/shot-2.webp","../../assets/games/game-cop-bastard/shot-3.webp","../../assets/games/game-cop-bastard/shot-4.webp"],"logoAlt":"警察杂种（COP BASTARD）游戏 Logo","screenshotAlts":["警察杂种（COP BASTARD）游戏截图 1","警察杂种（COP BASTARD）游戏截图 2","警察杂种（COP BASTARD）游戏截图 3","警察杂种（COP BASTARD）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-cop-bastard/logo.webp","screenshots":["../../assets/games/game-cop-bastard/shot-1.webp","../../assets/games/game-cop-bastard/shot-2.webp","../../assets/games/game-cop-bastard/shot-3.webp","../../assets/games/game-cop-bastard/shot-4.webp"],"logoAlt":"混蛋警察（COP BASTARD）游戏 Logo","screenshotAlts":["混蛋警察（COP BASTARD）游戏截图 1","混蛋警察（COP BASTARD）游戏截图 2","混蛋警察（COP BASTARD）游戏截图 3","混蛋警察（COP BASTARD）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,11 +20,11 @@ publisher: "Retrovibe"
 publisherSource: "steam"
 releaseDate: '2026-10-29'
 criticRating: null
-steamRating: 92.8
-steamReviewCount: 750
+steamRating: 92.9
+steamReviewCount: 757
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","葡萄牙语 - 巴西","俄语","日语","韩语","波兰语","土耳其语","简体中文"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","葡萄牙语 - 巴西","俄语","日语","韩语","波兰语","土耳其语","简体中文"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","葡萄牙语 - 巴西","俄语","日语","韩语","波兰语","土耳其语","简体中文"],"subtitlesSource":"steam"}
 version: "v 1.00d3 Build 27669142 [Новая версия]"
-sourceUpdatedAt: "25 декабря 2026, 18:15"
+sourceUpdatedAt: "26 декабря 2026, 14:42"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "独立"]

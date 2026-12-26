@@ -1,16 +1,16 @@
 ---
-title: "战锤40K：格拉迪厄斯 - 战争遗物"
+title: "战锤40K：星际战士2"
 subtitle: "Warhammer 40,000: Gladius - Relics of War"
 deck: "Proxy Studios 开发、Slitherine Ltd. 发行，2018 年 7 月 12 日 发售的策略作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-16'
-contentUpdatedAt: '2026-12-16'
+contentUpdatedAt: '2026-12-27'
 hero: '../../assets/games/game-warhammer-40-000-gladius-relics-of-war/cover.webp'
-heroAlt: "战锤40K：格拉迪厄斯 - 战争遗物（Warhammer 40,000: Gladius - Relics of War）官方封面图"
+heroAlt: "战锤40K：星际战士2（Warhammer 40,000: Gladius - Relics of War）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-warhammer-40-000-gladius-relics-of-war/logo.webp","screenshots":["../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-1.webp","../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-2.webp","../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-3.webp","../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-4.webp"],"logoAlt":"战锤40K：格拉迪厄斯 - 战争遗物（Warhammer 40,000: Gladius - Relics of War）游戏 Logo","screenshotAlts":["战锤40K：格拉迪厄斯 - 战争遗物（Warhammer 40,000: Gladius - Relics of War）游戏截图 1","战锤40K：格拉迪厄斯 - 战争遗物（Warhammer 40,000: Gladius - Relics of War）游戏截图 2","战锤40K：格拉迪厄斯 - 战争遗物（Warhammer 40,000: Gladius - Relics of War）游戏截图 3","战锤40K：格拉迪厄斯 - 战争遗物（Warhammer 40,000: Gladius - Relics of War）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-warhammer-40-000-gladius-relics-of-war/logo.webp","screenshots":["../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-1.webp","../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-2.webp","../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-3.webp","../../assets/games/game-warhammer-40-000-gladius-relics-of-war/shot-4.webp"],"logoAlt":"战锤40K：星际战士2（Warhammer 40,000: Gladius - Relics of War）游戏 Logo","screenshotAlts":["战锤40K：星际战士2（Warhammer 40,000: Gladius - Relics of War）游戏截图 1","战锤40K：星际战士2（Warhammer 40,000: Gladius - Relics of War）游戏截图 2","战锤40K：星际战士2（Warhammer 40,000: Gladius - Relics of War）游戏截图 3","战锤40K：星际战士2（Warhammer 40,000: Gladius - Relics of War）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,11 +20,11 @@ publisher: "Slitherine Ltd."
 publisherSource: "steam"
 releaseDate: '2018-07-12'
 criticRating: 71
-steamRating: 82.7
-steamReviewCount: 718
+steamRating: 82.8
+steamReviewCount: 719
 languages: {"interface":["英语","德语","西班牙语 - 西班牙","俄语","简体中文","法语"],"interfaceSource":"steam","audio":["英语","德语","西班牙语 - 西班牙","俄语","简体中文","法语"],"audioSource":"steam","subtitles":["英语","德语","西班牙语 - 西班牙","俄语","简体中文","法语"],"subtitlesSource":"steam"}
-version: "v 1.19.01a + DLC - Complete Edition [Новая версия]"
-sourceUpdatedAt: "15 декабря 2026, 13:14"
+version: "v 1.19.03 + DLC - Complete Edition [Новая версия]"
+sourceUpdatedAt: "26 декабря 2026, 19:42"
 isConfirmed3A: false
 platforms: ["PC", "Linux"]
 genres: ["策略"]

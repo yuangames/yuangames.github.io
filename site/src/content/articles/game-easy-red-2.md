@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-22'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2026-12-27'
 hero: '../../assets/games/game-easy-red-2/cover.webp'
 heroAlt: "易红2（Easy Red 2）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Corvostudio di Amadei Marco"
 publisherSource: "steam"
 releaseDate: '2022-01-06'
 criticRating: null
-steamRating: 90.8
-steamReviewCount: 5189
+steamRating: 90.7
+steamReviewCount: 5223
 languages: {"interface":["英语","意大利语","法语","德语","西班牙语 - 西班牙","简体中文","俄语","西班牙语 - 拉丁美洲","阿拉伯语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","波兰语","土耳其语","日语","乌克兰语"],"interfaceSource":"steam","audio":["英语","意大利语","法语","德语","西班牙语 - 西班牙","简体中文","俄语","西班牙语 - 拉丁美洲","阿拉伯语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","波兰语","土耳其语","日语","乌克兰语"],"audioSource":"steam","subtitles":["英语","意大利语","法语","德语","西班牙语 - 西班牙","简体中文","俄语","西班牙语 - 拉丁美洲","阿拉伯语","葡萄牙语 - 葡萄牙","葡萄牙语 - 巴西","波兰语","土耳其语","日语","乌克兰语"],"subtitlesSource":"steam"}
-version: "v 2.1.2 Build 27471949 [Новая версия]"
-sourceUpdatedAt: "21 декабря 2026, 13:47"
+version: "v 2.1.2 Build 27471949 + DLC [Новая версия]"
+sourceUpdatedAt: "26 декабря 2026, 17:24"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作", "独立", "模拟", "策略"]

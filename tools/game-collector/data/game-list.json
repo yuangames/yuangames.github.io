@@ -1,6 +1,6 @@
 {
   "comment": "游戏基础映射：appid 为主键，Steam 官方为主源，游民星空补充中文名",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "games": [
     {
       "appid": "219990",
@@ -11054,6 +11054,70 @@
       "updatedAt": "2026-12-07"
     },
     {
+      "appid": "2520770",
+      "nameEn": "骑士派对",
+      "nameCn": "骑士派对",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 47,
+          "description": "局域网玩家对战"
+        },
+        {
+          "id": 37,
+          "description": "同屏/分屏玩家对战"
+        },
+        {
+          "id": 24,
+          "description": "同屏/分屏"
+        },
+        {
+          "id": 35,
+          "description": "应用内购买"
+        },
+        {
+          "id": 17,
+          "description": "包含关卡编辑器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "2533700",
       "nameEn": "Love, in Debt!?",
       "nameCn": "欠债与恋爱相连",
@@ -13780,6 +13844,119 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-08"
+    },
+    {
+      "appid": "2769870",
+      "nameEn": "Pinch N Roll",
+      "nameCn": "Pinch N Roll",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 37,
+          "description": "同屏/分屏玩家对战"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 39,
+          "description": "同屏/分屏合作"
+        },
+        {
+          "id": 24,
+          "description": "同屏/分屏"
+        },
+        {
+          "id": 27,
+          "description": "跨平台多人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 15,
+          "description": "统计数据"
+        },
+        {
+          "id": 41,
+          "description": "在手机上远程畅玩"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "2781120",
@@ -16913,6 +17090,63 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "appid": "2955170",
+      "nameEn": "Bird Hunt: Idle Rampage",
+      "nameCn": "Bird Hunt: Idle Rampage",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 15,
+          "description": "统计数据"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "2958830",
       "nameEn": "Blink and Die Replay",
       "nameCn": "Blink and Die Replay",
@@ -17697,6 +17931,73 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-10"
+    },
+    {
+      "appid": "3018000",
+      "nameEn": "Zynpo Chess",
+      "nameCn": "Zynpo Chess",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "策略",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "3019020",
@@ -19195,6 +19496,56 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-11"
+    },
+    {
+      "appid": "3102530",
+      "nameEn": "Boarberry Farm",
+      "nameCn": "Boarberry Farm",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 39,
+          "description": "同屏/分屏合作"
+        },
+        {
+          "id": 24,
+          "description": "同屏/分屏"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "3103870",
@@ -29515,6 +29866,98 @@
       "gamerskyUrl": "https://www.gamersky.com/z/dragon-quest-monsters-the-withered-world/",
       "delisted": false,
       "updatedAt": "2026-12-13"
+    },
+    {
+      "appid": "3686020",
+      "nameEn": "Cozy Trails",
+      "nameCn": "Cozy Trails",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 65,
+          "description": "字幕选项"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "3691230",
@@ -41015,6 +41458,75 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-12"
+    },
+    {
+      "appid": "4074240",
+      "nameEn": "Combo Smith",
+      "nameCn": "Combo Smith",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "动作",
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 70,
+          "description": "环绕声"
+        },
+        {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": false,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "4075190",
@@ -53753,6 +54265,39 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-08"
+    },
+    {
+      "appid": "4337870",
+      "nameEn": "FOED - Fantasy Of Everlasting Dream",
+      "nameCn": "FOED - Fantasy Of Everlasting Dream",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "4340180",
@@ -78449,6 +78994,40 @@
       "updatedAt": "2026-12-08"
     },
     {
+      "appid": "4740410",
+      "nameEn": "A Game About Clicking A Rock",
+      "nameCn": "A Game About Clicking A Rock",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "4741510",
       "nameEn": "DANJIRI RAMPAGE",
       "nameCn": "地车狂飙",
@@ -80862,6 +81441,63 @@
       "updatedAt": "2026-12-13"
     },
     {
+      "appid": "4775510",
+      "nameEn": "Phemx",
+      "nameCn": "Phemx",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "4775820",
       "nameEn": "Clock-out Denied",
       "nameCn": "Clock-out Denied",
@@ -82501,6 +83137,87 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-07"
+    },
+    {
+      "appid": "4797000",
+      "nameEn": "UberLoop",
+      "nameCn": "UberLoop",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 77,
+          "description": "可以仅用触控"
+        },
+        {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "4799050",
@@ -87422,6 +88139,36 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "appid": "4849700",
+      "nameEn": "Game Studio Clicker",
+      "nameCn": "Game Studio Clicker",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "4849900",
@@ -110003,6 +110750,69 @@
       "updatedAt": "2026-12-16"
     },
     {
+      "appid": "5043970",
+      "nameEn": "Splitbeat",
+      "nameCn": "Splitbeat",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 60,
+          "description": "推荐使用手柄"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5044050",
       "nameEn": "ONSIGHT",
       "nameCn": "ONSIGHT",
@@ -113840,6 +114650,44 @@
       "updatedAt": "2026-12-19"
     },
     {
+      "appid": "5066730",
+      "nameEn": "Look Again",
+      "nameCn": "Look Again",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5067510",
       "nameEn": "Shiver Slopes",
       "nameCn": "Shiver Slopes",
@@ -114409,6 +115257,41 @@
       "updatedAt": "2026-12-15"
     },
     {
+      "appid": "5070490",
+      "nameEn": "PhD Simulator",
+      "nameCn": "读博模拟器",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "角色扮演",
+        "模拟",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5070720",
       "nameEn": "SaboTour",
       "nameCn": "SaboTour",
@@ -114572,6 +115455,77 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-11"
+    },
+    {
+      "appid": "5070900",
+      "nameEn": "Geo Book",
+      "nameCn": "Geo Book",
+      "releaseDate": "2026-12-24",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 35,
+          "description": "应用内购买"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5070980",
@@ -129106,6 +130060,50 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-20"
+    },
+    {
+      "appid": "5163770",
+      "nameEn": "Sponge Bridges",
+      "nameCn": "海绵桥",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演",
+        "模拟",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5163890",
@@ -146465,6 +147463,65 @@
       "updatedAt": "2026-12-12"
     },
     {
+      "appid": "5278520",
+      "nameEn": "ARUFA - The Blade of Fate",
+      "nameCn": "ARUFA - The Blade of Fate",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 37,
+          "description": "同屏/分屏玩家对战"
+        },
+        {
+          "id": 24,
+          "description": "同屏/分屏"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 60,
+          "description": "推荐使用手柄"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 44,
+          "description": "远程同乐"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5278530",
       "nameEn": "Rosalia: Match-3 Puzzle",
       "nameCn": "Rosalia: Match-3 Puzzle",
@@ -150663,6 +151720,62 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-10"
+    },
+    {
+      "appid": "5309380",
+      "nameEn": "Hidden Front",
+      "nameCn": "Hidden Front",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立",
+        "大型多人在线",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5309470",
@@ -155901,6 +157014,127 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-20"
+    },
+    {
+      "appid": "5342180",
+      "nameEn": "Shovel That Snow: Nordic Cleaner",
+      "nameCn": "Shovel That Snow: Nordic Cleaner",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 13,
+          "description": "支持字幕"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 82,
+          "description": "#category_contrast_controls"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 71,
+          "description": "朗读游戏菜单"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 55,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 56,
+          "description": "DUALSHOCK 控制器支持"
+        },
+        {
+          "id": 57,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 58,
+          "description": "DualSense 控制器支持"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 65,
+          "description": "字幕选项"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 43,
+          "description": "在电视上远程畅玩"
+        },
+        {
+          "id": 44,
+          "description": "远程同乐"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5342560",
@@ -173770,6 +175004,79 @@
       "updatedAt": "2026-12-14"
     },
     {
+      "appid": "5425890",
+      "nameEn": "Air-Ground Operations",
+      "nameCn": "Air-Ground Operations",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立",
+        "模拟",
+        "策略",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 82,
+          "description": "#category_contrast_controls"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 17,
+          "description": "包含关卡编辑器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5426280",
       "nameEn": "CatSitter - Remastered",
       "nameCn": "CatSitter - Remastered",
@@ -174388,6 +175695,59 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-09"
+    },
+    {
+      "appid": "5428300",
+      "nameEn": "MOI",
+      "nameCn": "MOI",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "genres": [
+        "冒险",
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5428330",
@@ -177127,6 +178487,40 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-24"
+    },
+    {
+      "appid": "5440150",
+      "nameEn": "時渡りの論破屋 ～江戸城無血開城を死守せよ！～",
+      "nameCn": "時渡りの論破屋 ～江戸城無血開城を死守せよ！～",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "冒险"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5440240",
@@ -216589,6 +217983,67 @@
       "updatedAt": "2026-12-25"
     },
     {
+      "appid": "5554130",
+      "nameEn": "TACTICTOE",
+      "nameCn": "TACTICTOE",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "策略",
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 37,
+          "description": "同屏/分屏玩家对战"
+        },
+        {
+          "id": 24,
+          "description": "同屏/分屏"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 44,
+          "description": "远程同乐"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5554860",
       "nameEn": "Seoul Zombie City",
       "nameCn": "首尔丧尸城",
@@ -230536,6 +231991,70 @@
       "updatedAt": "2026-12-09"
     },
     {
+      "appid": "5582350",
+      "nameEn": "ALDERIC",
+      "nameCn": "ALDERIC",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "独立",
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5582380",
       "nameEn": "Dread Arcana",
       "nameCn": "Dread Arcana",
@@ -234215,6 +235734,60 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-18"
+    },
+    {
+      "appid": "5589210",
+      "nameEn": "Nonogram Kingdom",
+      "nameCn": "数织王国",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 77,
+          "description": "可以仅用触控"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5589330",
@@ -263411,6 +264984,59 @@
       "updatedAt": "2026-12-20"
     },
     {
+      "appid": "5657910",
+      "nameEn": "Celestial Peak",
+      "nameCn": "Celestial Peak",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "大型多人在线",
+        "角色扮演",
+        "免费开玩",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 20,
+          "description": "大型多人在线"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": false,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5658460",
       "nameEn": "Not Sunk Yet!",
       "nameCn": "Not Sunk Yet!",
@@ -268350,6 +269976,33 @@
       "updatedAt": "2026-12-24"
     },
     {
+      "appid": "5673770",
+      "nameEn": "Bloom Match",
+      "nameCn": "Bloom Match 花开连连",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5673950",
       "nameEn": "Ho Ho Oh No!",
       "nameCn": "Ho Ho Oh No!",
@@ -269395,6 +271048,91 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-21"
+    },
+    {
+      "appid": "5678270",
+      "nameEn": "PacketFord: Datacenter & Hacking Sim",
+      "nameCn": "PacketFord: Datacenter & Hacking Sim",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立",
+        "模拟",
+        "策略",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 13,
+          "description": "支持字幕"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5678440",
@@ -270967,6 +272705,56 @@
       "updatedAt": "2026-12-22"
     },
     {
+      "appid": "5687620",
+      "nameEn": "CampingSim",
+      "nameCn": "CampingSim",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 48,
+          "description": "局域网合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5687670",
       "nameEn": "Bailey The Bounty Hunter",
       "nameCn": "Bailey The Bounty Hunter",
@@ -271202,6 +272990,59 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-21"
+    },
+    {
+      "appid": "5690190",
+      "nameEn": "Druidholm",
+      "nameCn": "Druidholm",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "冒险",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "appid": "5690530",
+      "nameEn": "Jiggliest Jelly",
+      "nameCn": "Jiggliest Jelly",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5690770",
@@ -271916,6 +273757,41 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-24"
+    },
+    {
+      "appid": "5697060",
+      "nameEn": "Life of Dotheg",
+      "nameCn": "Life of Dotheg",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "独立"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5699710",
@@ -273295,6 +275171,36 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "appid": "5716280",
+      "nameEn": "STONESTACK: SKYSPLIT",
+      "nameCn": "垒石破穹",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "冒险",
+        "独立",
+        "角色扮演"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5717110",
       "nameEn": "DELO №17",
       "nameCn": "DELO №17",
@@ -273606,6 +275512,67 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-22"
+    },
+    {
+      "appid": "5733110",
+      "nameEn": "Knallbunt – Comic Arena Shooter",
+      "nameCn": "Knallbunt – Comic Arena Shooter",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "独立",
+        "免费开玩",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 49,
+          "description": "玩家对战"
+        },
+        {
+          "id": 36,
+          "description": "线上玩家对战"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 44,
+          "description": "远程同乐"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5733130",
@@ -274158,6 +276125,63 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-24"
+    },
+    {
+      "appid": "5737190",
+      "nameEn": "MOTHERSHIP Defence",
+      "nameCn": "母舰防卫",
+      "nameCnSource": "steam",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5737280",
@@ -274990,6 +277014,52 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "appid": "5763410",
+      "nameEn": "RaidCats: Your Cat for Your Stream",
+      "nameCn": "RaidCats: Your Cat for Your Stream",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "免费开玩"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 35,
+          "description": "应用内购买"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 15,
+          "description": "统计数据"
+        },
+        {
+          "id": 25,
+          "description": "Steam 排行榜"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5764730",
       "nameEn": "Cold Shoulder",
       "nameCn": "Cold Shoulder",
@@ -275575,6 +277645,34 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "appid": "5769580",
+      "nameEn": "Warshells",
+      "nameCn": "Warshells",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "动作",
+        "独立",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5769960",
       "nameEn": "Desktop Ranch",
       "nameCn": "桌面牧场",
@@ -276142,6 +278240,138 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "appid": "5772680",
+      "nameEn": "Diecast Collector: Tidy Up",
+      "nameCn": "Diecast Collector: Tidy Up",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "appid": "5772870",
+      "nameEn": "Pocket Lives",
+      "nameCn": "Pocket Lives",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 30,
+          "description": "Steam 创意工坊"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 66,
+          "description": "可选颜色"
+        },
+        {
+          "id": 82,
+          "description": "#category_contrast_controls"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 78,
+          "description": "可调整难度"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 69,
+          "description": "立体声"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5772990",
@@ -276841,6 +279071,36 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "appid": "5779120",
+      "nameEn": "Wanna Be Rich?",
+      "nameCn": "Wanna Be Rich?",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟",
+        "策略",
+        "抢先体验"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5779910",
       "nameEn": "Larp It",
       "nameCn": "Larp It",
@@ -277246,6 +279506,33 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "appid": "5786040",
+      "nameEn": "Pencilman Legend",
+      "nameCn": "Pencilman Legend",
+      "releaseDate": "2026-12-25",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "genres": [
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5786110",
       "nameEn": "GAMBLE RPG",
       "nameCn": "GAMBLE RPG",
@@ -277436,6 +279723,65 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "appid": "5789790",
+      "nameEn": "The Rite of Quellath",
+      "nameCn": "The Rite of Quellath",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "独立",
+        "策略"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 28,
+          "description": "完全支持控制器"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 75,
+          "description": "可以仅用键盘"
+        },
+        {
+          "id": 76,
+          "description": "可以仅用鼠标"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "appid": "5790540",
       "nameEn": "Museum Curator",
       "nameCn": "Museum Curator",
@@ -277486,6 +279832,95 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "appid": "5792360",
+      "nameEn": "Don't Lowball My Art",
+      "nameCn": "Don't Lowball My Art",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "appid": "5793640",
+      "nameEn": "Trust Me, I'm a Builder",
+      "nameCn": "Trust Me, I'm a Builder",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "genres": [
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 1,
+          "description": "多人"
+        },
+        {
+          "id": 9,
+          "description": "合作"
+        },
+        {
+          "id": 38,
+          "description": "在线合作"
+        },
+        {
+          "id": 48,
+          "description": "局域网合作"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 18,
+          "description": "部分支持控制器"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     },
     {
       "appid": "5794720",
@@ -277962,6 +280397,66 @@
       "gamerskyUrl": "",
       "delisted": false,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "appid": "5823570",
+      "nameEn": "Survival Tidy Up",
+      "nameCn": "Survival Tidy Up",
+      "releaseDate": "2026-12-26",
+      "platforms": [
+        "Windows"
+      ],
+      "genres": [
+        "休闲",
+        "独立",
+        "模拟"
+      ],
+      "categories": [
+        {
+          "id": 2,
+          "description": "单人"
+        },
+        {
+          "id": 22,
+          "description": "Steam 成就"
+        },
+        {
+          "id": 64,
+          "description": "可调整文字大小"
+        },
+        {
+          "id": 67,
+          "description": "视角舒适度"
+        },
+        {
+          "id": 68,
+          "description": "自定义音量控制"
+        },
+        {
+          "id": 80,
+          "description": "#category_playable_at_your_own_pace"
+        },
+        {
+          "id": 74,
+          "description": "无需应对快速反应事件"
+        },
+        {
+          "id": 79,
+          "description": "随时保存"
+        },
+        {
+          "id": 23,
+          "description": "Steam 云"
+        },
+        {
+          "id": 62,
+          "description": "家庭共享"
+        }
+      ],
+      "singlePlayer": true,
+      "gamerskyUrl": "",
+      "delisted": false,
+      "updatedAt": "2026-12-27"
     }
   ]
 }

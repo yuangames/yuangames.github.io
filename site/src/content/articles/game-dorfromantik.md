@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-20'
-contentUpdatedAt: '2026-12-20'
+contentUpdatedAt: '2026-12-27'
 hero: '../../assets/games/game-dorfromantik/cover.webp'
 heroAlt: "多尔弗曼蒂克（Dorfromantik）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -24,7 +24,7 @@ steamRating: 95.6
 steamReviewCount: 1724
 languages: {"interface":["英语","德语","法语","意大利语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","波兰语","瑞典语","西班牙语 - 西班牙","土耳其语","阿拉伯语","荷兰语","匈牙利语","日语","挪威语","葡萄牙语 - 葡萄牙","乌克兰语","韩语","捷克语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","德语","法语","意大利语","葡萄牙语 - 巴西","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","波兰语","瑞典语","西班牙语 - 西班牙","土耳其语","阿拉伯语","荷兰语","匈牙利语","日语","挪威语","葡萄牙语 - 葡萄牙","乌克兰语","韩语","捷克语"],"subtitlesSource":"steam"}
 version: "v 1.2.4.0 [Новая версия]"
-sourceUpdatedAt: "19 декабря 2026, 14:35"
+sourceUpdatedAt: "26 декабря 2026, 14:13"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["休闲", "独立", "模拟", "策略"]

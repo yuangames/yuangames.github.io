@@ -1,16 +1,16 @@
 ---
-title: "奇异领域"
+title: "奇界"
 subtitle: "Odd Realm"
 deck: "Unknown Origin Games Inc 开发、Unknown Origin Games Inc 发行，2024 年 8 月 16 日 发售的独立作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-25'
-contentUpdatedAt: '2026-12-25'
+contentUpdatedAt: '2026-12-27'
 hero: '../../assets/games/game-odd-realm/cover.webp'
-heroAlt: "奇异领域（Odd Realm）官方封面图"
+heroAlt: "奇界（Odd Realm）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-odd-realm/logo.webp","screenshots":["../../assets/games/game-odd-realm/shot-1.webp","../../assets/games/game-odd-realm/shot-2.webp","../../assets/games/game-odd-realm/shot-3.webp","../../assets/games/game-odd-realm/shot-4.webp"],"logoAlt":"奇异领域（Odd Realm）游戏 Logo","screenshotAlts":["奇异领域（Odd Realm）游戏截图 1","奇异领域（Odd Realm）游戏截图 2","奇异领域（Odd Realm）游戏截图 3","奇异领域（Odd Realm）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-odd-realm/logo.webp","screenshots":["../../assets/games/game-odd-realm/shot-1.webp","../../assets/games/game-odd-realm/shot-2.webp","../../assets/games/game-odd-realm/shot-3.webp","../../assets/games/game-odd-realm/shot-4.webp"],"logoAlt":"奇界（Odd Realm）游戏 Logo","screenshotAlts":["奇界（Odd Realm）游戏截图 1","奇界（Odd Realm）游戏截图 2","奇界（Odd Realm）游戏截图 3","奇界（Odd Realm）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2024-08-16'
 criticRating: null
 steamRating: 84.3
-steamReviewCount: 975
+steamReviewCount: 976
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文"],"subtitlesSource":"steam"}
 version: "v Build 27514279 [Новая версия]"
-sourceUpdatedAt: "24 декабря 2026, 19:26"
+sourceUpdatedAt: "25 декабря 2026, 19:37"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "模拟", "策略"]

@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-26'
-contentUpdatedAt: '2026-12-26'
+contentUpdatedAt: '2026-12-27'
 hero: '../../assets/games/game-the-binding-of-isaac-rebirth/cover.webp'
 heroAlt: "以撒的结合：重生（The Binding of Isaac: Rebirth）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2014-11-04'
 criticRating: null
 steamRating: 94.4
-steamReviewCount: 55193
+steamReviewCount: 55226
 languages: {"interface":["英语"],"interfaceSource":"steam","audio":["英语"],"audioSource":"steam","subtitles":["英语"],"subtitlesSource":"steam"}
 version: "v 1.9.7.22 Build 27665785 [Новая версия]"
-sourceUpdatedAt: "25 декабря 2026, 12:51"
+sourceUpdatedAt: "26 декабря 2026, 14:44"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动作"]
