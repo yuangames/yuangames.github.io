@@ -20,8 +20,8 @@ publisher: "MicroProse Software"
 publisherSource: "steam"
 releaseDate: '2023-01-31'
 criticRating: null
-steamRating: 79.6
-steamReviewCount: 633
+steamRating: 79.7
+steamReviewCount: 634
 languages: {"interface":["英语","法语","德语","简体中文","西班牙语 - 西班牙","波兰语","俄语","意大利语","芬兰语","日语","韩语","葡萄牙语 - 巴西","瑞典语"],"interfaceSource":"steam","audio":["英语","法语","德语","简体中文","西班牙语 - 西班牙","波兰语","俄语","意大利语","芬兰语","日语","韩语","葡萄牙语 - 巴西","瑞典语"],"audioSource":"steam","subtitles":["英语","法语","德语","简体中文","西班牙语 - 西班牙","波兰语","俄语","意大利语","芬兰语","日语","韩语","葡萄牙语 - 巴西","瑞典语"],"subtitlesSource":"steam"}
 version: "v Build 27626460 [Новая версия]"
 sourceUpdatedAt: "24 декабря 2026, 19:37"

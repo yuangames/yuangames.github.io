@@ -1,5 +1,5 @@
 ---
-title: "Dominions 5——信仰战士"
+title: "领地5 - 信仰战士"
 subtitle: "Dominions 5 - Warriors of the Faith"
 deck: "Illwinter Game Design 开发、Illwinter Game Design 发行，2017 年 11 月 27 日 发售的独立作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-22'
 contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-dominions-5-warriors-of-the-faith/cover.webp'
-heroAlt: "Dominions 5——信仰战士（Dominions 5 - Warriors of the Faith）官方封面图"
+heroAlt: "领地5 - 信仰战士（Dominions 5 - Warriors of the Faith）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-dominions-5-warriors-of-the-faith/logo.webp","screenshots":["../../assets/games/game-dominions-5-warriors-of-the-faith/shot-1.webp","../../assets/games/game-dominions-5-warriors-of-the-faith/shot-2.webp","../../assets/games/game-dominions-5-warriors-of-the-faith/shot-3.webp","../../assets/games/game-dominions-5-warriors-of-the-faith/shot-4.webp"],"logoAlt":"Dominions 5——信仰战士（Dominions 5 - Warriors of the Faith）游戏 Logo","screenshotAlts":["Dominions 5——信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 1","Dominions 5——信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 2","Dominions 5——信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 3","Dominions 5——信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-dominions-5-warriors-of-the-faith/logo.webp","screenshots":["../../assets/games/game-dominions-5-warriors-of-the-faith/shot-1.webp","../../assets/games/game-dominions-5-warriors-of-the-faith/shot-2.webp","../../assets/games/game-dominions-5-warriors-of-the-faith/shot-3.webp","../../assets/games/game-dominions-5-warriors-of-the-faith/shot-4.webp"],"logoAlt":"领地5 - 信仰战士（Dominions 5 - Warriors of the Faith）游戏 Logo","screenshotAlts":["领地5 - 信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 1","领地5 - 信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 2","领地5 - 信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 3","领地5 - 信仰战士（Dominions 5 - Warriors of the Faith）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

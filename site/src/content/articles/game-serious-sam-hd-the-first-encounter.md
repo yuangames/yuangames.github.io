@@ -1,5 +1,5 @@
 ---
-title: "英雄萨姆高清版：第一遭遇战"
+title: "英雄萨姆高清版：第一遭遇"
 subtitle: "Serious Sam HD: The First Encounter"
 deck: "Croteam 开发、Devolver Digital 发行，2009 年 11 月 24 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-26'
 contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-serious-sam-hd-the-first-encounter/cover.webp'
-heroAlt: "英雄萨姆高清版：第一遭遇战（Serious Sam HD: The First Encounter）官方封面图"
+heroAlt: "英雄萨姆高清版：第一遭遇（Serious Sam HD: The First Encounter）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-serious-sam-hd-the-first-encounter/logo.webp","screenshots":["../../assets/games/game-serious-sam-hd-the-first-encounter/shot-1.webp","../../assets/games/game-serious-sam-hd-the-first-encounter/shot-2.webp","../../assets/games/game-serious-sam-hd-the-first-encounter/shot-3.webp","../../assets/games/game-serious-sam-hd-the-first-encounter/shot-4.webp"],"logoAlt":"英雄萨姆高清版：第一遭遇战（Serious Sam HD: The First Encounter）游戏 Logo","screenshotAlts":["英雄萨姆高清版：第一遭遇战（Serious Sam HD: The First Encounter）游戏截图 1","英雄萨姆高清版：第一遭遇战（Serious Sam HD: The First Encounter）游戏截图 2","英雄萨姆高清版：第一遭遇战（Serious Sam HD: The First Encounter）游戏截图 3","英雄萨姆高清版：第一遭遇战（Serious Sam HD: The First Encounter）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-serious-sam-hd-the-first-encounter/logo.webp","screenshots":["../../assets/games/game-serious-sam-hd-the-first-encounter/shot-1.webp","../../assets/games/game-serious-sam-hd-the-first-encounter/shot-2.webp","../../assets/games/game-serious-sam-hd-the-first-encounter/shot-3.webp","../../assets/games/game-serious-sam-hd-the-first-encounter/shot-4.webp"],"logoAlt":"英雄萨姆高清版：第一遭遇（Serious Sam HD: The First Encounter）游戏 Logo","screenshotAlts":["英雄萨姆高清版：第一遭遇（Serious Sam HD: The First Encounter）游戏截图 1","英雄萨姆高清版：第一遭遇（Serious Sam HD: The First Encounter）游戏截图 2","英雄萨姆高清版：第一遭遇（Serious Sam HD: The First Encounter）游戏截图 3","英雄萨姆高清版：第一遭遇（Serious Sam HD: The First Encounter）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2009-11-24'
 criticRating: 68
 steamRating: 92.9
-steamReviewCount: 7529
+steamReviewCount: 7531
 languages: {"interface":["英语","法语","德语","意大利语","西班牙语 - 西班牙","俄语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","意大利语","西班牙语 - 西班牙","俄语"],"subtitlesSource":"steam"}
 version: "v Build 582898 [Новая версия]"
 sourceUpdatedAt: "25 декабря 2026, 17:15"

@@ -1,5 +1,5 @@
 ---
-title: "Fireworks Mania - 爆炸模拟器"
+title: "烟花狂热 - 爆炸模拟器"
 subtitle: "Fireworks Mania - An Explosive Simulator"
 deck: "Laumania ApS 开发、Laumania ApS 发行，2020 年 12 月 17 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-25'
 contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-fireworks-mania-an-explosive-simulator/cover.webp'
-heroAlt: "Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）官方封面图"
+heroAlt: "烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-fireworks-mania-an-explosive-simulator/logo.webp","screenshots":["../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-1.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-2.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-3.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-4.webp"],"logoAlt":"Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏 Logo","screenshotAlts":["Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 1","Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 2","Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 3","Fireworks Mania - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-fireworks-mania-an-explosive-simulator/logo.webp","screenshots":["../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-1.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-2.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-3.webp","../../assets/games/game-fireworks-mania-an-explosive-simulator/shot-4.webp"],"logoAlt":"烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏 Logo","screenshotAlts":["烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 1","烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 2","烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 3","烟花狂热 - 爆炸模拟器（Fireworks Mania - An Explosive Simulator）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

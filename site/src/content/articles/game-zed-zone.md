@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2026-11-05'
 criticRating: null
 steamRating: 82.4
-steamReviewCount: 3458
+steamReviewCount: 3459
 languages: {"interface":["英语","简体中文","法语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","西班牙语 - 拉丁美洲"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","简体中文","法语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","西班牙语 - 拉丁美洲"],"subtitlesSource":"steam"}
 version: "v 1.1.3 [Новая версия]"
 sourceUpdatedAt: "25 декабря 2026, 17:46"

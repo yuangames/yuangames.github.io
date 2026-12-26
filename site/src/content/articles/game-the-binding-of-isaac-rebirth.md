@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2014-11-04'
 criticRating: null
 steamRating: 94.4
-steamReviewCount: 55180
+steamReviewCount: 55193
 languages: {"interface":["英语"],"interfaceSource":"steam","audio":["英语"],"audioSource":"steam","subtitles":["英语"],"subtitlesSource":"steam"}
 version: "v 1.9.7.22 Build 27665785 [Новая версия]"
 sourceUpdatedAt: "25 декабря 2026, 12:51"

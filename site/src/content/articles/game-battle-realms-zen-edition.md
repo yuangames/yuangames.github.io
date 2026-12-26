@@ -1,5 +1,5 @@
 ---
-title: "战鼓轰轰：禅意版"
+title: "战团：禅意版"
 subtitle: "Battle Realms: Zen Edition"
 deck: "Ed Del Castillo 开发、Ed Del Castillo 发行，2025 年 1 月 27 日 发售的动作作品。"
 desk: 'games'
@@ -8,9 +8,9 @@ byline: ['yuangames-games']
 date: '2026-12-26'
 contentUpdatedAt: '2026-12-26'
 hero: '../../assets/games/game-battle-realms-zen-edition/cover.webp'
-heroAlt: "战鼓轰轰：禅意版（Battle Realms: Zen Edition）官方封面图"
+heroAlt: "战团：禅意版（Battle Realms: Zen Edition）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-battle-realms-zen-edition/logo.webp","screenshots":["../../assets/games/game-battle-realms-zen-edition/shot-1.webp","../../assets/games/game-battle-realms-zen-edition/shot-2.webp","../../assets/games/game-battle-realms-zen-edition/shot-3.webp","../../assets/games/game-battle-realms-zen-edition/shot-4.webp"],"logoAlt":"战鼓轰轰：禅意版（Battle Realms: Zen Edition）游戏 Logo","screenshotAlts":["战鼓轰轰：禅意版（Battle Realms: Zen Edition）游戏截图 1","战鼓轰轰：禅意版（Battle Realms: Zen Edition）游戏截图 2","战鼓轰轰：禅意版（Battle Realms: Zen Edition）游戏截图 3","战鼓轰轰：禅意版（Battle Realms: Zen Edition）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-battle-realms-zen-edition/logo.webp","screenshots":["../../assets/games/game-battle-realms-zen-edition/shot-1.webp","../../assets/games/game-battle-realms-zen-edition/shot-2.webp","../../assets/games/game-battle-realms-zen-edition/shot-3.webp","../../assets/games/game-battle-realms-zen-edition/shot-4.webp"],"logoAlt":"战团：禅意版（Battle Realms: Zen Edition）游戏 Logo","screenshotAlts":["战团：禅意版（Battle Realms: Zen Edition）游戏截图 1","战团：禅意版（Battle Realms: Zen Edition）游戏截图 2","战团：禅意版（Battle Realms: Zen Edition）游戏截图 3","战团：禅意版（Battle Realms: Zen Edition）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2013-10-17'
 criticRating: null
 steamRating: 88.6
-steamReviewCount: 3826
+steamReviewCount: 3829
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙"],"subtitlesSource":"steam"}
 version: "v 2.1 [Новая версия]"
 sourceUpdatedAt: "25 декабря 2026, 17:29"
