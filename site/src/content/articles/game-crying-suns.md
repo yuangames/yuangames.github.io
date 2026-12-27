@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-27'
-contentUpdatedAt: '2026-12-27'
+contentUpdatedAt: '2026-12-28'
 hero: '../../assets/games/game-crying-suns/cover.webp'
 heroAlt: "哭泣的太阳（Crying Suns）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -24,7 +24,7 @@ steamRating: 87.2
 steamReviewCount: 454
 languages: {"interface":["英语","法语","德语","简体中文","俄语","西班牙语 - 西班牙","日语","波兰语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","简体中文","俄语","西班牙语 - 西班牙","日语","波兰语"],"subtitlesSource":"steam"}
 version: "v 3.0.6 - Deluxe Edition [Новая версия]"
-sourceUpdatedAt: "26 декабря 2026, 19:48"
+sourceUpdatedAt: "27 декабря 2026, 13:58"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["独立", "策略"]

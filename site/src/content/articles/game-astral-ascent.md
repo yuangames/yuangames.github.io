@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-27'
-contentUpdatedAt: '2026-12-27'
+contentUpdatedAt: '2026-12-28'
 hero: '../../assets/games/game-astral-ascent/cover.webp'
 heroAlt: "星界战士（Astral Ascent）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,8 +20,8 @@ publisher: "Hibernian Workshop"
 publisherSource: "steam"
 releaseDate: '2023-11-14'
 criticRating: 86
-steamRating: 93.6
-steamReviewCount: 2634
+steamRating: 93.5
+steamReviewCount: 2635
 languages: {"interface":["英语","法语","简体中文","繁体中文","韩语","俄语","日语","葡萄牙语 - 巴西","西班牙语 - 西班牙"],"interfaceSource":"steam","audio":["英语","法语","简体中文","繁体中文","韩语","俄语","日语","葡萄牙语 - 巴西","西班牙语 - 西班牙"],"audioSource":"steam","subtitles":["英语","法语","简体中文","繁体中文","韩语","俄语","日语","葡萄牙语 - 巴西","西班牙语 - 西班牙"],"subtitlesSource":"steam"}
 version: "v 2.8.0 Build 27475314 [Новая версия]"
 sourceUpdatedAt: "26 декабря 2026, 17:27"

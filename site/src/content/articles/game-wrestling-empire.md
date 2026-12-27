@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-27'
-contentUpdatedAt: '2026-12-27'
+contentUpdatedAt: '2026-12-28'
 hero: '../../assets/games/game-wrestling-empire/cover.webp'
 heroAlt: "摔跤帝国（Wrestling Empire）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2021-07-02'
 criticRating: null
 steamRating: 94.4
-steamReviewCount: 3095
+steamReviewCount: 3097
 languages: {"interface":["英语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语"],"subtitlesSource":"steam"}
 version: "v Build 26073516 [Новая версия]"
 sourceUpdatedAt: "26 декабря 2026, 17:17"

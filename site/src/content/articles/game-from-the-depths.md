@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-27'
-contentUpdatedAt: '2026-12-27'
+contentUpdatedAt: '2026-12-28'
 hero: '../../assets/games/game-from-the-depths/cover.webp'
 heroAlt: "来自深处（From the Depths）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2020-11-06'
 criticRating: null
 steamRating: 89.7
-steamReviewCount: 11226
+steamReviewCount: 11228
 languages: {"interface":["英语","简体中文","俄语","日语","韩语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","西班牙语 - 拉丁美洲","瑞典语"],"interfaceSource":"steam","audio":["英语","简体中文","俄语","日语","韩语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","西班牙语 - 拉丁美洲","瑞典语"],"audioSource":"steam","subtitles":["英语","简体中文","俄语","日语","韩语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","西班牙语 - 拉丁美洲","瑞典语"],"subtitlesSource":"steam"}
 version: "v Build 27632415 [Новая версия]"
 sourceUpdatedAt: "26 декабря 2026, 17:24"

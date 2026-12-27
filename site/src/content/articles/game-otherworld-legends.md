@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-27'
-contentUpdatedAt: '2026-12-27'
+contentUpdatedAt: '2026-12-28'
 hero: '../../assets/games/game-otherworld-legends/cover.webp'
 heroAlt: "战魂铭人（Otherworld Legends）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,8 +20,8 @@ publisher: "ChillyRoom"
 publisherSource: "steam"
 releaseDate: '2024-10-30'
 criticRating: null
-steamRating: 67.7
-steamReviewCount: 1781
+steamRating: 67.6
+steamReviewCount: 1783
 languages: {"interface":["英语","法语","德语","日语","泰语","简体中文","繁体中文","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲","越南语","韩语","俄语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","日语","泰语","简体中文","繁体中文","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲","越南语","韩语","俄语"],"subtitlesSource":"steam"}
 version: "v 3.9.0 [Новая версия]"
 sourceUpdatedAt: "26 декабря 2026, 17:23"
