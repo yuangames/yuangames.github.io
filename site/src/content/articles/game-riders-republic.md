@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-16'
-contentUpdatedAt: '2026-12-16'
+contentUpdatedAt: '2026-12-29'
 hero: '../../assets/games/game-riders-republic/cover.webp'
 heroAlt: "极限国度（Riders Republic）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Ubisoft Entertainment"
 publisherSource: "steam"
 releaseDate: '2023-06-08'
 criticRating: null
-steamRating: 78.5
-steamReviewCount: 16352
+steamRating: 78.4
+steamReviewCount: 16531
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","简体中文","繁体中文","韩语","日语","葡萄牙语 - 巴西"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","简体中文","繁体中文","韩语","日语","葡萄牙语 - 巴西"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","简体中文","繁体中文","韩语","日语","葡萄牙语 - 巴西"],"subtitlesSource":"steam"}
 version: "v 1.34.0 Build 26715251 [Новая версия]"
-sourceUpdatedAt: "15 декабря 2026, 13:14"
+sourceUpdatedAt: "28 декабря 2026, 13:37"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["大型多人在线", "体育"]

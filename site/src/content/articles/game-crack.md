@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-15'
-contentUpdatedAt: '2026-12-15'
+contentUpdatedAt: '2026-12-29'
 hero: '../../assets/games/game-crack/cover.webp'
 heroAlt: "破壳行动（CRACK）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Rafoli"
 publisherSource: "steam"
 releaseDate: '2026-10-26'
 criticRating: null
-steamRating: 93.4
-steamReviewCount: 4236
+steamRating: 93
+steamReviewCount: 4519
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语","乌克兰语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语","乌克兰语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","土耳其语","乌克兰语"],"subtitlesSource":"steam"}
-version: "v 2.0.5 Build 27035316 [Новая версия]"
-sourceUpdatedAt: "2 декабря 2026, 13:25"
+version: "v 2.0.26 Build 27626682 [Новая версия]"
+sourceUpdatedAt: "28 декабря 2026, 18:38"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["冒险", "模拟"]

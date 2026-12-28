@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-28'
-contentUpdatedAt: '2026-12-28'
+contentUpdatedAt: '2026-12-29'
 hero: '../../assets/games/game-astro-colony/cover.webp'
 heroAlt: "星际殖民地（Astro Colony）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2026-06-02'
 criticRating: null
 steamRating: 80.2
-steamReviewCount: 2523
+steamReviewCount: 2524
 languages: {"interface":["英语","法语","意大利语","德语","日语","波兰语","俄语","匈牙利语","简体中文","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","捷克语","荷兰语","土耳其语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","日语","波兰语","俄语","匈牙利语","简体中文","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","捷克语","荷兰语","土耳其语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","日语","波兰语","俄语","匈牙利语","简体中文","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","捷克语","荷兰语","土耳其语"],"subtitlesSource":"steam"}
-version: "v Build 26995037 [Новая версия]"
-sourceUpdatedAt: "27 декабря 2026, 13:57"
+version: "v Build 27697879 [Новая версия]"
+sourceUpdatedAt: "28 декабря 2026, 18:13"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "独立", "模拟", "策略"]

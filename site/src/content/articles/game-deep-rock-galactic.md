@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-19'
-contentUpdatedAt: '2026-12-19'
+contentUpdatedAt: '2026-12-29'
 hero: '../../assets/games/game-deep-rock-galactic/cover.webp'
 heroAlt: "深岩银河（Deep Rock Galactic）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2020-05-13'
 criticRating: 85
 steamRating: 93.9
-steamReviewCount: 32292
+steamReviewCount: 32315
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文","乌克兰语","意大利语","日语","韩语","土耳其语","西班牙语 - 拉丁美洲","匈牙利语","罗马尼亚语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文","乌克兰语","意大利语","日语","韩语","土耳其语","西班牙语 - 拉丁美洲","匈牙利语","罗马尼亚语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","繁体中文","乌克兰语","意大利语","日语","韩语","土耳其语","西班牙语 - 拉丁美洲","匈牙利语","罗马尼亚语"],"subtitlesSource":"steam"}
 version: "v 1.40.172636.0 + DLC - Deluxe Edition [Новая версия]"
-sourceUpdatedAt: "18 декабря 2026, 16:15"
+sourceUpdatedAt: "28 декабря 2026, 16:09"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作"]

@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-29'
 hero: '../../assets/games/game-escape-from-tarkov/cover.webp'
 heroAlt: "逃离塔科夫（Escape from Tarkov）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-escape-from-tarkov/logo.webp","screenshots":["../../assets/games/game-escape-from-tarkov/shot-1.webp","../../assets/games/game-escape-from-tarkov/shot-2.webp","../../assets/games/game-escape-from-tarkov/shot-3.webp","../../assets/games/game-escape-from-tarkov/shot-4.webp"],"logoAlt":"逃离塔科夫（Escape from Tarkov）游戏 Logo","screenshotAlts":["逃离塔科夫（Escape from Tarkov）游戏截图 1","逃离塔科夫（Escape from Tarkov）游戏截图 2","逃离塔科夫（Escape from Tarkov）游戏截图 3","逃离塔科夫（Escape from Tarkov）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -20,11 +20,11 @@ publisher: "Battlestate Games"
 publisherSource: "steam"
 releaseDate: '2025-11-15'
 criticRating: null
-steamRating: 26.4
-steamReviewCount: 14380
+steamRating: 27.2
+steamReviewCount: 14857
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","罗马尼亚语","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","土耳其语","越南语","斯洛伐克语","印度尼西亚语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","捷克语","匈牙利语","日语","韩语","波兰语","葡萄牙语 - 巴西","罗马尼亚语","俄语","简体中文","西班牙语 - 拉丁美洲","泰语","土耳其语","越南语","斯洛伐克语","印度尼西亚语"],"subtitlesSource":"steam"}
-version: "v 0.16.9.5.40743 | SPT-AKI 4.1.6 [Новая версия]"
-sourceUpdatedAt: "24 октября 2026, 15:46"
+version: "v 1.3.5.1.48982 | SP-Tushonka 5.0.1 [Новая версия]"
+sourceUpdatedAt: "28 декабря 2026, 15:22"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "大型多人在线", "角色扮演", "模拟"]

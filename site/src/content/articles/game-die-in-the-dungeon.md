@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-26'
-contentUpdatedAt: '2026-12-26'
+contentUpdatedAt: '2026-12-29'
 hero: '../../assets/games/game-die-in-the-dungeon/cover.webp'
 heroAlt: "]（在地牢环境中）（Die in the Dungeon）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -23,8 +23,8 @@ criticRating: null
 steamRating: 70.9
 steamReviewCount: 203
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","葡萄牙语 - 巴西","俄语","土耳其语","日语","波兰语","韩语","简体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","葡萄牙语 - 巴西","俄语","土耳其语","日语","波兰语","韩语","简体中文"],"subtitlesSource":"steam"}
-version: "v 5.3.0 [Новая версия]"
-sourceUpdatedAt: "25 декабря 2026, 17:46"
+version: "v 121.0f0 [Новая версия]"
+sourceUpdatedAt: "28 декабря 2026, 15:21"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["独立", "角色扮演", "策略"]
