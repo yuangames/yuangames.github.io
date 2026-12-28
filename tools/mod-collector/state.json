@@ -6507,7 +6507,7 @@
     },
     "game-fallout-4|262826": {
       "slug": "mod-fallout-4-262826",
-      "title": "FO4纹理缩放器",
+      "title": "FO4纹理缩放器（更新）",
       "modAuthor": "JohnDongSilvers",
       "sources": [
         {
@@ -6519,13 +6519,20 @@
         {
           "type": "page",
           "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_ca3da629bc527838545135a950a6d814.zip",
+          "size": "264.54KB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
           "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_044977439a154103531b15a03e0576dd.zip",
           "size": "264.40KB",
           "version": "1.1"
         }
       ],
       "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD426dbddf810410ccbca7e26856bb315e.png",
-      "hash": "c2eb1785378fea63df0aa1665787704672f3c2b52f5db0194bfe4b12f150c758",
+      "hash": "2ca6efd7e8c33fcabca4cd042b1f078996ba420e1e709a19950940e782f12984",
       "publishedAt": "2026-12-15",
       "retries": 0,
       "abandonedReason": null
@@ -7510,6 +7517,752 @@
       "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD421e1c150d180a413bcd185d43ef159c.png@webp",
       "hash": "6b4c6e4364c9167b021a9c06ea4836ba46950b6c74779ee8a773dcaf891576bc",
       "publishedAt": "2026-12-22",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-cities-skylines|263816": {
+      "slug": "mod-cities-skylines-263816",
+      "title": "天际线1-2（纯净版+部分MOD整合）",
+      "modAuthor": "网络",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263816"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/7715845_3ab781aa44af8b0c3ea8a2564e0b682e.zip",
+          "size": "359B",
+          "version": "V1.21.1-F9-v1.2.5.F1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODcd2f7107fac4ec60ab6712bc6a1c9af5.png",
+      "hash": "be82b6ac9a6c9174aa0fa60948f2888621bc52d3e8c95ad16b36d1612f7844d7",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-kingdom-come-deliverance-2|217263": {
+      "slug": "mod-kingdom-come-deliverance-2-217263",
+      "title": "天国拯救2 双语mod",
+      "modAuthor": "Hemalurgic",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/217263"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202606/_20260627011145_51917.zip",
+          "size": "13.24MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/8972085_4cffe292fe03822113ba870412396a47.zip",
+          "size": "11.06MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202607/_20260703231745_24361.zip",
+          "size": "13.59MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/8972085_23b961ae868f10f4a21e4409ef68cd8e.zip",
+          "size": "65.20MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/8972085_6b11e4cb0c67d1a5c67d1aaa17ee1690.zip",
+          "size": "26.49MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202606/_20260627011144_89413.zip",
+          "size": "13.33MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202606/_20260627011149_87426.zip",
+          "size": "17.56MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202606/_20260627011148_99089.zip",
+          "size": "17.19MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202606/_20260627011148_90058.zip",
+          "size": "17.36MB",
+          "version": "2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202606/_20260627011148_26017.zip",
+          "size": "17.26MB",
+          "version": "2.14"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_67b894aeeec0b.jpg",
+      "hash": "d2a54737428e222681c425d7b3e45e7478b2333fc42108059d791666a4bd1a72",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|262557": {
+      "slug": "mod-fallout-4-262557",
+      "title": "跟随者菜单（更新）",
+      "modAuthor": "JohnDongSilvers",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/262557"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_0c5ec1e0ceaa7bc91fa235b963815406.zip",
+          "size": "2.73MB",
+          "version": "1.29"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_0f5b52720c659f2f0e63998cd55aced2.zip",
+          "size": "2.65MB",
+          "version": "1.23"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD3072c21dbe0811709eb2eb30ec409b69.png",
+      "hash": "f7ef76106eefcf0f6a21c266200400911ce25972327e383d3ed84f68597c6c6b",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|261336": {
+      "slug": "mod-fallout-4-261336",
+      "title": "SH礼裙和高跟鞋（更新）",
+      "modAuthor": "sashaZtz",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/261336"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_927f2d5b092b4d34b818b01b276225bf.rar",
+          "size": "16.91MB",
+          "version": "2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/22944021_b9dfdcac42aeedf80c9dd91630beabd1.zip",
+          "size": "19.20MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202611/MOD3c8667bfb4f1b8e95565942cefa99872.png",
+      "hash": "19c53c4374d8f07e185c7b622865e1ac6e74be5e9618f3e511de48a14434cec2",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|214511": {
+      "slug": "mod-fallout-4-214511",
+      "title": "那些枪 - PKD 爆能枪（更新）",
+      "modAuthor": "Bwones - Doombased - Diacute",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/214511"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_f1011038fae172943f92683bc0304e93.zip",
+          "size": "61.69MB",
+          "version": "2.0"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_55a285f334c4f2ed733fb1ad194820e9.zip",
+          "size": "26.31KB",
+          "version": "2.0"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261006124856_53377.zip",
+          "size": "41.31MB",
+          "version": "1.1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261006122041_63088.zip",
+          "size": "9.74KB",
+          "version": "1.1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202604/_20260416091648_15862.zip",
+          "size": "42.06MB",
+          "version": "1.1.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202604/_20260414093348_26088.7z",
+          "size": "38.79MB",
+          "version": "1.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202604/_20260414093308_32431.zip",
+          "size": "9.63KB",
+          "version": "1.1.1"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202604/_20260414093308_11220.zip",
+          "size": "768B",
+          "version": "1.1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202410/22944021_20241025201033_74205.zip",
+          "size": "71.46MB",
+          "version": "1.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODca4f62ab51c6373d8ed44cb4b0f4d64b.png",
+      "hash": "ffc52b449f6e546403d4f4d8737b21c9652c4037c452506d476d7d9a1bda55f3",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|259342": {
+      "slug": "mod-fallout-4-259342",
+      "title": "Once Human发型包（更新）",
+      "modAuthor": "wertylom",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/259342"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_d16198738429dd1ca459a1341dc1eea8.rar",
+          "size": "158.53MB",
+          "version": "2.0"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/22944021_d6b8333edbe28e1f588efe31762fc749.rar",
+          "size": "5.09MB",
+          "version": "1.04b"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/22944021_b9ca667ea9b863f73d6e8a4f5cc3802c.rar",
+          "size": "382.88KB",
+          "version": "1.04b"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261006100448_49468.rar",
+          "size": "90.65MB",
+          "version": "1.04b"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202609/_20260930084456_20964.rar",
+          "size": "72.84MB",
+          "version": "1.03"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6abc5af77feb0.png",
+      "hash": "587e48ef5cd766229f639ade962604298a1210758053efb71e7f01abfeb7e490",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|259850": {
+      "slug": "mod-fallout-4-259850",
+      "title": "沉浸式身体（更新）",
+      "modAuthor": "MasterShrew",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/259850"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_eb41de0c9496facff3acb959378d4948.zip",
+          "size": "10.06MB",
+          "version": "1.8"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/22944021_9b4809aea069a13d76e0d93a4508a8d9.zip",
+          "size": "789.61KB",
+          "version": "1.5"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/22944021_2b3c8ed3d395c24b2e518e551b7e26ad.zip",
+          "size": "781.99KB",
+          "version": "1.2"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/22944021_03b165173f571e08b0263b2dced583f3.zip",
+          "size": "777.45KB",
+          "version": "1.1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202610/MOD63943387745f72f941bca2987fbca54d.png",
+      "hash": "5e4a496df0a6e2228f9eb7b738958c73bbcf525f9ccee4feff4a00508c0d5669",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-fallout-4|259511": {
+      "slug": "mod-fallout-4-259511",
+      "title": "Anatomy Engine - 身体物理（OCBPC继任者）- 更新",
+      "modAuthor": "DuduPhudu",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/259511"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/22944021_4959c98b1f1e4ce3679dccdad6f9ef6d.7z",
+          "size": "1.02MB",
+          "version": "1.2.43"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202611/22944021_7ab5bb2734f48f50d368ac447762fc7b.7z",
+          "size": "988.49KB",
+          "version": "1.2.30"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/22944021_ebfb5cad42e745b356c825d935ae363e.7z",
+          "size": "984.77KB",
+          "version": "1.2.29"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/22944021_7aa89fb2c2c60c427b6cc3d141db0452.7z",
+          "size": "928.27KB",
+          "version": "1.2.28"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261015111405_21422.7z",
+          "size": "913.78KB",
+          "version": "1.2.25"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261013100246_63110.7z",
+          "size": "912.78KB",
+          "version": "1.2.24"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261009122405_85666.7z",
+          "size": "901.32KB",
+          "version": "1.2.14"
+        },
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202610/_20261008111859_76740.7z",
+          "size": "897.80KB",
+          "version": "1.2.13"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/croppedImg_6ac7094e98f38.png",
+      "hash": "a8b29dde93b40738f18f03ea5764b806fbeeaf36777d3af72eea77cf1da65452",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263574": {
+      "slug": "mod-stellar-blade-263574",
+      "title": "Jiggle菜单",
+      "modAuthor": "Acutecorn",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263574"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_53cdcc94a5099b75686e8d50de8bdf27.zip",
+          "size": "561.98KB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODdc06b1572db1254d4d3ba1e164ffb8e5.png",
+      "hash": "9cb5aeba219d9f2795a0fb98942ae662680365bf2d154bad30cdff4e840104ea",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263573": {
+      "slug": "mod-stellar-blade-263573",
+      "title": "YoRHa制服1和服风格",
+      "modAuthor": "eidos081",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263573"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_dea2954566af86892cb97fcdd84537d1.7z",
+          "size": "18.18MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MOD1dbe5d4ac826c5a5b3679b4288e621f3.png",
+      "hash": "7414fda398477432c55bdca3e1c0533d3f66fb20480eca1e403abdbce15744cc",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263572": {
+      "slug": "mod-stellar-blade-263572",
+      "title": "Reverse Bunny-黑色和红色的耳朵套装（CNS）",
+      "modAuthor": "kkhaike",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263572"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/13452881_7e8fb659e02d49cea8f0aa1fa7a6d77f.zip",
+          "size": "95.02MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODb4ee7befaf36cf6894999af4011f7a19.png",
+      "hash": "703ed620f25438c25c6d09814be977d632214efde4f30acb0592fd2b65f2c9c5",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263555": {
+      "slug": "mod-stellar-blade-263555",
+      "title": "剑星MOD整合包（包含1.5纯净）",
+      "modAuthor": "N网整合",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263555"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/7715845_2080c2aa7e2abfe51e6745eaf1cf48b2.zip",
+          "size": "412B",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODf55a50aa6c705c9f24b3f41575d64656.png",
+      "hash": "3681e7dd6834e249db4d201a8a3330b00bdc38c6e70175cf5b14b09c6fc4c2c8",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-stellar-blade|263536": {
+      "slug": "mod-stellar-blade-263536",
+      "title": "月光祈祷-CNS",
+      "modAuthor": "gutris1",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263536"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "netdisk",
+          "label": "网盘下载",
+          "url": "https://www.nexusmods.com/stellarblade/mods/4411?tab=files&file_id=19457",
+          "size": "240MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODa0e644e19f847f082b5863e0a08bc1de.png",
+      "hash": "b79aab7d23461d5f113f3364f93d461312231671b16b0d29ce3aeb51d76f699b",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263583": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263583",
+      "title": "【转载】巫师3：狂猎 终极快速旅行",
+      "modAuthor": "MrCementKnight",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263583"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "(Remastered) Ultimate Fast Travel.7z",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_85300e7b3e24e84250576879145bdb35.7z",
+          "size": "0.54MB",
+          "version": "1.0.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9bcL2I59XhcvQoa9hUsvS7A1",
+          "code": "qw8u",
+          "size": "0.54MB",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "",
+      "hash": "e5aeaa3f104d119485c6312ee5b569b3aac41d0fd6c434b91edd8d39cca3e96d",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263484": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263484",
+      "title": "【转载】巫师3：狂猎 特莉丝奢华宫廷女术士服装",
+      "modAuthor": "Perducator",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263484"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Triss Lavish Court Sorceress.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_6a767dd74f562d6c965a6d463585d76e.zip",
+          "size": "63.69MB",
+          "version": "1"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9TEK_6JrigALhyIyyVDsNcA1",
+          "code": "zxzr",
+          "size": "63.69MB",
+          "version": "1"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MODd3f22875046527f012c6641307ee10da.png@webp",
+      "hash": "76dd1ee3e36076b0215f6d5920c8e7a9bea06b738e4dea5b24781c0bee7ab956",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263462": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263462",
+      "title": "【转载】巫师3：狂猎 强化怪物状态效果",
+      "modAuthor": "Partoutatix - Akatoshka7 - Flash_in_the_flesh",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263462"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Stronger Monster Status Effects (Classic and Next Gen).7z",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_bf3c04600d750fe9e99c483d1f4f21d5.7z",
+          "size": "0.08MB",
+          "version": "5.4.3"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9SbLKAKchLegEBBO7wGi66A1",
+          "code": "sijk",
+          "size": "0.08MB",
+          "version": "5.4.3"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD4cc982a7546d1867318519e8562b9ee3.png@webp",
+      "hash": "f472016025ea9248cc60e865c6795db6d37c5ae650e2edb71623a8ff58f3e5c1",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-the-witcher-3-wild-hunt-remastered|263461": {
+      "slug": "mod-the-witcher-3-wild-hunt-remastered-263461",
+      "title": "【转载】巫师3：狂猎 血与钢战斗动画及闪避革新",
+      "modAuthor": "Riyusso",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263461"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Blood And Steel.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_c2a34437935a2f5e2dbb2de619cd6297.zip",
+          "size": "1.65MB",
+          "version": "v3.02"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9SW4OI135im3xJxAkqfO7SA1",
+          "code": "23x5",
+          "size": "1.65MB",
+          "version": "v3.02"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MOD77e79867273d494b7f7a7ffcc7f11fdd.png@webp",
+      "hash": "ee02112492e4436f4753ec3a5f305d5c8119fba2d9da4647f6a9bf6d8c978b8f",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-phantom-blade-zero|263551": {
+      "slug": "mod-phantom-blade-zero-263551",
+      "title": "影之刃零MOD整合包700+",
+      "modAuthor": "N网整合",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263551"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "本地下载",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/7715845_1a5562e291f59a7297fe7827d2f2ca1b.zip",
+          "size": "450B",
+          "version": "1.0.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/logo/202612/MODd43a9ec70799d91de4e2a7b85be7485b.png",
+      "hash": "65dc0c8e4b1b4aea0aa59ca6d4e9f1e325cd40f73e0f24300941d9d6e8c0e40a",
+      "publishedAt": "2026-12-29",
+      "retries": 0,
+      "abandonedReason": null
+    },
+    "game-phantom-blade-zero|263515": {
+      "slug": "mod-phantom-blade-zero-263515",
+      "title": "【转载】影之刃零 游戏内MOD设置菜单",
+      "modAuthor": "SLEEP",
+      "sources": [
+        {
+          "name": "3DM MOD站",
+          "url": "https://mod.3dmgame.com/mod/263515"
+        }
+      ],
+      "downloadLinks": [
+        {
+          "type": "page",
+          "label": "Mods Menu - In-Game Mod Settings.zip",
+          "url": "https://dmod.3dmgame.com/static/upload/resource2/202612/33137245_9b23b409c46476ce9de792b0abf98b52.zip",
+          "size": "0.56MB",
+          "version": "1.6.0"
+        },
+        {
+          "type": "netdisk",
+          "label": "网盘",
+          "url": "https://pan.xunlei.com/s/VP9VUAovtbyt3HB7mhRaJK27A1",
+          "code": "6ri6",
+          "size": "0.56MB",
+          "version": "1.6.0"
+        }
+      ],
+      "cover": "https://mod.3dmgame.com/static/upload/mod/202612/MODb6f71883744cbbe5a8a89a2e922ed994.png@webp",
+      "hash": "bacd04db7d0bf1f3e23798046e6ec4c092d8c097c007cee1636e80dff29d626c",
+      "publishedAt": "2026-12-29",
       "retries": 0,
       "abandonedReason": null
     }
