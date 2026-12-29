@@ -11,7 +11,8 @@ heroCredit: "封面来源：FLiNG Trainer"
 heroFocus: 'center'
 format: 'brief'
 featured: false
-game: "Dragon Ball Xenoverse 2"
+game: "game-dragon-ball-xenoverse-2"
+steamAppid: 454650
 modAuthor: "FLiNG"
 sourceName: "FLiNG Trainer"
 sourceUrl: "https://flingtrainer.com/trainer/dragon-ball-xenoverse-2-trainer/"
