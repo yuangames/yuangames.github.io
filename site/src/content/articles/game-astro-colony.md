@@ -1,16 +1,16 @@
 ---
-title: "星际殖民地"
+title: "电子游戏开发商列表"
 subtitle: "Astro Colony"
 deck: "Terad Games 开发、Terad Games 发行，2026 年 6 月 2 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-28'
-contentUpdatedAt: '2026-12-29'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-astro-colony/cover.webp'
-heroAlt: "星际殖民地（Astro Colony）官方封面图"
+heroAlt: "电子游戏开发商列表（Astro Colony）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-astro-colony/logo.webp","screenshots":["../../assets/games/game-astro-colony/shot-1.webp","../../assets/games/game-astro-colony/shot-2.webp","../../assets/games/game-astro-colony/shot-3.webp","../../assets/games/game-astro-colony/shot-4.webp"],"logoAlt":"星际殖民地（Astro Colony）游戏 Logo","screenshotAlts":["星际殖民地（Astro Colony）游戏截图 1","星际殖民地（Astro Colony）游戏截图 2","星际殖民地（Astro Colony）游戏截图 3","星际殖民地（Astro Colony）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-astro-colony/logo.webp","screenshots":["../../assets/games/game-astro-colony/shot-1.webp","../../assets/games/game-astro-colony/shot-2.webp","../../assets/games/game-astro-colony/shot-3.webp","../../assets/games/game-astro-colony/shot-4.webp"],"logoAlt":"电子游戏开发商列表（Astro Colony）游戏 Logo","screenshotAlts":["电子游戏开发商列表（Astro Colony）游戏截图 1","电子游戏开发商列表（Astro Colony）游戏截图 2","电子游戏开发商列表（Astro Colony）游戏截图 3","电子游戏开发商列表（Astro Colony）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2026-06-02'
 criticRating: null
 steamRating: 80.2
-steamReviewCount: 2524
+steamReviewCount: 2526
 languages: {"interface":["英语","法语","意大利语","德语","日语","波兰语","俄语","匈牙利语","简体中文","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","捷克语","荷兰语","土耳其语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","日语","波兰语","俄语","匈牙利语","简体中文","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","捷克语","荷兰语","土耳其语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","日语","波兰语","俄语","匈牙利语","简体中文","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","捷克语","荷兰语","土耳其语"],"subtitlesSource":"steam"}
 version: "v Build 27697879 [Новая версия]"
 sourceUpdatedAt: "28 декабря 2026, 18:13"

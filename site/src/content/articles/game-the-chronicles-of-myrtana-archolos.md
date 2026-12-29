@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-24'
-contentUpdatedAt: '2026-12-29'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-the-chronicles-of-myrtana-archolos/cover.webp'
 heroAlt: "The Chronicles of Myrtana: Archolos（The Chronicles Of Myrtana: Archolos）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2021-12-10'
 criticRating: null
 steamRating: 98.1
-steamReviewCount: 18096
+steamReviewCount: 18119
 languages: {"interface":["英语","波兰语","德语","捷克语","匈牙利语","西班牙语 - 西班牙","俄语","乌克兰语"],"interfaceSource":"steam","audio":["英语","波兰语","德语","捷克语","匈牙利语","西班牙语 - 西班牙","俄语","乌克兰语"],"audioSource":"steam","subtitles":["英语","波兰语","德语","捷克语","匈牙利语","西班牙语 - 西班牙","俄语","乌克兰语"],"subtitlesSource":"steam"}
-version: "v 2.0.2 Build 27718604 [Новая версия]"
-sourceUpdatedAt: "28 декабря 2026, 13:40"
+version: "v 2.0.3 Build 27739483 [Новая версия]"
+sourceUpdatedAt: "29 декабря 2026, 00:21"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]

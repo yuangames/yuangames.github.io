@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-29'
-contentUpdatedAt: '2026-12-29'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-gecko-gods/cover.webp'
 heroAlt: "壁虎之神（Gecko Gods）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,8 +20,8 @@ publisher: "Super Rare Originals"
 publisherSource: "steam"
 releaseDate: '2026-04-16'
 criticRating: null
-steamRating: 96
-steamReviewCount: 753
+steamRating: 95.9
+steamReviewCount: 756
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","日语","韩语","简体中文","繁体中文","意大利语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","日语","韩语","简体中文","繁体中文","意大利语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙"],"subtitlesSource":"steam"}
 version: "v Build 24113149 | Deluxe Edition [Новая версия]"
 sourceUpdatedAt: "28 декабря 2026, 18:19"

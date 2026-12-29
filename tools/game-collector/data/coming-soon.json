@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-30",
   "games": [
     {
       "appid": "1547540",
@@ -109,6 +109,15 @@
       "gamerskyUrl": "https://www.gamersky.com/z/ace-combat8/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "叫魂",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/jiaohun/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-30"
     },
     {
       "appid": null,

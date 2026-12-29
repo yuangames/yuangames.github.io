@@ -1,16 +1,16 @@
 ---
-title: "]（在地牢环境中）"
+title: "死在地牢里"
 subtitle: "Die in the Dungeon"
 deck: "ATICO 开发、HypeTrain Digital 发行，2026 年 5 月 1 日 发售的独立作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-26'
-contentUpdatedAt: '2026-12-29'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-die-in-the-dungeon/cover.webp'
-heroAlt: "]（在地牢环境中）（Die in the Dungeon）官方封面图"
+heroAlt: "死在地牢里（Die in the Dungeon）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-die-in-the-dungeon/logo.webp","screenshots":["../../assets/games/game-die-in-the-dungeon/shot-1.webp","../../assets/games/game-die-in-the-dungeon/shot-2.webp","../../assets/games/game-die-in-the-dungeon/shot-3.webp","../../assets/games/game-die-in-the-dungeon/shot-4.webp"],"logoAlt":"]（在地牢环境中）（Die in the Dungeon）游戏 Logo","screenshotAlts":["]（在地牢环境中）（Die in the Dungeon）游戏截图 1","]（在地牢环境中）（Die in the Dungeon）游戏截图 2","]（在地牢环境中）（Die in the Dungeon）游戏截图 3","]（在地牢环境中）（Die in the Dungeon）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-die-in-the-dungeon/logo.webp","screenshots":["../../assets/games/game-die-in-the-dungeon/shot-1.webp","../../assets/games/game-die-in-the-dungeon/shot-2.webp","../../assets/games/game-die-in-the-dungeon/shot-3.webp","../../assets/games/game-die-in-the-dungeon/shot-4.webp"],"logoAlt":"死在地牢里（Die in the Dungeon）游戏 Logo","screenshotAlts":["死在地牢里（Die in the Dungeon）游戏截图 1","死在地牢里（Die in the Dungeon）游戏截图 2","死在地牢里（Die in the Dungeon）游戏截图 3","死在地牢里（Die in the Dungeon）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -23,8 +23,8 @@ criticRating: null
 steamRating: 70.9
 steamReviewCount: 203
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","葡萄牙语 - 巴西","俄语","土耳其语","日语","波兰语","韩语","简体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","葡萄牙语 - 巴西","俄语","土耳其语","日语","波兰语","韩语","简体中文"],"subtitlesSource":"steam"}
-version: "v 121.0f0 [Новая версия]"
-sourceUpdatedAt: "28 декабря 2026, 15:21"
+version: "v 121.0f1 [Новая версия]"
+sourceUpdatedAt: "29 декабря 2026, 16:21"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["独立", "角色扮演", "策略"]

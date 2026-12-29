@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-ghost-of-tsushima-directors-cut/cover.webp'
 heroAlt: "Ghost of Tsushima导演剪辑版（Ghost of Tsushima DIRECTOR'S CUT）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-ghost-of-tsushima-directors-cut/logo.webp","screenshots":["../../assets/games/game-ghost-of-tsushima-directors-cut/shot-1.webp","../../assets/games/game-ghost-of-tsushima-directors-cut/shot-2.webp","../../assets/games/game-ghost-of-tsushima-directors-cut/shot-3.webp","../../assets/games/game-ghost-of-tsushima-directors-cut/shot-4.webp"],"logoAlt":"Ghost of Tsushima导演剪辑版（Ghost of Tsushima DIRECTOR'S CUT）游戏 Logo","screenshotAlts":["Ghost of Tsushima导演剪辑版（Ghost of Tsushima DIRECTOR'S CUT）游戏截图 1","Ghost of Tsushima导演剪辑版（Ghost of Tsushima DIRECTOR'S CUT）游戏截图 2","Ghost of Tsushima导演剪辑版（Ghost of Tsushima DIRECTOR'S CUT）游戏截图 3","Ghost of Tsushima导演剪辑版（Ghost of Tsushima DIRECTOR'S CUT）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -20,11 +20,11 @@ publisher: "PlayStation Publishing LLC"
 publisherSource: "steam"
 releaseDate: '2024-05-16'
 criticRating: null
-steamRating: 87.5
-steamReviewCount: 4901
+steamRating: 87.4
+steamReviewCount: 4997
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","丹麦语","荷兰语","芬兰语","希腊语","匈牙利语","日语","韩语","挪威语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","简体中文","西班牙语 - 拉丁美洲","瑞典语","泰语","繁体中文","土耳其语","克罗地亚语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","丹麦语","荷兰语","芬兰语","希腊语","匈牙利语","日语","韩语","挪威语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","简体中文","西班牙语 - 拉丁美洲","瑞典语","泰语","繁体中文","土耳其语","克罗地亚语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","阿拉伯语","捷克语","丹麦语","荷兰语","芬兰语","希腊语","匈牙利语","日语","韩语","挪威语","波兰语","葡萄牙语 - 巴西","葡萄牙语 - 葡萄牙","俄语","简体中文","西班牙语 - 拉丁美洲","瑞典语","泰语","繁体中文","土耳其语","克罗地亚语"],"subtitlesSource":"steam"}
-version: "v 1053.9.0623.1807 / Build 23879181 + DLC [Новая версия]"
-sourceUpdatedAt: "8 июля 2026, 14:04"
+version: "v 1053.9.1110.1020 Build 26564530 + DLC [Новая версия]"
+sourceUpdatedAt: "29 декабря 2026, 16:17"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险"]

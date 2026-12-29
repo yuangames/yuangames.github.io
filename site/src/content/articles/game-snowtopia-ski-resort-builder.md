@@ -1,16 +1,16 @@
 ---
-title: "雪域天堂：滑雪度假村建造者"
+title: "Snowtopia：滑雪场建设者"
 subtitle: "Snowtopia: Ski Resort Builder"
 deck: "TeaForTwo 开发、Goblinz Publishing 发行，2022 年 12 月 14 日 发售的独立作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-29'
-contentUpdatedAt: '2026-12-29'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-snowtopia-ski-resort-builder/cover.webp'
-heroAlt: "雪域天堂：滑雪度假村建造者（Snowtopia: Ski Resort Builder）官方封面图"
+heroAlt: "Snowtopia：滑雪场建设者（Snowtopia: Ski Resort Builder）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-snowtopia-ski-resort-builder/logo.webp","screenshots":["../../assets/games/game-snowtopia-ski-resort-builder/shot-1.webp","../../assets/games/game-snowtopia-ski-resort-builder/shot-2.webp","../../assets/games/game-snowtopia-ski-resort-builder/shot-3.webp","../../assets/games/game-snowtopia-ski-resort-builder/shot-4.webp"],"logoAlt":"雪域天堂：滑雪度假村建造者（Snowtopia: Ski Resort Builder）游戏 Logo","screenshotAlts":["雪域天堂：滑雪度假村建造者（Snowtopia: Ski Resort Builder）游戏截图 1","雪域天堂：滑雪度假村建造者（Snowtopia: Ski Resort Builder）游戏截图 2","雪域天堂：滑雪度假村建造者（Snowtopia: Ski Resort Builder）游戏截图 3","雪域天堂：滑雪度假村建造者（Snowtopia: Ski Resort Builder）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-snowtopia-ski-resort-builder/logo.webp","screenshots":["../../assets/games/game-snowtopia-ski-resort-builder/shot-1.webp","../../assets/games/game-snowtopia-ski-resort-builder/shot-2.webp","../../assets/games/game-snowtopia-ski-resort-builder/shot-3.webp","../../assets/games/game-snowtopia-ski-resort-builder/shot-4.webp"],"logoAlt":"Snowtopia：滑雪场建设者（Snowtopia: Ski Resort Builder）游戏 Logo","screenshotAlts":["Snowtopia：滑雪场建设者（Snowtopia: Ski Resort Builder）游戏截图 1","Snowtopia：滑雪场建设者（Snowtopia: Ski Resort Builder）游戏截图 2","Snowtopia：滑雪场建设者（Snowtopia: Ski Resort Builder）游戏截图 3","Snowtopia：滑雪场建设者（Snowtopia: Ski Resort Builder）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,11 +20,11 @@ publisher: "Goblinz Publishing"
 publisherSource: "steam"
 releaseDate: '2022-12-14'
 criticRating: null
-steamRating: 66
-steamReviewCount: 836
+steamRating: 66.1
+steamReviewCount: 837
 languages: {"interface":["英语","法语","意大利语","德语","日语","波兰语","韩语","简体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","日语","波兰语","韩语","简体中文"],"subtitlesSource":"steam"}
 version: "v 1.1.0 Build 27440048 [Новая версия]"
-sourceUpdatedAt: "28 декабря 2026, 18:17"
+sourceUpdatedAt: "29 декабря 2026, 20:49"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "模拟", "策略"]

@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-29'
-contentUpdatedAt: '2026-12-29'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-the-hong-kong-massacre/cover.webp'
 heroAlt: "香港大屠杀（The Hong Kong Massacre）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2019-01-21'
 criticRating: 68
 steamRating: 72.6
-steamReviewCount: 1743
+steamReviewCount: 1745
 languages: {"interface":["英语"],"interfaceSource":"steam","audio":["英语"],"audioSource":"steam","subtitles":["英语"],"subtitlesSource":"steam"}
 version: "v Build 27446337 [Новая версия]"
 sourceUpdatedAt: "28 декабря 2026, 18:15"

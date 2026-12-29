@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-29'
-contentUpdatedAt: '2026-12-29'
+contentUpdatedAt: '2026-12-30'
 hero: '../../assets/games/game-breakout/cover.webp'
 heroAlt: "暗区突围：无限（Breakout）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2025-09-15'
 criticRating: null
 steamRating: 61.8
-steamReviewCount: 6077
+steamReviewCount: 6086
 languages: {"interface":["英语","繁体中文","德语","俄语","日语","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲","简体中文","法语"],"interfaceSource":"steam","audio":["英语","繁体中文","德语","俄语","日语","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲","简体中文","法语"],"audioSource":"steam","subtitles":["英语","繁体中文","德语","俄语","日语","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲","简体中文","法语"],"subtitlesSource":"steam"}
 version: "v Build 27460764 [Новая версия]"
 sourceUpdatedAt: "28 декабря 2026, 18:25"
