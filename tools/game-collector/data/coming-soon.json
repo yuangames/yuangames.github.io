@@ -1,6 +1,6 @@
 {
   "comment": "新游观察名单：尚未在 Steam 正式发售的游戏，发售后再进入主映射",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "games": [
     {
       "appid": "1547540",
@@ -9,6 +9,15 @@
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/they-are-here/",
       "updatedAt": "2026-12-03",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "2179480",
+      "nameEn": "",
+      "nameCn": "Ardem",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/ardem/",
+      "updatedAt": "2026-12-31",
       "matchStatus": "matched"
     },
     {
@@ -21,12 +30,129 @@
       "matchStatus": "matched"
     },
     {
+      "appid": "2675650",
+      "nameEn": "",
+      "nameCn": "Decrepit",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/decrepit2025/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
       "appid": "2799820",
       "nameEn": "",
       "nameCn": "全速以赴",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/fd/",
       "updatedAt": "2026-12-20",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "2850290",
+      "nameEn": "",
+      "nameCn": "Brightfall",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/brightfall/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "2924520",
+      "nameEn": "",
+      "nameCn": "ONTOS",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/ontos/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "2965300",
+      "nameEn": "",
+      "nameCn": "三国志：诸葛孔明传 HD2D",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/three-kingdoms-zhuge-liang/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "2987600",
+      "nameEn": "",
+      "nameCn": "破烂捡上天",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/what-goes-up/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3018390",
+      "nameEn": "",
+      "nameCn": "PSYCHO DEAD",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/psychodead/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3240110",
+      "nameEn": "",
+      "nameCn": "深海矿业公司",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/the-subminer/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3498720",
+      "nameEn": "",
+      "nameCn": "Rain98",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/rain98/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3517740",
+      "nameEn": "",
+      "nameCn": "雪原列车",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/frostrail/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3552590",
+      "nameEn": "",
+      "nameCn": "动物面包店",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/animal-bakery/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3606970",
+      "nameEn": "",
+      "nameCn": "Brass Rain",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/brass-rain/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3803720",
+      "nameEn": "",
+      "nameCn": "无限猫猫",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/desktop-cat-story/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "3854080",
+      "nameEn": "",
+      "nameCn": "隐梦交织",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/interwoven-dream/",
+      "updatedAt": "2026-12-31",
       "matchStatus": "matched"
     },
     {
@@ -39,6 +165,51 @@
       "matchStatus": "matched"
     },
     {
+      "appid": "3943730",
+      "nameEn": "",
+      "nameCn": "浑天星途",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/huntian-startrace2025/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "4018380",
+      "nameEn": "",
+      "nameCn": "时之书：无尽终章",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/chronoscript-the-endless-end/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "4114100",
+      "nameEn": "",
+      "nameCn": "血墨诡案",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/inkblood/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "4182190",
+      "nameEn": "",
+      "nameCn": "义无反顾",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/too-deep-to-quit/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "4262380",
+      "nameEn": "",
+      "nameCn": "孤岛求生指南",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/sea-warden/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
       "appid": "4270810",
       "nameEn": "",
       "nameCn": "丧尸围城：大清算",
@@ -46,6 +217,33 @@
       "gamerskyUrl": "https://www.gamersky.com/z/dead-rising-wreckoning/",
       "updatedAt": "2026-12-12",
       "matchStatus": "matched"
+    },
+    {
+      "appid": "4534960",
+      "nameEn": "",
+      "nameCn": "Dear Passengers",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/dear-passengers/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": "4560170",
+      "nameEn": "",
+      "nameCn": "连锁爆破",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/orblins/",
+      "updatedAt": "2026-12-31",
+      "matchStatus": "matched"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "阿玛塔斯",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/armatus/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
     },
     {
       "appid": null,
@@ -86,6 +284,15 @@
     {
       "appid": null,
       "nameEn": "",
+      "nameCn": "鬼子必须死",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/gzbxs/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
       "nameCn": "海岛大亨7",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/tropico-7/",
@@ -113,6 +320,15 @@
     {
       "appid": null,
       "nameEn": "",
+      "nameCn": "火星战略",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/mars-tactics/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
       "nameCn": "叫魂",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/jiaohun/",
@@ -127,6 +343,42 @@
       "gamerskyUrl": "https://www.gamersky.com/z/island-sort/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-12-01"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "狂怒之道",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/the-way-of-wrath/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "狂热运输3",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/transport-fever-3/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "狂言劫",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/vaunted/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "恋爱泡馍！青春老陕",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/shannxi-love-story/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
     },
     {
       "appid": null,
@@ -167,6 +419,15 @@
     {
       "appid": null,
       "nameEn": "",
+      "nameCn": "破碎怪谈东京塔",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/brokenlore-ascend/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
       "nameCn": "全面战争：幕府将军2 完全版",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/total-war-shogun-2-complete-edition/",
@@ -203,6 +464,15 @@
     {
       "appid": null,
       "nameEn": "",
+      "nameCn": "深界",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/neath/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
       "nameCn": "使命召唤23",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/call-of-duty-23/",
@@ -212,11 +482,65 @@
     {
       "appid": null,
       "nameEn": "",
+      "nameCn": "苏里：第七音符",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/suri-the-seventh-note/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
       "nameCn": "逃离",
       "nameCnSource": "gamersky",
       "gamerskyUrl": "https://www.gamersky.com/z/run-awa-y/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-12-17"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "吞吞堡垒",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/wanderburg/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "信长之野望：飞翔",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/nobunaga-s-ambition-fx/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "星球大战：银河赛车手",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/star-wars-galactic-racer/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "血色之月",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/crimson-moon-2026/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "要塞4",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/stronghold-4/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
     },
     {
       "appid": null,
@@ -244,6 +568,15 @@
       "gamerskyUrl": "https://www.gamersky.com/z/invokyr/",
       "matchStatus": "unmatched",
       "updatedAt": "2026-11-30"
+    },
+    {
+      "appid": null,
+      "nameEn": "",
+      "nameCn": "勇气赞歌",
+      "nameCnSource": "gamersky",
+      "gamerskyUrl": "https://www.gamersky.com/z/yqzg/",
+      "matchStatus": "unmatched",
+      "updatedAt": "2026-12-31"
     },
     {
       "appid": null,

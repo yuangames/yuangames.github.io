@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-29'
-contentUpdatedAt: '2026-12-30'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-snowtopia-ski-resort-builder/cover.webp'
 heroAlt: "Snowtopia：滑雪场建设者（Snowtopia: Ski Resort Builder）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2022-12-14'
 criticRating: null
 steamRating: 66.1
-steamReviewCount: 837
+steamReviewCount: 838
 languages: {"interface":["英语","法语","意大利语","德语","日语","波兰语","韩语","简体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","日语","波兰语","韩语","简体中文"],"subtitlesSource":"steam"}
 version: "v 1.1.0 Build 27440048 [Новая версия]"
 sourceUpdatedAt: "29 декабря 2026, 20:49"

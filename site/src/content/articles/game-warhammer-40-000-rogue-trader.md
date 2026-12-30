@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-12'
-contentUpdatedAt: '2026-12-25'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-warhammer-40-000-rogue-trader/cover.webp'
 heroAlt: "Warhammer 40,000: 行商浪人（Warhammer 40,000: Rogue Trader）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Owlcat Games"
 publisherSource: "steam"
 releaseDate: '2023-12-07'
 criticRating: null
-steamRating: 83.8
-steamReviewCount: 4286
+steamRating: 83.7
+steamReviewCount: 4332
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","俄语","简体中文","日语","土耳其语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","俄语","简体中文","日语","土耳其语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","俄语","简体中文","日语","土耳其语"],"subtitlesSource":"steam"}
-version: "v 1.7.2.2549 Build 27628873 + DLC - Voidfarer Edition [Новая версия]"
-sourceUpdatedAt: "24 декабря 2026, 11:41"
+version: "v 1.7.2.2639 Build 27786841 + DLC - Voidfarer Edition [Новая версия]"
+sourceUpdatedAt: "30 декабря 2026, 21:47"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险", "独立", "角色扮演", "策略"]

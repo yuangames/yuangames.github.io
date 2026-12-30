@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-07'
-contentUpdatedAt: '2026-12-27'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-crimson-desert/cover.webp'
 heroAlt: "红色沙漠：增强版（Crimson Desert）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2026-03-19'
 criticRating: null
 steamRating: 69.9
-steamReviewCount: 14187
+steamReviewCount: 14237
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西","土耳其语","阿拉伯语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西","土耳其语","阿拉伯语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","俄语","简体中文","西班牙语 - 拉丁美洲","繁体中文","葡萄牙语 - 巴西","土耳其语","阿拉伯语"],"subtitlesSource":"steam"}
-version: "v 2.07.01 Build 27311688 Deluxe Edition [Новая версия]"
-sourceUpdatedAt: "26 декабря 2026, 10:59"
+version: "v 2.07.03 Build 27471346 Deluxe Edition | HV [Новая версия]"
+sourceUpdatedAt: "30 декабря 2026, 13:25"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "冒险"]

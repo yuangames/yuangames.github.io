@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-17'
-contentUpdatedAt: '2026-12-17'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-door-kickers-2-task-force-north/cover.webp'
 heroAlt: "破门而入2：北方特遣队（Door Kickers 2: Task Force North）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2025-02-10'
 criticRating: 84
 steamRating: 94.5
-steamReviewCount: 1531
+steamReviewCount: 1545
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","乌克兰语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","乌克兰语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","日语","韩语","波兰语","葡萄牙语 - 巴西","俄语","简体中文","乌克兰语"],"subtitlesSource":"steam"}
-version: "v 1.15 Build 27417332 [Новая версия]"
-sourceUpdatedAt: "16 декабря 2026, 11:51"
+version: "v Build 27628156 [Новая версия]"
+sourceUpdatedAt: "30 декабря 2026, 18:20"
 isConfirmed3A: false
 platforms: ["PC", "macOS"]
 genres: ["动作", "独立", "模拟", "策略"]

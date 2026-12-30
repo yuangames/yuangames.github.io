@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-30'
-contentUpdatedAt: '2026-12-30'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-greedland/cover.webp'
 heroAlt: "贪婪大地（Greedland）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -24,7 +24,7 @@ steamRating: 83.2
 steamReviewCount: 1791
 languages: {"interface":["简体中文","英语","葡萄牙语 - 葡萄牙","日语","韩语","繁体中文","法语","波兰语","葡萄牙语 - 巴西","德语","土耳其语","俄语","西班牙语 - 西班牙"],"interfaceSource":"steam","audio":["简体中文","英语","葡萄牙语 - 葡萄牙","日语","韩语","繁体中文","法语","波兰语","葡萄牙语 - 巴西","德语","土耳其语","俄语","西班牙语 - 西班牙"],"audioSource":"steam","subtitles":["简体中文","英语","葡萄牙语 - 葡萄牙","日语","韩语","繁体中文","法语","波兰语","葡萄牙语 - 巴西","德语","土耳其语","俄语","西班牙语 - 西班牙"],"subtitlesSource":"steam"}
 version: "v 1.1.18 Build 26860333 [Новая версия]"
-sourceUpdatedAt: "29 декабря 2026, 16:36"
+sourceUpdatedAt: "30 декабря 2026, 16:03"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "独立"]

@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-26'
-contentUpdatedAt: '2026-12-27'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-the-guild-2-renaissance/cover.webp'
 heroAlt: "The Guild II Renaissance（The Guild 2 Renaissance）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "THQ Nordic"
 publisherSource: "steam"
 releaseDate: '2010-07-28'
 criticRating: 56
-steamRating: 82.7
-steamReviewCount: 3641
+steamRating: 82.8
+steamReviewCount: 3658
 languages: {"interface":["英语","德语","法语","意大利语","西班牙语 - 西班牙"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","德语","法语","意大利语","西班牙语 - 西班牙"],"subtitlesSource":"steam"}
-version: "v 5.0 Build 27620297 [Новая версия]"
-sourceUpdatedAt: "25 декабря 2026, 21:13"
+version: "v 5.0e [Новая версия]"
+sourceUpdatedAt: "30 декабря 2026, 18:54"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["模拟", "策略"]

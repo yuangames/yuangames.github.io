@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-21'
-contentUpdatedAt: '2026-12-21'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-dispatch/cover.webp'
 heroAlt: "超英派遣中心（Dispatch）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "AdHoc Studio"
 publisherSource: "steam"
 releaseDate: '2025-10-22'
 criticRating: 87
-steamRating: 89.6
-steamReviewCount: 6157
+steamRating: 89.5
+steamReviewCount: 6209
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","简体中文","葡萄牙语 - 巴西","俄语","繁体中文","波兰语","西班牙语 - 拉丁美洲","泰语","土耳其语","乌克兰语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","简体中文","葡萄牙语 - 巴西","俄语","繁体中文","波兰语","西班牙语 - 拉丁美洲","泰语","土耳其语","乌克兰语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","日语","韩语","简体中文","葡萄牙语 - 巴西","俄语","繁体中文","波兰语","西班牙语 - 拉丁美洲","泰语","土耳其语","乌克兰语"],"subtitlesSource":"steam"}
 version: "v 1.0.19512 Build 25637711 | Digital Deluxe Edition [Новая версия]"
-sourceUpdatedAt: "20 декабря 2026, 15:41"
+sourceUpdatedAt: "30 декабря 2026, 13:28"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "独立", "策略"]

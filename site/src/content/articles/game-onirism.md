@@ -1,16 +1,16 @@
 ---
-title: "梦境"
+title: "奥尼尔主义"
 subtitle: "Onirism"
 deck: "Crimson Tales 开发、Shoreline Games 发行，2025 年 10 月 23 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-24'
-contentUpdatedAt: '2026-12-24'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-onirism/cover.webp'
-heroAlt: "梦境（Onirism）官方封面图"
+heroAlt: "奥尼尔主义（Onirism）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-onirism/logo.webp","screenshots":["../../assets/games/game-onirism/shot-1.webp","../../assets/games/game-onirism/shot-2.webp","../../assets/games/game-onirism/shot-3.webp","../../assets/games/game-onirism/shot-4.webp"],"logoAlt":"梦境（Onirism）游戏 Logo","screenshotAlts":["梦境（Onirism）游戏截图 1","梦境（Onirism）游戏截图 2","梦境（Onirism）游戏截图 3","梦境（Onirism）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-onirism/logo.webp","screenshots":["../../assets/games/game-onirism/shot-1.webp","../../assets/games/game-onirism/shot-2.webp","../../assets/games/game-onirism/shot-3.webp","../../assets/games/game-onirism/shot-4.webp"],"logoAlt":"奥尼尔主义（Onirism）游戏 Logo","screenshotAlts":["奥尼尔主义（Onirism）游戏截图 1","奥尼尔主义（Onirism）游戏截图 2","奥尼尔主义（Onirism）游戏截图 3","奥尼尔主义（Onirism）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,11 +20,11 @@ publisher: "Shoreline Games"
 publisherSource: "steam"
 releaseDate: '2025-10-23'
 criticRating: null
-steamRating: 82.4
-steamReviewCount: 1418
+steamRating: 82.5
+steamReviewCount: 1421
 languages: {"interface":["英语","法语","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","俄语","简体中文","日语"],"interfaceSource":"steam","audio":["英语","法语","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","俄语","简体中文","日语"],"audioSource":"steam","subtitles":["英语","法语","西班牙语 - 西班牙","韩语","葡萄牙语 - 巴西","俄语","简体中文","日语"],"subtitlesSource":"steam"}
-version: "v Build 27598743 + DLC [Новая версия]"
-sourceUpdatedAt: "23 декабря 2026, 14:29"
+version: "v Build 27772876 + DLC [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 00:30"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "独立"]

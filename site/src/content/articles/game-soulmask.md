@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-21'
-contentUpdatedAt: '2026-12-25'
+contentUpdatedAt: '2026-12-31'
 hero: '../../assets/games/game-soulmask/cover.webp'
 heroAlt: "灵魂面甲（Soulmask）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Qooland Games"
 publisherSource: "steam"
 releaseDate: '2026-04-09'
 criticRating: null
-steamRating: 70.9
-steamReviewCount: 3623
+steamRating: 70.8
+steamReviewCount: 3627
 languages: {"interface":["英语","简体中文","西班牙语 - 西班牙","俄语","日语","繁体中文","韩语","法语","德语","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","简体中文","西班牙语 - 西班牙","俄语","日语","繁体中文","韩语","法语","德语","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲"],"subtitlesSource":"steam"}
-version: "v 1.1.14 1.0 Patch #28 Build 27644329 [Новая версия]"
-sourceUpdatedAt: "24 декабря 2026, 12:38"
+version: "v 1.1.15 1.0 Patch #29 Build 27775360 [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 00:30"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "角色扮演", "模拟"]
