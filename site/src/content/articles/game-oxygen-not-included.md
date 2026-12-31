@@ -6,10 +6,10 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-11-28'
-contentUpdatedAt: '2026-12-07'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-oxygen-not-included/cover.webp'
 heroAlt: "缺氧（Oxygen Not Included）官方封面图"
-heroCredit: "封面来源：Steam 官方素材"
+heroCredit: "封面来源：byrutgame"
 images: {"logo":"../../assets/games/game-oxygen-not-included/logo.webp","screenshots":["../../assets/games/game-oxygen-not-included/shot-1.webp","../../assets/games/game-oxygen-not-included/shot-2.webp","../../assets/games/game-oxygen-not-included/shot-3.webp","../../assets/games/game-oxygen-not-included/shot-4.webp"],"logoAlt":"缺氧（Oxygen Not Included）游戏 Logo","screenshotAlts":["缺氧（Oxygen Not Included）游戏截图 1","缺氧（Oxygen Not Included）游戏截图 2","缺氧（Oxygen Not Included）游戏截图 3","缺氧（Oxygen Not Included）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2019-07-30'
 criticRating: 85
 steamRating: 97.3
-steamReviewCount: 47425
+steamReviewCount: 47655
 languages: {"interface":["英语","简体中文","韩语","俄语"],"interfaceSource":"steam","audio":["英语","简体中文","韩语","俄语"],"audioSource":"steam","subtitles":["英语","简体中文","韩语","俄语"],"subtitlesSource":"steam"}
-version: "v 766087 + DLC | Complete Bundle [Новая версия]"
-sourceUpdatedAt: "5 декабря 2026, 16:42"
+version: "v 766861 + DLC | Complete Bundle [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 14:00"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["独立", "模拟"]

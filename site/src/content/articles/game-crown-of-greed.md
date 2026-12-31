@@ -1,16 +1,16 @@
 ---
-title: "贪婪之冠"
+title: "世嘉土星游戏列表"
 subtitle: "Crown of Greed"
 deck: "BLUM Entertainment 开发、PlayWay S.A. 发行，2026 年 3 月 31 日 发售的独立作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-31'
-contentUpdatedAt: '2026-12-31'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-crown-of-greed/cover.webp'
-heroAlt: "贪婪之冠（Crown of Greed）官方封面图"
+heroAlt: "世嘉土星游戏列表（Crown of Greed）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-crown-of-greed/logo.webp","screenshots":["../../assets/games/game-crown-of-greed/shot-1.webp","../../assets/games/game-crown-of-greed/shot-2.webp","../../assets/games/game-crown-of-greed/shot-3.webp","../../assets/games/game-crown-of-greed/shot-4.webp"],"logoAlt":"贪婪之冠（Crown of Greed）游戏 Logo","screenshotAlts":["贪婪之冠（Crown of Greed）游戏截图 1","贪婪之冠（Crown of Greed）游戏截图 2","贪婪之冠（Crown of Greed）游戏截图 3","贪婪之冠（Crown of Greed）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-crown-of-greed/logo.webp","screenshots":["../../assets/games/game-crown-of-greed/shot-1.webp","../../assets/games/game-crown-of-greed/shot-2.webp","../../assets/games/game-crown-of-greed/shot-3.webp","../../assets/games/game-crown-of-greed/shot-4.webp"],"logoAlt":"世嘉土星游戏列表（Crown of Greed）游戏 Logo","screenshotAlts":["世嘉土星游戏列表（Crown of Greed）游戏截图 1","世嘉土星游戏列表（Crown of Greed）游戏截图 2","世嘉土星游戏列表（Crown of Greed）游戏截图 3","世嘉土星游戏列表（Crown of Greed）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -20,11 +20,11 @@ publisher: "PlayWay S.A."
 publisherSource: "steam"
 releaseDate: '2026-03-31'
 criticRating: null
-steamRating: 63.2
-steamReviewCount: 761
+steamRating: 63.4
+steamReviewCount: 764
 languages: {"interface":["英语","波兰语","法语","意大利语","德语","西班牙语 - 西班牙","葡萄牙语 - 葡萄牙","俄语","简体中文"],"interfaceSource":"steam","audio":["英语","波兰语","法语","意大利语","德语","西班牙语 - 西班牙","葡萄牙语 - 葡萄牙","俄语","简体中文"],"audioSource":"steam","subtitles":["英语","波兰语","法语","意大利语","德语","西班牙语 - 西班牙","葡萄牙语 - 葡萄牙","俄语","简体中文"],"subtitlesSource":"steam"}
-version: "v 1.3.2 | Supporter Pack [Новая версия]"
-sourceUpdatedAt: "30 декабря 2026, 16:04"
+version: "v 1.3.2 Build 27546442 [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 14:51"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "角色扮演", "模拟", "策略"]

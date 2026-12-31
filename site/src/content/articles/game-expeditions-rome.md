@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-31'
-contentUpdatedAt: '2026-12-31'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-expeditions-rome/cover.webp'
 heroAlt: "Fun Labs（Expeditions: Rome）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "THQ Nordic"
 publisherSource: "steam"
 releaseDate: '2022-01-20'
 criticRating: 80
-steamRating: 82.3
-steamReviewCount: 538
+steamRating: 82.2
+steamReviewCount: 539
 languages: {"interface":["英语","法语","德语","简体中文","日语","波兰语","俄语","西班牙语 - 西班牙"],"interfaceSource":"steam","audio":["英语","法语","德语","简体中文","日语","波兰语","俄语","西班牙语 - 西班牙"],"audioSource":"steam","subtitles":["英语","法语","德语","简体中文","日语","波兰语","俄语","西班牙语 - 西班牙"],"subtitlesSource":"steam"}
 version: "v 1.6.1.747.55084 Build 27377730 [Новая версия]"
-sourceUpdatedAt: "30 декабря 2026, 15:20"
+sourceUpdatedAt: "31 декабря 2026, 14:52"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演", "策略"]

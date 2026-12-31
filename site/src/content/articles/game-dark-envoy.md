@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-31'
-contentUpdatedAt: '2026-12-31'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-dark-envoy/cover.webp'
 heroAlt: "暗使（Dark Envoy）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -24,7 +24,7 @@ steamRating: 70
 steamReviewCount: 802
 languages: {"interface":["英语","法语","德语","波兰语","俄语","简体中文","土耳其语","西班牙语 - 拉丁美洲","意大利语","葡萄牙语 - 巴西","日语","韩语"],"interfaceSource":"steam","audio":["英语","法语","德语","波兰语","俄语","简体中文","土耳其语","西班牙语 - 拉丁美洲","意大利语","葡萄牙语 - 巴西","日语","韩语"],"audioSource":"steam","subtitles":["英语","法语","德语","波兰语","俄语","简体中文","土耳其语","西班牙语 - 拉丁美洲","意大利语","葡萄牙语 - 巴西","日语","韩语"],"subtitlesSource":"steam"}
 version: "v 1.9.5.75832 + DLC - Director's Cut [Новая версия]"
-sourceUpdatedAt: "30 декабря 2026, 16:02"
+sourceUpdatedAt: "31 декабря 2026, 15:00"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["角色扮演"]

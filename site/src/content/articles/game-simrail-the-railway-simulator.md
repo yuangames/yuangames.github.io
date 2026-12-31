@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-22'
-contentUpdatedAt: '2026-12-22'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-simrail-the-railway-simulator/cover.webp'
 heroAlt: "SimRail - 铁路模拟器（SimRail - The Railway Simulator）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2024-12-13'
 criticRating: null
 steamRating: 85.6
-steamReviewCount: 5517
+steamReviewCount: 5555
 languages: {"interface":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","捷克语","简体中文","俄语","匈牙利语","繁体中文","乌克兰语"],"interfaceSource":"steam","audio":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","捷克语","简体中文","俄语","匈牙利语","繁体中文","乌克兰语"],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","西班牙语 - 西班牙","波兰语","捷克语","简体中文","俄语","匈牙利语","繁体中文","乌克兰语"],"subtitlesSource":"steam"}
-version: "v Build 27463475 + DLC [Новая версия]"
-sourceUpdatedAt: "21 декабря 2026, 12:17"
+version: "v Build 27604132 + DLC [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 13:41"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["休闲", "模拟"]

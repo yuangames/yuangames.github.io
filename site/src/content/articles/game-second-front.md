@@ -1,16 +1,16 @@
 ---
-title: "第二战线"
+title: "动物井"
 subtitle: "Second Front"
 deck: "Hexdraw 开发、MicroProse Software 发行，2023 年 1 月 31 日 发售的独立作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-25'
-contentUpdatedAt: '2026-12-26'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-second-front/cover.webp'
-heroAlt: "第二战线（Second Front）官方封面图"
+heroAlt: "动物井（Second Front）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-second-front/logo.webp","screenshots":["../../assets/games/game-second-front/shot-1.webp","../../assets/games/game-second-front/shot-2.webp","../../assets/games/game-second-front/shot-3.webp","../../assets/games/game-second-front/shot-4.webp"],"logoAlt":"第二战线（Second Front）游戏 Logo","screenshotAlts":["第二战线（Second Front）游戏截图 1","第二战线（Second Front）游戏截图 2","第二战线（Second Front）游戏截图 3","第二战线（Second Front）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-second-front/logo.webp","screenshots":["../../assets/games/game-second-front/shot-1.webp","../../assets/games/game-second-front/shot-2.webp","../../assets/games/game-second-front/shot-3.webp","../../assets/games/game-second-front/shot-4.webp"],"logoAlt":"动物井（Second Front）游戏 Logo","screenshotAlts":["动物井（Second Front）游戏截图 1","动物井（Second Front）游戏截图 2","动物井（Second Front）游戏截图 3","动物井（Second Front）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2023-01-31'
 criticRating: null
 steamRating: 79.7
-steamReviewCount: 634
+steamReviewCount: 639
 languages: {"interface":["英语","法语","德语","简体中文","西班牙语 - 西班牙","波兰语","俄语","意大利语","芬兰语","日语","韩语","葡萄牙语 - 巴西","瑞典语"],"interfaceSource":"steam","audio":["英语","法语","德语","简体中文","西班牙语 - 西班牙","波兰语","俄语","意大利语","芬兰语","日语","韩语","葡萄牙语 - 巴西","瑞典语"],"audioSource":"steam","subtitles":["英语","法语","德语","简体中文","西班牙语 - 西班牙","波兰语","俄语","意大利语","芬兰语","日语","韩语","葡萄牙语 - 巴西","瑞典语"],"subtitlesSource":"steam"}
-version: "v Build 27626460 [Новая версия]"
-sourceUpdatedAt: "24 декабря 2026, 19:37"
+version: "v Build 27788564 [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 19:44"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["独立", "模拟", "策略"]

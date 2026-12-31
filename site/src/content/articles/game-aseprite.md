@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-24'
-contentUpdatedAt: '2026-12-24'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-aseprite/cover.webp'
 heroAlt: "阿斯普莱特（Aseprite）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,10 +21,10 @@ publisherSource: "steam"
 releaseDate: '2016-02-22'
 criticRating: null
 steamRating: 97.6
-steamReviewCount: 1609
+steamReviewCount: 1615
 languages: {"interface":["英语","法语","意大利语","德语","韩语","俄语","简体中文","西班牙语 - 拉丁美洲","阿拉伯语","荷兰语","日语","葡萄牙语 - 葡萄牙","土耳其语","南非语","匈牙利语","印度尼西亚语","挪威语","加泰罗尼亚语","泰语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","韩语","俄语","简体中文","西班牙语 - 拉丁美洲","阿拉伯语","荷兰语","日语","葡萄牙语 - 葡萄牙","土耳其语","南非语","匈牙利语","印度尼西亚语","挪威语","加泰罗尼亚语","泰语"],"subtitlesSource":"steam"}
-version: "v 1.3.18.7 [Новая версия]"
-sourceUpdatedAt: "23 декабря 2026, 19:41"
+version: "v Build 27412588 [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 19:59"
 isConfirmed3A: false
 platforms: ["PC", "macOS", "Linux"]
 genres: ["动画制作和建模", "设计和插画", "游戏开发"]

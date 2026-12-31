@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-17'
-contentUpdatedAt: '2026-12-17'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-wartales/cover.webp'
 heroAlt: "战争传说（Wartales）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Shiro Games"
 publisherSource: "steam"
 releaseDate: '2023-04-12'
 criticRating: null
-steamRating: 81.5
-steamReviewCount: 3866
+steamRating: 81.3
+steamReviewCount: 3889
 languages: {"interface":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","韩语"],"interfaceSource":"steam","audio":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","韩语"],"audioSource":"steam","subtitles":["英语","法语","德语","西班牙语 - 西班牙","波兰语","葡萄牙语 - 巴西","俄语","简体中文","韩语"],"subtitlesSource":"steam"}
-version: "v 1.0.49997 Build 27409922 + DLC - The Mercenaries Edition [Новая версия]"
-sourceUpdatedAt: "16 декабря 2026, 11:55"
+version: "v 1.0.50034 Build 27594722 + DLC - The Mercenaries Edition [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 13:42"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["冒险", "独立", "角色扮演", "策略"]

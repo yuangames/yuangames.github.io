@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-25'
-contentUpdatedAt: '2026-12-25'
+contentUpdatedAt: '2027-01-01'
 hero: '../../assets/games/game-pixark-2/cover.webp'
 heroAlt: "方块方舟（PixARK）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -20,11 +20,11 @@ publisher: "Snail Games USA"
 publisherSource: "steam"
 releaseDate: '2019-05-31'
 criticRating: null
-steamRating: 70.3
-steamReviewCount: 2963
+steamRating: 70.2
+steamReviewCount: 2974
 languages: {"interface":["英语","简体中文","繁体中文","德语","法语","俄语","西班牙语 - 西班牙","葡萄牙语 - 葡萄牙","韩语","土耳其语","波兰语","日语","瑞典语"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","简体中文","繁体中文","德语","法语","俄语","西班牙语 - 西班牙","葡萄牙语 - 葡萄牙","韩语","土耳其语","波兰语","日语","瑞典语"],"subtitlesSource":"steam"}
-version: "v 0.1.0.1259 [Новая версия]"
-sourceUpdatedAt: "23 декабря 2026, 20:08"
+version: "v 1.254 Build 27776916 + 9 DLC [Новая версия]"
+sourceUpdatedAt: "31 декабря 2026, 13:55"
 isConfirmed3A: false
 platforms: ["PC"]
 genres: ["动作", "冒险", "休闲", "大型多人在线", "角色扮演", "策略"]
