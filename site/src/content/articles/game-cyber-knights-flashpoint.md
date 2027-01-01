@@ -6,7 +6,7 @@ desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2027-01-01'
-contentUpdatedAt: '2027-01-01'
+contentUpdatedAt: '2027-01-02'
 hero: '../../assets/games/game-cyber-knights-flashpoint/cover.webp'
 heroAlt: "赛博骑士：闪点行动 （Cyber Knights: Flashpoint）官方封面图"
 heroCredit: "封面来源：byrutgame"
@@ -21,7 +21,7 @@ publisherSource: "steam"
 releaseDate: '2025-06-02'
 criticRating: null
 steamRating: 93.4
-steamReviewCount: 3259
+steamReviewCount: 3260
 languages: {"interface":["英语","法语","意大利语","德语","波兰语","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲","西班牙语 - 西班牙","简体中文"],"interfaceSource":"steam","audio":[],"audioSource":"steam","subtitles":["英语","法语","意大利语","德语","波兰语","葡萄牙语 - 巴西","西班牙语 - 拉丁美洲","西班牙语 - 西班牙","简体中文"],"subtitlesSource":"steam"}
 version: "v Build 27790130 [Новая версия]"
 sourceUpdatedAt: "31 декабря 2026, 19:56"

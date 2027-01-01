@@ -1,16 +1,16 @@
 ---
-title: "PlayStation 3遊戲列表"
+title: "静音扇区"
 subtitle: "Silent Sector"
 deck: "Rake in Grass 开发、Rake in Grass 发行，2021 年 2 月 17 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2027-01-01'
-contentUpdatedAt: '2027-01-01'
+contentUpdatedAt: '2027-01-02'
 hero: '../../assets/games/game-silent-sector/cover.webp'
-heroAlt: "PlayStation 3遊戲列表（Silent Sector）官方封面图"
+heroAlt: "静音扇区（Silent Sector）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-silent-sector/logo.webp","screenshots":["../../assets/games/game-silent-sector/shot-1.webp","../../assets/games/game-silent-sector/shot-2.webp","../../assets/games/game-silent-sector/shot-3.webp","../../assets/games/game-silent-sector/shot-4.webp"],"logoAlt":"PlayStation 3遊戲列表（Silent Sector）游戏 Logo","screenshotAlts":["PlayStation 3遊戲列表（Silent Sector）游戏截图 1","PlayStation 3遊戲列表（Silent Sector）游戏截图 2","PlayStation 3遊戲列表（Silent Sector）游戏截图 3","PlayStation 3遊戲列表（Silent Sector）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-silent-sector/logo.webp","screenshots":["../../assets/games/game-silent-sector/shot-1.webp","../../assets/games/game-silent-sector/shot-2.webp","../../assets/games/game-silent-sector/shot-3.webp","../../assets/games/game-silent-sector/shot-4.webp"],"logoAlt":"静音扇区（Silent Sector）游戏 Logo","screenshotAlts":["静音扇区（Silent Sector）游戏截图 1","静音扇区（Silent Sector）游戏截图 2","静音扇区（Silent Sector）游戏截图 3","静音扇区（Silent Sector）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

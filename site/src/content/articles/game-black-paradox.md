@@ -1,16 +1,16 @@
 ---
-title: "騎馬與砍殺"
+title: "黑色悖论"
 subtitle: "Black Paradox"
 deck: "Fantastico Studio 开发、Fantastico Studio 发行，2019 年 5 月 2 日 发售的动作作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2027-01-01'
-contentUpdatedAt: '2027-01-01'
+contentUpdatedAt: '2027-01-02'
 hero: '../../assets/games/game-black-paradox/cover.webp'
-heroAlt: "騎馬與砍殺（Black Paradox）官方封面图"
+heroAlt: "黑色悖论（Black Paradox）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-black-paradox/logo.webp","screenshots":["../../assets/games/game-black-paradox/shot-1.webp","../../assets/games/game-black-paradox/shot-2.webp","../../assets/games/game-black-paradox/shot-3.webp","../../assets/games/game-black-paradox/shot-4.webp"],"logoAlt":"騎馬與砍殺（Black Paradox）游戏 Logo","screenshotAlts":["騎馬與砍殺（Black Paradox）游戏截图 1","騎馬與砍殺（Black Paradox）游戏截图 2","騎馬與砍殺（Black Paradox）游戏截图 3","騎馬與砍殺（Black Paradox）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-black-paradox/logo.webp","screenshots":["../../assets/games/game-black-paradox/shot-1.webp","../../assets/games/game-black-paradox/shot-2.webp","../../assets/games/game-black-paradox/shot-3.webp","../../assets/games/game-black-paradox/shot-4.webp"],"logoAlt":"黑色悖论（Black Paradox）游戏 Logo","screenshotAlts":["黑色悖论（Black Paradox）游戏截图 1","黑色悖论（Black Paradox）游戏截图 2","黑色悖论（Black Paradox）游戏截图 3","黑色悖论（Black Paradox）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

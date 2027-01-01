@@ -1,16 +1,16 @@
 ---
-title: "阿斯普莱特"
+title: "星艦銃犬 太陽系物語"
 subtitle: "Aseprite"
 deck: "Igara Studio 开发、Igara Studio 发行，2016 年 2 月 22 日 发售的动画制作和建模作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-24'
-contentUpdatedAt: '2027-01-01'
+contentUpdatedAt: '2027-01-02'
 hero: '../../assets/games/game-aseprite/cover.webp'
-heroAlt: "阿斯普莱特（Aseprite）官方封面图"
+heroAlt: "星艦銃犬 太陽系物語（Aseprite）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-aseprite/logo.webp","screenshots":["../../assets/games/game-aseprite/shot-1.webp","../../assets/games/game-aseprite/shot-2.webp","../../assets/games/game-aseprite/shot-3.webp","../../assets/games/game-aseprite/shot-4.webp"],"logoAlt":"阿斯普莱特（Aseprite）游戏 Logo","screenshotAlts":["阿斯普莱特（Aseprite）游戏截图 1","阿斯普莱特（Aseprite）游戏截图 2","阿斯普莱特（Aseprite）游戏截图 3","阿斯普莱特（Aseprite）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-aseprite/logo.webp","screenshots":["../../assets/games/game-aseprite/shot-1.webp","../../assets/games/game-aseprite/shot-2.webp","../../assets/games/game-aseprite/shot-3.webp","../../assets/games/game-aseprite/shot-4.webp"],"logoAlt":"星艦銃犬 太陽系物語（Aseprite）游戏 Logo","screenshotAlts":["星艦銃犬 太陽系物語（Aseprite）游戏截图 1","星艦銃犬 太陽系物語（Aseprite）游戏截图 2","星艦銃犬 太陽系物語（Aseprite）游戏截图 3","星艦銃犬 太陽系物語（Aseprite）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

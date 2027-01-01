@@ -1,16 +1,16 @@
 ---
-title: "星行者"
+title: "山口愛"
 subtitle: "StarCrawlers"
 deck: "Juggernaut Games 开发、Juggernaut Games 发行，2017 年 5 月 23 日 发售的冒险作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2027-01-01'
-contentUpdatedAt: '2027-01-01'
+contentUpdatedAt: '2027-01-02'
 hero: '../../assets/games/game-starcrawlers/cover.webp'
-heroAlt: "星行者（StarCrawlers）官方封面图"
+heroAlt: "山口愛（StarCrawlers）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-starcrawlers/logo.webp","screenshots":["../../assets/games/game-starcrawlers/shot-1.webp","../../assets/games/game-starcrawlers/shot-2.webp","../../assets/games/game-starcrawlers/shot-3.webp","../../assets/games/game-starcrawlers/shot-4.webp"],"logoAlt":"星行者（StarCrawlers）游戏 Logo","screenshotAlts":["星行者（StarCrawlers）游戏截图 1","星行者（StarCrawlers）游戏截图 2","星行者（StarCrawlers）游戏截图 3","星行者（StarCrawlers）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-starcrawlers/logo.webp","screenshots":["../../assets/games/game-starcrawlers/shot-1.webp","../../assets/games/game-starcrawlers/shot-2.webp","../../assets/games/game-starcrawlers/shot-3.webp","../../assets/games/game-starcrawlers/shot-4.webp"],"logoAlt":"山口愛（StarCrawlers）游戏 Logo","screenshotAlts":["山口愛（StarCrawlers）游戏截图 1","山口愛（StarCrawlers）游戏截图 2","山口愛（StarCrawlers）游戏截图 3","山口愛（StarCrawlers）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false

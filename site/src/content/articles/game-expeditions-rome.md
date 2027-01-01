@@ -1,16 +1,16 @@
 ---
-title: "Fun Labs"
+title: "远征：罗马"
 subtitle: "Expeditions: Rome"
 deck: "Logic Artists 开发、THQ Nordic 发行，2022 年 1 月 20 日 发售的角色扮演作品。"
 desk: 'games'
 kicker: '游戏'
 byline: ['yuangames-games']
 date: '2026-12-31'
-contentUpdatedAt: '2027-01-01'
+contentUpdatedAt: '2027-01-02'
 hero: '../../assets/games/game-expeditions-rome/cover.webp'
-heroAlt: "Fun Labs（Expeditions: Rome）官方封面图"
+heroAlt: "远征：罗马（Expeditions: Rome）官方封面图"
 heroCredit: "封面来源：byrutgame"
-images: {"logo":"../../assets/games/game-expeditions-rome/logo.webp","screenshots":["../../assets/games/game-expeditions-rome/shot-1.webp","../../assets/games/game-expeditions-rome/shot-2.webp","../../assets/games/game-expeditions-rome/shot-3.webp","../../assets/games/game-expeditions-rome/shot-4.webp"],"logoAlt":"Fun Labs（Expeditions: Rome）游戏 Logo","screenshotAlts":["Fun Labs（Expeditions: Rome）游戏截图 1","Fun Labs（Expeditions: Rome）游戏截图 2","Fun Labs（Expeditions: Rome）游戏截图 3","Fun Labs（Expeditions: Rome）游戏截图 4"]}
+images: {"logo":"../../assets/games/game-expeditions-rome/logo.webp","screenshots":["../../assets/games/game-expeditions-rome/shot-1.webp","../../assets/games/game-expeditions-rome/shot-2.webp","../../assets/games/game-expeditions-rome/shot-3.webp","../../assets/games/game-expeditions-rome/shot-4.webp"],"logoAlt":"远征：罗马（Expeditions: Rome）游戏 Logo","screenshotAlts":["远征：罗马（Expeditions: Rome）游戏截图 1","远征：罗马（Expeditions: Rome）游戏截图 2","远征：罗马（Expeditions: Rome）游戏截图 3","远征：罗马（Expeditions: Rome）游戏截图 4"]}
 heroFocus: 'center'
 format: 'brief'
 featured: false
